@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CareerPulse AI — 10K+ Smart GK &amp; West Bengal Quiz</title>
+  <title>CareerPulse AI — Student Entry</title>
   <link rel="stylesheet" href="style.css" />
 
   <!-- MICROSOFT CLARITY (CONNECTED) -->
@@ -15,278 +15,156 @@
     })(window, document, "clarity", "script", "zrd3srk5sp");
   </script>
 </head>
-<body>
-  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+<body class="entry-body">
+  <div class="hero-glow"></div>
 
-  <!-- ==================== 1. NAVBAR ==================== -->
-  <nav class="navbar" id="navbar">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
+  <main class="entry-wrapper">
+    <div class="entry-card">
+      <div class="entry-brand">
         <span class="logo-icon">⚡</span>
         <span>CareerPulse<span class="accent">AI</span></span>
-      </a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#advertisement">Offers</a></li>
-        <li><a href="#quiz-section">Play Quiz</a></li>
-        <li><a href="#categories">Topics</a></li>
-        <li><a href="#footer">About</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="#quiz-section" class="btn btn-sm btn-primary">Start Quiz</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
       </div>
-    </div>
-  </nav>
 
-  <!-- ==================== 2. ADVERTISEMENT ==================== -->
-  <section class="ad-section" id="advertisement" aria-label="Advertisement">
-    <div class="container">
-      <div class="ad-banner" id="adBanner">
-        <div class="ad-left">
-          <span class="ad-badge">AD • SPONSORED</span>
-          <p class="ad-text">
-            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Practice West Bengal GK, Tech &amp; Smart Skills for Free!
-          </p>
-        </div>
-        <div class="ad-right">
-          <a href="#quiz-section" class="ad-cta">Play Now →</a>
-          <button class="ad-close" id="adClose" title="Close Advertisement" aria-label="Close Ad">✕</button>
-        </div>
+      <div class="entry-pill">
+        <span class="live-dot"></span> Student Verification Required
       </div>
-    </div>
-  </section>
 
-  <!-- ==================== 3. HERO ==================== -->
-  <header class="hero" id="hero">
-    <div class="hero-glow"></div>
-    <div class="container hero-content">
-      <div class="hero-pill">
-        <span class="live-dot"></span> AI with GPT • 10,000+ Randomized Questions
-      </div>
-      <h1>Test Your <span class="gradient-text">West Bengal &amp; GK</span> in 60 Seconds</h1>
-      <p class="hero-subtitle">
-        Every round picks <strong>10 fresh, easy-to-read questions</strong> from our smart <strong>10,000+ question engine</strong> covering West Bengal GK, India, Science, and Quick Logic.
+      <h1>Welcome to <span class="gradient-text">10K+ GK Quiz</span></h1>
+      <p class="entry-sub">
+        Please fill in all required details below to unlock the main quiz portal. Entry is restricted without valid student information.
       </p>
-      <div class="hero-buttons">
-        <a href="#quiz-section" class="btn btn-primary btn-lg">Start Smart Quiz ✨</a>
-        <a href="#categories" class="btn btn-outline btn-lg">Explore Topics</a>
-      </div>
 
-      <div class="hero-stats">
-        <div class="stat-box">
-          <h3>10K+</h3>
-          <p>Question Bank</p>
+      <form id="entryForm" novalidate>
+        <div class="entry-grid">
+          <div class="name-input-wrap">
+            <label for="entryName">Full Name <span class="req-star">*</span></label>
+            <input
+              type="text"
+              id="entryName"
+              placeholder="e.g. Aarav, Diya, Kabir..."
+              maxlength="40"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="name-input-wrap">
+            <label for="entryAge">Age <span class="req-star">*</span></label>
+            <input
+              type="number"
+              id="entryAge"
+              placeholder="e.g. 19"
+              min="10"
+              max="80"
+              inputmode="numeric"
+              required
+            />
+          </div>
         </div>
-        <div class="stat-box">
-          <h3>Easy</h3>
-          <p>Simple English</p>
+
+        <div class="entry-grid">
+          <div class="name-input-wrap">
+            <label for="entryGender">Gender <span class="req-star">*</span></label>
+            <select id="entryGender" required>
+              <option value="">Select Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="name-input-wrap">
+            <label for="entrySemester">College Semester <span class="req-star">*</span></label>
+            <select id="entrySemester" required>
+              <option value="">Select Semester</option>
+              <option value="1st Sem">1st Semester</option>
+              <option value="2nd Sem">2nd Semester</option>
+              <option value="3rd Sem">3rd Semester</option>
+              <option value="4th Sem">4th Semester</option>
+              <option value="5th Sem">5th Semester</option>
+              <option value="6th Sem">6th Semester</option>
+              <option value="7th Sem">7th Semester</option>
+              <option value="8th Sem">8th Semester</option>
+            </select>
+          </div>
         </div>
-        <div class="stat-box">
-          <h3>Live</h3>
-          <p>Instant Score</p>
+
+        <div class="name-input-wrap full-span">
+          <label for="entryDepartment">Department <span class="req-star">*</span></label>
+          <input
+            type="text"
+            id="entryDepartment"
+            placeholder="e.g. B.A. English, B.Sc. Computer Science, B.Com..."
+            maxlength="50"
+            required
+          />
         </div>
-      </div>
+
+        <p class="form-error hidden" id="entryError">⚠️ All fields are mandatory to enter.</p>
+
+        <button type="submit" class="btn btn-primary btn-lg entry-submit-btn">
+          Enter Main Website →
+        </button>
+      </form>
+
+      <p class="entry-foot">🔒 Your details are used only for your quiz result card &amp; attendance log.</p>
     </div>
-  </header>
-
-  <!-- ==================== 4. BODY ==================== -->
-  <main class="main-body" id="body">
-
-    <!-- Interactive Quiz Section -->
-    <section class="quiz-section" id="quiz-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">INTERACTIVE GK QUIZ</span>
-          <h2>10K+ Smart General Knowledge Quiz</h2>
-          <p>Enter your Name and Age to unlock 10 fresh, easy-to-read questions on West Bengal, India, Science &amp; Logic.</p>
-        </div>
-
-        <div class="quiz-card" id="quizCard">
-          <!-- Start Screen -->
-          <div class="quiz-start" id="quizStart">
-            <div class="start-icon">🧠</div>
-            <h3>Ready to Test Your Knowledge?</h3>
-            <p>10 fresh random questions will be generated from our 10,000+ pool. No hard English — fun and simple to play!</p>
-
-            <div class="player-form-grid">
-              <div class="name-input-wrap">
-                <label for="playerName">Your Name <span class="req-star">*</span></label>
-                <input
-                  type="text"
-                  id="playerName"
-                  placeholder="e.g. Aarav, Diya, Kabir..."
-                  maxlength="30"
-                  autocomplete="name"
-                  required
-                />
-              </div>
-
-              <div class="name-input-wrap age-input-wrap">
-                <label for="playerAge">Your Age <span class="req-star">*</span></label>
-                <input
-                  type="number"
-                  id="playerAge"
-                  placeholder="e.g. 19"
-                  min="5"
-                  max="100"
-                  inputmode="numeric"
-                  required
-                />
-              </div>
-            </div>
-
-            <p class="form-error hidden" id="formError">Please enter your Name and valid Age (5–100) to start the quiz.</p>
-
-            <button class="btn btn-primary btn-lg" id="startQuizBtn">Start Fresh Quiz →</button>
-            <p class="mini-note">🔄 10,000+ unique questions &amp; shuffled options every round</p>
-          </div>
-
-          <!-- Question Screen -->
-          <div class="quiz-active hidden" id="quizActive">
-            <div class="quiz-top">
-              <span class="question-counter" id="questionCounter">Question 1 of 10</span>
-              <span class="timer-badge" id="timerBadge">⏱️ 00:00</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress-fill" id="progressFill"></div>
-            </div>
-
-            <div class="q-category-tag" id="qCategoryTag">West Bengal GK</div>
-            <h3 class="question-text" id="questionText">Loading question...</h3>
-            <div class="options-grid" id="optionsGrid"></div>
-            <p class="feedback-line hidden" id="feedbackLine"></p>
-
-            <div class="quiz-controls">
-              <span class="live-score-pill" id="liveScorePill">Score: 0</span>
-              <button class="btn btn-primary" id="nextBtn" disabled>Next →</button>
-            </div>
-          </div>
-
-          <!-- Result Screen -->
-          <div class="quiz-result hidden" id="quizResult">
-            <div class="result-badge" id="resultGreeting">🏆 QUIZ COMPLETED</div>
-            <div class="result-icon" id="resultIcon">🌟</div>
-            <h3 class="result-title" id="resultTitle">8 / 10 (80%)</h3>
-            <p class="result-meta" id="resultMeta"></p>
-            <p class="result-desc" id="resultDesc"></p>
-
-            <div class="result-grid">
-              <div class="result-panel">
-                <h4>📊 Performance Summary</h4>
-                <div id="scoreBreakdown" class="breakdown-list"></div>
-              </div>
-              <div class="result-panel">
-                <h4>✅ Quick Review</h4>
-                <ul class="review-list" id="resultReview"></ul>
-              </div>
-            </div>
-
-            <div class="result-actions">
-              <button class="btn btn-primary" id="copyResultBtn">📋 Copy Score</button>
-              <button class="btn btn-outline" id="retakeBtn">🎲 Play Again (New Questions)</button>
-            </div>
-            <p class="copy-toast hidden" id="copyToast">Result copied to clipboard!</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Secondary Ad Slot -->
-    <section class="mid-ad-section">
-      <div class="container">
-        <div class="mid-ad-card">
-          <div>
-            <span class="ad-badge">FEATURED PARTNER</span>
-            <h3>Daily West Bengal GK &amp; Exam Practice</h3>
-            <p>Sharpen your general knowledge for college quizzes, WBCS basics, and everyday awareness in simple English.</p>
-          </div>
-          <a href="#quiz-section" class="btn btn-primary">Play Another Round</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Topics Covered -->
-    <section class="paths-section" id="categories">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">10,000+ QUESTION ENGINE</span>
-          <h2>Topics Covered in This Quiz</h2>
-          <p>A balanced mix of West Bengal knowledge, India GK, everyday science, and quick brain teasers.</p>
-        </div>
-
-        <div class="paths-grid">
-          <article class="path-card">
-            <div class="path-icon">🏛️</div>
-            <h3>West Bengal GK</h3>
-            <p>Districts, headquarters, rivers, culture, festivals, famous leaders, and heritage sites of Bengal.</p>
-          </article>
-          <article class="path-card">
-            <div class="path-icon">🇮🇳</div>
-            <h3>India &amp; World GK</h3>
-            <p>Indian states, capitals, national symbols, world capitals, and important everyday facts.</p>
-          </article>
-          <article class="path-card">
-            <div class="path-icon">🔬</div>
-            <h3>Easy Science &amp; Tech</h3>
-            <p>Simple questions on space, human body, computers, internet basics, and AI.</p>
-          </article>
-          <article class="path-card">
-            <div class="path-icon">🧮</div>
-            <h3>Quick Mental Logic</h3>
-            <p>Fast, fun number puzzles, percentages, and smart everyday math generated dynamically.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ==================== 5. FOOTER ==================== -->
-  <footer class="footer" id="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="#hero" class="logo">
-          <span class="logo-icon">⚡</span>
-          <span>CareerPulse<span class="accent">AI</span></span>
-        </a>
-        <p>
-          An interactive 10,000+ question West Bengal &amp; General Knowledge quiz built in simple, easy-to-read English.
-          Created for <strong>AI with GPT</strong> College Internship Project.
-        </p>
-      </div>
+  <script>
+    (function () {
+      const form = document.getElementById("entryForm");
+      const nameEl = document.getElementById("entryName");
+      const ageEl = document.getElementById("entryAge");
+      const genderEl = document.getElementById("entryGender");
+      const semEl = document.getElementById("entrySemester");
+      const deptEl = document.getElementById("entryDepartment");
+      const errEl = document.getElementById("entryError");
 
-      <div class="footer-col">
-        <h4>Sections</h4>
-        <ul>
-          <li><a href="#navbar">Navbar</a></li>
-          <li><a href="#advertisement">Advertisement</a></li>
-          <li><a href="#hero">Hero Banner</a></li>
-          <li><a href="#quiz-section">Interactive Quiz (Body)</a></li>
-          <li><a href="#categories">Topics</a></li>
-        </ul>
-      </div>
+      const fields = [nameEl, ageEl, genderEl, semEl, deptEl];
+      fields.forEach((el) => {
+        el.addEventListener("input", () => {
+          el.classList.remove("input-invalid");
+          errEl.classList.add("hidden");
+        });
+        el.addEventListener("change", () => {
+          el.classList.remove("input-invalid");
+          errEl.classList.add("hidden");
+        });
+      });
 
-      <div class="footer-col">
-        <h4>Project Details</h4>
-        <ul>
-          <li>Subject: AI with GPT</li>
-          <li>Question Engine: 10,000+ Qs</li>
-          <li>Language: Easy English (WB GK)</li>
-          <li>Live Analytics &amp; Sheet Sync Active</li>
-        </ul>
-      </div>
-    </div>
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        fields.forEach((el) => el.classList.remove("input-invalid"));
+        errEl.classList.add("hidden");
 
-    <div class="footer-bottom">
-      <div class="container">
-        <p>© 2026 CareerPulse AI • Built for College Internship Project</p>
-      </div>
-    </div>
-  </footer>
+        const name = nameEl.value.trim();
+        const ageRaw = ageEl.value.trim();
+        const age = Number(ageRaw);
+        const gender = genderEl.value;
+        const semester = semEl.value;
+        const department = deptEl.value.trim();
 
-  <script src="script.js"></script>
+        let bad = false;
+        if (name.length < 2) { nameEl.classList.add("input-invalid"); bad = true; }
+        if (!ageRaw || Number.isNaN(age) || !Number.isInteger(age) || age < 10 || age > 80) {
+          ageEl.classList.add("input-invalid"); bad = true;
+        }
+        if (!gender) { genderEl.classList.add("input-invalid"); bad = true; }
+        if (!semester) { semEl.classList.add("input-invalid"); bad = true; }
+        if (department.length < 2) { deptEl.classList.add("input-invalid"); bad = true; }
+
+        if (bad) {
+          errEl.textContent = "⚠️ Please fill in Name, valid Age (10–80), Gender, Semester, and Department to enter.";
+          errEl.classList.remove("hidden");
+          return;
+        }
+
+        const student = { name, age: String(age), gender, semester, department };
+        sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
+        window.location.href = "main.html";
+      });
+    })();
+  </script>
 </body>
 </html>
