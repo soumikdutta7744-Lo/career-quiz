@@ -3,7 +3,7 @@
 // Paste your Google Apps Script Web App URL below to receive every player's
 // Name, Career Result, Time Taken, and Answers directly in your Google Sheet!
 // =========================================================================
-const GOOGLE_SHEET_URL = "YOUR_GOOGLE_SCRIPT_URL";
+const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec";
 
 const QUESTIONS_PER_ROUND = 8;
 
