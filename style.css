@@ -184,3 +184,36 @@ body {
   .quiz-card { padding: 24px 18px; }
   .result-grid, .footer-grid { grid-template-columns: 1fr; }
 }
+
+/* ==================== NAME & AGE MANDATORY FORM ==================== */
+.player-form-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 12px;
+  max-width: 440px;
+  margin: 0 auto 14px;
+}
+.player-form-grid .name-input-wrap {
+  max-width: 100%;
+  margin: 0;
+}
+.req-star {
+  color: var(--danger);
+  font-weight: 700;
+}
+.name-input-wrap input.input-invalid {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.22);
+}
+.form-error {
+  color: var(--danger) !important;
+  font-size: 0.86rem;
+  font-weight: 600;
+  margin: 0 auto 16px !important;
+  max-width: 440px;
+}
+@media (max-width: 480px) {
+  .player-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
