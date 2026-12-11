@@ -59,6 +59,7 @@
               type="text"
               id="entryName"
               placeholder="e.g. Aarav, Diya, Kabir..."
+              minlength="3"
               maxlength="40"
               autocomplete="name"
               required
@@ -253,7 +254,7 @@
         const department = deptEl.value;
 
         let bad = false;
-        if (name.length < 2) { nameEl.classList.add("input-invalid"); bad = true; }
+        if (name.length < 3) { nameEl.classList.add("input-invalid"); bad = true; }
         if (!ageRaw || Number.isNaN(age) || !Number.isInteger(age) || age < 10 || age > 80) {
           ageEl.classList.add("input-invalid"); bad = true;
         }
@@ -262,7 +263,7 @@
         if (!department) { deptEl.classList.add("input-invalid"); bad = true; }
 
         if (bad) {
-          errEl.textContent = "⚠️ Please fill in Name, valid Age (10–80), Gender, Semester, and Department to enter.";
+          errEl.textContent = "⚠️ Please enter your Name (at least 3 letters), valid Age (10–80), Gender, Semester, and Department.";
           errEl.classList.remove("hidden");
           return;
         }
