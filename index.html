@@ -5,8 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CareerPulse AI — Interactive Career & Tech Skill Quiz</title>
   <link rel="stylesheet" href="style.css" />
+
+  <!-- ================================================================
+       MICROSOFT CLARITY (LIVE VISITORS, TIME SPENT & SESSION REPLAY)
+       Replace YOUR_CLARITY_ID below with your free ID from clarity.microsoft.com
+       ================================================================ -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      var clarityId = "YOUR_CLARITY_ID";
+      if (!clarityId || clarityId === "YOUR_CLARITY_ID") return;
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "YOUR_CLARITY_ID");
+  </script>
 </head>
 <body>
+  <!-- Confetti Canvas for Result Celebration -->
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
 
   <!-- ==================== 1. NAVBAR ==================== -->
   <nav class="navbar" id="navbar">
@@ -53,11 +69,13 @@
   <header class="hero" id="hero">
     <div class="hero-glow"></div>
     <div class="container hero-content">
-      <div class="hero-pill">🚀 AI with GPT • College Internship Project</div>
+      <div class="hero-pill">
+        <span class="live-dot"></span> AI with GPT • 100+ Randomized Questions
+      </div>
       <h1>Find Your Ideal <span class="gradient-text">Tech Career</span> in 60 Seconds</h1>
       <p class="hero-subtitle">
-        Confused about whether to choose AI, Web Development, Data Science, UI/UX Design, or Cybersecurity?
-        Take this interactive 8-question career test to uncover your strengths and get an instant learning roadmap.
+        Every time you play, our smart engine picks <strong>8 fresh questions from a bank of 100</strong> so no two quizzes feel the same.
+        Uncover your strengths and get an instant learning roadmap.
       </p>
       <div class="hero-buttons">
         <a href="#quiz-section" class="btn btn-primary btn-lg" id="heroStartBtn">Take Career Quiz ✨</a>
@@ -66,16 +84,16 @@
 
       <div class="hero-stats">
         <div class="stat-box">
-          <h3>8</h3>
-          <p>Smart Questions</p>
+          <h3>100</h3>
+          <p>Question Bank</p>
         </div>
         <div class="stat-box">
           <h3>5</h3>
           <p>Top Tech Careers</p>
         </div>
         <div class="stat-box">
-          <h3>100%</h3>
-          <p>Instant Roadmap</p>
+          <h3>Live</h3>
+          <p>Smart Shuffle</p>
         </div>
       </div>
     </div>
@@ -90,7 +108,7 @@
         <div class="section-header">
           <span class="section-tag">INTERACTIVE ASSESSMENT</span>
           <h2>Smart Career Compatibility Quiz</h2>
-          <p>Answer honestly based on what you enjoy doing — there are no right or wrong answers.</p>
+          <p>Fresh random questions every round. Enter your name to personalize your result card.</p>
         </div>
 
         <div class="quiz-card" id="quizCard">
@@ -98,15 +116,28 @@
           <div class="quiz-start" id="quizStart">
             <div class="start-icon">🧭</div>
             <h3>Ready to Discover Your Best Career Match?</h3>
-            <p>Takes less than 1 minute. You will receive your top career match, percentage breakdown, key skills, and a 3-step roadmap.</p>
-            <button class="btn btn-primary btn-lg" id="startQuizBtn">Start Quiz Now →</button>
+            <p>8 random questions will be picked from our 100-question pool. Takes under 1 minute!</p>
+
+            <div class="name-input-wrap">
+              <label for="playerName">Your Name (for your Result Card)</label>
+              <input
+                type="text"
+                id="playerName"
+                placeholder="e.g. Soumik, Rahul, Priya..."
+                maxlength="30"
+                autocomplete="name"
+              />
+            </div>
+
+            <button class="btn btn-primary btn-lg" id="startQuizBtn">Start Fresh Quiz →</button>
+            <p class="mini-note">🔄 Questions &amp; options shuffle automatically every time you play</p>
           </div>
 
           <!-- Question Screen -->
           <div class="quiz-active hidden" id="quizActive">
             <div class="quiz-top">
               <span class="question-counter" id="questionCounter">Question 1 of 8</span>
-              <span class="progress-percent" id="progressPercent">12%</span>
+              <span class="timer-badge" id="timerBadge">⏱️ 00:00</span>
             </div>
             <div class="progress-bar">
               <div class="progress-fill" id="progressFill"></div>
@@ -123,9 +154,10 @@
 
           <!-- Result Screen -->
           <div class="quiz-result hidden" id="quizResult">
-            <div class="result-badge">🎯 YOUR TOP CAREER MATCH</div>
+            <div class="result-badge" id="resultGreeting">🎯 YOUR TOP CAREER MATCH</div>
             <div class="result-icon" id="resultIcon">🤖</div>
             <h3 class="result-title" id="resultTitle">AI &amp; Prompt Engineer</h3>
+            <p class="result-meta" id="resultMeta"></p>
             <p class="result-desc" id="resultDesc"></p>
 
             <div class="result-grid">
@@ -142,7 +174,7 @@
 
             <div class="result-actions">
               <button class="btn btn-primary" id="copyResultBtn">📋 Copy Result</button>
-              <button class="btn btn-outline" id="retakeBtn">🔄 Retake Quiz</button>
+              <button class="btn btn-outline" id="retakeBtn">🎲 Play Again (New Questions)</button>
             </div>
             <p class="copy-toast hidden" id="copyToast">Result copied to clipboard!</p>
           </div>
@@ -188,7 +220,7 @@
           <span>CareerPulse<span class="accent">AI</span></span>
         </a>
         <p>
-          An interactive career compatibility test built for students exploring modern tech careers.
+          An interactive career compatibility test with 100+ randomized questions.
           Created as a college internship project for <strong>AI with GPT</strong>.
         </p>
       </div>
@@ -208,9 +240,9 @@
         <h4>Project Details</h4>
         <ul>
           <li>Subject: AI with GPT</li>
-          <li>Type: Internship Web Project</li>
+          <li>Question Bank: 100 Unique Qs</li>
           <li>Tech: HTML5, CSS3, JavaScript</li>
-          <li>Mobile Friendly &amp; Responsive</li>
+          <li>Live Analytics &amp; Sheet Sync Ready</li>
         </ul>
       </div>
     </div>
