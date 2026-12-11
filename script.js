@@ -1644,7 +1644,7 @@ nextBtn.addEventListener("click", () => {
 });
 retakeBtn.addEventListener("click", startQuiz);
 copyResultBtn.addEventListener("click", () => {
-  const text = `${studentProfile.name} (${studentProfile.department}) scored ${score}/${activeQuestions.length} on CareerPulse AI GK Quiz!`;
+  const text = `${studentProfile.name} (${studentProfile.department}) scored ${score}/${activeQuestions.length} on BongoQuiz (Smart West Bengal & College GK)!`;
   if (navigator.clipboard) {
     navigator.clipboard.writeText(text).then(() => {
       copyToast.classList.remove("hidden");
