@@ -205,7 +205,7 @@
           <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum_Kolkata_01.jpg?width=640"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum,_Kolkata,_India.jpg?width=640"
                 alt="Indian Museum Kolkata representing Humanities and Social Studies"
                 loading="lazy"
                 decoding="async"
@@ -237,7 +237,7 @@
           <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_with_code_on_screen.jpg?width=640"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Programming_code.jpg?width=640"
                 alt="Laptop showing code representing Technology and Computer Science"
                 loading="lazy"
                 decoding="async"
@@ -350,6 +350,7 @@
 
   <script>
     (function () {
+      // 1. Navbar mobile menu & Ad banner close
       const menuToggle = document.getElementById("menuToggle");
       const navLinks = document.getElementById("navLinks");
       const adClose = document.getElementById("adClose");
@@ -358,6 +359,7 @@
       if (navLinks) navLinks.querySelectorAll("a").forEach((l) => l.addEventListener("click", () => navLinks.classList.remove("open")));
       if (adClose) adClose.addEventListener("click", () => adSection.classList.add("hidden"));
 
+      // 2. Load Student Profile & Department Switcher
       let student = { name: "Guest", age: "-", gender: "-", semester: "-", department: "General / Other" };
       try {
         const saved = sessionStorage.getItem("cp_student_profile");
@@ -370,7 +372,7 @@
         if (badge) {
           badge.innerHTML =
             `<strong>👤 ${student.name}</strong> (${student.age} yrs, ${student.gender})<br>` +
-            `<span style="color:#94a3b8;">🎓 ${student.semester} • ${student.department}</span>`;
+            `<span style="color:#5C6660;">🎓 ${student.semester} • ${student.department}</span>`;
         }
       }
       if (switcher) {
@@ -378,16 +380,12 @@
         switcher.addEventListener("change", () => {
           student.department = switcher.value;
           try { sessionStorage.setItem("cp_student_profile", JSON.stringify(student)); } catch (e) {}
-          const cpBtn = document.getElementById("copyrightBtn");
-      const cpModal = document.getElementById("copyrightModal");
-      const cpClose = document.getElementById("closeCopyrightBtn");
-      if (cpBtn && cpModal) {
-        cpBtn.addEventListener("click", () => cpModal.classList.remove("hidden"));
-        cpClose.addEventListener("click", () => cpModal.classList.add("hidden"));
-        cpModal.addEventListener("click", (e) => { if (e.target === cpModal) cpModal.classList.add("hidden"); });
+          renderBadge();
+        });
       }
-      // Rock-solid Smart Navbar "Start Quiz" visibility:
-      // Hide top "Start Quiz" whenever "Start Smart Quiz" OR "Open Quiz Arena" is visible on screen
+      renderBadge();
+
+      // 3. Smart Navbar "Start Quiz" visibility (runs immediately + on scroll)
       const navStartBtn = document.getElementById("navStartBtn");
       const openArenaBtn = document.getElementById("openArenaBtn");
       const heroStartBtn = document.getElementById("heroStartBtn");
@@ -413,7 +411,7 @@
       window.addEventListener("resize", syncNavStartVisibility, { passive: true });
       syncNavStartVisibility();
 
-      // Logout functionality
+      // 4. Logout functionality (works immediately)
       function handleLogout() {
         try {
           sessionStorage.removeItem("cp_student_profile");
@@ -425,10 +423,15 @@
       if (navLogoutBtn) navLogoutBtn.addEventListener("click", handleLogout);
       if (cardLogoutBtn) cardLogoutBtn.addEventListener("click", handleLogout);
 
-      renderBadge();
-        });
+      // 5. Copyright Policy Modal (works immediately)
+      const cpBtn = document.getElementById("copyrightBtn");
+      const cpModal = document.getElementById("copyrightModal");
+      const cpClose = document.getElementById("closeCopyrightBtn");
+      if (cpBtn && cpModal) {
+        cpBtn.addEventListener("click", () => cpModal.classList.remove("hidden"));
+        cpClose.addEventListener("click", () => cpModal.classList.add("hidden"));
+        cpModal.addEventListener("click", (e) => { if (e.target === cpModal) cpModal.classList.add("hidden"); });
       }
-      renderBadge();
     })();
   </script>
 </body>
