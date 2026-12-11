@@ -14,6 +14,21 @@
     })(window, document, "clarity", "script", "zrd3srk5sp");
   </script>
   <!-- ENTRY GATE GUARD -->
+
+  <!-- Copyright & Content Claim Modal -->
+  <div class="modal-backdrop hidden" id="copyrightModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3>⚖️ Copyright &amp; Content Claim Policy</h3>
+      <p>
+        © 2026 <strong>CareerPulse AI</strong>. All original quiz designs, UI layouts, and compiled educational question sets are created strictly for <strong>College Students to Improve General Knowledge</strong>.
+      </p>
+      <p>
+        Unauthorized copying, commercial resale, or redistribution of this platform's source code without permission is prohibited. If you believe any educational content requires attribution or removal, please submit a claim via our Quiz Feedback form with the tag <strong>[COPYRIGHT CLAIM]</strong>.
+      </p>
+      <button type="button" class="btn btn-primary btn-sm" id="closeCopyrightBtn">Close</button>
+    </div>
+  </div>
+
   <script>
     (function () {
       try {
@@ -59,7 +74,7 @@
         <div class="ad-left">
           <span class="ad-badge">AD • SPONSORED</span>
           <p class="ad-text">
-            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Practice 20+ Department GK &amp; West Bengal Basics for Free!
+            <strong>West Bengal Student GK Hub 2026:</strong> Practice 20+ College Departments, Bengal Nature &amp; Culture for Free!
           </p>
         </div>
         <div class="ad-right">
@@ -74,7 +89,7 @@
   <header class="hero" id="hero">
     <div class="container hero-content">
       <div class="hero-pill">
-        <span class="live-dot"></span> AI with GPT • 10,000+ Smart Questions
+        <span class="live-dot"></span> West Bengal &amp; India • 10,000+ Smart GK Questions
       </div>
       <h1>Test Your <span class="gradient-text">Department &amp; WB GK</span> in 60 Seconds</h1>
       <p class="hero-subtitle">
@@ -168,24 +183,131 @@
 
         <div class="paths-grid">
           <article class="path-card">
-            <div class="path-icon">📚</div>
-            <h3>Arts &amp; Humanities</h3>
-            <p>Bengali, English, Sanskrit, History, Philosophy, Political Science, Sociology &amp; Education.</p>
+            <div class="topic-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gArts" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FDF2E9"/>
+                    <stop offset="100%" stop-color="#F5CBA7"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="120" fill="url(#gArts)"/>
+                <circle cx="265" cy="30" r="22" fill="#E67E22" opacity="0.25"/>
+                <rect x="34" y="42" width="76" height="54" rx="6" fill="#A04000"/>
+                <rect x="40" y="48" width="64" height="42" rx="3" fill="#FDFEFE"/>
+                <line x1="48" y1="60" x2="94" y2="60" stroke="#D35400" stroke-width="3" stroke-linecap="round"/>
+                <line x1="48" y1="70" x2="88" y2="70" stroke="#A04000" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+                <line x1="48" y1="79" x2="80" y2="79" stroke="#A04000" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+                <path d="M140 96 Q170 40 215 36 Q195 65 182 96 Z" fill="#1B4D3E" opacity="0.85"/>
+                <line x1="140" y1="96" x2="210" y2="38" stroke="#F8C471" stroke-width="2.5"/>
+                <text x="242" y="88" font-size="34" fill="#873600" opacity="0.85">📚</text>
+              </svg>
+            </div>
+            <div class="path-body">
+              <h3>📚 Arts &amp; Humanities</h3>
+              <p>Bengali, English, Sanskrit, History, Philosophy, Political Science, Sociology &amp; Education.</p>
+            </div>
           </article>
+
           <article class="path-card">
-            <div class="path-icon">🔬</div>
-            <h3>Science &amp; Tech</h3>
-            <p>Physics, Chemistry, Botany, Zoology, Mathematics, Computer Science &amp; Food Nutrition.</p>
+            <div class="topic-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gSci" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#E8F6F3"/>
+                    <stop offset="100%" stop-color="#A3E4D7"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="120" fill="url(#gSci)"/>
+                <circle cx="90" cy="60" r="32" fill="none" stroke="#1B4D3E" stroke-width="2.5" opacity="0.4"/>
+                <ellipse cx="90" cy="60" rx="44" ry="16" transform="rotate(30 90 60)" fill="none" stroke="#148F77" stroke-width="2.5"/>
+                <ellipse cx="90" cy="60" rx="44" ry="16" transform="rotate(-30 90 60)" fill="none" stroke="#1B4D3E" stroke-width="2.5"/>
+                <circle cx="90" cy="60" r="7" fill="#D97706"/>
+                <rect x="175" y="34" width="105" height="60" rx="8" fill="#1B4D3E"/>
+                <rect x="183" y="42" width="89" height="38" rx="4" fill="#E8F8F5"/>
+                <polyline points="190,68 206,56 220,64 238,48 258,58" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="path-body">
+              <h3>🔬 Science &amp; Tech</h3>
+              <p>Physics, Chemistry, Botany, Zoology, Mathematics, Computer Science &amp; Food Nutrition.</p>
+            </div>
           </article>
+
           <article class="path-card">
-            <div class="path-icon">💼</div>
-            <h3>Commerce &amp; Media</h3>
-            <p>Accountancy, Economics, Journalism &amp; Mass Communication, Geography &amp; Physical Education.</p>
+            <div class="topic-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gCom" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FEF9E7"/>
+                    <stop offset="100%" stop-color="#F9E79F"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="120" fill="url(#gCom)"/>
+                <rect x="44" y="68" width="22" height="32" rx="4" fill="#D97706"/>
+                <rect x="76" y="52" width="22" height="48" rx="4" fill="#1B4D3E"/>
+                <rect x="108" y="36" width="22" height="64" rx="4" fill="#B45309"/>
+                <polyline points="46,56 86,40 120,24 156,34" fill="none" stroke="#1B4D3E" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="230" cy="62" r="28" fill="#1B4D3E" opacity="0.12"/>
+                <text x="212" y="74" font-size="34" font-weight="bold" fill="#1B4D3E">₹</text>
+              </svg>
+            </div>
+            <div class="path-body">
+              <h3>💼 Commerce &amp; Media</h3>
+              <p>Accountancy, Economics, Journalism &amp; Mass Communication, Geography &amp; Physical Education.</p>
+            </div>
           </article>
+
           <article class="path-card">
-            <div class="path-icon">🏛️</div>
-            <h3>West Bengal GK</h3>
-            <p>Districts, headquarters, rivers, festivals, leaders, and culture of Bengal.</p>
+            <div class="topic-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gNat" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FDEBD0"/>
+                    <stop offset="55%" stop-color="#F8C471"/>
+                    <stop offset="100%" stop-color="#1E8449"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="120" fill="url(#gNat)"/>
+                <circle cx="245" cy="34" r="18" fill="#E67E22"/>
+                <!-- Darjeeling Hills -->
+                <polygon points="0,85 65,36 135,85" fill="#1B4D3E" opacity="0.85"/>
+                <polygon points="85,85 165,28 245,85" fill="#145A32" opacity="0.9"/>
+                <!-- Tea Garden & Sundarbans River -->
+                <rect x="0" y="82" width="320" height="38" fill="#196F3D"/>
+                <path d="M0 98 Q80 86 160 98 T320 96 L320 120 L0 120 Z" fill="#2E86C1" opacity="0.65"/>
+              </svg>
+            </div>
+            <div class="path-body">
+              <h3>🌿 West Bengal Nature</h3>
+              <p>Sundarbans mangroves, Darjeeling tea gardens, Sandakphu hills, and rivers like Hooghly, Teesta &amp; Atreyee.</p>
+            </div>
+          </article>
+
+          <article class="path-card">
+            <div class="topic-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gCul" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FDEDEC"/>
+                    <stop offset="100%" stop-color="#F5B7B1"/>
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="120" fill="url(#gCul)"/>
+                <!-- Terracotta Temple / Victoria Dome Silhouette -->
+                <path d="M95 100 L95 62 Q160 18 225 62 L225 100 Z" fill="#922B21" opacity="0.9"/>
+                <rect x="144" y="66" width="32" height="34" rx="16" fill="#FDF2E9"/>
+                <circle cx="160" cy="24" r="6" fill="#D97706"/>
+                <rect x="70" y="96" width="180" height="8" rx="3" fill="#641E16"/>
+                <!-- Alpana motif dots -->
+                <circle cx="42" cy="60" r="10" fill="none" stroke="#C0392B" stroke-width="2" stroke-dasharray="3 3"/>
+                <circle cx="278" cy="60" r="10" fill="none" stroke="#C0392B" stroke-width="2" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+            <div class="path-body">
+              <h3>🏛️ Bengal Culture &amp; Heritage</h3>
+              <p>Durga Puja, Shantiniketan Poush Mela, Bishnupur terracotta temples, Chhau dance, Rabindra Sangeet &amp; Banglar Rasogolla.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -203,7 +325,7 @@
         </a>
         <p>
           An interactive 10,000+ question Department-Wise &amp; West Bengal GK quiz in simple English.
-          Built for <strong>AI with GPT</strong> College Internship Project.
+          Built for <strong>College Students to Improve General Knowledge</strong> &amp; Bengal Awareness.
         </p>
       </div>
 
@@ -220,7 +342,7 @@
       <div class="footer-col">
         <h4>Project Details</h4>
         <ul>
-          <li>Subject: AI with GPT</li>
+          <li>Goal: Student GK Improvement</li>
           <li>4-Page Flow: Intro → Login → Home → Quiz</li>
           <li>20+ Major Departments</li>
           <li>Live Analytics &amp; Sheet Sync Active</li>
@@ -230,7 +352,10 @@
 
     <div class="footer-bottom">
       <div class="container">
-        <p>© 2026 CareerPulse AI • Built for College Internship Project</p>
+        <p>© 2026 CareerPulse AI • <strong>Built for College Students to Improve GK</strong> • All Rights Reserved.</p>
+        <p class="copyright-row">
+          <button type="button" class="copyright-btn" id="copyrightBtn">⚖️ Copyright &amp; Content Claim Policy</button>
+        </p>
       </div>
     </div>
   </footer>
@@ -265,7 +390,15 @@
         switcher.addEventListener("change", () => {
           student.department = switcher.value;
           try { sessionStorage.setItem("cp_student_profile", JSON.stringify(student)); } catch (e) {}
-          renderBadge();
+          const cpBtn = document.getElementById("copyrightBtn");
+      const cpModal = document.getElementById("copyrightModal");
+      const cpClose = document.getElementById("closeCopyrightBtn");
+      if (cpBtn && cpModal) {
+        cpBtn.addEventListener("click", () => cpModal.classList.remove("hidden"));
+        cpClose.addEventListener("click", () => cpModal.classList.add("hidden"));
+        cpModal.addEventListener("click", (e) => { if (e.target === cpModal) cpModal.classList.add("hidden"); });
+      }
+      renderBadge();
         });
       }
       renderBadge();
