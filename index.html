@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CareerPulse AI — Student Entry</title>
+  <title>CareerPulse AI — Smart West Bengal &amp; Department GK Quiz</title>
   <link rel="stylesheet" href="style.css" />
-
   <!-- MICROSOFT CLARITY (CONNECTED) -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -15,156 +14,54 @@
     })(window, document, "clarity", "script", "zrd3srk5sp");
   </script>
 </head>
-<body class="entry-body">
-  <div class="hero-glow"></div>
-
-  <main class="entry-wrapper">
-    <div class="entry-card">
+<body class="welcome-body">
+  <main class="welcome-wrapper">
+    <div class="welcome-card">
       <div class="entry-brand">
         <span class="logo-icon">⚡</span>
         <span>CareerPulse<span class="accent">AI</span></span>
       </div>
 
       <div class="entry-pill">
-        <span class="live-dot"></span> Student Verification Required
+        <span class="live-dot"></span> AI with GPT • College Internship Project
       </div>
 
-      <h1>Welcome to <span class="gradient-text">10K+ GK Quiz</span></h1>
-      <p class="entry-sub">
-        Please fill in all required details below to unlock the main quiz portal. Entry is restricted without valid student information.
+      <h1>Smart <span class="gradient-text">West Bengal &amp; College GK</span> Quiz</h1>
+      <p class="welcome-desc">
+        An interactive, easy-to-read English quiz platform built for college students.
+        Get fresh questions tailored to your <strong>own department</strong> plus West Bengal &amp; India General Knowledge — with instant scores and zero lag.
       </p>
 
-      <form id="entryForm" novalidate>
-        <div class="entry-grid">
-          <div class="name-input-wrap">
-            <label for="entryName">Full Name <span class="req-star">*</span></label>
-            <input
-              type="text"
-              id="entryName"
-              placeholder="e.g. Aarav, Diya, Kabir..."
-              maxlength="40"
-              autocomplete="name"
-              required
-            />
-          </div>
-
-          <div class="name-input-wrap">
-            <label for="entryAge">Age <span class="req-star">*</span></label>
-            <input
-              type="number"
-              id="entryAge"
-              placeholder="e.g. 19"
-              min="10"
-              max="80"
-              inputmode="numeric"
-              required
-            />
+      <div class="welcome-features">
+        <div class="wf-item">
+          <span class="wf-icon">🎓</span>
+          <div>
+            <strong>Department-Wise GK</strong>
+            <p>Separate questions for Science, Arts, English, Commerce &amp; Computer Science.</p>
           </div>
         </div>
-
-        <div class="entry-grid">
-          <div class="name-input-wrap">
-            <label for="entryGender">Gender <span class="req-star">*</span></label>
-            <select id="entryGender" required>
-              <option value="">Select Gender</option>
-              <option value="Male">Male</option>
-              <option value="Female">Female</option>
-              <option value="Other">Other</option>
-            </select>
-          </div>
-
-          <div class="name-input-wrap">
-            <label for="entrySemester">College Semester <span class="req-star">*</span></label>
-            <select id="entrySemester" required>
-              <option value="">Select Semester</option>
-              <option value="1st Sem">1st Semester</option>
-              <option value="2nd Sem">2nd Semester</option>
-              <option value="3rd Sem">3rd Semester</option>
-              <option value="4th Sem">4th Semester</option>
-              <option value="5th Sem">5th Semester</option>
-              <option value="6th Sem">6th Semester</option>
-              <option value="7th Sem">7th Semester</option>
-              <option value="8th Sem">8th Semester</option>
-            </select>
+        <div class="wf-item">
+          <span class="wf-icon">🔄</span>
+          <div>
+            <strong>10K+ Smart Engine</strong>
+            <p>Anti-repeat memory keeps every round fresh (max 3 repeats).</p>
           </div>
         </div>
-
-        <div class="name-input-wrap full-span">
-          <label for="entryDepartment">Department <span class="req-star">*</span></label>
-          <input
-            type="text"
-            id="entryDepartment"
-            placeholder="e.g. B.A. English, B.Sc. Computer Science, B.Com..."
-            maxlength="50"
-            required
-          />
+        <div class="wf-item">
+          <span class="wf-icon">⚡</span>
+          <div>
+            <strong>Fast &amp; Mobile-First</strong>
+            <p>Clean, lightweight interface with instant right/wrong feedback.</p>
+          </div>
         </div>
+      </div>
 
-        <p class="form-error hidden" id="entryError">⚠️ All fields are mandatory to enter.</p>
+      <a href="login.html" class="btn btn-primary btn-lg welcome-cta">
+        Continue to Student Login →
+      </a>
 
-        <button type="submit" class="btn btn-primary btn-lg entry-submit-btn">
-          Enter Main Website →
-        </button>
-      </form>
-
-      <p class="entry-foot">🔒 Your details are used only for your quiz result card &amp; attendance log.</p>
+      <p class="entry-foot">Takes 10 seconds to enter • 100% Free</p>
     </div>
   </main>
-
-  <script>
-    (function () {
-      const form = document.getElementById("entryForm");
-      const nameEl = document.getElementById("entryName");
-      const ageEl = document.getElementById("entryAge");
-      const genderEl = document.getElementById("entryGender");
-      const semEl = document.getElementById("entrySemester");
-      const deptEl = document.getElementById("entryDepartment");
-      const errEl = document.getElementById("entryError");
-
-      const fields = [nameEl, ageEl, genderEl, semEl, deptEl];
-      fields.forEach((el) => {
-        el.addEventListener("input", () => {
-          el.classList.remove("input-invalid");
-          errEl.classList.add("hidden");
-        });
-        el.addEventListener("change", () => {
-          el.classList.remove("input-invalid");
-          errEl.classList.add("hidden");
-        });
-      });
-
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-        fields.forEach((el) => el.classList.remove("input-invalid"));
-        errEl.classList.add("hidden");
-
-        const name = nameEl.value.trim();
-        const ageRaw = ageEl.value.trim();
-        const age = Number(ageRaw);
-        const gender = genderEl.value;
-        const semester = semEl.value;
-        const department = deptEl.value.trim();
-
-        let bad = false;
-        if (name.length < 2) { nameEl.classList.add("input-invalid"); bad = true; }
-        if (!ageRaw || Number.isNaN(age) || !Number.isInteger(age) || age < 10 || age > 80) {
-          ageEl.classList.add("input-invalid"); bad = true;
-        }
-        if (!gender) { genderEl.classList.add("input-invalid"); bad = true; }
-        if (!semester) { semEl.classList.add("input-invalid"); bad = true; }
-        if (department.length < 2) { deptEl.classList.add("input-invalid"); bad = true; }
-
-        if (bad) {
-          errEl.textContent = "⚠️ Please fill in Name, valid Age (10–80), Gender, Semester, and Department to enter.";
-          errEl.classList.remove("hidden");
-          return;
-        }
-
-        const student = { name, age: String(age), gender, semester, department };
-        sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
-        window.location.href = "main.html";
-      });
-    })();
-  </script>
 </body>
 </html>

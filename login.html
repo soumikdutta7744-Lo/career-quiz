@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login — CareerPulse AI GK Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- MICROSOFT CLARITY (CONNECTED) -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zrd3srk5sp");
+  </script>
+</head>
+<body class="entry-body">
+  <main class="entry-wrapper">
+    <div class="entry-card">
+      <div class="entry-brand">
+        <span class="logo-icon">⚡</span>
+        <span>CareerPulse<span class="accent">AI</span></span>
+      </div>
+
+      <div class="entry-pill">
+        <span class="live-dot"></span> Step 2 of 2 • Student Entry
+      </div>
+
+      <h1>Enter <span class="gradient-text">Student Details</span></h1>
+      <p class="entry-sub">
+        This is a <strong>10K+ Department-Wise West Bengal &amp; GK Quiz</strong>. Fill in all required fields below to unlock your personalized quiz.
+      </p>
+
+      <form id="entryForm" novalidate>
+        <div class="entry-grid">
+          <div class="name-input-wrap">
+            <label for="entryName">Full Name <span class="req-star">*</span></label>
+            <input
+              type="text"
+              id="entryName"
+              placeholder="e.g. Aarav, Diya, Kabir..."
+              maxlength="40"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="name-input-wrap">
+            <label for="entryAge">Age <span class="req-star">*</span></label>
+            <input
+              type="number"
+              id="entryAge"
+              placeholder="e.g. 18"
+              min="10"
+              max="80"
+              inputmode="numeric"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="entry-grid">
+          <div class="name-input-wrap">
+            <label for="entryGender">Gender <span class="req-star">*</span></label>
+            <select id="entryGender" required>
+              <option value="">Select Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="name-input-wrap">
+            <label for="entrySemester">College Semester <span class="req-star">*</span></label>
+            <select id="entrySemester" required>
+              <option value="">Select Semester</option>
+              <option value="1st Sem">1st Semester</option>
+              <option value="2nd Sem">2nd Semester</option>
+              <option value="3rd Sem">3rd Semester</option>
+              <option value="4th Sem">4th Semester</option>
+              <option value="5th Sem">5th Semester</option>
+              <option value="6th Sem">6th Semester</option>
+              <option value="7th Sem">7th Semester</option>
+              <option value="8th Sem">8th Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="name-input-wrap full-span">
+          <label for="entryDepartment">Department <span class="req-star">*</span></label>
+          <select id="entryDepartment" required>
+            <option value="">Select Your Department</option>
+            <option value="B.A. English">B.A. — English</option>
+            <option value="B.A. Bengali">B.A. — Bengali</option>
+            <option value="B.A. History">B.A. — History</option>
+            <option value="B.A. Political Science">B.A. — Political Science</option>
+            <option value="B.A. Geography">B.A. — Geography</option>
+            <option value="B.Sc. Science">B.Sc. — Science (Physics / Chem / Bio / Math)</option>
+            <option value="B.Sc. Computer Science">B.Sc. / BCA — Computer Science &amp; IT</option>
+            <option value="B.Com. Commerce">B.Com. — Commerce &amp; Accountancy</option>
+            <option value="General / Other">General / Other Department</option>
+          </select>
+        </div>
+
+        <p class="form-error hidden" id="entryError">⚠️ All fields are mandatory to enter.</p>
+
+        <button type="submit" class="btn btn-primary btn-lg entry-submit-btn">
+          Unlock Main Quiz Website →
+        </button>
+      </form>
+
+      <div class="entry-back-row">
+        <a href="index.html" class="back-link">← Back to Overview</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById("entryForm");
+      const nameEl = document.getElementById("entryName");
+      const ageEl = document.getElementById("entryAge");
+      const genderEl = document.getElementById("entryGender");
+      const semEl = document.getElementById("entrySemester");
+      const deptEl = document.getElementById("entryDepartment");
+      const errEl = document.getElementById("entryError");
+
+      const fields = [nameEl, ageEl, genderEl, semEl, deptEl];
+      fields.forEach((el) => {
+        const clear = () => {
+          el.classList.remove("input-invalid");
+          errEl.classList.add("hidden");
+        };
+        el.addEventListener("input", clear);
+        el.addEventListener("change", clear);
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        fields.forEach((el) => el.classList.remove("input-invalid"));
+        errEl.classList.add("hidden");
+
+        const name = nameEl.value.trim();
+        const ageRaw = ageEl.value.trim();
+        const age = Number(ageRaw);
+        const gender = genderEl.value;
+        const semester = semEl.value;
+        const department = deptEl.value;
+
+        let bad = false;
+        if (name.length < 2) { nameEl.classList.add("input-invalid"); bad = true; }
+        if (!ageRaw || Number.isNaN(age) || !Number.isInteger(age) || age < 10 || age > 80) {
+          ageEl.classList.add("input-invalid"); bad = true;
+        }
+        if (!gender) { genderEl.classList.add("input-invalid"); bad = true; }
+        if (!semester) { semEl.classList.add("input-invalid"); bad = true; }
+        if (!department) { deptEl.classList.add("input-invalid"); bad = true; }
+
+        if (bad) {
+          errEl.textContent = "⚠️ Please fill in Name, valid Age (10–80), Gender, Semester, and Department to enter.";
+          errEl.classList.remove("hidden");
+          return;
+        }
+
+        const student = { name, age: String(age), gender, semester, department };
+        sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
+        window.location.replace("main.html");
+      });
+    })();
+  </script>
+</body>
+</html>
