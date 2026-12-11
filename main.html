@@ -186,44 +186,79 @@
         </div>
 
         <div class="paths-grid">
-          <article class="path-card">
+          <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Book_shelves_in_Library.jpg?width=640"
-                alt="Library bookshelves representing Arts and Humanities"
+                alt="Library bookshelves for Arts and Literature"
                 loading="lazy"
                 decoding="async"
               />
+              <span class="thumb-pill">Arts</span>
             </div>
             <div class="path-body">
-              <h3>📚 Arts &amp; Humanities</h3>
-              <p>Bengali, English, Sanskrit, History, Philosophy, Political Science, Sociology &amp; Education.</p>
+              <h3>📚 Arts &amp; Literature</h3>
+              <p>Bengali, English &amp; Sanskrit literature, classic authors, poetry, and language basics.</p>
             </div>
           </article>
 
-          <article class="path-card">
+          <article class="path-card glass-card">
+            <div class="topic-thumb">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum_Kolkata_01.jpg?width=640"
+                alt="Indian Museum Kolkata representing Humanities and Social Studies"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="thumb-pill">Humanities</span>
+            </div>
+            <div class="path-body">
+              <h3>🏛️ Humanities &amp; Social Studies</h3>
+              <p>History, Philosophy, Political Science, Sociology &amp; Education — society, civics, and thinkers.</p>
+            </div>
+          </article>
+
+          <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/A_compound_microscope_at_my_university_lab.jpg?width=640"
-                alt="University laboratory microscope representing Science and Technology"
+                alt="University microscope representing Pure Science"
                 loading="lazy"
                 decoding="async"
               />
+              <span class="thumb-pill">Science</span>
             </div>
             <div class="path-body">
-              <h3>🔬 Science &amp; Tech</h3>
-              <p>Physics, Chemistry, Botany, Zoology, Mathematics, Computer Science &amp; Food Nutrition.</p>
+              <h3>🔬 Pure Science</h3>
+              <p>Physics, Chemistry, Botany, Zoology, Mathematics &amp; Food Nutrition fundamentals.</p>
             </div>
           </article>
 
-          <article class="path-card">
+          <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
-                src="https://commons.wikimedia.org/wiki/Special:FilePath/Business_newspaper_(Unsplash).jpg?width=640"
-                alt="Business newspaper and desk representing Commerce and Media"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_with_code_on_screen.jpg?width=640"
+                alt="Laptop showing code representing Technology and Computer Science"
                 loading="lazy"
                 decoding="async"
               />
+              <span class="thumb-pill">Technology</span>
+            </div>
+            <div class="path-body">
+              <h3>💻 Technology &amp; Computer Science</h3>
+              <p>Computer Science, HTML/CSS, Artificial Intelligence, internet security, and digital literacy.</p>
+            </div>
+          </article>
+
+          <article class="path-card glass-card">
+            <div class="topic-thumb">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Business_newspaper_(Unsplash).jpg?width=640"
+                alt="Business newspaper representing Commerce and Media"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="thumb-pill">Commerce &amp; Media</span>
             </div>
             <div class="path-body">
               <h3>💼 Commerce &amp; Media</h3>
@@ -231,14 +266,15 @@
             </div>
           </article>
 
-          <article class="path-card">
+          <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Darjeeling,_India,_Tea_plantation.jpg?width=640"
-                alt="Lush green Darjeeling tea gardens in West Bengal"
+                alt="Darjeeling tea gardens in West Bengal"
                 loading="lazy"
                 decoding="async"
               />
+              <span class="thumb-pill">WB Nature</span>
             </div>
             <div class="path-body">
               <h3>🌿 West Bengal Nature</h3>
@@ -246,18 +282,19 @@
             </div>
           </article>
 
-          <article class="path-card">
+          <article class="path-card glass-card">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Memorial_-_Kolkata.jpg?width=640"
-                alt="Victoria Memorial monument in Kolkata, West Bengal"
+                alt="Victoria Memorial in Kolkata"
                 loading="lazy"
                 decoding="async"
               />
+              <span class="thumb-pill">WB Culture</span>
             </div>
             <div class="path-body">
-              <h3>🏛️ Bengal Culture &amp; Heritage</h3>
-              <p>Durga Puja, Shantiniketan Poush Mela, Bishnupur terracotta temples, Chhau dance, Rabindra Sangeet &amp; Banglar Rasogolla.</p>
+              <h3>🎭 Bengal Culture &amp; Heritage</h3>
+              <p>Durga Puja, Shantiniketan Poush Mela, Bishnupur terracotta temples, Chhau dance &amp; Banglar Rasogolla.</p>
             </div>
           </article>
         </div>
@@ -349,30 +386,32 @@
         cpClose.addEventListener("click", () => cpModal.classList.add("hidden"));
         cpModal.addEventListener("click", (e) => { if (e.target === cpModal) cpModal.classList.add("hidden"); });
       }
-      // Smart Navbar "Start Quiz" visibility: Hide when Hero or Open Quiz Arena button is on screen
+      // Rock-solid Smart Navbar "Start Quiz" visibility:
+      // Hide top "Start Quiz" whenever "Start Smart Quiz" OR "Open Quiz Arena" is visible on screen
       const navStartBtn = document.getElementById("navStartBtn");
       const openArenaBtn = document.getElementById("openArenaBtn");
       const heroStartBtn = document.getElementById("heroStartBtn");
 
-      if (navStartBtn && "IntersectionObserver" in window) {
-        const visibleSet = new Set();
-        const obs = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) visibleSet.add(entry.target);
-              else visibleSet.delete(entry.target);
-            });
-            if (visibleSet.size > 0) {
-              navStartBtn.classList.add("nav-cta-hidden");
-            } else {
-              navStartBtn.classList.remove("nav-cta-hidden");
-            }
-          },
-          { threshold: 0.1 }
-        );
-        if (openArenaBtn) obs.observe(openArenaBtn);
-        if (heroStartBtn) obs.observe(heroStartBtn);
+      function isOnScreen(el) {
+        if (!el) return false;
+        const r = el.getBoundingClientRect();
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        return r.bottom > 64 && r.top < vh;
       }
+
+      function syncNavStartVisibility() {
+        if (!navStartBtn) return;
+        const middleBtnVisible = isOnScreen(openArenaBtn) || isOnScreen(heroStartBtn);
+        if (middleBtnVisible) {
+          navStartBtn.classList.add("nav-cta-hidden");
+        } else {
+          navStartBtn.classList.remove("nav-cta-hidden");
+        }
+      }
+
+      window.addEventListener("scroll", syncNavStartVisibility, { passive: true });
+      window.addEventListener("resize", syncNavStartVisibility, { passive: true });
+      syncNavStartVisibility();
 
       // Logout functionality
       function handleLogout() {

@@ -350,3 +350,38 @@ body {
   background: #FDEDEC;
   border-color: var(--danger);
 }
+
+/* ==================== V3: TRANSPARENT GLASS TOPIC CARDS & STRICT NAV CTA HIDE ==================== */
+.nav-cta-hidden {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.68) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(27, 77, 62, 0.14) !important;
+  box-shadow: 0 8px 24px rgba(31, 42, 36, 0.06);
+}
+
+.topic-thumb {
+  position: relative;
+}
+
+.thumb-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #1F2A24;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+}
