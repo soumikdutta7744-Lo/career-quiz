@@ -3,17 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CareerPulse AI — Interactive Career & Tech Skill Quiz</title>
+  <title>CareerPulse AI — 10K+ Smart GK &amp; West Bengal Quiz</title>
   <link rel="stylesheet" href="style.css" />
 
-  <!-- ================================================================
-       MICROSOFT CLARITY (LIVE VISITORS, TIME SPENT & SESSION REPLAY)
-       Replace YOUR_CLARITY_ID below with your free ID from clarity.microsoft.com
-       ================================================================ -->
+  <!-- MICROSOFT CLARITY (CONNECTED) -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
-      var clarityId = "zrd3srk5sp";
-      if (!clarityId || clarityId === "YOUR_CLARITY_ID") return;
       c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
       t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
@@ -21,7 +16,6 @@
   </script>
 </head>
 <body>
-  <!-- Confetti Canvas for Result Celebration -->
   <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
 
   <!-- ==================== 1. NAVBAR ==================== -->
@@ -35,13 +29,13 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#hero">Home</a></li>
         <li><a href="#advertisement">Offers</a></li>
-        <li><a href="#quiz-section">Career Quiz</a></li>
-        <li><a href="#career-paths">Career Paths</a></li>
+        <li><a href="#quiz-section">Play Quiz</a></li>
+        <li><a href="#categories">Topics</a></li>
         <li><a href="#footer">About</a></li>
       </ul>
 
       <div class="nav-actions">
-        <a href="#quiz-section" class="btn btn-sm btn-primary">Start Test</a>
+        <a href="#quiz-section" class="btn btn-sm btn-primary">Start Quiz</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
@@ -54,11 +48,11 @@
         <div class="ad-left">
           <span class="ad-badge">AD • SPONSORED</span>
           <p class="ad-text">
-            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Master Prompt Engineering, Web Dev &amp; Career Skills with Certificate!
+            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Practice West Bengal GK, Tech &amp; Smart Skills for Free!
           </p>
         </div>
         <div class="ad-right">
-          <a href="#quiz-section" class="ad-cta">Explore Now →</a>
+          <a href="#quiz-section" class="ad-cta">Play Now →</a>
           <button class="ad-close" id="adClose" title="Close Advertisement" aria-label="Close Ad">✕</button>
         </div>
       </div>
@@ -70,30 +64,29 @@
     <div class="hero-glow"></div>
     <div class="container hero-content">
       <div class="hero-pill">
-        <span class="live-dot"></span> AI with GPT • 100+ Randomized Questions
+        <span class="live-dot"></span> AI with GPT • 10,000+ Randomized Questions
       </div>
-      <h1>Find Your Ideal <span class="gradient-text">Tech Career</span> in 60 Seconds</h1>
+      <h1>Test Your <span class="gradient-text">West Bengal &amp; GK</span> in 60 Seconds</h1>
       <p class="hero-subtitle">
-        Every time you play, our smart engine picks <strong>8 fresh questions from a bank of 100</strong> so no two quizzes feel the same.
-        Uncover your strengths and get an instant learning roadmap.
+        Every round picks <strong>10 fresh, easy-to-read questions</strong> from our smart <strong>10,000+ question engine</strong> covering West Bengal GK, India, Science, and Quick Logic.
       </p>
       <div class="hero-buttons">
-        <a href="#quiz-section" class="btn btn-primary btn-lg" id="heroStartBtn">Take Career Quiz ✨</a>
-        <a href="#career-paths" class="btn btn-outline btn-lg">Explore Paths</a>
+        <a href="#quiz-section" class="btn btn-primary btn-lg">Start Smart Quiz ✨</a>
+        <a href="#categories" class="btn btn-outline btn-lg">Explore Topics</a>
       </div>
 
       <div class="hero-stats">
         <div class="stat-box">
-          <h3>100</h3>
+          <h3>10K+</h3>
           <p>Question Bank</p>
         </div>
         <div class="stat-box">
-          <h3>5</h3>
-          <p>Top Tech Careers</p>
+          <h3>Easy</h3>
+          <p>Simple English</p>
         </div>
         <div class="stat-box">
           <h3>Live</h3>
-          <p>Smart Shuffle</p>
+          <p>Instant Score</p>
         </div>
       </div>
     </div>
@@ -106,74 +99,75 @@
     <section class="quiz-section" id="quiz-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">INTERACTIVE ASSESSMENT</span>
-          <h2>Smart Career Compatibility Quiz</h2>
-          <p>Fresh random questions every round. Enter your name to personalize your result card.</p>
+          <span class="section-tag">INTERACTIVE GK QUIZ</span>
+          <h2>10K+ Smart General Knowledge Quiz</h2>
+          <p>Easy-to-read English questions on West Bengal, India, Science &amp; Logic. Fresh questions every single time!</p>
         </div>
 
         <div class="quiz-card" id="quizCard">
           <!-- Start Screen -->
           <div class="quiz-start" id="quizStart">
-            <div class="start-icon">🧭</div>
-            <h3>Ready to Discover Your Best Career Match?</h3>
-            <p>8 random questions will be picked from our 100-question pool. Takes under 1 minute!</p>
+            <div class="start-icon">🧠</div>
+            <h3>Ready to Test Your Knowledge?</h3>
+            <p>10 fresh random questions will be generated from our 10,000+ pool. No hard English — fun and simple to play!</p>
 
             <div class="name-input-wrap">
               <label for="playerName">Your Name (for your Result Card)</label>
               <input
                 type="text"
                 id="playerName"
-                placeholder="e.g. Soumik, Rahul, Priya..."
+                placeholder="e.g. Aarav, Diya, Kabir..."
                 maxlength="30"
                 autocomplete="name"
               />
             </div>
 
             <button class="btn btn-primary btn-lg" id="startQuizBtn">Start Fresh Quiz →</button>
-            <p class="mini-note">🔄 Questions &amp; options shuffle automatically every time you play</p>
+            <p class="mini-note">🔄 10,000+ unique questions &amp; shuffled options every round</p>
           </div>
 
           <!-- Question Screen -->
           <div class="quiz-active hidden" id="quizActive">
             <div class="quiz-top">
-              <span class="question-counter" id="questionCounter">Question 1 of 8</span>
+              <span class="question-counter" id="questionCounter">Question 1 of 10</span>
               <span class="timer-badge" id="timerBadge">⏱️ 00:00</span>
             </div>
             <div class="progress-bar">
               <div class="progress-fill" id="progressFill"></div>
             </div>
 
+            <div class="q-category-tag" id="qCategoryTag">West Bengal GK</div>
             <h3 class="question-text" id="questionText">Loading question...</h3>
             <div class="options-grid" id="optionsGrid"></div>
+            <p class="feedback-line hidden" id="feedbackLine"></p>
 
             <div class="quiz-controls">
-              <button class="btn btn-outline" id="prevBtn" disabled>← Previous</button>
+              <span class="live-score-pill" id="liveScorePill">Score: 0</span>
               <button class="btn btn-primary" id="nextBtn" disabled>Next →</button>
             </div>
           </div>
 
           <!-- Result Screen -->
           <div class="quiz-result hidden" id="quizResult">
-            <div class="result-badge" id="resultGreeting">🎯 YOUR TOP CAREER MATCH</div>
-            <div class="result-icon" id="resultIcon">🤖</div>
-            <h3 class="result-title" id="resultTitle">AI &amp; Prompt Engineer</h3>
+            <div class="result-badge" id="resultGreeting">🏆 QUIZ COMPLETED</div>
+            <div class="result-icon" id="resultIcon">🌟</div>
+            <h3 class="result-title" id="resultTitle">8 / 10 (80%)</h3>
             <p class="result-meta" id="resultMeta"></p>
             <p class="result-desc" id="resultDesc"></p>
 
             <div class="result-grid">
               <div class="result-panel">
-                <h4>📊 Match Breakdown</h4>
+                <h4>📊 Performance Summary</h4>
                 <div id="scoreBreakdown" class="breakdown-list"></div>
               </div>
               <div class="result-panel">
-                <h4>🛠️ Key Skills &amp; Roadmap</h4>
-                <div class="skills-tags" id="resultSkills"></div>
-                <ol class="roadmap-list" id="resultRoadmap"></ol>
+                <h4>✅ Quick Review</h4>
+                <ul class="review-list" id="resultReview"></ul>
               </div>
             </div>
 
             <div class="result-actions">
-              <button class="btn btn-primary" id="copyResultBtn">📋 Copy Result</button>
+              <button class="btn btn-primary" id="copyResultBtn">📋 Copy Score</button>
               <button class="btn btn-outline" id="retakeBtn">🎲 Play Again (New Questions)</button>
             </div>
             <p class="copy-toast hidden" id="copyToast">Result copied to clipboard!</p>
@@ -182,30 +176,51 @@
       </div>
     </section>
 
-    <!-- In-Body Promotional Banner (Secondary Ad Slot) -->
+    <!-- Secondary Ad Slot -->
     <section class="mid-ad-section">
       <div class="container">
         <div class="mid-ad-card">
           <div>
             <span class="ad-badge">FEATURED PARTNER</span>
-            <h3>Build Your Portfolio with AI Tools</h3>
-            <p>Learn how GPT, HTML, CSS, and JavaScript work together to launch real-world projects in college.</p>
+            <h3>Daily West Bengal GK &amp; Exam Practice</h3>
+            <p>Sharpen your general knowledge for college quizzes, WBCS basics, and everyday awareness in simple English.</p>
           </div>
-          <a href="#career-paths" class="btn btn-primary">View Career Guides</a>
+          <a href="#quiz-section" class="btn btn-primary">Play Another Round</a>
         </div>
       </div>
     </section>
 
-    <!-- Explore All Career Paths -->
-    <section class="paths-section" id="career-paths">
+    <!-- Topics Covered -->
+    <section class="paths-section" id="categories">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">CAREER EXPLORER</span>
-          <h2>5 High-Demand Tech Career Paths</h2>
-          <p>Browse what each role does and the starter tools you need to get started.</p>
+          <span class="section-tag">10,000+ QUESTION ENGINE</span>
+          <h2>Topics Covered in This Quiz</h2>
+          <p>A balanced mix of West Bengal knowledge, India GK, everyday science, and quick brain teasers.</p>
         </div>
 
-        <div class="paths-grid" id="pathsGrid"></div>
+        <div class="paths-grid">
+          <article class="path-card">
+            <div class="path-icon">🏛️</div>
+            <h3>West Bengal GK</h3>
+            <p>Districts, headquarters, rivers, culture, festivals, famous leaders, and heritage sites of Bengal.</p>
+          </article>
+          <article class="path-card">
+            <div class="path-icon">🇮🇳</div>
+            <h3>India &amp; World GK</h3>
+            <p>Indian states, capitals, national symbols, world capitals, and important everyday facts.</p>
+          </article>
+          <article class="path-card">
+            <div class="path-icon">🔬</div>
+            <h3>Easy Science &amp; Tech</h3>
+            <p>Simple questions on space, human body, computers, internet basics, and AI.</p>
+          </article>
+          <article class="path-card">
+            <div class="path-icon">🧮</div>
+            <h3>Quick Mental Logic</h3>
+            <p>Fast, fun number puzzles, percentages, and smart everyday math generated dynamically.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -220,8 +235,8 @@
           <span>CareerPulse<span class="accent">AI</span></span>
         </a>
         <p>
-          An interactive career compatibility test with 100+ randomized questions.
-          Created as a college internship project for <strong>AI with GPT</strong>.
+          An interactive 10,000+ question West Bengal &amp; General Knowledge quiz built in simple, easy-to-read English.
+          Created for <strong>AI with GPT</strong> College Internship Project.
         </p>
       </div>
 
@@ -232,7 +247,7 @@
           <li><a href="#advertisement">Advertisement</a></li>
           <li><a href="#hero">Hero Banner</a></li>
           <li><a href="#quiz-section">Interactive Quiz (Body)</a></li>
-          <li><a href="#career-paths">Career Paths</a></li>
+          <li><a href="#categories">Topics</a></li>
         </ul>
       </div>
 
@@ -240,9 +255,9 @@
         <h4>Project Details</h4>
         <ul>
           <li>Subject: AI with GPT</li>
-          <li>Question Bank: 100 Unique Qs</li>
-          <li>Tech: HTML5, CSS3, JavaScript</li>
-          <li>Live Analytics &amp; Sheet Sync Ready</li>
+          <li>Question Engine: 10,000+ Qs</li>
+          <li>Language: Easy English (WB GK)</li>
+          <li>Live Analytics &amp; Sheet Sync Active</li>
         </ul>
       </div>
     </div>
