@@ -129,6 +129,10 @@
 
   <script>
     (function () {
+      const GUARD_KEY = "cp_device_login_guard_v1";
+      const MAX_LOGINS = 3;
+      const LOCK_MS = 10 * 60 * 1000; // 10 minutes
+
       const form = document.getElementById("entryForm");
       const nameEl = document.getElementById("entryName");
       const ageEl = document.getElementById("entryAge");
@@ -136,19 +140,88 @@
       const semEl = document.getElementById("entrySemester");
       const deptEl = document.getElementById("entryDepartment");
       const errEl = document.getElementById("entryError");
+      const submitBtn = form.querySelector('button[type="submit"]');
 
       const fields = [nameEl, ageEl, genderEl, semEl, deptEl];
+      let lockTimer = null;
+
+      function getGuard() {
+        try {
+          const raw = localStorage.getItem(GUARD_KEY);
+          const parsed = raw ? JSON.parse(raw) : { attempts: [], lockedUntil: 0 };
+          if (!Array.isArray(parsed.attempts)) parsed.attempts = [];
+          return parsed;
+        } catch (e) {
+          return { attempts: [], lockedUntil: 0 };
+        }
+      }
+
+      function saveGuard(data) {
+        try {
+          localStorage.setItem(GUARD_KEY, JSON.stringify(data));
+        } catch (e) {}
+      }
+
+      function formatCountdown(ms) {
+        const totalSec = Math.max(0, Math.ceil(ms / 1000));
+        const m = String(Math.floor(totalSec / 60)).padStart(2, "0");
+        const s = String(totalSec % 60).padStart(2, "0");
+        return `${m}:${s}`;
+      }
+
+      function setLockedUI(remainingMs) {
+        submitBtn.disabled = true;
+        fields.forEach((el) => (el.disabled = true));
+        errEl.textContent = `🔒 Too many login attempts from this device (max 3 allowed). Try again in ${formatCountdown(remainingMs)}.`;
+        errEl.classList.remove("hidden");
+      }
+
+      function setUnlockedUI() {
+        submitBtn.disabled = false;
+        fields.forEach((el) => (el.disabled = false));
+        errEl.classList.add("hidden");
+      }
+
+      function checkLockState() {
+        clearInterval(lockTimer);
+        const guard = getGuard();
+        const now = Date.now();
+
+        if (guard.lockedUntil && now < guard.lockedUntil) {
+          setLockedUI(guard.lockedUntil - now);
+          lockTimer = setInterval(() => {
+            const rem = guard.lockedUntil - Date.now();
+            if (rem <= 0) {
+              clearInterval(lockTimer);
+              saveGuard({ attempts: [], lockedUntil: 0 });
+              setUnlockedUI();
+            } else {
+              setLockedUI(rem);
+            }
+          }, 1000);
+          return true;
+        } else if (guard.lockedUntil && now >= guard.lockedUntil) {
+          saveGuard({ attempts: [], lockedUntil: 0 });
+        }
+        return false;
+      }
+
       fields.forEach((el) => {
         const clear = () => {
           el.classList.remove("input-invalid");
-          errEl.classList.add("hidden");
+          if (!submitBtn.disabled) errEl.classList.add("hidden");
         };
         el.addEventListener("input", clear);
         el.addEventListener("change", clear);
       });
 
+      // Check immediately on page open
+      checkLockState();
+
       form.addEventListener("submit", function (e) {
         e.preventDefault();
+        if (checkLockState()) return;
+
         fields.forEach((el) => el.classList.remove("input-invalid"));
         errEl.classList.add("hidden");
 
@@ -173,6 +246,21 @@
           errEl.classList.remove("hidden");
           return;
         }
+
+        // Device rate-limit check (max 3 logins within 10 mins; 4th triggers 10-min lockout)
+        const now = Date.now();
+        const guard = getGuard();
+        guard.attempts = guard.attempts.filter((ts) => now - ts < LOCK_MS);
+
+        if (guard.attempts.length >= MAX_LOGINS) {
+          guard.lockedUntil = now + LOCK_MS;
+          saveGuard(guard);
+          checkLockState();
+          return;
+        }
+
+        guard.attempts.push(now);
+        saveGuard(guard);
 
         const student = { name, age: String(age), gender, semester, department };
         sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
