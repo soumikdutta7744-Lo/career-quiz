@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CareerPulse AI — 10K+ Department &amp; WB GK Quiz</title>
+  <title>CareerPulse AI — Home &amp; Department GK Hub</title>
   <link rel="stylesheet" href="style.css" />
   <!-- MICROSOFT CLARITY (CONNECTED) -->
   <script type="text/javascript">
@@ -13,7 +13,7 @@
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zrd3srk5sp");
   </script>
-  <!-- ENTRY GATE GUARD: Blocks direct access without login -->
+  <!-- ENTRY GATE GUARD -->
   <script>
     (function () {
       try {
@@ -40,13 +40,13 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#hero">Home</a></li>
         <li><a href="#advertisement">Offers</a></li>
-        <li><a href="#quiz-section">Play Quiz</a></li>
+        <li><a href="#profile-hub">My Profile</a></li>
         <li><a href="#categories">Topics</a></li>
         <li><a href="#footer">About</a></li>
       </ul>
 
       <div class="nav-actions">
-        <a href="#quiz-section" class="btn btn-sm btn-primary">Start Quiz</a>
+        <a href="quiz.html" class="btn btn-sm btn-primary">Start Quiz</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
@@ -59,11 +59,11 @@
         <div class="ad-left">
           <span class="ad-badge">AD • SPONSORED</span>
           <p class="ad-text">
-            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Practice Department-Wise GK &amp; West Bengal Basics for Free!
+            <strong>Free AI &amp; GPT Internship Bootcamp 2026:</strong> Practice 20+ Department GK &amp; West Bengal Basics for Free!
           </p>
         </div>
         <div class="ad-right">
-          <a href="#quiz-section" class="ad-cta">Play Now →</a>
+          <a href="quiz.html" class="ad-cta">Play Quiz →</a>
           <button class="ad-close" id="adClose" title="Close Advertisement" aria-label="Close Ad">✕</button>
         </div>
       </div>
@@ -78,10 +78,10 @@
       </div>
       <h1>Test Your <span class="gradient-text">Department &amp; WB GK</span> in 60 Seconds</h1>
       <p class="hero-subtitle">
-        Every round picks <strong>10 fresh, easy-to-read questions</strong> tailored to your department plus West Bengal GK — with smart anti-repeat protection.
+        Tap below to open our dedicated, distraction-free quiz arena with <strong>10 fresh, easy-to-read questions</strong> matched to your department.
       </p>
       <div class="hero-buttons">
-        <a href="#quiz-section" class="btn btn-primary btn-lg">Start Smart Quiz ✨</a>
+        <a href="quiz.html" class="btn btn-primary btn-lg">Start Smart Quiz ✨</a>
         <a href="#categories" class="btn btn-outline btn-lg">Explore Topics</a>
       </div>
 
@@ -91,7 +91,7 @@
           <p>Question Engine</p>
         </div>
         <div class="stat-box">
-          <h3>9</h3>
+          <h3>20+</h3>
           <p>Departments</p>
         </div>
         <div class="stat-box">
@@ -105,90 +105,53 @@
   <!-- ==================== 4. BODY ==================== -->
   <main class="main-body" id="body">
 
-    <!-- Interactive Quiz Section -->
-    <section class="quiz-section" id="quiz-section">
+    <!-- Student Profile & Quiz Launch Card -->
+    <section class="quiz-section" id="profile-hub">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">INTERACTIVE GK QUIZ</span>
-          <h2>Department-Wise Smart Quiz</h2>
-          <p>Questions automatically match your selected department + West Bengal GK. Max 3 repeats per question.</p>
+          <span class="section-tag">STUDENT DASHBOARD</span>
+          <h2>Ready for Your Department Quiz?</h2>
+          <p>Your profile is locked after login. You can switch your department anytime before starting.</p>
         </div>
 
-        <div class="quiz-card" id="quizCard">
-          <!-- Start Screen -->
-          <div class="quiz-start" id="quizStart">
-            <div class="start-icon">🧠</div>
-            <h3>Ready to Test Your Knowledge?</h3>
-            <p>10 fresh questions will be picked for your department. Simple English — fast and fun!</p>
+        <div class="quiz-card">
+          <div class="quiz-start">
+            <div class="start-icon">🎯</div>
+            <h3>Launch Dedicated Quiz Page</h3>
+            <p>10 fresh questions tailored to your department + West Bengal GK (Max 3 repeats).</p>
 
-            <!-- Locked Student Profile + Department Switcher ONLY -->
-            <div class="student-badge-card" id="studentBadgeCard">
+            <div class="student-badge-card">
               <div class="student-badge-info" id="studentBadgeInfo">Loading student profile...</div>
               <div class="dept-switch-wrap">
                 <label for="deptSwitcher">Switch Department (Only editable field)</label>
                 <select id="deptSwitcher">
-                  <option value="B.A. English">B.A. — English</option>
-                  <option value="B.A. Bengali">B.A. — Bengali</option>
-                  <option value="B.A. History">B.A. — History</option>
-                  <option value="B.A. Political Science">B.A. — Political Science</option>
-                  <option value="B.A. Geography">B.A. — Geography</option>
-                  <option value="B.Sc. Science">B.Sc. — Science</option>
-                  <option value="B.Sc. Computer Science">B.Sc. / BCA — Computer Science</option>
-                  <option value="B.Com. Commerce">B.Com. — Commerce</option>
+                  <option value="Bengali">Bengali</option>
+                  <option value="English">English</option>
+                  <option value="Sanskrit">Sanskrit</option>
+                  <option value="Political Science">Political Science</option>
+                  <option value="Philosophy">Philosophy</option>
+                  <option value="Economics">Economics</option>
+                  <option value="Botany">Botany</option>
+                  <option value="Physics">Physics</option>
+                  <option value="Chemistry">Chemistry</option>
+                  <option value="Journalism & Mass Communication">Journalism & Mass Communication</option>
+                  <option value="History">History</option>
+                  <option value="Education">Education</option>
+                  <option value="Geography">Geography</option>
+                  <option value="Zoology">Zoology</option>
+                  <option value="Computer Science">Computer Science</option>
+                  <option value="Mathematics">Mathematics</option>
+                  <option value="Accountancy">Accountancy</option>
+                  <option value="Sociology">Sociology</option>
+                  <option value="Physical Education">Physical Education</option>
+                  <option value="Food & Nutrition">Food & Nutrition</option>
                   <option value="General / Other">General / Other</option>
                 </select>
               </div>
             </div>
 
-            <button class="btn btn-primary btn-lg" id="startQuizBtn">Start Fresh Quiz →</button>
+            <a href="quiz.html" class="btn btn-primary btn-lg">Open Quiz Arena →</a>
             <p class="mini-note">🔒 Name, Age, Gender &amp; Semester are locked after login</p>
-          </div>
-
-          <!-- Question Screen -->
-          <div class="quiz-active hidden" id="quizActive">
-            <div class="quiz-top">
-              <span class="question-counter" id="questionCounter">Question 1 of 10</span>
-              <span class="timer-badge" id="timerBadge">⏱️ 00:00</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress-fill" id="progressFill"></div>
-            </div>
-
-            <div class="q-category-tag" id="qCategoryTag">Department GK</div>
-            <h3 class="question-text" id="questionText">Loading question...</h3>
-            <div class="options-grid" id="optionsGrid"></div>
-            <p class="feedback-line hidden" id="feedbackLine"></p>
-
-            <div class="quiz-controls">
-              <span class="live-score-pill" id="liveScorePill">Score: 0</span>
-              <button class="btn btn-primary" id="nextBtn" disabled>Next →</button>
-            </div>
-          </div>
-
-          <!-- Result Screen -->
-          <div class="quiz-result hidden" id="quizResult">
-            <div class="result-badge" id="resultGreeting">🏆 QUIZ COMPLETED</div>
-            <div class="result-icon" id="resultIcon">🌟</div>
-            <h3 class="result-title" id="resultTitle">8 / 10 (80%)</h3>
-            <p class="result-meta" id="resultMeta"></p>
-            <p class="result-desc" id="resultDesc"></p>
-
-            <div class="result-grid">
-              <div class="result-panel">
-                <h4>📊 Performance Summary</h4>
-                <div id="scoreBreakdown" class="breakdown-list"></div>
-              </div>
-              <div class="result-panel">
-                <h4>✅ Quick Review</h4>
-                <ul class="review-list" id="resultReview"></ul>
-              </div>
-            </div>
-
-            <div class="result-actions">
-              <button class="btn btn-primary" id="copyResultBtn">📋 Copy Score</button>
-              <button class="btn btn-outline" id="retakeBtn">🎲 Play Again (New Questions)</button>
-            </div>
-            <p class="copy-toast hidden" id="copyToast">Result copied to clipboard!</p>
           </div>
         </div>
       </div>
@@ -200,24 +163,24 @@
         <div class="section-header">
           <span class="section-tag">10,000+ QUESTION ENGINE</span>
           <h2>Department-Wise Topics</h2>
-          <p>Switch your department anytime in the quiz card to practice different subject areas.</p>
+          <p>Switch your department above to practice questions from any major subject.</p>
         </div>
 
         <div class="paths-grid">
           <article class="path-card">
             <div class="path-icon">📚</div>
             <h3>Arts &amp; Humanities</h3>
-            <p>English literature, Bengali heritage, Indian history, civics, and geography.</p>
+            <p>Bengali, English, Sanskrit, History, Philosophy, Political Science, Sociology &amp; Education.</p>
           </article>
           <article class="path-card">
             <div class="path-icon">🔬</div>
             <h3>Science &amp; Tech</h3>
-            <p>Physics, chemistry, biology, space facts, computers, and modern AI basics.</p>
+            <p>Physics, Chemistry, Botany, Zoology, Mathematics, Computer Science &amp; Food Nutrition.</p>
           </article>
           <article class="path-card">
             <div class="path-icon">💼</div>
-            <h3>Commerce &amp; Economy</h3>
-            <p>Banking, RBI, GST, Indian economy, accounting terms, and quick business math.</p>
+            <h3>Commerce &amp; Media</h3>
+            <p>Accountancy, Economics, Journalism &amp; Mass Communication, Geography &amp; Physical Education.</p>
           </article>
           <article class="path-card">
             <div class="path-icon">🏛️</div>
@@ -245,12 +208,11 @@
       </div>
 
       <div class="footer-col">
-        <h4>Sections</h4>
+        <h4>Pages</h4>
         <ul>
-          <li><a href="#navbar">Navbar</a></li>
-          <li><a href="#advertisement">Advertisement</a></li>
-          <li><a href="#hero">Hero Banner</a></li>
-          <li><a href="#quiz-section">Interactive Quiz</a></li>
+          <li><a href="index.html">Welcome Page</a></li>
+          <li><a href="main.html">Main Dashboard</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
           <li><a href="#categories">Topics</a></li>
         </ul>
       </div>
@@ -259,8 +221,8 @@
         <h4>Project Details</h4>
         <ul>
           <li>Subject: AI with GPT</li>
-          <li>3-Page Flow: Intro → Login → Quiz</li>
-          <li>Anti-Repeat: Max 3 Repeats</li>
+          <li>4-Page Flow: Intro → Login → Home → Quiz</li>
+          <li>20+ Major Departments</li>
           <li>Live Analytics &amp; Sheet Sync Active</li>
         </ul>
       </div>
@@ -273,6 +235,41 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script>
+    (function () {
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      const adClose = document.getElementById("adClose");
+      const adSection = document.getElementById("advertisement");
+      if (menuToggle) menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+      if (navLinks) navLinks.querySelectorAll("a").forEach((l) => l.addEventListener("click", () => navLinks.classList.remove("open")));
+      if (adClose) adClose.addEventListener("click", () => adSection.classList.add("hidden"));
+
+      let student = { name: "Guest", age: "-", gender: "-", semester: "-", department: "General / Other" };
+      try {
+        const saved = sessionStorage.getItem("cp_student_profile");
+        if (saved) student = JSON.parse(saved);
+      } catch (e) {}
+
+      const badge = document.getElementById("studentBadgeInfo");
+      const switcher = document.getElementById("deptSwitcher");
+      function renderBadge() {
+        if (badge) {
+          badge.innerHTML =
+            `<strong>👤 ${student.name}</strong> (${student.age} yrs, ${student.gender})<br>` +
+            `<span style="color:#94a3b8;">🎓 ${student.semester} • ${student.department}</span>`;
+        }
+      }
+      if (switcher) {
+        switcher.value = student.department;
+        switcher.addEventListener("change", () => {
+          student.department = switcher.value;
+          try { sessionStorage.setItem("cp_student_profile", JSON.stringify(student)); } catch (e) {}
+          renderBadge();
+        });
+      }
+      renderBadge();
+    })();
+  </script>
 </body>
 </html>

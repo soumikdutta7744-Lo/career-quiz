@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play Quiz — CareerPulse AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- MICROSOFT CLARITY (CONNECTED) -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zrd3srk5sp");
+  </script>
+  <!-- ENTRY GATE GUARD -->
+  <script>
+    (function () {
+      try {
+        var raw = sessionStorage.getItem("cp_student_profile");
+        var data = raw ? JSON.parse(raw) : null;
+        if (!data || !data.name || !data.age || !data.gender || !data.semester || !data.department) {
+          window.location.replace("login.html");
+        }
+      } catch (e) {
+        window.location.replace("login.html");
+      }
+    })();
+  </script>
+</head>
+<body class="quiz-page-body">
+  <!-- Minimal Top Bar for Distraction-Free Quiz -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="main.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>CareerPulse<span class="accent">AI</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="main.html" class="btn btn-sm btn-outline">← Back to Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="quiz-page-main">
+    <div class="container">
+      <div class="quiz-card" id="quizCard">
+
+        <!-- Active Quiz Screen (Auto-starts!) -->
+        <div class="quiz-active" id="quizActive">
+          <div class="quiz-top">
+            <span class="question-counter" id="questionCounter">Question 1 of 10</span>
+            <span class="timer-badge" id="timerBadge">⏱️ 00:00</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="q-category-tag" id="qCategoryTag">Department GK</div>
+          <h3 class="question-text" id="questionText">Loading question...</h3>
+          <div class="options-grid" id="optionsGrid"></div>
+          <p class="feedback-line hidden" id="feedbackLine"></p>
+
+          <div class="quiz-controls">
+            <span class="live-score-pill" id="liveScorePill">Score: 0</span>
+            <button class="btn btn-primary" id="nextBtn" disabled>Next →</button>
+          </div>
+        </div>
+
+        <!-- Result + Play Again + Feedback Screen -->
+        <div class="quiz-result hidden" id="quizResult">
+          <div class="result-badge" id="resultGreeting">🏆 QUIZ COMPLETED</div>
+          <div class="result-icon" id="resultIcon">🌟</div>
+          <h3 class="result-title" id="resultTitle">8 / 10 (80%)</h3>
+          <p class="result-meta" id="resultMeta"></p>
+          <p class="result-desc" id="resultDesc"></p>
+
+          <div class="result-grid">
+            <div class="result-panel">
+              <h4>📊 Performance Summary</h4>
+              <div id="scoreBreakdown" class="breakdown-list"></div>
+            </div>
+            <div class="result-panel">
+              <h4>✅ Quick Review</h4>
+              <ul class="review-list" id="resultReview"></ul>
+            </div>
+          </div>
+
+          <!-- Play Again / Home Prompt -->
+          <div class="replay-box">
+            <p class="replay-title">Want to play another round with fresh questions?</p>
+            <div class="result-actions">
+              <button class="btn btn-primary" id="retakeBtn">🎲 Yes, Play Again</button>
+              <a href="main.html" class="btn btn-outline">🏠 Back to Home</a>
+              <button class="btn btn-outline" id="copyResultBtn">📋 Copy Score</button>
+            </div>
+            <p class="copy-toast hidden" id="copyToast">Result copied to clipboard!</p>
+          </div>
+
+          <!-- Feedback Box -->
+          <div class="feedback-box" id="feedbackBox">
+            <h4>💬 Share Your Feedback</h4>
+            <p class="fb-sub">How was the quiz? Tell us what we can improve!</p>
+
+            <div class="rating-row" id="ratingRow">
+              <button type="button" class="rate-btn" data-rate="1">😞 1</button>
+              <button type="button" class="rate-btn" data-rate="2">😐 2</button>
+              <button type="button" class="rate-btn" data-rate="3">🙂 3</button>
+              <button type="button" class="rate-btn" data-rate="4">😊 4</button>
+              <button type="button" class="rate-btn active" data-rate="5">🤩 5</button>
+            </div>
+
+            <textarea
+              id="feedbackText"
+              rows="3"
+              maxlength="300"
+              placeholder="Write your suggestion (e.g., more questions, UI ideas, difficulty)..."
+            ></textarea>
+
+            <button type="button" class="btn btn-primary btn-sm" id="submitFeedbackBtn">
+              Send Feedback ✉️
+            </button>
+            <p class="fb-status hidden" id="fbStatus"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

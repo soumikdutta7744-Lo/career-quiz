@@ -1,116 +1,13 @@
 // =========================================================================
-// GOOGLE SHEETS LIVE RESULT SAVER (CONNECTED)
+// GOOGLE SHEETS LIVE RESULT & FEEDBACK SAVER (CONNECTED)
 // =========================================================================
 const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec";
 const QUESTIONS_PER_ROUND = 10;
 const MAX_REPEATS = 3;
-const HISTORY_KEY = "cp_question_repeat_counts_v3";
+const HISTORY_KEY = "cp_question_repeat_counts_v4";
 
-// ==================== 1. DEPARTMENT-WISE GK BANKS ====================
 const deptBanks = {
-  "B.A. English": [
-    {
-      "q": "Who wrote the famous play 'Romeo and Juliet'?",
-      "a": "William Shakespeare",
-      "o": [
-        "William Shakespeare",
-        "Charles Dickens",
-        "John Keats",
-        "William Wordsworth"
-      ]
-    },
-    {
-      "q": "Which poet is known as the 'Bard of Avon'?",
-      "a": "William Shakespeare",
-      "o": [
-        "William Shakespeare",
-        "Robert Frost",
-        "John Milton",
-        "P. B. Shelley"
-      ]
-    },
-    {
-      "q": "Who won the Nobel Prize in Literature in 1913 for 'Gitanjali'?",
-      "a": "Rabindranath Tagore",
-      "o": [
-        "Rabindranath Tagore",
-        "R. K. Narayan",
-        "Sarojini Naidu",
-        "Bankim Chandra"
-      ]
-    },
-    {
-      "q": "What is the synonym of the word 'Happy'?",
-      "a": "Joyful",
-      "o": [
-        "Joyful",
-        "Angry",
-        "Tired",
-        "Silent"
-      ]
-    },
-    {
-      "q": "Who wrote the novel 'Pride and Prejudice'?",
-      "a": "Jane Austen",
-      "o": [
-        "Jane Austen",
-        "Emily Bronte",
-        "George Orwell",
-        "Mary Shelley"
-      ]
-    },
-    {
-      "q": "Which figure of speech compares two things using 'like' or 'as'?",
-      "a": "Simile",
-      "o": [
-        "Simile",
-        "Metaphor",
-        "Irony",
-        "Pun"
-      ]
-    },
-    {
-      "q": "Who is the author of 'Malgudi Days'?",
-      "a": "R. K. Narayan",
-      "o": [
-        "R. K. Narayan",
-        "Mulk Raj Anand",
-        "Ruskin Bond",
-        "Vikram Seth"
-      ]
-    },
-    {
-      "q": "What is the opposite (antonym) of 'Ancient'?",
-      "a": "Modern",
-      "o": [
-        "Modern",
-        "Old",
-        "Historic",
-        "Classic"
-      ]
-    },
-    {
-      "q": "How many lines are there in a standard sonnet?",
-      "a": "14",
-      "o": [
-        "14",
-        "10",
-        "12",
-        "16"
-      ]
-    },
-    {
-      "q": "Who wrote the famous poem 'Daffodils'?",
-      "a": "William Wordsworth",
-      "o": [
-        "William Wordsworth",
-        "John Keats",
-        "T. S. Eliot",
-        "W. B. Yeats"
-      ]
-    }
-  ],
-  "B.A. Bengali": [
+  "Bengali": [
     {
       "q": "Who is called the 'Rebel Poet' (Bidrohi Kobi) of Bengal?",
       "a": "Kazi Nazrul Islam",
@@ -152,33 +49,13 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Who wrote 'Devdas' and 'Srikanta'?",
-      "a": "Sarat Chandra Chattopadhyay",
-      "o": [
-        "Sarat Chandra Chattopadhyay",
-        "Bankim Chandra",
-        "Rabindranath Tagore",
-        "Tarashankar"
-      ]
-    },
-    {
-      "q": "Who wrote the Bengali primer 'Borno Porichoy'?",
+      "q": "Who wrote 'Borno Porichoy'?",
       "a": "Ishwar Chandra Vidyasagar",
       "o": [
         "Ishwar Chandra Vidyasagar",
         "Raja Ram Mohan Roy",
         "Michael Madhusudan Dutt",
         "Rabindranath Tagore"
-      ]
-    },
-    {
-      "q": "Which poet wrote 'Banalata Sen'?",
-      "a": "Jibanananda Das",
-      "o": [
-        "Jibanananda Das",
-        "Kazi Nazrul Islam",
-        "Sukumar Ray",
-        "Shakti Chattopadhyay"
       ]
     },
     {
@@ -190,131 +67,133 @@ const deptBanks = {
         "Satyajit Ray",
         "Abanindranath Tagore"
       ]
-    },
+    }
+  ],
+  "English": [
     {
-      "q": "Which epic poem was written by Michael Madhusudan Dutt?",
-      "a": "Meghnad Badh Kavya",
+      "q": "Who wrote the famous play 'Romeo and Juliet'?",
+      "a": "William Shakespeare",
       "o": [
-        "Meghnad Badh Kavya",
-        "Gitanjali",
-        "Anandamath",
-        "Chandalika"
+        "William Shakespeare",
+        "Charles Dickens",
+        "John Keats",
+        "William Wordsworth"
       ]
     },
     {
-      "q": "International Mother Language Day is celebrated on which date?",
-      "a": "21 February",
+      "q": "Who won the Nobel Prize in Literature in 1913 for 'Gitanjali'?",
+      "a": "Rabindranath Tagore",
       "o": [
-        "21 February",
-        "15 August",
-        "26 January",
-        "23 January"
+        "Rabindranath Tagore",
+        "R. K. Narayan",
+        "Sarojini Naidu",
+        "Bankim Chandra"
+      ]
+    },
+    {
+      "q": "Who wrote the novel 'Pride and Prejudice'?",
+      "a": "Jane Austen",
+      "o": [
+        "Jane Austen",
+        "Emily Bronte",
+        "George Orwell",
+        "Mary Shelley"
+      ]
+    },
+    {
+      "q": "Which figure of speech compares two things using 'like' or 'as'?",
+      "a": "Simile",
+      "o": [
+        "Simile",
+        "Metaphor",
+        "Irony",
+        "Pun"
+      ]
+    },
+    {
+      "q": "How many lines are there in a standard sonnet?",
+      "a": "14",
+      "o": [
+        "14",
+        "10",
+        "12",
+        "16"
+      ]
+    },
+    {
+      "q": "Who is the author of 'Malgudi Days'?",
+      "a": "R. K. Narayan",
+      "o": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Ruskin Bond",
+        "Vikram Seth"
       ]
     }
   ],
-  "B.A. History": [
+  "Sanskrit": [
     {
-      "q": "In which year was the Battle of Plassey fought in Bengal?",
-      "a": "1757",
+      "q": "Who is the author of the Sanskrit epic 'Ramayana'?",
+      "a": "Valmiki",
       "o": [
-        "1757",
-        "1764",
-        "1857",
-        "1905"
+        "Valmiki",
+        "Ved Vyasa",
+        "Kalidasa",
+        "Panini"
       ]
     },
     {
-      "q": "Who was the last independent Nawab of Bengal?",
-      "a": "Siraj-ud-Daulah",
+      "q": "Who wrote the famous Sanskrit play 'Abhijnanashakuntalam'?",
+      "a": "Kalidasa",
       "o": [
-        "Siraj-ud-Daulah",
-        "Mir Jafar",
-        "Murshid Quli Khan",
-        "Alivardi Khan"
+        "Kalidasa",
+        "Bhasa",
+        "Banabhatta",
+        "Chanakya"
       ]
     },
     {
-      "q": "In which year did the Partition of Bengal (Bangabhanga) take place?",
-      "a": "1905",
+      "q": "Who wrote the ancient Sanskrit grammar book 'Ashtadhyayi'?",
+      "a": "Panini",
       "o": [
-        "1905",
-        "1911",
-        "1947",
-        "1885"
+        "Panini",
+        "Patanjali",
+        "Kalidasa",
+        "Valmiki"
       ]
     },
     {
-      "q": "Who founded the Indian National Army (Azad Hind Fauj)?",
-      "a": "Subhas Chandra Bose",
+      "q": "How many Vedas are there in ancient Indian literature?",
+      "a": "4",
       "o": [
-        "Subhas Chandra Bose",
-        "Bhagat Singh",
-        "Mahatma Gandhi",
-        "Lala Lajpat Rai"
+        "4",
+        "3",
+        "5",
+        "6"
       ]
     },
     {
-      "q": "Where was the capital of India before it moved to Delhi in 1911?",
-      "a": "Calcutta (Kolkata)",
+      "q": "Which is the oldest Veda?",
+      "a": "Rigveda",
       "o": [
-        "Calcutta (Kolkata)",
-        "Bombay",
-        "Madras",
-        "Agra"
+        "Rigveda",
+        "Samaveda",
+        "Yajurveda",
+        "Atharvaveda"
       ]
     },
     {
-      "q": "Who was known as the 'Father of Indian Renaissance'?",
-      "a": "Raja Ram Mohan Roy",
+      "q": "Who wrote 'Panchatantra' stories in Sanskrit?",
+      "a": "Vishnu Sharma",
       "o": [
-        "Raja Ram Mohan Roy",
-        "Swami Vivekananda",
-        "Vidyasagar",
-        "Dayananda Saraswati"
-      ]
-    },
-    {
-      "q": "In which year did India get independence?",
-      "a": "1947",
-      "o": [
-        "1947",
-        "1950",
-        "1942",
-        "1930"
-      ]
-    },
-    {
-      "q": "Which dynasty built the famous terracotta temples of Bishnupur?",
-      "a": "Malla Dynasty",
-      "o": [
-        "Malla Dynasty",
-        "Pala Dynasty",
-        "Sena Dynasty",
-        "Gupta Dynasty"
-      ]
-    },
-    {
-      "q": "Who founded the Pala Empire in Bengal?",
-      "a": "Gopala",
-      "o": [
-        "Gopala",
-        "Dharmapala",
-        "Devapala",
-        "Shashanka"
-      ]
-    },
-    {
-      "q": "Who led the Chittagong Armoury Raid in 1930?",
-      "a": "Masterda Surya Sen",
-      "o": [
-        "Masterda Surya Sen",
-        "Khudiram Bose",
-        "Bagha Jatin",
-        "Rash Behari Bose"
+        "Vishnu Sharma",
+        "Kalidasa",
+        "Ved Vyasa",
+        "Tulsidas"
       ]
     }
   ],
-  "B.A. Political Science": [
+  "Political Science": [
     {
       "q": "Who is known as the Father of the Indian Constitution?",
       "a": "Dr. B. R. Ambedkar",
@@ -346,16 +225,6 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Who is the constitutional head of an Indian state?",
-      "a": "Governor",
-      "o": [
-        "Governor",
-        "Chief Minister",
-        "Mayor",
-        "Speaker"
-      ]
-    },
-    {
       "q": "When did the Constitution of India come into effect?",
       "a": "26 January 1950",
       "o": [
@@ -366,17 +235,7 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which house of the Indian Parliament is called the Upper House?",
-      "a": "Rajya Sabha",
-      "o": [
-        "Rajya Sabha",
-        "Lok Sabha",
-        "Vidhan Sabha",
-        "Gram Sabha"
-      ]
-    },
-    {
-      "q": "How many seats are there in the West Bengal Legislative Assembly (Bidhan Sabha)?",
+      "q": "How many seats are there in the West Bengal Bidhan Sabha?",
       "a": "294",
       "o": [
         "294",
@@ -394,29 +253,505 @@ const deptBanks = {
         "London",
         "Paris"
       ]
-    },
+    }
+  ],
+  "Philosophy": [
     {
-      "q": "Which Article of the Indian Constitution guarantees Right to Equality?",
-      "a": "Article 14",
+      "q": "Who is famous for the quote 'I think, therefore I am'?",
+      "a": "Rene Descartes",
       "o": [
-        "Article 14",
-        "Article 21",
-        "Article 32",
-        "Article 370"
+        "Rene Descartes",
+        "Socrates",
+        "Plato",
+        "Aristotle"
       ]
     },
     {
-      "q": "Who appoints the Chief Justice of India?",
-      "a": "President of India",
+      "q": "Who was the teacher of Plato in ancient Greece?",
+      "a": "Socrates",
       "o": [
-        "President of India",
-        "Prime Minister",
-        "Parliament",
-        "Governor"
+        "Socrates",
+        "Aristotle",
+        "Kant",
+        "Locke"
+      ]
+    },
+    {
+      "q": "Who founded the Yoga school of Indian philosophy?",
+      "a": "Patanjali",
+      "o": [
+        "Patanjali",
+        "Kapila",
+        "Gautama",
+        "Kanada"
+      ]
+    },
+    {
+      "q": "Which branch of philosophy studies right and wrong?",
+      "a": "Ethics",
+      "o": [
+        "Ethics",
+        "Logic",
+        "Aesthetics",
+        "Physics"
+      ]
+    },
+    {
+      "q": "Who was the famous Bengali philosopher who spoke at Chicago in 1893?",
+      "a": "Swami Vivekananda",
+      "o": [
+        "Swami Vivekananda",
+        "Raja Ram Mohan Roy",
+        "Sri Aurobindo",
+        "Vidyasagar"
+      ]
+    },
+    {
+      "q": "What is the study of correct reasoning called in philosophy?",
+      "a": "Logic",
+      "o": [
+        "Logic",
+        "Ethics",
+        "History",
+        "Botany"
       ]
     }
   ],
-  "B.A. Geography": [
+  "Economics": [
+    {
+      "q": "Who is known as the 'Father of Economics'?",
+      "a": "Adam Smith",
+      "o": [
+        "Adam Smith",
+        "Karl Marx",
+        "Amartya Sen",
+        "Keynes"
+      ]
+    },
+    {
+      "q": "Which Bengali economist won the Nobel Prize in Economics in 1998?",
+      "a": "Amartya Sen",
+      "o": [
+        "Amartya Sen",
+        "Abhijit Banerjee",
+        "Raghuram Rajan",
+        "Manmohan Singh"
+      ]
+    },
+    {
+      "q": "What does 'GDP' stand for?",
+      "a": "Gross Domestic Product",
+      "o": [
+        "Gross Domestic Product",
+        "Global Development Plan",
+        "General Data Process",
+        "Gross Demand Price"
+      ]
+    },
+    {
+      "q": "Which institution is the Central Bank of India?",
+      "a": "Reserve Bank of India (RBI)",
+      "o": [
+        "Reserve Bank of India (RBI)",
+        "SBI",
+        "NABARD",
+        "SEBI"
+      ]
+    },
+    {
+      "q": "What is a general rise in the prices of goods called?",
+      "a": "Inflation",
+      "o": [
+        "Inflation",
+        "Deflation",
+        "Export",
+        "Subsidy"
+      ]
+    },
+    {
+      "q": "Which sector includes farming and fishing?",
+      "a": "Primary Sector",
+      "o": [
+        "Primary Sector",
+        "Secondary Sector",
+        "Tertiary Sector",
+        "IT Sector"
+      ]
+    }
+  ],
+  "Botany": [
+    {
+      "q": "Which pigment gives leaves their green color?",
+      "a": "Chlorophyll",
+      "o": [
+        "Chlorophyll",
+        "Hemoglobin",
+        "Melanin",
+        "Carotene"
+      ]
+    },
+    {
+      "q": "Which gas do plants absorb during photosynthesis?",
+      "a": "Carbon Dioxide",
+      "o": [
+        "Carbon Dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ]
+    },
+    {
+      "q": "Which part of the plant absorbs water from the soil?",
+      "a": "Roots",
+      "o": [
+        "Roots",
+        "Leaves",
+        "Flowers",
+        "Petals"
+      ]
+    },
+    {
+      "q": "Where is the Great Banyan Tree located in West Bengal?",
+      "a": "Howrah (Botanical Garden)",
+      "o": [
+        "Howrah (Botanical Garden)",
+        "Darjeeling",
+        "Malda",
+        "Bankura"
+      ]
+    },
+    {
+      "q": "Which Bengali scientist proved that plants have life?",
+      "a": "Jagadish Chandra Bose",
+      "o": [
+        "Jagadish Chandra Bose",
+        "Satyendra Nath Bose",
+        "C. V. Raman",
+        "Meghnad Saha"
+      ]
+    },
+    {
+      "q": "Which tissue carries water upward in plants?",
+      "a": "Xylem",
+      "o": [
+        "Xylem",
+        "Phloem",
+        "Stomata",
+        "Cortex"
+      ]
+    }
+  ],
+  "Physics": [
+    {
+      "q": "What is the SI unit of electric current?",
+      "a": "Ampere",
+      "o": [
+        "Ampere",
+        "Volt",
+        "Watt",
+        "Ohm"
+      ]
+    },
+    {
+      "q": "Who discovered the law of gravity?",
+      "a": "Isaac Newton",
+      "o": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo",
+        "Nikola Tesla"
+      ]
+    },
+    {
+      "q": "What is the SI unit of Force?",
+      "a": "Newton",
+      "o": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Hertz"
+      ]
+    },
+    {
+      "q": "Which instrument measures electric current?",
+      "a": "Ammeter",
+      "o": [
+        "Ammeter",
+        "Thermometer",
+        "Barometer",
+        "Speedometer"
+      ]
+    },
+    {
+      "q": "What is the speed of light in vacuum (approx)?",
+      "a": "3 x 10^8 m/s",
+      "o": [
+        "3 x 10^8 m/s",
+        "3 x 10^5 m/s",
+        "300 m/s",
+        "1500 m/s"
+      ]
+    },
+    {
+      "q": "Which Bengali physicist gave the Bose-Einstein statistics?",
+      "a": "Satyendra Nath Bose",
+      "o": [
+        "Satyendra Nath Bose",
+        "C. V. Raman",
+        "Homi Bhabha",
+        "Vikram Sarabhai"
+      ]
+    }
+  ],
+  "Chemistry": [
+    {
+      "q": "What is the chemical formula of water?",
+      "a": "H2O",
+      "o": [
+        "H2O",
+        "CO2",
+        "O2",
+        "NaCl"
+      ]
+    },
+    {
+      "q": "What is the chemical symbol for Gold?",
+      "a": "Au",
+      "o": [
+        "Au",
+        "Ag",
+        "Fe",
+        "Cu"
+      ]
+    },
+    {
+      "q": "What is the pH value of pure water?",
+      "a": "7",
+      "o": [
+        "7",
+        "1",
+        "14",
+        "5"
+      ]
+    },
+    {
+      "q": "Which gas is most abundant in Earth's atmosphere?",
+      "a": "Nitrogen",
+      "o": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon Dioxide",
+        "Argon"
+      ]
+    },
+    {
+      "q": "What is the chemical name of common table salt?",
+      "a": "Sodium Chloride",
+      "o": [
+        "Sodium Chloride",
+        "Calcium Carbonate",
+        "Potassium Nitrate",
+        "Sodium Oxide"
+      ]
+    },
+    {
+      "q": "Who is known as the Father of Indian Chemistry (from Bengal)?",
+      "a": "Acharya Prafulla Chandra Ray",
+      "o": [
+        "Acharya Prafulla Chandra Ray",
+        "J. C. Bose",
+        "S. N. Bose",
+        "Meghnad Saha"
+      ]
+    }
+  ],
+  "Journalism & Mass Communication": [
+    {
+      "q": "Which was the first newspaper published in India (from Kolkata in 1780)?",
+      "a": "Hicky's Bengal Gazette",
+      "o": [
+        "Hicky's Bengal Gazette",
+        "The Times of India",
+        "The Hindu",
+        "Anandabazar Patrika"
+      ]
+    },
+    {
+      "q": "What is the 'Fourth Pillar of Democracy'?",
+      "a": "Media / Press",
+      "o": [
+        "Media / Press",
+        "Police",
+        "Banks",
+        "Railways"
+      ]
+    },
+    {
+      "q": "When is World Press Freedom Day celebrated?",
+      "a": "3 May",
+      "o": [
+        "3 May",
+        "15 August",
+        "10 December",
+        "5 June"
+      ]
+    },
+    {
+      "q": "What does 'TRP' stand for in Television media?",
+      "a": "Television Rating Point",
+      "o": [
+        "Television Rating Point",
+        "Total Radio Power",
+        "Telecast Relay Program",
+        "TV Report Page"
+      ]
+    },
+    {
+      "q": "What is the main news agency of India?",
+      "a": "Press Trust of India (PTI)",
+      "o": [
+        "Press Trust of India (PTI)",
+        "BBC",
+        "CNN",
+        "Reuters"
+      ]
+    },
+    {
+      "q": "What is a short, catchy title at the top of a news story called?",
+      "a": "Headline",
+      "o": [
+        "Headline",
+        "Byline",
+        "Footnote",
+        "Index"
+      ]
+    }
+  ],
+  "History": [
+    {
+      "q": "In which year was the Battle of Plassey fought in Bengal?",
+      "a": "1757",
+      "o": [
+        "1757",
+        "1764",
+        "1857",
+        "1905"
+      ]
+    },
+    {
+      "q": "Who was the last independent Nawab of Bengal?",
+      "a": "Siraj-ud-Daulah",
+      "o": [
+        "Siraj-ud-Daulah",
+        "Mir Jafar",
+        "Murshid Quli Khan",
+        "Alivardi Khan"
+      ]
+    },
+    {
+      "q": "In which year did the Partition of Bengal take place?",
+      "a": "1905",
+      "o": [
+        "1905",
+        "1911",
+        "1947",
+        "1885"
+      ]
+    },
+    {
+      "q": "Who founded the Indian National Army (Azad Hind Fauj)?",
+      "a": "Subhas Chandra Bose",
+      "o": [
+        "Subhas Chandra Bose",
+        "Bhagat Singh",
+        "Mahatma Gandhi",
+        "Lala Lajpat Rai"
+      ]
+    },
+    {
+      "q": "Where was the capital of India before 1911?",
+      "a": "Calcutta (Kolkata)",
+      "o": [
+        "Calcutta (Kolkata)",
+        "Bombay",
+        "Madras",
+        "Agra"
+      ]
+    },
+    {
+      "q": "Who is known as the 'Father of Indian Renaissance'?",
+      "a": "Raja Ram Mohan Roy",
+      "o": [
+        "Raja Ram Mohan Roy",
+        "Swami Vivekananda",
+        "Vidyasagar",
+        "Dayananda Saraswati"
+      ]
+    }
+  ],
+  "Education": [
+    {
+      "q": "On whose birthday is Teachers' Day celebrated in India (5 September)?",
+      "a": "Dr. Sarvepalli Radhakrishnan",
+      "o": [
+        "Dr. Sarvepalli Radhakrishnan",
+        "Dr. A. P. J. Abdul Kalam",
+        "Rabindranath Tagore",
+        "Swami Vivekananda"
+      ]
+    },
+    {
+      "q": "Who founded Visva-Bharati University at Shantiniketan?",
+      "a": "Rabindranath Tagore",
+      "o": [
+        "Rabindranath Tagore",
+        "Vidyasagar",
+        "Raja Ram Mohan Roy",
+        "Ashutosh Mukherjee"
+      ]
+    },
+    {
+      "q": "What does 'NEP 2020' stand for in Indian education?",
+      "a": "National Education Policy",
+      "o": [
+        "National Education Policy",
+        "New Exam Pattern",
+        "National Entry Plan",
+        "New Education Portal"
+      ]
+    },
+    {
+      "q": "What does 'UGC' stand for?",
+      "a": "University Grants Commission",
+      "o": [
+        "University Grants Commission",
+        "United Graduate Council",
+        "Universal Grading Center",
+        "Union General College"
+      ]
+    },
+    {
+      "q": "Which is the oldest university in West Bengal (founded in 1857)?",
+      "a": "University of Calcutta",
+      "o": [
+        "University of Calcutta",
+        "Jadavpur University",
+        "Burdwan University",
+        "Gour Banga University"
+      ]
+    },
+    {
+      "q": "National Education Day (11 November) honors which leader?",
+      "a": "Maulana Abul Kalam Azad",
+      "o": [
+        "Maulana Abul Kalam Azad",
+        "Jawaharlal Nehru",
+        "Dr. B. R. Ambedkar",
+        "Mahatma Gandhi"
+      ]
+    }
+  ],
+  "Geography": [
     {
       "q": "Which is the highest mountain peak in West Bengal?",
       "a": "Sandakphu",
@@ -458,46 +793,6 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which is the longest river in India?",
-      "a": "Ganga",
-      "o": [
-        "Ganga",
-        "Yamuna",
-        "Godavari",
-        "Narmada"
-      ]
-    },
-    {
-      "q": "Which district of West Bengal is the largest by area?",
-      "a": "South 24 Parganas",
-      "o": [
-        "South 24 Parganas",
-        "Kolkata",
-        "Howrah",
-        "Malda"
-      ]
-    },
-    {
-      "q": "Which ocean is the largest on Earth?",
-      "a": "Pacific Ocean",
-      "o": [
-        "Pacific Ocean",
-        "Indian Ocean",
-        "Atlantic Ocean",
-        "Arctic Ocean"
-      ]
-    },
-    {
-      "q": "Which plateau region covers Purulia and Bankura?",
-      "a": "Chota Nagpur Plateau",
-      "o": [
-        "Chota Nagpur Plateau",
-        "Deccan Plateau",
-        "Malwa Plateau",
-        "Tibetan Plateau"
-      ]
-    },
-    {
       "q": "Which river flows through Balurghat in Dakshin Dinajpur?",
       "a": "Atreyee",
       "o": [
@@ -508,75 +803,55 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which country borders West Bengal to the east?",
-      "a": "Bangladesh",
+      "q": "Which is the largest district of West Bengal by area?",
+      "a": "South 24 Parganas",
       "o": [
-        "Bangladesh",
-        "Nepal",
-        "Bhutan",
-        "China"
+        "South 24 Parganas",
+        "Kolkata",
+        "Howrah",
+        "Malda"
       ]
     }
   ],
-  "B.Sc. Science": [
+  "Zoology": [
     {
-      "q": "What is the chemical formula of water?",
-      "a": "H2O",
-      "o": [
-        "H2O",
-        "CO2",
-        "O2",
-        "NaCl"
-      ]
-    },
-    {
-      "q": "Which planet is known as the Red Planet?",
-      "a": "Mars",
-      "o": [
-        "Mars",
-        "Venus",
-        "Jupiter",
-        "Saturn"
-      ]
-    },
-    {
-      "q": "Which gas do plants absorb during photosynthesis?",
-      "a": "Carbon Dioxide",
-      "o": [
-        "Carbon Dioxide",
-        "Oxygen",
-        "Nitrogen",
-        "Hydrogen"
-      ]
-    },
-    {
-      "q": "What is the powerhouse of the cell?",
+      "q": "What is the powerhouse of an animal cell?",
       "a": "Mitochondria",
       "o": [
         "Mitochondria",
         "Nucleus",
         "Ribosome",
-        "Chloroplast"
+        "Vacuole"
       ]
     },
     {
-      "q": "Which Bengali scientist proved that plants have life?",
-      "a": "Jagadish Chandra Bose",
+      "q": "How many chambers does a human heart have?",
+      "a": "4",
       "o": [
-        "Jagadish Chandra Bose",
-        "C. V. Raman",
-        "Homi Bhabha",
-        "A. P. J. Abdul Kalam"
+        "4",
+        "2",
+        "3",
+        "5"
       ]
     },
     {
-      "q": "What is the SI unit of electric current?",
-      "a": "Ampere",
+      "q": "What is the state animal of West Bengal?",
+      "a": "Fishing Cat",
       "o": [
-        "Ampere",
-        "Volt",
-        "Watt",
-        "Ohm"
+        "Fishing Cat",
+        "Royal Bengal Tiger",
+        "Indian Elephant",
+        "Spotted Deer"
+      ]
+    },
+    {
+      "q": "Which is the largest mammal on Earth?",
+      "a": "Blue Whale",
+      "o": [
+        "Blue Whale",
+        "African Elephant",
+        "Giraffe",
+        "Hippopotamus"
       ]
     },
     {
@@ -590,37 +865,17 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which vitamin do we get from sunlight?",
-      "a": "Vitamin D",
+      "q": "Which blood cells help fight infections in our body?",
+      "a": "White Blood Cells (WBC)",
       "o": [
-        "Vitamin D",
-        "Vitamin C",
-        "Vitamin A",
-        "Vitamin B12"
-      ]
-    },
-    {
-      "q": "What is the boiling point of water at sea level?",
-      "a": "100\u00b0C",
-      "o": [
-        "100\u00b0C",
-        "90\u00b0C",
-        "80\u00b0C",
-        "120\u00b0C"
-      ]
-    },
-    {
-      "q": "Which blood group is known as the universal donor?",
-      "a": "O Negative",
-      "o": [
-        "O Negative",
-        "AB Positive",
-        "A Positive",
-        "B Negative"
+        "White Blood Cells (WBC)",
+        "Red Blood Cells",
+        "Platelets",
+        "Plasma"
       ]
     }
   ],
-  "B.Sc. Computer Science": [
+  "Computer Science": [
     {
       "q": "What does 'HTML' stand for?",
       "a": "HyperText Markup Language",
@@ -628,47 +883,17 @@ const deptBanks = {
         "HyperText Markup Language",
         "High Tech Modern Language",
         "Home Tool Markup Language",
-        "Hyperlink Text Mode Language"
+        "Hyperlink Text Mode"
       ]
     },
     {
-      "q": "What does 'CPU' stand for in a computer?",
+      "q": "What does 'CPU' stand for?",
       "a": "Central Processing Unit",
       "o": [
         "Central Processing Unit",
         "Central Power Unit",
         "Computer Personal Unit",
         "Core Program Utility"
-      ]
-    },
-    {
-      "q": "Which language is mainly used to style web pages?",
-      "a": "CSS",
-      "o": [
-        "CSS",
-        "SQL",
-        "Python",
-        "C++"
-      ]
-    },
-    {
-      "q": "What does 'URL' stand for?",
-      "a": "Uniform Resource Locator",
-      "o": [
-        "Uniform Resource Locator",
-        "Universal Reference Link",
-        "User Routing Line",
-        "Unified Resource List"
-      ]
-    },
-    {
-      "q": "Which data structure works on LIFO (Last In, First Out)?",
-      "a": "Stack",
-      "o": [
-        "Stack",
-        "Queue",
-        "Array",
-        "Linked List"
       ]
     },
     {
@@ -679,6 +904,16 @@ const deptBanks = {
         "4 bits",
         "16 bits",
         "32 bits"
+      ]
+    },
+    {
+      "q": "Which data structure works on LIFO (Last In, First Out)?",
+      "a": "Stack",
+      "o": [
+        "Stack",
+        "Queue",
+        "Array",
+        "Linked List"
       ]
     },
     {
@@ -700,37 +935,79 @@ const deptBanks = {
         "FTP",
         "SMTP"
       ]
-    },
+    }
+  ],
+  "Mathematics": [
     {
-      "q": "Which company created the Android operating system (now owns it)?",
-      "a": "Google",
+      "q": "What is the value of Pi (\u03c0) up to two decimal places?",
+      "a": "3.14",
       "o": [
-        "Google",
-        "Apple",
-        "Microsoft",
-        "Meta"
+        "3.14",
+        "3.41",
+        "2.14",
+        "3.18"
       ]
     },
     {
-      "q": "What is GitHub mainly used for?",
-      "a": "Storing and sharing code",
+      "q": "What is the sum of all angles in a triangle?",
+      "a": "180 degrees",
       "o": [
-        "Storing and sharing code",
-        "Editing photos",
-        "Playing music",
-        "Sending SMS"
+        "180 degrees",
+        "90 degrees",
+        "360 degrees",
+        "270 degrees"
+      ]
+    },
+    {
+      "q": "Which is the only even prime number?",
+      "a": "2",
+      "o": [
+        "2",
+        "4",
+        "6",
+        "0"
+      ]
+    },
+    {
+      "q": "What is the square root of 144?",
+      "a": "12",
+      "o": [
+        "12",
+        "14",
+        "11",
+        "16"
+      ]
+    },
+    {
+      "q": "Who is known as the famous Indian mathematician behind number 1729?",
+      "a": "Srinivasa Ramanujan",
+      "o": [
+        "Srinivasa Ramanujan",
+        "Aryabhata",
+        "Bhaskara",
+        "Euclid"
+      ]
+    },
+    {
+      "q": "What is 15% of 200?",
+      "a": "30",
+      "o": [
+        "30",
+        "25",
+        "35",
+        "20"
       ]
     }
   ],
-  "B.Com. Commerce": [
+  "Accountancy": [
     {
-      "q": "Which bank is the Central Bank of India?",
-      "a": "Reserve Bank of India (RBI)",
+      "q": "In accounting, Assets = Liabilities + ?",
+      "a": "Capital (Equity)",
       "o": [
-        "Reserve Bank of India (RBI)",
-        "State Bank of India",
-        "HDFC Bank",
-        "ICICI Bank"
+        "Capital (Equity)",
+        "Profit",
+        "Loss",
+        "Tax"
       ]
     },
     {
@@ -744,67 +1021,7 @@ const deptBanks = {
       ]
     },
     {
-      "q": "What does 'ATM' stand for?",
-      "a": "Automated Teller Machine",
-      "o": [
-        "Automated Teller Machine",
-        "Any Time Money",
-        "Auto Transfer Mode",
-        "Account Transaction Machine"
-      ]
-    },
-    {
-      "q": "In accounting, Assets = Liabilities + ?",
-      "a": "Capital (Equity)",
-      "o": [
-        "Capital (Equity)",
-        "Profit",
-        "Loss",
-        "Tax"
-      ]
-    },
-    {
-      "q": "What is the currency of Japan?",
-      "a": "Yen",
-      "o": [
-        "Yen",
-        "Won",
-        "Yuan",
-        "Dollar"
-      ]
-    },
-    {
-      "q": "What does 'UPI' stand for in Indian digital payments?",
-      "a": "Unified Payments Interface",
-      "o": [
-        "Unified Payments Interface",
-        "Universal Pay India",
-        "United Payment Index",
-        "User Payment ID"
-      ]
-    },
-    {
-      "q": "Where is the headquarters of the Reserve Bank of India (RBI)?",
-      "a": "Mumbai",
-      "o": [
-        "Mumbai",
-        "New Delhi",
-        "Kolkata",
-        "Chennai"
-      ]
-    },
-    {
-      "q": "What does 'PAN' stand for in PAN Card?",
-      "a": "Permanent Account Number",
-      "o": [
-        "Permanent Account Number",
-        "Personal Account Name",
-        "Public Access Number",
-        "Primary Asset Number"
-      ]
-    },
-    {
-      "q": "Which financial year period is followed in India?",
+      "q": "Which financial year is followed in India?",
       "a": "1 April to 31 March",
       "o": [
         "1 April to 31 March",
@@ -814,13 +1031,219 @@ const deptBanks = {
       ]
     },
     {
-      "q": "What does 'GDP' stand for?",
-      "a": "Gross Domestic Product",
+      "q": "What does 'PAN' stand for?",
+      "a": "Permanent Account Number",
       "o": [
-        "Gross Domestic Product",
-        "Global Development Plan",
-        "General Data Process",
-        "Gross Demand Price"
+        "Permanent Account Number",
+        "Personal Account Name",
+        "Public Access Number",
+        "Primary Asset Number"
+      ]
+    },
+    {
+      "q": "Who is known as the Father of Accounting?",
+      "a": "Luca Pacioli",
+      "o": [
+        "Luca Pacioli",
+        "Adam Smith",
+        "Karl Marx",
+        "Warren Buffett"
+      ]
+    },
+    {
+      "q": "Which statement shows a company's Assets and Liabilities?",
+      "a": "Balance Sheet",
+      "o": [
+        "Balance Sheet",
+        "Cash Memo",
+        "Invoice",
+        "Receipt"
+      ]
+    }
+  ],
+  "Sociology": [
+    {
+      "q": "Who is known as the 'Father of Sociology'?",
+      "a": "Auguste Comte",
+      "o": [
+        "Auguste Comte",
+        "Karl Marx",
+        "Max Weber",
+        "Emile Durkheim"
+      ]
+    },
+    {
+      "q": "What is the smallest basic unit of society?",
+      "a": "Family",
+      "o": [
+        "Family",
+        "School",
+        "City",
+        "Country"
+      ]
+    },
+    {
+      "q": "What is the movement of people from villages to cities called?",
+      "a": "Urbanization",
+      "o": [
+        "Urbanization",
+        "Globalization",
+        "Migration",
+        "Education"
+      ]
+    },
+    {
+      "q": "Which Indian social reformer fought to abolish Sati in Bengal?",
+      "a": "Raja Ram Mohan Roy",
+      "o": [
+        "Raja Ram Mohan Roy",
+        "Bankim Chandra",
+        "Subhas Bose",
+        "Satyajit Ray"
+      ]
+    },
+    {
+      "q": "Who worked for Widow Remarriage in Bengal?",
+      "a": "Ishwar Chandra Vidyasagar",
+      "o": [
+        "Ishwar Chandra Vidyasagar",
+        "Kazi Nazrul Islam",
+        "J. C. Bose",
+        "Satyajit Ray"
+      ]
+    },
+    {
+      "q": "What does 'Culture' mainly include in sociology?",
+      "a": "Language, customs & beliefs",
+      "o": [
+        "Language, customs & beliefs",
+        "Only buildings",
+        "Only weather",
+        "Only machines"
+      ]
+    }
+  ],
+  "Physical Education": [
+    {
+      "q": "How many players are on a football (soccer) team on the field?",
+      "a": "11",
+      "o": [
+        "11",
+        "9",
+        "7",
+        "15"
+      ]
+    },
+    {
+      "q": "Every how many years are the Summer Olympic Games held?",
+      "a": "4 years",
+      "o": [
+        "4 years",
+        "2 years",
+        "5 years",
+        "3 years"
+      ]
+    },
+    {
+      "q": "When is International Yoga Day celebrated?",
+      "a": "21 June",
+      "o": [
+        "21 June",
+        "5 June",
+        "15 August",
+        "29 August"
+      ]
+    },
+    {
+      "q": "National Sports Day in India (29 August) honors which hockey legend?",
+      "a": "Major Dhyan Chand",
+      "o": [
+        "Major Dhyan Chand",
+        "Milkha Singh",
+        "Sachin Tendulkar",
+        "Kapil Dev"
+      ]
+    },
+    {
+      "q": "Which famous cricket stadium is located in Kolkata?",
+      "a": "Eden Gardens",
+      "o": [
+        "Eden Gardens",
+        "Wankhede",
+        "Chepauk",
+        "Chinnaswamy"
+      ]
+    },
+    {
+      "q": "What is the normal resting heart rate of a healthy adult (approx)?",
+      "a": "60\u2013100 beats per minute",
+      "o": [
+        "60\u2013100 beats per minute",
+        "20\u201340 bpm",
+        "140\u2013180 bpm",
+        "10\u201320 bpm"
+      ]
+    }
+  ],
+  "Food & Nutrition": [
+    {
+      "q": "Which vitamin do we get from sunlight?",
+      "a": "Vitamin D",
+      "o": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K"
+      ]
+    },
+    {
+      "q": "Which vitamin is rich in lemons and oranges?",
+      "a": "Vitamin C",
+      "o": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin E"
+      ]
+    },
+    {
+      "q": "Which nutrient is the main building block of muscles?",
+      "a": "Protein",
+      "o": [
+        "Protein",
+        "Sugar",
+        "Water",
+        "Fiber"
+      ]
+    },
+    {
+      "q": "Deficiency of Iron in the body causes which condition?",
+      "a": "Anemia",
+      "o": [
+        "Anemia",
+        "Rickets",
+        "Scurvy",
+        "Night Blindness"
+      ]
+    },
+    {
+      "q": "Which nutrient gives quick energy to the body?",
+      "a": "Carbohydrates",
+      "o": [
+        "Carbohydrates",
+        "Minerals",
+        "Vitamins",
+        "Water"
+      ]
+    },
+    {
+      "q": "Which mineral is essential for strong bones and teeth?",
+      "a": "Calcium",
+      "o": [
+        "Calcium",
+        "Sodium",
+        "Zinc",
+        "Iodine"
       ]
     }
   ],
@@ -856,16 +1279,6 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which animal is the state animal of West Bengal?",
-      "a": "Fishing Cat",
-      "o": [
-        "Fishing Cat",
-        "Bengal Tiger",
-        "Elephant",
-        "Deer"
-      ]
-    },
-    {
       "q": "Where is the Victoria Memorial located?",
       "a": "Kolkata",
       "o": [
@@ -876,16 +1289,6 @@ const deptBanks = {
       ]
     },
     {
-      "q": "Which city is known as the 'City of Joy'?",
-      "a": "Kolkata",
-      "o": [
-        "Kolkata",
-        "Asansol",
-        "Siliguri",
-        "Bardhaman"
-      ]
-    },
-    {
       "q": "How many days are there in a leap year?",
       "a": "366",
       "o": [
@@ -893,26 +1296,6 @@ const deptBanks = {
         "365",
         "364",
         "360"
-      ]
-    },
-    {
-      "q": "Which organ pumps blood in the human body?",
-      "a": "Heart",
-      "o": [
-        "Heart",
-        "Lungs",
-        "Brain",
-        "Liver"
-      ]
-    },
-    {
-      "q": "Which is the national flower of India?",
-      "a": "Lotus",
-      "o": [
-        "Lotus",
-        "Rose",
-        "Sunflower",
-        "Marigold"
       ]
     },
     {
@@ -928,7 +1311,6 @@ const deptBanks = {
   ]
 };
 
-// ==================== 2. SHARED WB & INDIA DATASETS (10K+ DYNAMIC ENGINE) ====================
 const wbDistrictHQ = [
   ["Dakshin Dinajpur", "Balurghat"], ["Uttar Dinajpur", "Raiganj"], ["Malda", "English Bazar"],
   ["Murshidabad", "Baharampur"], ["Nadia", "Krishnanagar"], ["Birbhum", "Suri"],
@@ -961,26 +1343,19 @@ function pickWrong(pool, correct, count = 3) {
   return shuffle(pool.filter((x) => x !== correct)).slice(0, count);
 }
 
-// ==================== ANTI-REPEAT MEMORY (MAX 3 REPEATS) ====================
 function getRepeatCounts() {
-  try {
-    return JSON.parse(localStorage.getItem(HISTORY_KEY) || "{}");
-  } catch (e) {
-    return {};
-  }
+  try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || "{}"); }
+  catch (e) { return {}; }
 }
 
 function recordShownQuestions(questions) {
   try {
     const counts = getRepeatCounts();
-    questions.forEach((item) => {
-      counts[item.q] = (counts[item.q] || 0) + 1;
-    });
+    questions.forEach((item) => { counts[item.q] = (counts[item.q] || 0) + 1; });
     localStorage.setItem(HISTORY_KEY, JSON.stringify(counts));
   } catch (e) {}
 }
 
-// Dynamic generators for 10,000+ fresh questions
 function generateDynamicQuestion(dept) {
   const mode = Math.floor(Math.random() * 4);
   if (mode === 0) {
@@ -1030,7 +1405,6 @@ function buildFreshRound(dept) {
   const picked = [];
   const usedQ = new Set();
 
-  // Prioritize department questions shown < MAX_REPEATS (3), sorted by least-shown first
   const eligibleDept = shuffle(bank)
     .filter((item) => (counts[item.q] || 0) < MAX_REPEATS)
     .sort((a, b) => (counts[a.q] || 0) - (counts[b.q] || 0));
@@ -1041,7 +1415,6 @@ function buildFreshRound(dept) {
     picked.push({ cat: dept, q: item.q, a: item.a, o: shuffle(item.o) });
   }
 
-  // Fill remaining slots with fresh dynamic 10K+ questions (also respecting < MAX_REPEATS)
   let safety = 0;
   while (picked.length < QUESTIONS_PER_ROUND && safety < 80) {
     safety++;
@@ -1056,54 +1429,24 @@ function buildFreshRound(dept) {
   return shuffle(picked);
 }
 
-// ==================== STUDENT PROFILE (ONLY DEPARTMENT EDITABLE) ====================
+// ==================== STUDENT PROFILE ====================
 let studentProfile = { name: "Guest", age: "-", gender: "-", semester: "-", department: "General / Other" };
 try {
   const saved = sessionStorage.getItem("cp_student_profile");
   if (saved) studentProfile = JSON.parse(saved);
 } catch (e) {}
 
-const studentBadgeInfo = document.getElementById("studentBadgeInfo");
-const deptSwitcher = document.getElementById("deptSwitcher");
-
-function updateBadgeUI() {
-  if (studentBadgeInfo) {
-    studentBadgeInfo.innerHTML =
-      `<strong>👤 ${studentProfile.name}</strong> (${studentProfile.age} yrs, ${studentProfile.gender})<br>` +
-      `<span style="color:#94a3b8;">🎓 ${studentProfile.semester} • ${studentProfile.department}</span>`;
-  }
-}
-
-if (deptSwitcher) {
-  deptSwitcher.value = studentProfile.department;
-  deptSwitcher.addEventListener("change", () => {
-    studentProfile.department = deptSwitcher.value;
-    try {
-      sessionStorage.setItem("cp_student_profile", JSON.stringify(studentProfile));
-    } catch (e) {}
-    updateBadgeUI();
-  });
-}
-updateBadgeUI();
-
-// ==================== QUIZ STATE & ELEMENTS ====================
+// ==================== QUIZ ENGINE ====================
 let activeQuestions = [];
 let currentIdx = 0;
 let score = 0;
 let userLog = [];
 let quizStartTime = 0;
 let timerInterval = null;
+let selectedRating = "5";
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-const adClose = document.getElementById("adClose");
-const adSection = document.getElementById("advertisement");
-
-const quizStart = document.getElementById("quizStart");
 const quizActive = document.getElementById("quizActive");
 const quizResult = document.getElementById("quizResult");
-
-const startQuizBtn = document.getElementById("startQuizBtn");
 const questionCounter = document.getElementById("questionCounter");
 const timerBadge = document.getElementById("timerBadge");
 const progressFill = document.getElementById("progressFill");
@@ -1125,9 +1468,10 @@ const retakeBtn = document.getElementById("retakeBtn");
 const copyResultBtn = document.getElementById("copyResultBtn");
 const copyToast = document.getElementById("copyToast");
 
-menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
-navLinks.querySelectorAll("a").forEach((l) => l.addEventListener("click", () => navLinks.classList.remove("open")));
-adClose.addEventListener("click", () => adSection.classList.add("hidden"));
+const ratingRow = document.getElementById("ratingRow");
+const feedbackText = document.getElementById("feedbackText");
+const submitFeedbackBtn = document.getElementById("submitFeedbackBtn");
+const fbStatus = document.getElementById("fbStatus");
 
 function formatTime(sec) {
   const m = String(Math.floor(sec / 60)).padStart(2, "0");
@@ -1148,9 +1492,11 @@ function startQuiz() {
     timerBadge.textContent = `⏱️ ${formatTime(Math.floor((Date.now() - quizStartTime) / 1000))}`;
   }, 1000);
 
-  quizStart.classList.add("hidden");
   quizResult.classList.add("hidden");
   quizActive.classList.remove("hidden");
+  if (fbStatus) fbStatus.classList.add("hidden");
+  if (submitFeedbackBtn) submitFeedbackBtn.disabled = false;
+  if (feedbackText) feedbackText.value = "";
   renderQuestion();
 }
 
@@ -1245,23 +1591,53 @@ function showResult() {
   quizResult.classList.remove("hidden");
   copyToast.classList.add("hidden");
 
+  sendToSheet({
+    name: `${studentProfile.name} | Age:${studentProfile.age} | ${studentProfile.gender} | ${studentProfile.semester} | ${studentProfile.department}`,
+    topCareer: `${score}/${activeQuestions.length} (${percent}%) - ${badge}`,
+    timeTaken: formatTime(elapsed),
+    breakdown: `Correct: ${score}, Wrong: ${activeQuestions.length - score}`,
+    answersSummary: userLog.map((r, i) => `Q${i + 1}:${r.ok ? "OK" : "X"}(${r.chosen})`).join(" | ")
+  });
+}
+
+function sendToSheet(payload) {
   try {
     fetch(GOOGLE_SHEET_URL, {
       method: "POST",
       mode: "no-cors",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        name: `${studentProfile.name} | Age:${studentProfile.age} | ${studentProfile.gender} | ${studentProfile.semester} | ${studentProfile.department}`,
-        topCareer: `${score}/${activeQuestions.length} (${percent}%) - ${badge}`,
-        timeTaken: formatTime(elapsed),
-        breakdown: `Correct: ${score}, Wrong: ${activeQuestions.length - score}`,
-        answersSummary: userLog.map((r, i) => `Q${i + 1}:${r.ok ? "OK" : "X"}(${r.chosen})`).join(" | ")
-      })
+      body: JSON.stringify(payload)
     });
   } catch (e) {}
 }
 
-startQuizBtn.addEventListener("click", startQuiz);
+// Rating & Feedback submission
+if (ratingRow) {
+  ratingRow.querySelectorAll(".rate-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      ratingRow.querySelectorAll(".rate-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      selectedRating = btn.dataset.rate;
+    });
+  });
+}
+
+if (submitFeedbackBtn) {
+  submitFeedbackBtn.addEventListener("click", () => {
+    const comment = (feedbackText.value || "").trim() || "(No text comment)";
+    submitFeedbackBtn.disabled = true;
+    sendToSheet({
+      name: `[FEEDBACK] ${studentProfile.name} (${studentProfile.department})`,
+      topCareer: `Rating: ${selectedRating}/5`,
+      timeTaken: "-",
+      breakdown: "User Feedback",
+      answersSummary: comment
+    });
+    fbStatus.textContent = "✅ Thank you! Your feedback has been saved.";
+    fbStatus.classList.remove("hidden");
+  });
+}
+
 nextBtn.addEventListener("click", () => {
   if (currentIdx < activeQuestions.length - 1) { currentIdx++; renderQuestion(); }
   else showResult();
@@ -1276,3 +1652,6 @@ copyResultBtn.addEventListener("click", () => {
     });
   }
 });
+
+// Auto-start quiz immediately on quiz.html load
+startQuiz();
