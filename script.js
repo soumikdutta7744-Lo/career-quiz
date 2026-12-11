@@ -653,7 +653,8 @@ let activeQuestions = [];
 let currentIdx = 0;
 let score = 0;
 let userLog = [];
-let playerName = "Guest";
+let playerName = "";
+let playerAge = "";
 let quizStartTime = 0;
 let timerInterval = null;
 
@@ -667,6 +668,8 @@ const quizActive = document.getElementById("quizActive");
 const quizResult = document.getElementById("quizResult");
 
 const playerNameInput = document.getElementById("playerName");
+const playerAgeInput = document.getElementById("playerAge");
+const formError = document.getElementById("formError");
 const startQuizBtn = document.getElementById("startQuizBtn");
 const questionCounter = document.getElementById("questionCounter");
 const timerBadge = document.getElementById("timerBadge");
@@ -699,8 +702,40 @@ function formatTime(sec) {
   return `${m}:${s}`;
 }
 
-function startQuiz() {
-  playerName = playerNameInput.value.trim() || "Guest";
+function startQuiz(isRetake = false) {
+  if (!isRetake) {
+    const rawName = playerNameInput.value.trim();
+    const rawAge = playerAgeInput.value.trim();
+    const ageNum = Number(rawAge);
+
+    playerNameInput.classList.remove("input-invalid");
+    playerAgeInput.classList.remove("input-invalid");
+    formError.classList.add("hidden");
+
+    let hasError = false;
+    if (rawName.length < 2) {
+      playerNameInput.classList.add("input-invalid");
+      hasError = true;
+    }
+    if (!rawAge || Number.isNaN(ageNum) || !Number.isInteger(ageNum) || ageNum < 5 || ageNum > 100) {
+      playerAgeInput.classList.add("input-invalid");
+      hasError = true;
+    }
+
+    if (hasError) {
+      formError.textContent =
+        rawName.length < 2 && (!rawAge || ageNum < 5 || ageNum > 100)
+          ? "⚠️ Please enter your Name and Age (5–100) to start the quiz."
+          : rawName.length < 2
+          ? "⚠️ Please enter your Name (at least 2 letters)."
+          : "⚠️ Please enter a valid Age (between 5 and 100).";
+      formError.classList.remove("hidden");
+      return;
+    }
+
+    playerName = rawName;
+    playerAge = String(ageNum);
+  }
   activeQuestions = buildFreshRound();
   currentIdx = 0;
   score = 0;
@@ -785,7 +820,7 @@ function showResult() {
     msg = "Good job! You know your basics well. One more round and you'll ace it.";
   }
 
-  resultGreeting.textContent = `🎯 ${playerName.toUpperCase()} • ${badge.toUpperCase()}`;
+  resultGreeting.textContent = `🎯 ${playerName.toUpperCase()} (AGE ${playerAge}) • ${badge.toUpperCase()}`;
   resultIcon.textContent = icon;
   resultTitle.textContent = `${score} / ${activeQuestions.length} (${percent}%)`;
   resultMeta.textContent = `Completed in ${formatTime(elapsed)} • 10K+ Smart Question Engine`;
@@ -819,7 +854,7 @@ function showResult() {
       mode: "no-cors",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        name: playerName,
+        name: `${playerName} (Age: ${playerAge})`,
         topCareer: `${score}/${activeQuestions.length} (${percent}%) - ${badge}`,
         timeTaken: formatTime(elapsed),
         breakdown: `Correct: ${score}, Wrong: ${activeQuestions.length - score}`,
@@ -856,12 +891,21 @@ function launchConfetti() {
   animate();
 }
 
-startQuizBtn.addEventListener("click", startQuiz);
+startQuizBtn.addEventListener("click", () => startQuiz(false));
+[playerNameInput, playerAgeInput].forEach((el) => {
+  el.addEventListener("input", () => {
+    el.classList.remove("input-invalid");
+    formError.classList.add("hidden");
+  });
+  el.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") startQuiz(false);
+  });
+});
 nextBtn.addEventListener("click", () => {
   if (currentIdx < activeQuestions.length - 1) { currentIdx++; renderQuestion(); }
   else showResult();
 });
-retakeBtn.addEventListener("click", startQuiz);
+retakeBtn.addEventListener("click", () => startQuiz(true));
 copyResultBtn.addEventListener("click", () => {
   const text = `${playerName} scored ${score}/${activeQuestions.length} on CareerPulse AI 10K+ West Bengal & GK Quiz!`;
   if (navigator.clipboard) {
