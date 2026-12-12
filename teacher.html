@@ -200,6 +200,143 @@
     </section>
   </main>
 
+  <footer class="tp-footer">
+    <div class="container">
+      <p>© 2026 BongoQuiz-Gk • Teacher &amp; Admin Portal</p>
+      <div class="footer-action-row">
+        <button type="button" class="copyright-btn" id="tpFeedbackBtn">💬 Give Feedback</button>
+        <button type="button" class="copyright-btn" id="tpReportBtn">🐞 Report a Problem</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TEACHER FEEDBACK & REPORT MODAL -->
+  <div class="bq-modal-backdrop hidden" id="tpSupportModal" role="dialog" aria-modal="true" aria-labelledby="tpSupTitle">
+    <div class="bq-modal-card">
+      <div class="bq-modal-head">
+        <h3 id="tpSupTitle">💬 Teacher Feedback</h3>
+        <button type="button" class="bq-modal-close" id="closeTpSupModal" aria-label="Close">✕</button>
+      </div>
+      <p class="fb-sub" id="tpSupSub" style="margin-top:0;">Share your feedback or report any issue with the Teacher Portal.</p>
+
+      <div class="rating-row" id="tpRatingRow" style="margin:12px 0;">
+        <button type="button" class="rate-btn" data-rate="1">😞 1</button>
+        <button type="button" class="rate-btn" data-rate="2">😐 2</button>
+        <button type="button" class="rate-btn" data-rate="3">🙂 3</button>
+        <button type="button" class="rate-btn" data-rate="4">😊 4</button>
+        <button type="button" class="rate-btn active" data-rate="5">🤩 5</button>
+      </div>
+
+      <select id="tpRepCategory" class="hidden" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;margin-bottom:10px;">
+        <option value="Exam Creation Issue">Exam Creation Issue</option>
+        <option value="Student Catalog Issue">Student Catalog Issue</option>
+        <option value="Results / CSV Issue">Results / CSV Issue</option>
+        <option value="UI / Bug Glitch">UI / Bug Glitch</option>
+        <option value="Other Teacher Issue">Other Teacher Issue</option>
+      </select>
+
+      <textarea
+        id="tpSupText"
+        rows="3"
+        maxlength="350"
+        placeholder="Write your message here..."
+        style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;resize:vertical;margin-bottom:12px;"
+      ></textarea>
+
+      <button type="button" class="btn btn-primary bq-full-btn" id="submitTpSupBtn">Submit ✉️</button>
+      <p class="fb-status hidden" id="tpSupStatus" style="margin-top:10px;text-align:center;"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SHEET_URL = "https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec";
+      const fbBtn = document.getElementById("tpFeedbackBtn");
+      const repBtn = document.getElementById("tpReportBtn");
+      const modal = document.getElementById("tpSupportModal");
+      const closeBtn = document.getElementById("closeTpSupModal");
+      const titleEl = document.getElementById("tpSupTitle");
+      const subEl = document.getElementById("tpSupSub");
+      const ratingRow = document.getElementById("tpRatingRow");
+      const catEl = document.getElementById("tpRepCategory");
+      const textEl = document.getElementById("tpSupText");
+      const submitBtn = document.getElementById("submitTpSupBtn");
+      const statusEl = document.getElementById("tpSupStatus");
+
+      let currentMode = "feedback"; // "feedback" | "report"
+      let selectedRating = "5";
+
+      function openSupport(mode) {
+        currentMode = mode;
+        const isReport = mode === "report";
+        titleEl.textContent = isReport ? "🐞 Report a Problem (Teacher)" : "💬 Teacher Feedback";
+        subEl.textContent = isReport
+          ? "Describe any bug or issue in the Teacher Portal so we can fix it."
+          : "How is your experience with BongoQuiz-Gk Teacher Portal?";
+        ratingRow.classList.toggle("hidden", isReport);
+        catEl.classList.toggle("hidden", !isReport);
+        textEl.placeholder = isReport ? "Describe the problem clearly..." : "Write your suggestion or feedback...";
+        submitBtn.textContent = isReport ? "Submit Problem Report 🚩" : "Send Feedback ✉️";
+        statusEl.classList.add("hidden");
+        submitBtn.disabled = false;
+        modal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeSupport() {
+        modal.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      if (fbBtn) fbBtn.addEventListener("click", () => openSupport("feedback"));
+      if (repBtn) repBtn.addEventListener("click", () => openSupport("report"));
+      if (closeBtn) closeBtn.addEventListener("click", closeSupport);
+      if (modal) modal.addEventListener("click", (e) => { if (e.target === modal) closeSupport(); });
+
+      if (ratingRow) {
+        ratingRow.querySelectorAll(".rate-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            ratingRow.querySelectorAll(".rate-btn").forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            selectedRating = btn.dataset.rate || "5";
+          });
+        });
+      }
+
+      if (submitBtn) {
+        submitBtn.addEventListener("click", () => {
+          const msg = (textEl.value || "").trim();
+          if (currentMode === "report" && msg.length < 5) {
+            statusEl.textContent = "⚠️ Please write a short description of the problem.";
+            statusEl.classList.remove("hidden");
+            return;
+          }
+          submitBtn.disabled = true;
+          try {
+            fetch(SHEET_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                name: currentMode === "report" ? "[TEACHER REPORT]" : "[TEACHER FEEDBACK]",
+                topCareer: currentMode === "report" ? catEl.value : `Rating: ${selectedRating}/5`,
+                timeTaken: "-",
+                breakdown: currentMode === "report" ? "Teacher Problem Report" : "Teacher Portal Feedback",
+                answersSummary: msg || "(No text comment)"
+              })
+            });
+          } catch (e) {}
+          textEl.value = "";
+          statusEl.textContent = currentMode === "report"
+            ? "✅ Problem reported! Thank you."
+            : "✅ Thank you! Your feedback has been saved.";
+          statusEl.classList.remove("hidden");
+        });
+      }
+    })();
+  </script>
+
+
   <script>
     (function () {
       const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";

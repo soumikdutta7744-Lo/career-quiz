@@ -461,6 +461,7 @@
         <p>© 2026 BongoQuiz-Gk • <strong>Built for College Students to Improve GK</strong> • All Rights Reserved.</p>
         <p class="copyright-row footer-action-row">
           <button type="button" class="copyright-btn" id="footerFeedbackBtn">💬 Give Feedback</button>
+          <button type="button" class="copyright-btn" id="footerReportBtn">🐞 Report a Problem</button>
           <button type="button" class="copyright-btn" id="copyrightBtn">⚖️ Copyright &amp; Content Claim Policy</button>
         </p>
       </div>
@@ -1389,6 +1390,109 @@
           if (fbText) fbText.value = "";
           if (statusEl) {
             statusEl.textContent = "✅ Thank you! Your feedback has been saved.";
+            statusEl.classList.remove("hidden");
+          }
+        });
+      }
+    })();
+  </script>
+
+
+  <!-- ==================== STUDENT REPORT A PROBLEM MODAL ==================== -->
+  <div class="bq-modal-backdrop hidden" id="studentReportModal" role="dialog" aria-modal="true" aria-labelledby="stuRepTitle">
+    <div class="bq-modal-card">
+      <div class="bq-modal-head">
+        <h3 id="stuRepTitle">🐞 Report a Problem</h3>
+        <button type="button" class="bq-modal-close" id="closeStuRepModal" aria-label="Close">✕</button>
+      </div>
+      <p class="fb-sub" style="margin-top:0;">Facing a bug, wrong question, or login/quiz issue? Tell us so we can fix it fast.</p>
+
+      <select id="stuRepCategory" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;margin-bottom:10px;">
+        <option value="Bug / Glitch">Bug / UI Glitch</option>
+        <option value="Wrong Question / Answer">Wrong Question / Answer</option>
+        <option value="1v1 Battle / Exam Issue">1v1 Battle / Exam Issue</option>
+        <option value="Login / Profile Issue">Login / Profile Issue</option>
+        <option value="Other Problem">Other Problem</option>
+      </select>
+
+      <textarea
+        id="stuRepText"
+        rows="3"
+        maxlength="350"
+        placeholder="Describe the problem clearly..."
+        style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;resize:vertical;margin-bottom:12px;"
+      ></textarea>
+
+      <button type="button" class="btn btn-primary bq-full-btn" id="submitStuRepBtn">
+        Submit Problem Report 🚩
+      </button>
+      <p class="fb-status hidden" id="stuRepStatus" style="margin-top:10px;text-align:center;"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SHEET_URL = "https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec";
+      const openBtn = document.getElementById("footerReportBtn");
+      const modal = document.getElementById("studentReportModal");
+      const closeBtn = document.getElementById("closeStuRepModal");
+      const catEl = document.getElementById("stuRepCategory");
+      const textEl = document.getElementById("stuRepText");
+      const submitBtn = document.getElementById("submitStuRepBtn");
+      const statusEl = document.getElementById("stuRepStatus");
+
+      function openM() {
+        if (!modal) return;
+        modal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        if (statusEl) statusEl.classList.add("hidden");
+        if (submitBtn) submitBtn.disabled = false;
+      }
+      function closeM() {
+        if (!modal) return;
+        modal.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      if (openBtn) openBtn.addEventListener("click", openM);
+      if (closeBtn) closeBtn.addEventListener("click", closeM);
+      if (modal) modal.addEventListener("click", (e) => { if (e.target === modal) closeM(); });
+
+      if (submitBtn) {
+        submitBtn.addEventListener("click", function () {
+          const desc = (textEl && textEl.value ? textEl.value.trim() : "");
+          if (desc.length < 5) {
+            if (statusEl) {
+              statusEl.textContent = "⚠️ Please write a short description of the problem.";
+              statusEl.classList.remove("hidden");
+            }
+            return;
+          }
+          let student = { name: "Guest", department: "General" };
+          try {
+            const raw = localStorage.getItem("cp_student_session_v1");
+            if (raw) student = JSON.parse(raw);
+          } catch (e) {}
+
+          submitBtn.disabled = true;
+          try {
+            fetch(SHEET_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                name: `[STUDENT REPORT] ${student.name} (${student.department})`,
+                topCareer: catEl ? catEl.value : "Bug",
+                timeTaken: "-",
+                breakdown: "Student Problem Report",
+                answersSummary: desc
+              })
+            });
+          } catch (e) {}
+
+          if (textEl) textEl.value = "";
+          if (statusEl) {
+            statusEl.textContent = "✅ Problem reported! Thank you for helping us improve.";
             statusEl.classList.remove("hidden");
           }
         });

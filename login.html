@@ -193,6 +193,53 @@
       let isDeviceLocked = false;
       let isSubmitting = false;
 
+      const FAKE_NAME_BLOCKLIST = new Set([
+        "abc", "abcd", "abcde", "xyz", "wxyz", "qwe", "qwer", "qwerty", "asd", "asdf", "asdfg",
+        "zxc", "zxcv", "zxcvb", "test", "testing", "tester", "user", "username", "guest", "admin",
+        "student", "demo", "sample", "fake", "dummy", "temp", "none", "null", "undefined", "nan",
+        "unknown", "anon", "anonymous", "nobody", "someone", "anyone", "name", "fullname", "yourname",
+        "myname", "boy", "girl", "male", "female", "man", "woman", "human", "person", "people",
+        "lol", "lmao", "rofl", "haha", "hehe", "hihi", "omg", "wtf", "idk", "bruh", "bro", "sis",
+        "king", "queen", "boss", "pro", "noob", "hacker", "bot", "robot", "ai", "gpt", "gemini",
+        "xxx", "sex", "sexy", "porn", "fuck", "fucker", "shit", "bitch", "ass", "dick", "cock",
+        "pussy", "bastard", "idiot", "stupid", "pagol", "gadha", "faltu", "habijabi", "gandu",
+        "chutiya", "madarchod", "bhenchod", "bokachoda", "bara", "bal", "harami", "kutta", "suor"
+      ]);
+
+      function isGenuineName(rawName) {
+        const cleaned = (rawName || "").trim().replace(/\s+/g, " ");
+        if (cleaned.length < 3 || cleaned.length > 40) return false;
+        // Only English letters, spaces, dots (for initials like A. Roy), and hyphens
+        if (!/^[A-Za-z][A-Za-z.\s-]*[A-Za-z]$/.test(cleaned)) return false;
+
+        const lettersOnly = cleaned.replace(/[^A-Za-z]/g, "").toLowerCase();
+        if (lettersOnly.length < 3) return false;
+
+        // Reject 3+ repeated same letters (e.g., aaa, sss, rahulll)
+        if (/(.)/.test(lettersOnly)) return false;
+        // Reject alternating 2-letter spam (e.g., abab, xyxy)
+        if (/^([a-z]{2})+$/.test(lettersOnly)) return false;
+        // Reject 5+ consecutive consonants (keyboard mashing like sdfgh, bcdfg)
+        if (/[bcdfghjklmnpqrstvwxz]{5,}/.test(lettersOnly)) return false;
+        // Must contain at least one vowel overall
+        if (!/[aeiouy]/.test(lettersOnly)) return false;
+        // Check whole-string blocklist
+        if (FAKE_NAME_BLOCKLIST.has(lettersOnly)) return false;
+
+        // Validate each word separately
+        const words = cleaned.split(/\s+/);
+        for (const w of words) {
+          const wl = w.replace(/[^A-Za-z]/g, "").toLowerCase();
+          if (!wl) return false;
+          // Allow single-letter initial like "S." only if there is another word
+          if (wl.length === 1 && words.length === 1) return false;
+          if (FAKE_NAME_BLOCKLIST.has(wl)) return false;
+          // Any word with 3+ letters must have at least one vowel
+          if (wl.length >= 3 && !/[aeiouy]/.test(wl)) return false;
+        }
+        return true;
+      }
+
       function isFormComplete() {
         const name = nameEl.value.trim();
         const ageRaw = ageEl.value.trim();
@@ -201,7 +248,7 @@
         const semester = semEl.value;
         const department = deptEl.value;
         return (
-          name.length >= 3 &&
+          isGenuineName(name) &&
           ageRaw !== "" &&
           !Number.isNaN(age) &&
           Number.isInteger(age) &&
@@ -287,7 +334,15 @@
       fields.forEach((el) => {
         const onFieldChange = () => {
           el.classList.remove("input-invalid");
-          if (!isDeviceLocked) errEl.classList.add("hidden");
+          if (!isDeviceLocked) {
+            if (el === nameEl && nameEl.value.trim().length >= 3 && !isGenuineName(nameEl.value)) {
+              nameEl.classList.add("input-invalid");
+              errEl.textContent = "⚠️ Please enter your real, genuine name (fake or random letters are not allowed).";
+              errEl.classList.remove("hidden");
+            } else {
+              errEl.classList.add("hidden");
+            }
+          }
           updateContinueButtonState();
         };
         el.addEventListener("input", onFieldChange);
@@ -324,7 +379,7 @@
         const department = deptEl.value;
 
         let bad = false;
-        if (name.length < 3) { nameEl.classList.add("input-invalid"); bad = true; }
+        if (!isGenuineName(name)) { nameEl.classList.add("input-invalid"); bad = true; }
         if (!ageRaw || Number.isNaN(age) || !Number.isInteger(age) || age < 10 || age > 80) {
           ageEl.classList.add("input-invalid"); bad = true;
         }
@@ -333,7 +388,7 @@
         if (!department) { deptEl.classList.add("input-invalid"); bad = true; }
 
         if (bad) {
-          errEl.textContent = "⚠️ Please enter your Name (at least 3 letters), valid Age (10–80), Gender, Semester, and Department.";
+          errEl.textContent = "⚠️ Please enter a genuine Full Name (no fake/random text or numbers), valid Age (10–80), Gender, Semester, and Department.";
           errEl.classList.remove("hidden");
           return;
         }

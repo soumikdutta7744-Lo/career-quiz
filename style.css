@@ -2353,3 +2353,16 @@ body.page-leaving {
   border-color: rgba(74, 222, 128, 0.25);
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
 }
+
+/* ==================== V27: TEACHER PORTAL FOOTER ==================== */
+.tp-footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 16px 32px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.84rem;
+  margin-top: 24px;
+}
+.tp-footer p {
+  margin: 0 0 10px;
+}
