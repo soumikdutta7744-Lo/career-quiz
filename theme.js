@@ -21,7 +21,7 @@
     document.documentElement.setAttribute("data-theme", actual);
     document.documentElement.setAttribute("data-theme-mode", mode);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", actual === "dark" ? "#0B1120" : "#2563EB");
+    if (meta) meta.setAttribute("content", actual === "dark" ? "#09090B" : "#18181B");
     updateButtonLabel(mode);
   }
 

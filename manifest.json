@@ -4,8 +4,8 @@
   "description": "1 Lakh+ Department-Wise West Bengal, India & World GK Quiz for College Students",
   "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#F4F9FD",
-  "theme_color": "#2563EB",
+  "background_color": "#F9F8F6",
+  "theme_color": "#18181B",
   "orientation": "portrait",
   "icons": [
     {

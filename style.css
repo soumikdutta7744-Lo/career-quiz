@@ -1,17 +1,17 @@
 /* ==================== WARM INDIAN NATURAL PALETTE ==================== */
 :root {
-  --bg: #F4F9FD;            /* Soft Sky Background */
-  --bg-soft: #EBF4FC;       /* Powder Blue Soft Surface */
-  --card: #FFFFFF;          /* Clean Crisp White */
-  --border: #D5E6F5;        /* Soft Sky Border */
-  --text: #1E293B;          /* Deep Slate Text */
-  --muted: #64748B;         /* Calm Slate Muted */
-  --primary: #2563EB;       /* Soft Royal Sky Blue */
-  --secondary: #0EA5E9;     /* Bright Sky Accent */
-  --accent-soft: #E0F2FE;   /* Powder Blue Pill Tint */
+  --bg: #F9F8F6;            /* Warm Editorial Paper */
+  --bg-soft: #F3F1ED;       /* Soft Stone Surface */
+  --card: #FFFFFF;          /* Crisp Pure White */
+  --border: #E4E4E7;        /* Clean Zinc Border */
+  --text: #18181B;          /* Classic Charcoal Ink */
+  --muted: #52525B;         /* Editorial Slate */
+  --primary: #18181B;       /* Classic Charcoal Ink */
+  --secondary: #D97706;     /* Warm Amber CTA */
+  --accent-soft: #F4F4F5;   /* Neutral Editorial Pill */
   --success: #059669;       /* Clean Emerald Green */
   --danger: #DC2626;        /* Crisp Red */
-  --shadow: 0 10px 28px rgba(37, 99, 235, 0.08);
+  --shadow: 0 10px 28px rgba(24, 24, 27, 0.07);
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -40,9 +40,9 @@ body {
 .btn-sm { padding: 8px 16px; font-size: 0.88rem; }
 .btn-lg { padding: 14px 26px; font-size: 1rem; }
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary), #3B82F6);
+  background: linear-gradient(135deg, var(--primary), #27272A);
   color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+  box-shadow: 0 6px 18px rgba(24, 24, 27, 0.22);
 }
 .btn-outline {
   background: #FFFFFF;
@@ -74,7 +74,7 @@ body {
 }
 .logo-icon {
   display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
-  background: linear-gradient(135deg, var(--secondary), #38BDF8); color: #FFFFFF;
+  background: linear-gradient(135deg, var(--secondary), #F59E0B); color: #FFFFFF;
 }
 .accent { color: var(--secondary); }
 .entry-pill, .hero-pill {
@@ -363,7 +363,7 @@ body {
   background: rgba(255, 255, 255, 0.68) !important;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(37, 99, 235, 0.14) !important;
+  border: 1px solid rgba(24, 24, 27, 0.14) !important;
   box-shadow: 0 8px 24px rgba(31, 42, 36, 0.06);
 }
 
@@ -543,7 +543,7 @@ body.page-leaving {
 .topic-link-card:hover {
   transform: translateY(-3px);
   border-color: var(--primary) !important;
-  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+  box-shadow: 0 12px 28px rgba(24, 24, 27, 0.12);
 }
 .topic-read-more {
   display: inline-block;
@@ -648,17 +648,17 @@ body.page-leaving {
   padding: 12px 18px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.25);
-  background: linear-gradient(135deg, var(--primary), #3B82F6);
+  background: linear-gradient(135deg, var(--primary), #27272A);
   color: #FFFFFF;
   font-weight: 700;
   font-size: 0.9rem;
   cursor: pointer;
-  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.32);
+  box-shadow: 0 10px 26px rgba(24, 24, 27, 0.32);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 .ai-fab:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.38);
+  box-shadow: 0 14px 30px rgba(24, 24, 27, 0.38);
 }
 .ai-fab-icon { font-size: 1.05rem; }
 
@@ -684,7 +684,7 @@ body.page-leaving {
   align-items: center;
   justify-content: space-between;
   padding: 12px 16px;
-  background: linear-gradient(135deg, var(--primary), #3B82F6);
+  background: linear-gradient(135deg, var(--primary), #27272A);
   color: #FFFFFF;
 }
 .ai-title-wrap { display: flex; align-items: center; gap: 10px; }
@@ -800,15 +800,15 @@ body.page-leaving {
 
 /* ==================== DOWNLOAD FOR ANDROID BUTTON ==================== */
 .btn-android {
-  background: linear-gradient(135deg, #0EA5E9, #38BDF8);
+  background: linear-gradient(135deg, #D97706, #F59E0B);
   color: #FFFFFF;
-  border: 1px solid rgba(14, 165, 233, 0.35);
-  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.24);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  box-shadow: 0 8px 20px rgba(217, 119, 6, 0.24);
 }
 .btn-android:hover {
-  background: linear-gradient(135deg, #0284C7, #0EA5E9);
+  background: linear-gradient(135deg, #B45309, #D97706);
   transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(14, 165, 233, 0.32);
+  box-shadow: 0 12px 24px rgba(217, 119, 6, 0.32);
 }
 .welcome-android-btn {
   width: 100%;
@@ -843,7 +843,7 @@ body.page-leaving {
   border-radius: 999px;
   background: #FFFFFF;
   color: var(--secondary);
-  border: 1px solid rgba(14, 165, 233, 0.3);
+  border: 1px solid rgba(217, 119, 6, 0.3);
 }
 .history-stats {
   display: grid;
@@ -932,12 +932,12 @@ body.page-leaving {
 /* ==================== THEME 9 SOFT ANDROID BUTTON ==================== */
 .btn-android {
   background: var(--accent-soft);
-  color: #0369A1;
-  border: 1px solid #BAE6FD;
-  box-shadow: 0 4px 14px rgba(14, 165, 233, 0.12);
+  color: #FFFFFF;
+  border: 1px solid #B45309;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.12);
 }
 .btn-android:hover {
-  background: #BAE6FD;
+  background: #B45309;
   transform: translateY(-1px);
 }
 
@@ -970,8 +970,8 @@ body.page-leaving {
   --border: #26354D;
   --text: #F1F5F9;
   --muted: #94A3B8;
-  --primary: #3B82F6;
-  --secondary: #38BDF8;
+  --primary: #27272A;
+  --secondary: #F59E0B;
   --accent-soft: #172554;
   --success: #10B981;
   --danger: #F87171;
@@ -1011,7 +1011,7 @@ body.page-leaving {
 
 [data-theme="dark"] .btn-android {
   background: #1E293B;
-  color: #38BDF8;
+  color: #F59E0B;
   border-color: #334155;
 }
 
@@ -1132,9 +1132,9 @@ body.page-leaving {
   backdrop-filter: blur(16px) saturate(180%);
   -webkit-backdrop-filter: blur(16px) saturate(180%);
   box-shadow:
-    0 6px 18px rgba(37, 99, 235, 0.12),
+    0 6px 18px rgba(24, 24, 27, 0.12),
     inset 0 1px 1px rgba(255, 255, 255, 0.95),
-    inset 0 -1px 2px rgba(37, 99, 235, 0.08);
+    inset 0 -1px 2px rgba(24, 24, 27, 0.08);
   transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, background 0.25s ease;
 }
 
@@ -1171,7 +1171,7 @@ body.page-leaving {
 .theme-toggle-btn.liquid-glass:hover {
   transform: translateY(-1px) scale(1.03);
   box-shadow:
-    0 8px 22px rgba(37, 99, 235, 0.18),
+    0 8px 22px rgba(24, 24, 27, 0.18),
     inset 0 1px 1px rgba(255, 255, 255, 1);
 }
 
@@ -1217,4 +1217,126 @@ body.page-leaving {
 
 [data-theme="dark"] .theme-toggle-btn.liquid-glass::before {
   background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+}
+
+/* ==================== THEME C: CLASSIC INK & WARM AMBER (EDITORIAL) ==================== */
+.brand-wordmark .accent {
+  color: #52525B !important;
+}
+
+.gradient-text {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: #18181B !important;
+  text-decoration: underline;
+  text-decoration-color: #D97706;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #18181B, #27272A) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 18px rgba(24, 24, 27, 0.18) !important;
+}
+
+.btn-android {
+  background: linear-gradient(135deg, #D97706, #B45309) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(217, 119, 6, 0.35) !important;
+  box-shadow: 0 6px 18px rgba(217, 119, 6, 0.24) !important;
+}
+.btn-android:hover {
+  background: linear-gradient(135deg, #B45309, #92400E) !important;
+  transform: translateY(-1px);
+}
+
+.entry-pill, .hero-pill {
+  background: #F4F4F5 !important;
+  color: #27272A !important;
+  border-color: #E4E4E7 !important;
+}
+
+.live-dot {
+  background: #D97706 !important;
+}
+
+.uid-chip {
+  color: #B45309 !important;
+  border-color: rgba(217, 119, 6, 0.35) !important;
+}
+
+.st-unit b {
+  color: #18181B !important;
+}
+
+/* ==================== THEME C DARK MODE (EDITORIAL ZINC & WARM AMBER) ==================== */
+[data-theme="dark"] {
+  --bg: #09090B;
+  --bg-soft: #121215;
+  --card: #18181B;
+  --border: #27272A;
+  --text: #FAFAFA;
+  --muted: #A1A1AA;
+  --primary: #FAFAFA;
+  --secondary: #F59E0B;
+  --accent-soft: #27272A;
+  --success: #10B981;
+  --danger: #F87171;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="dark"] body,
+[data-theme="dark"] .welcome-body,
+[data-theme="dark"] .entry-body {
+  background: linear-gradient(180deg, #09090B 0%, #121215 100%) !important;
+  color: var(--text);
+}
+
+[data-theme="dark"] .brand-wordmark .accent {
+  color: #A1A1AA !important;
+}
+
+[data-theme="dark"] .gradient-text {
+  color: #FAFAFA !important;
+  text-decoration-color: #F59E0B;
+}
+
+[data-theme="dark"] .btn-primary {
+  background: linear-gradient(135deg, #FAFAFA, #E4E4E7) !important;
+  color: #18181B !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35) !important;
+}
+
+[data-theme="dark"] .btn-android {
+  background: linear-gradient(135deg, #D97706, #B45309) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(245, 158, 11, 0.4) !important;
+}
+
+[data-theme="dark"] .entry-pill,
+[data-theme="dark"] .hero-pill {
+  background: #27272A !important;
+  color: #E4E4E7 !important;
+  border-color: #3F3F46 !important;
+}
+
+[data-theme="dark"] .st-unit b {
+  color: #F59E0B !important;
+}
+
+[data-theme="dark"] .session-timer-box {
+  background: #121215 !important;
+  border-color: #27272A !important;
+}
+
+[data-theme="dark"] .st-unit {
+  background: #18181B !important;
+  border-color: #3F3F46 !important;
+}
+
+[data-theme="dark"] .theme-toggle-btn.liquid-glass {
+  background: linear-gradient(135deg, rgba(39, 39, 42, 0.72), rgba(24, 24, 27, 0.52));
+  border-color: rgba(161, 161, 170, 0.25);
 }
