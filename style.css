@@ -419,3 +419,121 @@ body {
   font-size: 1.65rem;
   margin-bottom: 12px;
 }
+
+/* ==================== SMOOTH ENTRANCE, SPLASH & PAGE TRANSITIONS ==================== */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cardPopIn {
+  from { opacity: 0; transform: translateY(18px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes logoFloatIn {
+  0% { opacity: 0; transform: scale(0.82) translateY(10px); }
+  70% { opacity: 1; transform: scale(1.03) translateY(0); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes splashPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+/* First-visit brief Intro Splash (only on index.html, 0.75s total) */
+.intro-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(160deg, #FAF6F0 0%, #F0E6D8 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+.intro-splash.splash-hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.intro-splash .splash-logo {
+  width: 88px;
+  height: 82px;
+  animation: splashPulse 0.9s ease-in-out infinite;
+}
+.intro-splash .splash-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: -0.4px;
+}
+.intro-splash .splash-title span {
+  color: var(--secondary);
+}
+.intro-splash .splash-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Smooth page exit transition when clicking internal links */
+body {
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+body.page-leaving {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* Entrance animations for cards & sections */
+.welcome-card, .entry-card, .quiz-card {
+  animation: cardPopIn 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.brand-crest {
+  animation: logoFloatIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+.hero-content {
+  animation: pageFadeIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Staggered subtle entrance for welcome features & stat boxes */
+.wf-item, .stat-box {
+  animation: pageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.wf-item:nth-child(1), .stat-box:nth-child(1) { animation-delay: 0.08s; }
+.wf-item:nth-child(2), .stat-box:nth-child(2) { animation-delay: 0.16s; }
+.wf-item:nth-child(3), .stat-box:nth-child(3) { animation-delay: 0.24s; }
+
+/* Smooth scroll-reveal for Topic Cards on main.html */
+.reveal-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth quiz question & result transitions */
+.q-animate {
+  animation: pageFadeIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.option-btn {
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.option-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* Respect user's reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

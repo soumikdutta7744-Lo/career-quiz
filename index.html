@@ -16,6 +16,26 @@
   </script>
 </head>
 <body class="welcome-body">
+  <!-- Brief Smooth Intro Splash (0.75s) -->
+  <div class="intro-splash" id="introSplash" aria-hidden="true">
+    <div class="splash-logo">
+      <svg viewBox="0 0 120 112" xmlns="http://www.w3.org/2000/svg">
+        <path d="M22 72 L22 46 Q22 24 60 8 Q98 24 98 46 L98 72" fill="none" stroke="#C85A17" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M28 70 L28 48 Q28 29 60 15 Q92 29 92 48 L92 70" fill="none" stroke="#F5B041" stroke-width="2" stroke-linecap="round"/>
+        <path d="M60 20 L62 25 L67 27 L62 29 L60 34 L58 29 L53 27 L58 25 Z" fill="#F5B041"/>
+        <text x="36" y="75" font-family="Georgia, serif" font-weight="900" font-size="50" fill="#1B4D3E">B</text>
+        <path d="M44 59 C43 47 52 40 62 39 C60 49 54 56 44 59 Z" fill="#2E8B57"/>
+        <path d="M47 64 L57 74 L84 46" fill="none" stroke="#FAF6F0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M47 64 L57 74 L84 46" fill="none" stroke="#C85A17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M16 74 Q38 69 60 80 Q82 69 104 74 L108 94 Q82 88 60 98 Q38 88 12 94 Z" fill="#FAF6F0" stroke="#1B4D3E" stroke-width="3.5" stroke-linejoin="round"/>
+        <line x1="60" y1="80" x2="60" y2="98" stroke="#1B4D3E" stroke-width="3.5"/>
+        <path d="M10 96 Q36 91 60 102 Q84 91 110 96" fill="none" stroke="#1B4D3E" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="splash-title">Bongo<span>Quiz</span></div>
+    <div class="splash-sub">Smart West Bengal &amp; College GK</div>
+  </div>
+
   <main class="welcome-wrapper">
     <div class="welcome-card">
       <div class="brand-crest" aria-hidden="true">
@@ -83,5 +103,37 @@
       <p class="entry-foot">Takes 10 seconds to enter • 100% Free</p>
     </div>
   </main>
+  <script>
+    (function () {
+      const splash = document.getElementById("introSplash");
+      if (!splash) return;
+      // Show brief 750ms intro splash, then smoothly reveal page
+      setTimeout(function () {
+        splash.classList.add("splash-hide");
+        setTimeout(function () { splash.remove(); }, 420);
+      }, 750);
+    })();
+  </script>
+  <script>
+    (function () {
+      // Reset opacity if user navigates back via browser Back button (bfcache)
+      window.addEventListener("pageshow", function () {
+        document.body.classList.remove("page-leaving");
+      });
+
+      // Smooth fade-out on internal page links (.html)
+      document.addEventListener("click", function (e) {
+        const link = e.target.closest("a[href]");
+        if (!link) return;
+        const href = link.getAttribute("href");
+        if (!href || href.startsWith("#") || href.startsWith("http") || link.target === "_blank") return;
+        e.preventDefault();
+        document.body.classList.add("page-leaving");
+        setTimeout(function () {
+          window.location.href = href;
+        }, 210);
+      });
+    })();
+  </script>
 </body>
 </html>

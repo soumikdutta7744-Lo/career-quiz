@@ -1509,6 +1509,9 @@ function renderQuestion() {
   progressFill.style.width = `${pct}%`;
   qCategoryTag.textContent = item.cat;
   questionText.textContent = item.q;
+  quizActive.classList.remove("q-animate");
+  void quizActive.offsetWidth;
+  quizActive.classList.add("q-animate");
   liveScorePill.textContent = `Score: ${score}`;
   feedbackLine.className = "feedback-line hidden";
   nextBtn.disabled = true;
@@ -1589,6 +1592,7 @@ function showResult() {
 
   quizActive.classList.add("hidden");
   quizResult.classList.remove("hidden");
+  quizResult.classList.add("q-animate");
   copyToast.classList.add("hidden");
 
   sendToSheet({

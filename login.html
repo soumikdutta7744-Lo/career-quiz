@@ -285,7 +285,30 @@
 
         const student = { name, age: String(age), gender, semester, department };
         sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
-        window.location.replace("main.html");
+        document.body.classList.add("page-leaving");
+        setTimeout(() => window.location.replace("main.html"), 210);
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      // Reset opacity if user navigates back via browser Back button (bfcache)
+      window.addEventListener("pageshow", function () {
+        document.body.classList.remove("page-leaving");
+      });
+
+      // Smooth fade-out on internal page links (.html)
+      document.addEventListener("click", function (e) {
+        const link = e.target.closest("a[href]");
+        if (!link) return;
+        const href = link.getAttribute("href");
+        if (!href || href.startsWith("#") || href.startsWith("http") || link.target === "_blank") return;
+        e.preventDefault();
+        document.body.classList.add("page-leaving");
+        setTimeout(function () {
+          window.location.href = href;
+        }, 210);
       });
     })();
   </script>
