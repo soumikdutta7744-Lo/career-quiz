@@ -1598,3 +1598,166 @@ body.page-leaving {
   font-size: 0.76rem;
   text-transform: uppercase;
 }
+
+/* ==================== V19: CONTINUE BUTTON STATE, 12-DOT SPINNER, PROFILE MODAL, COUNT-UP & FADE ==================== */
+.entry-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: opacity 0.25s ease, transform 0.2s ease, filter 0.25s ease;
+}
+.entry-submit-btn.is-incomplete,
+.entry-submit-btn:disabled {
+  opacity: 0.38 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.35);
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* 12-Dot Circular Fading Spinner (Matching Uploaded Reference) */
+.dot-spinner {
+  position: relative;
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  animation: bqDotSpin 1s steps(12, end) infinite;
+}
+.dot-spinner-lg {
+  width: 56px;
+  height: 56px;
+}
+.dot-spinner span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 19%;
+  height: 19%;
+  border-radius: 50%;
+  background: #5B8E99;
+  transform-origin: center center;
+}
+.dot-spinner-sm span {
+  background: currentColor;
+}
+.dot-spinner span:nth-child(1)  { transform: translate(-50%, -50%) rotate(0deg)   translateY(-205%); opacity: 1.00; }
+.dot-spinner span:nth-child(2)  { transform: translate(-50%, -50%) rotate(30deg)  translateY(-205%); opacity: 0.92; }
+.dot-spinner span:nth-child(3)  { transform: translate(-50%, -50%) rotate(60deg)  translateY(-205%); opacity: 0.84; }
+.dot-spinner span:nth-child(4)  { transform: translate(-50%, -50%) rotate(90deg)  translateY(-205%); opacity: 0.75; }
+.dot-spinner span:nth-child(5)  { transform: translate(-50%, -50%) rotate(120deg) translateY(-205%); opacity: 0.66; }
+.dot-spinner span:nth-child(6)  { transform: translate(-50%, -50%) rotate(150deg) translateY(-205%); opacity: 0.56; }
+.dot-spinner span:nth-child(7)  { transform: translate(-50%, -50%) rotate(180deg) translateY(-205%); opacity: 0.46; }
+.dot-spinner span:nth-child(8)  { transform: translate(-50%, -50%) rotate(210deg) translateY(-205%); opacity: 0.36; }
+.dot-spinner span:nth-child(9)  { transform: translate(-50%, -50%) rotate(240deg) translateY(-205%); opacity: 0.27; }
+.dot-spinner span:nth-child(10) { transform: translate(-50%, -50%) rotate(270deg) translateY(-205%); opacity: 0.19; }
+.dot-spinner span:nth-child(11) { transform: translate(-50%, -50%) rotate(300deg) translateY(-205%); opacity: 0.12; }
+.dot-spinner span:nth-child(12) { transform: translate(-50%, -50%) rotate(330deg) translateY(-205%); opacity: 0.06; }
+
+@keyframes bqDotSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.login-processing-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(9, 9, 11, 0.62);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.processing-card {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  animation: modalPop 0.22s ease-out;
+}
+.processing-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin: 0;
+}
+.processing-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Navbar My Profile Button inside ☰ Menu */
+.nav-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.nav-profile-link:hover {
+  background: var(--bg);
+  color: var(--secondary);
+}
+
+.bq-profile-modal-card {
+  max-height: 88vh;
+  overflow-y: auto;
+}
+.profile-uid-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.profile-modal-footer {
+  margin-top: 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Count-Up Tabular Digits */
+.bq-countup {
+  font-variant-numeric: tabular-nums;
+  display: inline-block;
+}
+
+/* Department-Wise Topics Fade Animation */
+.bq-fade-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.bq-fade-reveal.bq-fade-delay {
+  transition-delay: 0.14s;
+}
+.bq-fade-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

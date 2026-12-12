@@ -74,7 +74,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#hero">Home</a></li>
         <li><a href="#advertisement">Offers</a></li>
-        <li><a href="#profile-hub">My Profile</a></li>
+        <li><button type="button" class="nav-profile-link" id="openProfileModalBtn">👤 My Profile</button></li>
         <li><a href="#categories">Topics</a></li>
         <li><a href="#footer">About</a></li>
         <li><button type="button" class="nav-logout-link" id="navLogoutBtn">🚪 Logout</button></li>
@@ -109,7 +109,7 @@
   <header class="hero" id="hero">
     <div class="container hero-content">
       <div class="hero-pill">
-        <span class="live-dot"></span> West Bengal &amp; India • 1,00,000+ Smart GK Questions
+        <span class="live-dot"></span> West Bengal &amp; India • <span class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</span> Smart GK Questions
       </div>
       <h1>Test Your <span class="gradient-text">Department &amp; WB GK</span> in 60 Seconds</h1>
       <p class="hero-subtitle">
@@ -123,7 +123,7 @@
 
       <div class="hero-stats">
         <div class="stat-box">
-          <h3>1 Lakh+</h3>
+          <h3 class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</h3>
           <p>Question Engine</p>
         </div>
         <div class="stat-box">
@@ -145,9 +145,9 @@
     <section class="quiz-section" id="profile-hub">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">STUDENT DASHBOARD</span>
+          <span class="section-tag">SCORE &amp; QUIZ HUB</span>
           <h2>Ready for Your Department Quiz?</h2>
-          <p>Your profile is locked after login. You can switch your department anytime before starting.</p>
+          <p>Launch a fresh quiz round below, or open <strong>👤 My Profile</strong> from the top-right menu (☰) to view details &amp; switch department.</p>
         </div>
 
         <div class="quiz-card">
@@ -156,58 +156,9 @@
             <h3>Launch Dedicated Quiz Page</h3>
             <p>10 fresh questions tailored to your department + All India &amp; West Bengal GK.</p>
 
-            <div class="student-badge-card">
-              <div class="student-badge-info" id="studentBadgeInfo">Loading student profile...</div>
-              <div class="session-timer-box" id="sessionTimerBox">
-                <div class="st-row">
-                  <span class="st-label">Logged in</span>
-                  <strong class="st-login-time" id="sessionLoginTime">--:--</strong>
-                </div>
-                <div class="st-divider"></div>
-                <div class="st-row">
-                  <span class="st-label">Session expires in</span>
-                  <div class="st-digital" id="sessionTimerPill" aria-live="off">
-                    <span class="st-unit"><b id="stHours">23</b><small>h</small></span>
-                    <span class="st-sep">:</span>
-                    <span class="st-unit"><b id="stMins">59</b><small>m</small></span>
-                    <span class="st-sep">:</span>
-                    <span class="st-unit"><b id="stSecs">59</b><small>s</small></span>
-                  </div>
-                </div>
-              </div>
-              <div class="dept-switch-wrap">
-                <label for="deptSwitcher">Switch Department (Only editable field)</label>
-                <select id="deptSwitcher">
-                  <option value="Bengali">Bengali</option>
-                  <option value="English">English</option>
-                  <option value="Sanskrit">Sanskrit</option>
-                  <option value="Political Science">Political Science</option>
-                  <option value="Philosophy">Philosophy</option>
-                  <option value="Economics">Economics</option>
-                  <option value="Botany">Botany</option>
-                  <option value="Physics">Physics</option>
-                  <option value="Chemistry">Chemistry</option>
-                  <option value="Journalism & Mass Communication">Journalism & Mass Communication</option>
-                  <option value="History">History</option>
-                  <option value="Education">Education</option>
-                  <option value="Geography">Geography</option>
-                  <option value="Zoology">Zoology</option>
-                  <option value="Computer Science">Computer Science</option>
-                  <option value="Mathematics">Mathematics</option>
-                  <option value="Accountancy">Accountancy</option>
-                  <option value="Sociology">Sociology</option>
-                  <option value="Physical Education">Physical Education</option>
-                  <option value="Food & Nutrition">Food & Nutrition</option>
-                  <option value="General / Other">General / Other</option>
-                </select>
-              </div>
-            </div>
-
             <div class="arena-action-row">
               <a href="quiz.html" class="btn btn-primary btn-lg" id="openArenaBtn">Open Quiz Arena →</a>
-              <button type="button" class="btn btn-outline btn-sm logout-card-btn" id="cardLogoutBtn">🚪 Logout</button>
             </div>
-                        <p class="mini-note">🔒 Name, Age, Gender &amp; Semester are locked after login</p>
 
             <!-- MY PAST SCORES & BACKUP CODE -->
             <div class="history-box" id="historyBox">
@@ -246,9 +197,9 @@
     <section class="paths-section" id="categories">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">1,00,000+ QUESTION ENGINE</span>
-          <h2>Department-Wise Topics</h2>
-          <p>Tap any topic card below to read full details, or switch your department above to practice.</p>
+          <span class="section-tag"><span class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</span> QUESTION ENGINE</span>
+          <h2 class="bq-fade-reveal">Department-Wise Topics</h2>
+          <p class="bq-fade-reveal bq-fade-delay">Tap any topic card below to read full details, or switch your department inside 👤 My Profile.</p>
         </div>
 
         <div class="paths-grid">
@@ -375,6 +326,75 @@
     </section>
 
   </main>
+
+
+  <!-- ==================== MY PROFILE MODAL (OPENED FROM ☰ MENU) ==================== -->
+  <div class="bq-modal-backdrop hidden" id="myProfileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+    <div class="bq-modal-card bq-profile-modal-card">
+      <div class="bq-modal-head">
+        <h3 id="profileModalTitle">👤 My Profile</h3>
+        <button type="button" class="bq-modal-close" id="closeProfileModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="profile-uid-bar">
+        <span>Student Unique ID</span>
+        <strong class="uid-chip" id="profileUidChip">🆔 ID: BQ----</strong>
+      </div>
+
+      <div class="student-badge-card" style="margin-top:0;">
+        <div class="student-badge-info" id="studentBadgeInfo">Loading student profile...</div>
+        <div class="session-timer-box" id="sessionTimerBox">
+          <div class="st-row">
+            <span class="st-label">Logged in</span>
+            <strong class="st-login-time" id="sessionLoginTime">--:--</strong>
+          </div>
+          <div class="st-divider"></div>
+          <div class="st-row">
+            <span class="st-label">Session expires in</span>
+            <div class="st-digital" id="sessionTimerPill" aria-live="off">
+              <span class="st-unit"><b id="stHours">23</b><small>h</small></span>
+              <span class="st-sep">:</span>
+              <span class="st-unit"><b id="stMins">59</b><small>m</small></span>
+              <span class="st-sep">:</span>
+              <span class="st-unit"><b id="stSecs">59</b><small>s</small></span>
+            </div>
+          </div>
+        </div>
+        <div class="dept-switch-wrap">
+          <label for="deptSwitcher">Switch Department (Only editable field)</label>
+          <select id="deptSwitcher">
+            <option value="Bengali">Bengali</option>
+            <option value="English">English</option>
+            <option value="Sanskrit">Sanskrit</option>
+            <option value="Political Science">Political Science</option>
+            <option value="Philosophy">Philosophy</option>
+            <option value="Economics">Economics</option>
+            <option value="Botany">Botany</option>
+            <option value="Physics">Physics</option>
+            <option value="Chemistry">Chemistry</option>
+            <option value="Journalism & Mass Communication">Journalism & Mass Communication</option>
+            <option value="History">History</option>
+            <option value="Education">Education</option>
+            <option value="Geography">Geography</option>
+            <option value="Zoology">Zoology</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Accountancy">Accountancy</option>
+            <option value="Sociology">Sociology</option>
+            <option value="Physical Education">Physical Education</option>
+            <option value="Food & Nutrition">Food & Nutrition</option>
+            <option value="General / Other">General / Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="profile-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm logout-card-btn" id="cardLogoutBtn">🚪 Logout</button>
+        <p class="mini-note" style="margin:6px 0 0;">🔒 Name, Age, Gender &amp; Semester are locked after login</p>
+      </div>
+    </div>
+  </div>
+
 
   <!-- ==================== 5. FOOTER ==================== -->
   <footer class="footer" id="footer">
@@ -946,6 +966,122 @@
           }
           go("quiz.html?mode=battle&action=join&room=" + encodeURIComponent(code));
         });
+      }
+    })();
+  </script>
+
+  <script>
+    (function () {
+      // 1. My Profile Modal (opened from ☰ menu)
+      const openProfileBtn = document.getElementById("openProfileModalBtn");
+      const profileModal = document.getElementById("myProfileModal");
+      const closeProfileBtn = document.getElementById("closeProfileModal");
+      const navLinksEl = document.getElementById("navLinks");
+      const uidMain = document.getElementById("studentUidChip");
+      const uidModal = document.getElementById("profileUidChip");
+
+      function syncProfileUid() {
+        if (uidMain && uidModal) {
+          uidModal.textContent = uidMain.textContent;
+        }
+      }
+      syncProfileUid();
+      setTimeout(syncProfileUid, 300);
+
+      function openProfileModal() {
+        syncProfileUid();
+        if (navLinksEl) navLinksEl.classList.remove("open");
+        if (profileModal) {
+          profileModal.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        }
+      }
+      function closeProfileModal() {
+        if (profileModal) {
+          profileModal.classList.add("hidden");
+          document.body.style.overflow = "";
+        }
+      }
+
+      if (openProfileBtn) openProfileBtn.addEventListener("click", openProfileModal);
+      if (closeProfileBtn) closeProfileBtn.addEventListener("click", closeProfileModal);
+      if (profileModal) {
+        profileModal.addEventListener("click", function (e) {
+          if (e.target === profileModal) closeProfileModal();
+        });
+      }
+
+      // 2. Scroll-Replay 1,00,000+ Counter Animation (replays EVERY time scrolled into view)
+      function formatIndianNumber(n) {
+        return Number(n).toLocaleString("en-IN");
+      }
+
+      function runCountUp(el) {
+        const target = parseInt(el.dataset.target || "100000", 10);
+        const suffix = el.dataset.suffix || "";
+        const duration = 1150;
+        const startTime = performance.now();
+
+        if (el._bqRafId) cancelAnimationFrame(el._bqRafId);
+
+        function step(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          // Smooth ease-out cubic
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(eased * target);
+          el.textContent = formatIndianNumber(current) + suffix;
+          if (progress < 1) {
+            el._bqRafId = requestAnimationFrame(step);
+          } else {
+            el.textContent = formatIndianNumber(target) + suffix;
+            el._bqRafId = null;
+          }
+        }
+        el.textContent = "0" + suffix;
+        el._bqRafId = requestAnimationFrame(step);
+      }
+
+      const counters = document.querySelectorAll(".bq-countup");
+      if ("IntersectionObserver" in window && counters.length > 0) {
+        const counterObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            const el = entry.target;
+            if (entry.isIntersecting) {
+              runCountUp(el);
+            } else {
+              if (el._bqRafId) {
+                cancelAnimationFrame(el._bqRafId);
+                el._bqRafId = null;
+              }
+              const suffix = el.dataset.suffix || "";
+              el.textContent = "0" + suffix;
+            }
+          });
+        }, { threshold: 0.25 });
+
+        counters.forEach(function (el) {
+          counterObserver.observe(el);
+        });
+      }
+
+      // 3. Scroll-Replay Fade Animation for "Department-Wise Topics"
+      const fadeEls = document.querySelectorAll(".bq-fade-reveal");
+      if ("IntersectionObserver" in window && fadeEls.length > 0) {
+        const fadeObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+            } else {
+              entry.target.classList.remove("is-visible");
+            }
+          });
+        }, { threshold: 0.2 });
+
+        fadeEls.forEach(function (el) {
+          fadeObserver.observe(el);
+        });
+      } else {
+        fadeEls.forEach(function (el) { el.classList.add("is-visible"); });
       }
     })();
   </script>

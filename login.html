@@ -144,8 +144,12 @@
 
         <p class="form-error hidden" id="entryError">⚠️ All fields are mandatory to enter.</p>
 
-        <button type="submit" class="btn btn-primary btn-lg entry-submit-btn">
-          Enter Main Website →
+        <button type="submit" class="btn btn-primary btn-lg entry-submit-btn is-incomplete" id="continueSubmitBtn" disabled>
+          <span class="btn-label">Continue →</span>
+          <span class="dot-spinner dot-spinner-sm hidden" id="btnDotSpinner" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </span>
         </button>
       </form>
 
@@ -154,6 +158,18 @@
       </div>
     </div>
   </main>
+
+  <!-- Login Transition Processing Overlay (12-Dot Circular Spinner) -->
+  <div class="login-processing-overlay hidden" id="loginProcessingOverlay" role="status" aria-live="polite">
+    <div class="processing-card">
+      <div class="dot-spinner dot-spinner-lg" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="processing-title">Signing you in...</p>
+      <small class="processing-sub">Preparing your BongoQuiz-Gk dashboard</small>
+    </div>
+  </div>
 
   <script>
     (function () {
@@ -171,7 +187,38 @@
       const submitBtn = form.querySelector('button[type="submit"]');
 
       const fields = [nameEl, ageEl, genderEl, semEl, deptEl];
+      const btnDotSpinner = document.getElementById("btnDotSpinner");
+      const processingOverlay = document.getElementById("loginProcessingOverlay");
       let lockTimer = null;
+      let isDeviceLocked = false;
+      let isSubmitting = false;
+
+      function isFormComplete() {
+        const name = nameEl.value.trim();
+        const ageRaw = ageEl.value.trim();
+        const age = Number(ageRaw);
+        const gender = genderEl.value;
+        const semester = semEl.value;
+        const department = deptEl.value;
+        return (
+          name.length >= 3 &&
+          ageRaw !== "" &&
+          !Number.isNaN(age) &&
+          Number.isInteger(age) &&
+          age >= 10 &&
+          age <= 80 &&
+          Boolean(gender) &&
+          Boolean(semester) &&
+          Boolean(department)
+        );
+      }
+
+      function updateContinueButtonState() {
+        if (isDeviceLocked || isSubmitting) return;
+        const ready = isFormComplete();
+        submitBtn.disabled = !ready;
+        submitBtn.classList.toggle("is-incomplete", !ready);
+      }
 
       function getGuard() {
         try {
@@ -198,16 +245,19 @@
       }
 
       function setLockedUI(remainingMs) {
+        isDeviceLocked = true;
         submitBtn.disabled = true;
+        submitBtn.classList.add("is-incomplete");
         fields.forEach((el) => (el.disabled = true));
         errEl.textContent = `🔒 Too many login attempts from this device (max 3 allowed). Try again in ${formatCountdown(remainingMs)}.`;
         errEl.classList.remove("hidden");
       }
 
       function setUnlockedUI() {
-        submitBtn.disabled = false;
+        isDeviceLocked = false;
         fields.forEach((el) => (el.disabled = false));
         errEl.classList.add("hidden");
+        updateContinueButtonState();
       }
 
       function checkLockState() {
@@ -235,12 +285,13 @@
       }
 
       fields.forEach((el) => {
-        const clear = () => {
+        const onFieldChange = () => {
           el.classList.remove("input-invalid");
-          if (!submitBtn.disabled) errEl.classList.add("hidden");
+          if (!isDeviceLocked) errEl.classList.add("hidden");
+          updateContinueButtonState();
         };
-        el.addEventListener("input", clear);
-        el.addEventListener("change", clear);
+        el.addEventListener("input", onFieldChange);
+        el.addEventListener("change", onFieldChange);
       });
 
       // If valid 24-hour session already exists, skip login
@@ -254,7 +305,9 @@
       } catch (e) {}
 
       // Check immediately on page open
-      checkLockState();
+      if (!checkLockState()) {
+        updateContinueButtonState();
+      }
 
       form.addEventListener("submit", function (e) {
         e.preventDefault();
@@ -303,8 +356,18 @@
         const loginNow = Date.now();
         const student = { name, age: String(age), gender, semester, department, loginAt: loginNow, expiresAt: loginNow + 24 * 60 * 60 * 1000 };
         localStorage.setItem("cp_student_session_v1", JSON.stringify(student));
-        document.body.classList.add("page-leaving");
-        setTimeout(() => window.location.replace("main.html"), 210);
+
+        isSubmitting = true;
+        submitBtn.disabled = true;
+        const lbl = submitBtn.querySelector(".btn-label");
+        if (lbl) lbl.textContent = "Continuing";
+        if (btnDotSpinner) btnDotSpinner.classList.remove("hidden");
+        if (processingOverlay) processingOverlay.classList.remove("hidden");
+
+        setTimeout(() => {
+          document.body.classList.add("page-leaving");
+          setTimeout(() => window.location.replace("main.html"), 180);
+        }, 950);
       });
     })();
   </script>
