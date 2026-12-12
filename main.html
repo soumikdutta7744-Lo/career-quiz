@@ -1189,5 +1189,41 @@
     })();
   </script>
 
+
+  <script>
+    (function () {
+      const navbar = document.getElementById("navbar");
+      const navLinks = document.getElementById("navLinks");
+      if (!navbar) return;
+
+      let lastY = window.scrollY || 0;
+      const HIDE_AFTER_Y = 220; // Hide only after scrolling down past top area
+      const UP_THRESHOLD = 6;   // Slight upward scroll immediately reveals navbar
+      const DOWN_THRESHOLD = 8; // Small downward scroll hysteresis
+
+      window.addEventListener("scroll", function () {
+        const y = window.scrollY || 0;
+        const delta = y - lastY;
+
+        // Always keep visible near top or if mobile menu is open
+        if (y < HIDE_AFTER_Y || (navLinks && navLinks.classList.contains("open"))) {
+          navbar.classList.remove("navbar-hidden");
+          lastY = y;
+          return;
+        }
+
+        if (delta > DOWN_THRESHOLD) {
+          // Scrolling down -> hide smoothly
+          navbar.classList.add("navbar-hidden");
+          lastY = y;
+        } else if (delta < -UP_THRESHOLD) {
+          // Scrolling up (even slightly) -> reveal smoothly with animation
+          navbar.classList.remove("navbar-hidden");
+          lastY = y;
+        }
+      }, { passive: true });
+    })();
+  </script>
+
 </body>
 </html>
