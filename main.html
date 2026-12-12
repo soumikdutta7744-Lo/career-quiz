@@ -187,7 +187,36 @@
               <a href="quiz.html" class="btn btn-primary btn-lg" id="openArenaBtn">Open Quiz Arena →</a>
               <button type="button" class="btn btn-outline btn-sm logout-card-btn" id="cardLogoutBtn">🚪 Logout</button>
             </div>
-            <p class="mini-note">🔒 Name, Age, Gender &amp; Semester are locked after login</p>
+                        <p class="mini-note">🔒 Name, Age, Gender &amp; Semester are locked after login</p>
+
+            <!-- MY PAST SCORES & BACKUP CODE -->
+            <div class="history-box" id="historyBox">
+              <div class="history-head">
+                <h4>📊 My Past Scores</h4>
+                <span class="uid-chip" id="studentUidChip">🆔 ID: BQ----</span>
+              </div>
+
+              <div class="history-stats" id="historyStats">
+                <div class="h-stat"><strong id="hTotal">0</strong><span>Played</span></div>
+                <div class="h-stat"><strong id="hBest">-</strong><span>Best</span></div>
+                <div class="h-stat"><strong id="hAvg">0%</strong><span>Avg %</span></div>
+              </div>
+
+              <div class="history-list" id="historyList">
+                <p class="history-empty">No quizzes played yet under this profile. Play a round to save your score!</p>
+              </div>
+
+              <div class="backup-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="copyBackupBtn">📋 Copy Backup Code</button>
+                <button type="button" class="btn btn-outline btn-sm" id="toggleRestoreBtn">📥 Restore on New Phone</button>
+              </div>
+
+              <div class="restore-panel hidden" id="restorePanel">
+                <input type="text" id="restoreInput" placeholder="Paste your BQB1:... backup code here" />
+                <button type="button" class="btn btn-primary btn-sm" id="applyRestoreBtn">Restore</button>
+              </div>
+              <p class="backup-msg hidden" id="backupMsg"></p>
+            </div>
           </div>
         </div>
       </div>
@@ -435,6 +464,147 @@
         });
       }
       renderBadge();
+
+      // ==================== UNIQUE ID, PAST SCORES & BACKUP CODE ====================
+      const SCORE_HISTORY_KEY = "cp_score_history_v1";
+      function getStudentUid(profile) {
+        const raw = [
+          (profile.name || "").trim().toLowerCase(),
+          String(profile.age || "").trim(),
+          (profile.gender || "").trim().toLowerCase(),
+          (profile.semester || "").trim().toLowerCase()
+        ].join("|");
+        let hash = 5381;
+        for (let i = 0; i < raw.length; i++) {
+          hash = ((hash << 5) + hash) + raw.charCodeAt(i);
+          hash = hash & 0x7fffffff;
+        }
+        return "BQ-" + String((hash % 9000) + 1000);
+      }
+
+      const myUid = getStudentUid(student);
+      const uidChip = document.getElementById("studentUidChip");
+      const hTotal = document.getElementById("hTotal");
+      const hBest = document.getElementById("hBest");
+      const hAvg = document.getElementById("hAvg");
+      const historyList = document.getElementById("historyList");
+      const copyBackupBtn = document.getElementById("copyBackupBtn");
+      const toggleRestoreBtn = document.getElementById("toggleRestoreBtn");
+      const restorePanel = document.getElementById("restorePanel");
+      const restoreInput = document.getElementById("restoreInput");
+      const applyRestoreBtn = document.getElementById("applyRestoreBtn");
+      const backupMsg = document.getElementById("backupMsg");
+
+      if (uidChip) uidChip.textContent = "🆔 ID: " + myUid;
+
+      function getMyHistory() {
+        try {
+          const all = JSON.parse(localStorage.getItem(SCORE_HISTORY_KEY) || "{}");
+          return Array.isArray(all[myUid]) ? all[myUid] : [];
+        } catch (e) { return []; }
+      }
+
+      function renderHistory() {
+        const list = getMyHistory();
+        if (!historyList) return;
+        if (list.length === 0) {
+          hTotal.textContent = "0";
+          hBest.textContent = "-";
+          hAvg.textContent = "0%";
+          historyList.innerHTML = '<p class="history-empty">No quizzes played yet under this profile. Play a round to save your score!</p>';
+          return;
+        }
+        const best = Math.max(...list.map(x => x.s));
+        const avg = Math.round(list.reduce((acc, x) => acc + x.p, 0) / list.length);
+        hTotal.textContent = String(list.length);
+        hBest.textContent = best + "/10";
+        hAvg.textContent = avg + "%";
+
+        historyList.innerHTML = list.slice(0, 15).map((item, idx) => `
+          <div class="history-item">
+            <div>
+              <strong>#${list.length - idx} • ${item.dept}</strong>
+              <span class="h-meta">${item.d} • ⏱️ ${item.tm}</span>
+            </div>
+            <span class="h-score">${item.s}/${item.t} (${item.p}%)</span>
+          </div>
+        `).join("");
+      }
+
+      function showBackupStatus(msg, isError) {
+        if (!backupMsg) return;
+        backupMsg.textContent = msg;
+        backupMsg.style.color = isError ? "#B91C1C" : "#1B4D3E";
+        backupMsg.classList.remove("hidden");
+        setTimeout(() => backupMsg.classList.add("hidden"), 3500);
+      }
+
+      if (copyBackupBtn) {
+        copyBackupBtn.addEventListener("click", () => {
+          const list = getMyHistory();
+          if (list.length === 0) {
+            showBackupStatus("Play at least 1 quiz first to generate a backup code.", true);
+            return;
+          }
+          try {
+            const payload = JSON.stringify({ u: myUid, h: list });
+            const code = "BQB1:" + btoa(unescape(encodeURIComponent(payload)));
+            if (navigator.clipboard) {
+              navigator.clipboard.writeText(code).then(() => {
+                showBackupStatus("✅ Backup Code copied! Save it to restore scores on any phone.", false);
+              });
+            } else {
+              prompt("Copy your Backup Code:", code);
+            }
+          } catch (e) {
+            showBackupStatus("Could not generate backup code.", true);
+          }
+        });
+      }
+
+      if (toggleRestoreBtn && restorePanel) {
+        toggleRestoreBtn.addEventListener("click", () => {
+          restorePanel.classList.toggle("hidden");
+          if (!restorePanel.classList.contains("hidden") && restoreInput) restoreInput.focus();
+        });
+      }
+
+      if (applyRestoreBtn && restoreInput) {
+        applyRestoreBtn.addEventListener("click", () => {
+          const rawCode = (restoreInput.value || "").trim();
+          if (!rawCode.startsWith("BQB1:")) {
+            showBackupStatus("⚠️ Invalid Backup Code format.", true);
+            return;
+          }
+          try {
+            const decoded = JSON.parse(decodeURIComponent(escape(atob(rawCode.slice(5)))));
+            if (!decoded || !Array.isArray(decoded.h)) throw new Error("bad");
+            if (decoded.u && decoded.u !== myUid) {
+              showBackupStatus("⚠️ This code belongs to a different student profile (" + decoded.u + ").", true);
+              return;
+            }
+            const all = JSON.parse(localStorage.getItem(SCORE_HISTORY_KEY) || "{}");
+            const existing = Array.isArray(all[myUid]) ? all[myUid] : [];
+            const merged = [...decoded.h, ...existing];
+            const seen = new Set();
+            const unique = [];
+            for (const item of merged) {
+              const key = `${item.d}|${item.dept}|${item.s}|${item.tm}`;
+              if (!seen.has(key)) { seen.add(key); unique.push(item); }
+            }
+            all[myUid] = unique.slice(0, 100);
+            localStorage.setItem(SCORE_HISTORY_KEY, JSON.stringify(all));
+            restoreInput.value = "";
+            restorePanel.classList.add("hidden");
+            renderHistory();
+            showBackupStatus("✅ Restored " + unique.length + " past quiz scores!", false);
+          } catch (e) {
+            showBackupStatus("⚠️ Backup Code is corrupted or invalid.", true);
+          }
+        });
+      }
+
+      renderHistory();
 
       // 3. Smart Navbar "Start Quiz" visibility (runs immediately + on scroll)
       const navStartBtn = document.getElementById("navStartBtn");

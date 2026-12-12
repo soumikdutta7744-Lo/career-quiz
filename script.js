@@ -2684,6 +2684,17 @@ function showResult() {
   quizResult.classList.add("q-animate");
   copyToast.classList.add("hidden");
 
+  const now = new Date();
+  const dateStr = now.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+  saveScoreToHistory({
+    d: dateStr,
+    dept: studentProfile.department,
+    s: score,
+    t: activeQuestions.length,
+    p: percent,
+    tm: formatTime(elapsed)
+  });
+
   sendToSheet({
     name: `${studentProfile.name} | Age:${studentProfile.age} | ${studentProfile.gender} | ${studentProfile.semester} | ${studentProfile.department}`,
     topCareer: `${score}/${activeQuestions.length} (${percent}%) - ${badge}`,
@@ -2691,6 +2702,36 @@ function showResult() {
     breakdown: `Correct: ${score}, Wrong: ${activeQuestions.length - score}`,
     answersSummary: userLog.map((r, i) => `Q${i + 1}:${r.ok ? "OK" : "X"}(${r.chosen})`).join(" | ")
   });
+}
+
+
+// ==================== UNIQUE STUDENT ID & LOCAL SCORE HISTORY ====================
+const SCORE_HISTORY_KEY = "cp_score_history_v1";
+
+function getStudentUid(profile) {
+  const raw = [
+    (profile.name || "").trim().toLowerCase(),
+    String(profile.age || "").trim(),
+    (profile.gender || "").trim().toLowerCase(),
+    (profile.semester || "").trim().toLowerCase()
+  ].join("|");
+  let hash = 5381;
+  for (let i = 0; i < raw.length; i++) {
+    hash = ((hash << 5) + hash) + raw.charCodeAt(i);
+    hash = hash & 0x7fffffff;
+  }
+  return "BQ-" + String((hash % 9000) + 1000);
+}
+
+function saveScoreToHistory(entry) {
+  try {
+    const uid = getStudentUid(studentProfile);
+    const all = JSON.parse(localStorage.getItem(SCORE_HISTORY_KEY) || "{}");
+    if (!Array.isArray(all[uid])) all[uid] = [];
+    all[uid].unshift(entry);
+    if (all[uid].length > 100) all[uid] = all[uid].slice(0, 100);
+    localStorage.setItem(SCORE_HISTORY_KEY, JSON.stringify(all));
+  } catch (e) {}
 }
 
 function sendToSheet(payload) {

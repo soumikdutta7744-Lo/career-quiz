@@ -814,3 +814,117 @@ body.page-leaving {
   width: 100%;
   margin-top: 10px;
 }
+
+/* ==================== MY PAST SCORES & BACKUP CODE ==================== */
+.history-box {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.history-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.history-head h4 {
+  font-size: 0.96rem;
+  color: var(--primary);
+}
+.uid-chip {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: var(--secondary);
+  border: 1px solid rgba(200, 90, 23, 0.3);
+}
+.history-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.h-stat {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  text-align: center;
+}
+.h-stat strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--primary);
+}
+.h-stat span {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.history-list {
+  max-height: 185px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.history-empty {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+  padding: 10px 6px;
+}
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+}
+.history-item strong {
+  display: block;
+  color: var(--text);
+}
+.h-meta {
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.h-score {
+  font-weight: 800;
+  color: var(--primary);
+  white-space: nowrap;
+}
+.backup-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.restore-panel {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.restore-panel input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  outline: none;
+}
+.backup-msg {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
