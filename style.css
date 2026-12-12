@@ -1106,3 +1106,115 @@ body.page-leaving {
   background: #1E293B;
   border-color: #334155;
 }
+
+/* ==================== APPLE LIQUID GLASS THEME TOGGLE & CLEAN NAVBAR SPACING ==================== */
+.nav-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.theme-toggle-btn.liquid-glass {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  color: var(--text);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(224, 242, 254, 0.42));
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  box-shadow:
+    0 6px 18px rgba(37, 99, 235, 0.12),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 2px rgba(37, 99, 235, 0.08);
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, background 0.25s ease;
+}
+
+/* Inline inside navbar (no overlap with menu button!) */
+.theme-toggle-inline {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  z-index: 2 !important;
+  flex-shrink: 0;
+}
+
+/* Floating only on index.html & login.html where there is no navbar */
+.theme-toggle-float {
+  position: fixed !important;
+  top: 14px !important;
+  right: 14px !important;
+  z-index: 9990 !important;
+}
+
+/* Liquid Glass Specular Sheen Sweep */
+.theme-toggle-btn.liquid-glass::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.65) 50%, transparent 100%);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+
+.theme-toggle-btn.liquid-glass:hover {
+  transform: translateY(-1px) scale(1.03);
+  box-shadow:
+    0 8px 22px rgba(37, 99, 235, 0.18),
+    inset 0 1px 1px rgba(255, 255, 255, 1);
+}
+
+.theme-toggle-btn.liquid-glass:active {
+  transform: scale(0.93);
+}
+
+.theme-toggle-btn.glass-pop {
+  animation: liquidSpring 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.theme-toggle-btn.glass-pop::before {
+  animation: liquidSheen 0.55s ease-out;
+}
+
+.theme-toggle-btn .tg-ico {
+  display: inline-block;
+  font-size: 0.88rem;
+  line-height: 1;
+}
+
+@keyframes liquidSpring {
+  0% { transform: scale(0.92); }
+  55% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes liquidSheen {
+  0% { left: -120%; }
+  100% { left: 160%; }
+}
+
+/* Dark Mode Liquid Glass */
+[data-theme="dark"] .theme-toggle-btn.liquid-glass {
+  color: #F8FAFC;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.68), rgba(15, 23, 42, 0.48));
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.42),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22),
+    inset 0 -1px 2px rgba(56, 189, 248, 0.12);
+}
+
+[data-theme="dark"] .theme-toggle-btn.liquid-glass::before {
+  background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+}

@@ -28,9 +28,9 @@
   function updateButtonLabel(mode) {
     const btn = document.getElementById("bqThemeToggle");
     if (!btn) return;
-    if (mode === "auto") btn.innerHTML = "🌓 Auto";
-    else if (mode === "light") btn.innerHTML = "☀️ Light";
-    else btn.innerHTML = "🌙 Dark";
+    if (mode === "auto") btn.innerHTML = '<span class="tg-ico">🌓</span><span class="tg-txt">Auto</span>';
+    else if (mode === "light") btn.innerHTML = '<span class="tg-ico">☀️</span><span class="tg-txt">Light</span>';
+    else btn.innerHTML = '<span class="tg-ico">🌙</span><span class="tg-txt">Dark</span>';
   }
 
   // Apply immediately
@@ -45,22 +45,36 @@
     else if (mq.addListener) mq.addListener(onSysChange);
   }
 
-  // Inject floating compact toggle button on DOMContentLoaded
+  // Mount inside .nav-actions if navbar exists (prevents overlap), otherwise floating top-right
   function mountToggle() {
     if (document.getElementById("bqThemeToggle")) return;
     const btn = document.createElement("button");
     btn.id = "bqThemeToggle";
     btn.type = "button";
-    btn.className = "theme-toggle-btn";
     btn.title = "Switch Theme: Auto / Light / Dark";
     btn.setAttribute("aria-label", "Switch Theme Mode");
+
+    const navActions = document.querySelector(".nav-actions");
+    if (navActions) {
+      btn.className = "theme-toggle-btn theme-toggle-inline liquid-glass";
+      navActions.insertBefore(btn, navActions.firstChild);
+    } else {
+      btn.className = "theme-toggle-btn theme-toggle-float liquid-glass";
+      document.body.appendChild(btn);
+    }
+
     btn.addEventListener("click", function () {
       const cur = getSavedMode();
       const next = cur === "auto" ? "light" : (cur === "light" ? "dark" : "auto");
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       applyTheme(next);
+
+      // Trigger Apple Liquid Glass spring & sheen animation
+      btn.classList.remove("glass-pop");
+      void btn.offsetWidth;
+      btn.classList.add("glass-pop");
     });
-    document.body.appendChild(btn);
+
     updateButtonLabel(getSavedMode());
   }
 
