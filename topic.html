@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topic Details — BongoQuiz</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- MICROSOFT CLARITY (CONNECTED) -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zrd3srk5sp");
+  </script>
+
+  <!-- ENTRY GATE GUARD -->
+  <script>
+    (function () {
+      try {
+        var raw = sessionStorage.getItem("cp_student_profile");
+        var data = raw ? JSON.parse(raw) : null;
+        if (!data || !data.name || !data.age || !data.gender || !data.semester || !data.department) {
+          window.location.replace("login.html");
+        }
+      } catch (e) {
+        window.location.replace("login.html");
+      }
+    })();
+  </script>
+</head>
+<body class="quiz-page-body">
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="main.html" class="logo">
+        <span class="logo-svg" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="34" r="26" fill="#FAF6F0" stroke="#1B4D3E" stroke-width="4"/>
+            <path d="M32 3 C36 9 38 13 35 17 C34 15 33 14 32 13 C31 15 29 16 29 17 C26 13 28 9 32 3 Z" fill="#F5B041"/>
+            <text x="16" y="47" font-family="Georgia, serif" font-weight="900" font-size="36" fill="#1B4D3E">B</text>
+            <path d="M22 36 C21 28 27 23 34 22 C33 29 29 34 22 36 Z" fill="#2E8B57"/>
+            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#FAF6F0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#C85A17" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">Bongo<span class="accent">Quiz</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="main.html#categories" class="btn btn-sm btn-outline">← Back to Topics</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="quiz-page-main">
+    <div class="container">
+      <article class="topic-detail-card">
+        <div class="topic-detail-hero">
+          <img id="tdImg" src="" alt="Topic preview" />
+          <span class="thumb-pill" id="tdBadge">Topic</span>
+        </div>
+
+        <div class="topic-detail-body">
+          <h1 id="tdTitle">Loading topic...</h1>
+          <p class="td-intro" id="tdIntro"></p>
+
+          <div class="td-section">
+            <h3>🎓 Included Subjects &amp; Focus Areas</h3>
+            <div class="td-tags" id="tdTags"></div>
+          </div>
+
+          <div class="td-section">
+            <h3>✨ What You Will Practice</h3>
+            <ul class="td-list" id="tdList"></ul>
+          </div>
+
+          <div class="td-actions">
+            <a href="quiz.html" class="btn btn-primary btn-lg">Start Quiz Now →</a>
+            <a href="main.html#categories" class="btn btn-outline btn-lg">← Explore Other Topics</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const TOPICS = {
+  "arts": {
+    "badge": "Arts",
+    "title": "\ud83d\udcda Arts & Literature",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Book_shelves_in_Library.jpg?width=800",
+    "alt": "Library bookshelves for Arts and Literature",
+    "intro": "Explore the rich world of Bengali, English, and Sanskrit literature. This section helps college students strengthen their foundation in classic authors, poetry, grammar, and literary heritage.",
+    "subjects": [
+      "Bengali",
+      "English",
+      "Sanskrit"
+    ],
+    "highlights": [
+      "Famous Bengali authors: Rabindranath Tagore, Kazi Nazrul Islam, Sarat Chandra, Satyajit Ray, and Jibanananda Das.",
+      "English literature classics: William Shakespeare, Jane Austen, William Wordsworth, and Indian English writers like R. K. Narayan.",
+      "Ancient Sanskrit epics & grammar: Ramayana, Mahabharata, Kalidasa's plays, and Panini's Ashtadhyayi.",
+      "Everyday grammar, synonyms, antonyms, and literary devices in simple, easy-to-read English."
+    ]
+  },
+  "humanities": {
+    "badge": "Humanities",
+    "title": "\ud83c\udfdb\ufe0f Humanities & Social Studies",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum,_Kolkata,_India.jpg?width=800",
+    "alt": "Indian Museum Kolkata representing Humanities and Social Studies",
+    "intro": "Understand human society, Indian history, constitutional rights, and great philosophical thinkers. Ideal for Arts & Humanities students preparing for college quizzes and competitive basics.",
+    "subjects": [
+      "History",
+      "Philosophy",
+      "Political Science",
+      "Sociology",
+      "Education"
+    ],
+    "highlights": [
+      "Bengal & Indian History: Battle of Plassey (1757), Partition of Bengal (1905), Bengal Renaissance, and Freedom Struggle.",
+      "Indian Constitution & Civics: Fundamental Rights, Parliament, West Bengal Bidhan Sabha, and UN basics.",
+      "Philosophy & Thinkers: Socrates, Plato, Swami Vivekananda, and Indian schools of philosophy.",
+      "Sociology & Education: Social reformers like Raja Ram Mohan Roy & Vidyasagar, NEP 2020, and historic universities of Bengal."
+    ]
+  },
+  "science": {
+    "badge": "Science",
+    "title": "\ud83d\udd2c Pure Science",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_equipment_of_modern_chemistry_classroom.jpg?width=800",
+    "alt": "Modern science laboratory glassware and microscope representing Pure Science",
+    "intro": "Build strong everyday science knowledge across Physics, Chemistry, Biology, Mathematics, and Nutrition. Questions are written in clear, simple English without heavy jargon.",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Botany",
+      "Zoology",
+      "Mathematics",
+      "Food & Nutrition"
+    ],
+    "highlights": [
+      "Physics & Chemistry: SI units, laws of motion, chemical formulas, pH scale, and famous Bengali scientists like J. C. Bose & S. N. Bose.",
+      "Botany & Zoology: Photosynthesis, plant tissues, human body systems, and wildlife of West Bengal.",
+      "Mathematics: Quick mental math, percentages, geometry basics, and Indian mathematicians like Ramanujan.",
+      "Food & Nutrition: Essential vitamins, minerals, balanced diet, and common deficiency facts."
+    ]
+  },
+  "tech": {
+    "badge": "Technology",
+    "title": "\ud83d\udcbb Technology & Computer Science",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Programming_code.jpg?width=800",
+    "alt": "Programming code representing Technology and Computer Science",
+    "intro": "Stay sharp on modern computing, web basics, Artificial Intelligence, and digital safety. Perfect for Computer Science, BCA, and tech-curious college students.",
+    "subjects": [
+      "Computer Science",
+      "Web & Internet Basics",
+      "AI & Digital Literacy"
+    ],
+    "highlights": [
+      "Core Computing: CPU, memory units (Bits & Bytes), operating systems, and basic data structures like Stack & Queue.",
+      "Web & Internet: HTML, CSS, URLs, HTTPS security, and how modern websites & GitHub work.",
+      "Artificial Intelligence: Everyday AI concepts, smart tools, and modern tech innovations.",
+      "Practical digital awareness useful for college projects, internships, and tech quizzes."
+    ]
+  },
+  "commerce": {
+    "badge": "Commerce & Media",
+    "title": "\ud83d\udcbc Commerce, Economy & Media",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Business_newspaper_(Unsplash).jpg?width=800",
+    "alt": "Business newspaper representing Commerce and Media",
+    "intro": "Master practical concepts of Indian banking, accounting, economics, journalism, geography, and sports. Designed to boost real-world awareness for college students.",
+    "subjects": [
+      "Accountancy",
+      "Economics",
+      "Journalism & Mass Communication",
+      "Geography",
+      "Physical Education"
+    ],
+    "highlights": [
+      "Commerce & Banking: RBI, GST, UPI, PAN, Indian financial year, Balance Sheet, and GDP basics.",
+      "Journalism & Media: History of Indian press (Hicky's Bengal Gazette), TRP, PTI, and media literacy.",
+      "Geography: Rivers, plateaus, districts of West Bengal, and major Indian geographical landmarks.",
+      "Physical Education: Olympic Games, Yoga Day, Eden Gardens, and human fitness basics."
+    ]
+  },
+  "wb-nature": {
+    "badge": "WB Nature",
+    "title": "\ud83c\udf3f West Bengal Nature & Geography",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Darjeeling,_India,_Tea_plantation.jpg?width=800",
+    "alt": "Darjeeling tea gardens in West Bengal",
+    "intro": "From the snowy peaks of Darjeeling to the world's largest mangrove forest in the Sundarbans, West Bengal is blessed with extraordinary natural diversity.",
+    "subjects": [
+      "West Bengal Geography",
+      "Rivers & Hills",
+      "Forests & Wildlife"
+    ],
+    "highlights": [
+      "Hills & Tea Gardens: Sandakphu (highest peak of WB), Darjeeling, Kalimpong, and Dooars.",
+      "Sundarbans: UNESCO World Heritage Site, largest mangrove forest, and home of the Royal Bengal Tiger.",
+      "Major Rivers: Ganga/Hooghly, Damodar (Sorrow of Bengal), Teesta, Mahananda, and Atreyee (Dakshin Dinajpur).",
+      "Districts & Symbols: 23 districts, district headquarters, and State Animal (Fishing Cat)."
+    ]
+  },
+  "wb-culture": {
+    "badge": "WB Culture",
+    "title": "\ud83c\udfad Bengal Culture & Heritage",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Memorial_-_Kolkata.jpg?width=800",
+    "alt": "Victoria Memorial in Kolkata",
+    "intro": "Discover the timeless art, festivals, architecture, music, and traditions that make West Bengal the cultural capital of India.",
+    "subjects": [
+      "Festivals",
+      "Heritage Monuments",
+      "Art, Music & Cuisine"
+    ],
+    "highlights": [
+      "Festivals: Durga Puja (UNESCO Intangible Cultural Heritage), Poush Mela of Shantiniketan, and Poila Boishakh.",
+      "Heritage Sites: Victoria Memorial, Howrah Bridge, Bishnupur Terracotta Temples, and Hazarduari Palace.",
+      "Performing Arts: Rabindra Sangeet, Nazrul Geeti, Baul folk music, and Purulia's famous Chhau dance.",
+      "Culinary Pride: GI-tagged Banglar Rasogolla, Darjeeling Tea, and Malda's famous mangoes."
+    ]
+  }
+};
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || "arts";
+      const data = TOPICS[id] || TOPICS.arts;
+
+      document.title = data.title.replace(/^[^a-zA-Z]+/, "") + " — BongoQuiz";
+      document.getElementById("tdImg").src = data.img;
+      document.getElementById("tdImg").alt = data.alt;
+      document.getElementById("tdBadge").textContent = data.badge;
+      document.getElementById("tdTitle").textContent = data.title;
+      document.getElementById("tdIntro").textContent = data.intro;
+
+      const tagsEl = document.getElementById("tdTags");
+      tagsEl.innerHTML = data.subjects.map((s) => `<span class="td-tag">${s}</span>`).join("");
+
+      const listEl = document.getElementById("tdList");
+      listEl.innerHTML = data.highlights.map((h) => `<li>${h}</li>`).join("");
+
+      // Smooth page transition
+      window.addEventListener("pageshow", function () {
+        document.body.classList.remove("page-leaving");
+      });
+      document.addEventListener("click", function (e) {
+        const link = e.target.closest("a[href]");
+        if (!link) return;
+        const href = link.getAttribute("href");
+        if (!href || href.startsWith("#") || href.startsWith("http") || link.target === "_blank") return;
+        e.preventDefault();
+        document.body.classList.add("page-leaving");
+        setTimeout(function () {
+          window.location.href = href;
+        }, 210);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -531,3 +531,107 @@ body.page-leaving {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ==================== CLICKABLE TOPIC CARDS & TOPIC DETAIL PAGE ==================== */
+.topic-link-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.topic-link-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary) !important;
+  box-shadow: 0 12px 28px rgba(27, 77, 62, 0.12);
+}
+.topic-read-more {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.topic-detail-card {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  animation: cardPopIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.topic-detail-hero {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  background: #E8DFD1;
+  overflow: hidden;
+}
+.topic-detail-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.topic-detail-body {
+  padding: 26px 24px 30px;
+}
+.topic-detail-body h1 {
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  color: var(--primary);
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+.td-intro {
+  font-size: 0.96rem;
+  color: var(--muted);
+  margin-bottom: 22px;
+  line-height: 1.65;
+}
+.td-section {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.td-section h3 {
+  font-size: 0.98rem;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.td-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.td-tag {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: #E8F3EE;
+  color: var(--primary);
+  border: 1px solid #C2DFD3;
+}
+.td-list {
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.td-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+@media (max-width: 600px) {
+  .topic-detail-hero { height: 185px; }
+  .topic-detail-body { padding: 20px 16px 24px; }
+  .td-actions .btn { width: 100%; }
+}
