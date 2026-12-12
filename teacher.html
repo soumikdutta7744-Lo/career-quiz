@@ -32,6 +32,7 @@
 
       <ul class="nav-links" id="tpNavLinks">
         <li><a href="index.html">🏠 Home</a></li>
+        <li class="hidden" id="teacherProfileLi"><button type="button" class="nav-profile-link" id="openTeacherProfileBtn">👤 My Profile</button></li>
         <li class="hidden" id="teacherLogoutLi"><button type="button" class="nav-logout-link" id="teacherLogoutBtn">🚪 Logout</button></li>
       </ul>
 
@@ -47,10 +48,12 @@
       <div class="tp-badge">👨‍🏫 TEACHER &amp; ADMIN PORTAL</div>
       <h2>Teacher Sign In</h2>
       <p class="tp-sub">Access the live Student Special UID Catalog, create custom online exams, and download ranked merit lists.</p>
-      <form id="tpLoginForm" class="tp-form">
-        <label for="tpPinInput">Enter Teacher Passcode</label>
+      <form id="tpLoginForm" class="tp-form" novalidate>
+        <label for="tpNameInput">Teacher Full Name <span class="req-star">*</span></label>
+        <input type="text" id="tpNameInput" placeholder="e.g. Dr. Anirban Sen, Priya Roy..." minlength="3" maxlength="45" autocomplete="name" required />
+        <label for="tpPinInput">Teacher Passcode <span class="req-star">*</span></label>
         <input type="password" id="tpPinInput" placeholder="Enter Passcode" autocomplete="off" required />
-        <p class="bq-modal-err hidden" id="tpLoginErr">⚠️ Incorrect passcode. Try again.</p>
+        <p class="bq-modal-err hidden" id="tpLoginErr">⚠️ Please enter a genuine name and valid passcode.</p>
         <button type="submit" class="btn btn-primary btn-lg bq-full-btn">Unlock Teacher Portal →</button>
       </form>
     </section>
@@ -198,6 +201,48 @@
         </div>
       </div>
     </section>
+  
+    <!-- TEACHER MY PROFILE MODAL (48-HOUR LIVE SESSION) -->
+    <div class="bq-modal-backdrop hidden" id="teacherProfileModal" role="dialog" aria-modal="true" aria-labelledby="tpProfTitle">
+      <div class="bq-modal-card bq-profile-modal-card">
+        <div class="bq-modal-head">
+          <h3 id="tpProfTitle">👤 My Profile</h3>
+          <button type="button" class="bq-modal-close" id="closeTeacherProfileModal" aria-label="Close">✕</button>
+        </div>
+
+        <div class="profile-uid-bar">
+          <span>Portal Role</span>
+          <strong class="uid-chip">👨‍🏫 Teacher / Admin</strong>
+        </div>
+
+        <div class="student-badge-card" style="margin-top:0;">
+          <div class="student-badge-info" id="teacherBadgeInfo">Loading teacher profile...</div>
+          <div class="session-timer-box" id="tpSessionTimerBox">
+            <div class="st-row">
+              <span class="st-label">Logged in</span>
+              <strong class="st-login-time" id="tpSessionLoginTime">--:--</strong>
+            </div>
+            <div class="st-divider"></div>
+            <div class="st-row">
+              <span class="st-label">Session expires in</span>
+              <div class="st-digital" id="tpSessionTimerPill" aria-live="off">
+                <span class="st-unit"><b id="tpStHours">47</b><small>h</small></span>
+                <span class="st-sep">:</span>
+                <span class="st-unit"><b id="tpStMins">59</b><small>m</small></span>
+                <span class="st-sep">:</span>
+                <span class="st-unit"><b id="tpStSecs">59</b><small>s</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-modal-footer">
+          <button type="button" class="btn btn-outline btn-sm logout-card-btn" id="tpCardLogoutBtn">🚪 Logout</button>
+          <p class="mini-note" style="margin:6px 0 0;">🔒 48-hour active teacher session</p>
+        </div>
+      </div>
+    </div>
+
   </main>
 
   <footer class="tp-footer">
@@ -342,14 +387,123 @@
       const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";
       // Default Teacher Passcode (You can change this anytime)
       const TEACHER_PASSCODE = "BQ2026";
-      const AUTH_KEY = "bq_teacher_auth_v1";
+      const SESSION_KEY = "bq_teacher_session_v1";
+      const SESSION_DURATION_MS = 48 * 60 * 60 * 1000; // 48 hours
 
       const loginCard = document.getElementById("tpLoginCard");
       const dashboard = document.getElementById("tpDashboard");
       const loginForm = document.getElementById("tpLoginForm");
+      const nameInput = document.getElementById("tpNameInput");
       const pinInput = document.getElementById("tpPinInput");
       const loginErr = document.getElementById("tpLoginErr");
       const logoutBtn = document.getElementById("teacherLogoutBtn");
+      const cardLogoutBtn = document.getElementById("tpCardLogoutBtn");
+      const openProfileBtn = document.getElementById("openTeacherProfileBtn");
+      const profileModal = document.getElementById("teacherProfileModal");
+      const closeProfileBtn = document.getElementById("closeTeacherProfileModal");
+
+      let tpTimerInterval = null;
+
+      const FAKE_NAME_BLOCKLIST = new Set([
+        "abc", "abcd", "abcde", "xyz", "wxyz", "qwe", "qwer", "qwerty", "asd", "asdf", "asdfg",
+        "zxc", "zxcv", "zxcvb", "test", "testing", "tester", "user", "username", "guest", "admin",
+        "teacher", "sir", "madam", "demo", "sample", "fake", "dummy", "temp", "none", "null",
+        "undefined", "nan", "unknown", "anon", "anonymous", "nobody", "someone", "anyone", "name",
+        "fullname", "yourname", "myname", "boy", "girl", "male", "female", "man", "woman", "human",
+        "lol", "lmao", "rofl", "haha", "hehe", "hihi", "omg", "wtf", "idk", "bruh", "bro", "sis",
+        "king", "queen", "boss", "pro", "noob", "hacker", "bot", "robot", "ai", "gpt", "gemini",
+        "xxx", "sex", "sexy", "porn", "fuck", "fucker", "shit", "bitch", "ass", "dick", "cock",
+        "pussy", "bastard", "idiot", "stupid", "pagol", "gadha", "faltu", "habijabi", "gandu",
+        "chutiya", "madarchod", "bhenchod", "bokachoda", "bara", "bal", "harami", "kutta", "suor"
+      ]);
+
+      function isGenuineTeacherName(rawName) {
+        const cleaned = (rawName || "").trim().replace(/\s+/g, " ");
+        if (cleaned.length < 3 || cleaned.length > 45) return false;
+        if (!/^[A-Za-z][A-Za-z.\s-]*[A-Za-z]$/.test(cleaned)) return false;
+
+        const lettersOnly = cleaned.replace(/[^A-Za-z]/g, "").toLowerCase();
+        if (lettersOnly.length < 3) return false;
+        if (/(.)\1\1/.test(lettersOnly)) return false;
+        if (/^([a-z]{2})\1+$/.test(lettersOnly)) return false;
+        if (/[bcdfghjklmnpqrstvwxz]{5,}/.test(lettersOnly)) return false;
+        if (!/[aeiouy]/.test(lettersOnly)) return false;
+        if (FAKE_NAME_BLOCKLIST.has(lettersOnly)) return false;
+
+        const words = cleaned.split(/\s+/);
+        for (const w of words) {
+          const wl = w.replace(/[^A-Za-z]/g, "").toLowerCase();
+          if (!wl) return false;
+          if (wl.length === 1 && words.length === 1) return false;
+          if (FAKE_NAME_BLOCKLIST.has(wl)) return false;
+          // Allow common academic titles like Dr. / Mr. / Ms. / Mrs. / Prof.
+          if (["dr", "mr", "ms", "mrs", "prof", "sk", "md"].includes(wl)) continue;
+          if (wl.length >= 3 && !/[aeiouy]/.test(wl)) return false;
+        }
+        return true;
+      }
+
+      function getTeacherSession() {
+        try {
+          const raw = localStorage.getItem(SESSION_KEY);
+          const data = raw ? JSON.parse(raw) : null;
+          if (data && data.name && data.expiresAt && Date.now() < data.expiresAt) {
+            return data;
+          }
+          if (raw) localStorage.removeItem(SESSION_KEY);
+        } catch (e) {}
+        return null;
+      }
+
+      function startTeacherSessionTimer(session) {
+        const badge = document.getElementById("teacherBadgeInfo");
+        const loginTimeEl = document.getElementById("tpSessionLoginTime");
+        const hEl = document.getElementById("tpStHours");
+        const mEl = document.getElementById("tpStMins");
+        const sEl = document.getElementById("tpStSecs");
+
+        if (badge) {
+          badge.innerHTML =
+            `<strong>👨‍🏫 ${escapeHtml(session.name)}</strong><br>` +
+            `<span style="color:#5C6660;">Verified Teacher • BongoQuiz-Gk</span>`;
+        }
+        if (loginTimeEl) {
+          const dt = new Date(session.loginAt || (session.expiresAt - SESSION_DURATION_MS));
+          const timeStr = dt.toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", hour12: true });
+          const dateStr = dt.toLocaleDateString("en-IN", { day: "2-digit", month: "short" });
+          loginTimeEl.textContent = `${timeStr} (${dateStr})`;
+        }
+
+        clearInterval(tpTimerInterval);
+        function tick() {
+          const rem = session.expiresAt - Date.now();
+          if (rem <= 0) {
+            clearInterval(tpTimerInterval);
+            try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
+            window.location.replace("index.html");
+            return;
+          }
+          const totalSec = Math.floor(rem / 1000);
+          const h = String(Math.floor(totalSec / 3600)).padStart(2, "0");
+          const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
+          const s = String(totalSec % 60).padStart(2, "0");
+          if (hEl) hEl.textContent = h;
+          if (mEl) mEl.textContent = m;
+          if (sEl) sEl.textContent = s;
+        }
+        tick();
+        tpTimerInterval = setInterval(tick, 1000);
+      }
+
+      function handleTeacherLogout() {
+        clearInterval(tpTimerInterval);
+        try {
+          localStorage.removeItem(SESSION_KEY);
+          sessionStorage.removeItem("bq_teacher_auth_v1");
+        } catch (e) {}
+        document.body.classList.add("page-leaving");
+        setTimeout(() => window.location.replace("index.html"), 210);
+      }
 
       let allStudents = [];
       let allExams = {};
@@ -395,35 +549,72 @@
         a.click();
       }
 
-      function unlockPortal() {
+      function unlockPortal(session) {
         loginCard.classList.add("hidden");
         dashboard.classList.remove("hidden");
+        const profileLi = document.getElementById("teacherProfileLi");
         const logoutLi = document.getElementById("teacherLogoutLi");
+        if (profileLi) profileLi.classList.remove("hidden");
         if (logoutLi) logoutLi.classList.remove("hidden");
-        logoutBtn.classList.remove("hidden");
+        if (logoutBtn) logoutBtn.classList.remove("hidden");
+        startTeacherSessionTimer(session);
         loadCatalog();
         loadExams();
       }
 
-      if (sessionStorage.getItem(AUTH_KEY) === "1") {
-        unlockPortal();
+      const existingSession = getTeacherSession();
+      if (existingSession) {
+        unlockPortal(existingSession);
       }
 
       loginForm.addEventListener("submit", function (e) {
         e.preventDefault();
-        if ((pinInput.value || "").trim() === TEACHER_PASSCODE) {
-          sessionStorage.setItem(AUTH_KEY, "1");
-          loginErr.classList.add("hidden");
-          unlockPortal();
-        } else {
+        const tName = (nameInput.value || "").trim().replace(/\s+/g, " ");
+        const pin = (pinInput.value || "").trim();
+
+        if (!isGenuineTeacherName(tName)) {
+          loginErr.textContent = "⚠️ Please enter a genuine Teacher Name (fake or random letters are not allowed).";
           loginErr.classList.remove("hidden");
+          nameInput.focus();
+          return;
         }
+        if (pin !== TEACHER_PASSCODE) {
+          loginErr.textContent = "⚠️ Incorrect Teacher Passcode. Please try again.";
+          loginErr.classList.remove("hidden");
+          pinInput.focus();
+          return;
+        }
+
+        const now = Date.now();
+        const session = { name: tName, loginAt: now, expiresAt: now + SESSION_DURATION_MS };
+        try { localStorage.setItem(SESSION_KEY, JSON.stringify(session)); } catch (err) {}
+        loginErr.classList.add("hidden");
+        unlockPortal(session);
       });
 
-      logoutBtn.addEventListener("click", function () {
-        sessionStorage.removeItem(AUTH_KEY);
-        window.location.reload();
-      });
+      if (logoutBtn) logoutBtn.addEventListener("click", handleTeacherLogout);
+      if (cardLogoutBtn) cardLogoutBtn.addEventListener("click", handleTeacherLogout);
+
+      if (openProfileBtn && profileModal) {
+        openProfileBtn.addEventListener("click", function () {
+          const navLinksEl = document.getElementById("tpNavLinks");
+          if (navLinksEl) navLinksEl.classList.remove("open");
+          profileModal.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        });
+      }
+      if (closeProfileBtn && profileModal) {
+        closeProfileBtn.addEventListener("click", function () {
+          profileModal.classList.add("hidden");
+          document.body.style.overflow = "";
+        });
+        profileModal.addEventListener("click", function (e) {
+          if (e.target === profileModal) {
+            profileModal.classList.add("hidden");
+            document.body.style.overflow = "";
+          }
+        });
+      }
 
       // Tabs
       document.querySelectorAll(".tp-tab").forEach((btn) => {
