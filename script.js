@@ -2707,8 +2707,9 @@ function showResult() {
 
 // ==================== UNIQUE STUDENT ID & LOCAL SCORE HISTORY ====================
 const SCORE_HISTORY_KEY = "cp_score_history_v1";
+const UID_REGISTRY_KEY = "cp_uid_registry_v2";
 
-function getStudentUid(profile) {
+function _legacyStudentUid(profile) {
   const raw = [
     (profile.name || "").trim().toLowerCase(),
     String(profile.age || "").trim(),
@@ -2721,6 +2722,75 @@ function getStudentUid(profile) {
     hash = hash & 0x7fffffff;
   }
   return "BQ-" + String((hash % 9000) + 1000);
+}
+
+function getStudentUid(profile) {
+  const profileKey = [
+    (profile.name || "").trim().toLowerCase().replace(/\s+/g, " "),
+    String(profile.age || "").trim(),
+    (profile.gender || "").trim().toLowerCase(),
+    (profile.semester || "").trim().toLowerCase()
+  ].join("|");
+
+  let registry = { byProfile: {}, usedIds: {} };
+  try {
+    const saved = JSON.parse(localStorage.getItem(UID_REGISTRY_KEY) || "null");
+    if (saved && saved.byProfile && saved.usedIds) registry = saved;
+  } catch (e) {}
+
+  // If this exact person already has a permanent ID, return it
+  if (registry.byProfile[profileKey]) {
+    return registry.byProfile[profileKey];
+  }
+
+  // Generate collision-resistant 8-char alphanumeric ID (32^8 = 1.09 trillion combinations)
+  const CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  function makeCode(seedStr) {
+    let h1 = 0x811c9dc5;
+    let h2 = 5381;
+    for (let i = 0; i < seedStr.length; i++) {
+      const c = seedStr.charCodeAt(i);
+      h1 ^= c;
+      h1 = Math.imul(h1, 0x01000193) >>> 0;
+      h2 = (((h2 << 5) + h2) ^ c) >>> 0;
+    }
+    let out = "";
+    let v1 = h1, v2 = h2;
+    for (let i = 0; i < 4; i++) {
+      out += CHARS[v1 & 31];
+      v1 = (v1 >>> 5) ^ (v2 & 7);
+    }
+    out += "-";
+    for (let i = 0; i < 4; i++) {
+      out += CHARS[v2 & 31];
+      v2 = (v2 >>> 5) ^ (h1 & 7);
+    }
+    return "BQ-" + out;
+  }
+
+  let salt = 0;
+  let candidate = makeCode(profileKey);
+  // Strictly guarantee no two profiles on this device EVER get the same ID
+  while (registry.usedIds[candidate] && registry.usedIds[candidate] !== profileKey) {
+    salt++;
+    candidate = makeCode(profileKey + "#" + salt);
+  }
+
+  registry.byProfile[profileKey] = candidate;
+  registry.usedIds[candidate] = profileKey;
+  try {
+    localStorage.setItem(UID_REGISTRY_KEY, JSON.stringify(registry));
+    // Migrate any previous 4-digit history seamlessly
+    const oldId = _legacyStudentUid(profile);
+    const allHist = JSON.parse(localStorage.getItem(SCORE_HISTORY_KEY) || "{}");
+    if (Array.isArray(allHist[oldId]) && allHist[oldId].length > 0 && !allHist[candidate]) {
+      allHist[candidate] = allHist[oldId];
+      delete allHist[oldId];
+      localStorage.setItem(SCORE_HISTORY_KEY, JSON.stringify(allHist));
+    }
+  } catch (e) {}
+
+  return candidate;
 }
 
 function saveScoreToHistory(entry) {

@@ -1034,3 +1034,75 @@ body.page-leaving {
   background: #172554 !important;
   color: #7DD3FC !important;
 }
+
+/* ==================== CLEAN DIGITAL 24H SESSION TIMER ==================== */
+.session-timer-box {
+  margin: 12px 0 14px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.st-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.st-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.st-login-time {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.st-divider {
+  height: 1px;
+  background: var(--border);
+  opacity: 0.75;
+}
+.st-digital {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.st-unit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 2px 6px;
+}
+.st-unit b {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+.st-unit small {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.st-sep {
+  font-weight: 800;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+[data-theme="dark"] .session-timer-box {
+  background: #0F172A;
+  border-color: #26354D;
+}
+[data-theme="dark"] .st-unit {
+  background: #1E293B;
+  border-color: #334155;
+}

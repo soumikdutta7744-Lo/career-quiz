@@ -46,7 +46,7 @@
         </svg>
       </div>
       <div class="entry-brand brand-wordmark">
-        <span>BongoQuiz-Gk<span class="accent">-Gk</span></span>
+        <span>BongoQuiz<span class="accent">-Gk</span></span>
       </div>
 
       <div class="entry-pill">
@@ -300,7 +300,8 @@
         guard.attempts.push(now);
         saveGuard(guard);
 
-        const student = { name, age: String(age), gender, semester, department, expiresAt: Date.now() + 24 * 60 * 60 * 1000 };
+        const loginNow = Date.now();
+        const student = { name, age: String(age), gender, semester, department, loginAt: loginNow, expiresAt: loginNow + 24 * 60 * 60 * 1000 };
         localStorage.setItem("cp_student_session_v1", JSON.stringify(student));
         document.body.classList.add("page-leaving");
         setTimeout(() => window.location.replace("main.html"), 210);
