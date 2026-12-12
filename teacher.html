@@ -14,7 +14,7 @@
   <script src="theme.js" defer></script>
 </head>
 <body class="teacher-body">
-  <nav class="navbar">
+  <nav class="navbar" id="navbar">
     <div class="container nav-container">
       <a href="index.html" class="logo">
         <span class="logo-svg" aria-hidden="true">
@@ -29,9 +29,14 @@
         </span>
         <span class="brand-wordmark">BongoQuiz<span class="accent">-Gk</span></span>
       </a>
+
+      <ul class="nav-links" id="tpNavLinks">
+        <li><a href="index.html">🏠 Home</a></li>
+        <li class="hidden" id="teacherLogoutLi"><button type="button" class="nav-logout-link" id="teacherLogoutBtn">🚪 Logout</button></li>
+      </ul>
+
       <div class="nav-actions">
-        <a href="index.html" class="btn btn-sm btn-outline">← Home</a>
-        <button type="button" class="btn btn-sm btn-outline hidden" id="teacherLogoutBtn">🚪 Logout</button>
+        <button type="button" class="menu-toggle" id="tpMenuToggle" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
   </nav>
@@ -256,6 +261,8 @@
       function unlockPortal() {
         loginCard.classList.add("hidden");
         dashboard.classList.remove("hidden");
+        const logoutLi = document.getElementById("teacherLogoutLi");
+        if (logoutLi) logoutLi.classList.remove("hidden");
         logoutBtn.classList.remove("hidden");
         loadCatalog();
         loadExams();
@@ -524,5 +531,50 @@
       });
     })();
   </script>
+
+  <script>
+    (function () {
+      const navbar = document.getElementById("navbar");
+      const menuToggle = document.getElementById("tpMenuToggle");
+      const navLinks = document.getElementById("tpNavLinks");
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", function () {
+          navLinks.classList.toggle("open");
+        });
+        navLinks.querySelectorAll("a, button").forEach(function (el) {
+          el.addEventListener("click", function () {
+            navLinks.classList.remove("open");
+          });
+        });
+      }
+
+      if (!navbar) return;
+      let lastY = window.scrollY || 0;
+      const HIDE_AFTER_Y = 28;  // Right after the top gap above Student Catalog is scrolled past
+      const DOWN_THRESHOLD = 4;
+      const UP_THRESHOLD = 4;
+
+      window.addEventListener("scroll", function () {
+        const y = window.scrollY || 0;
+        const delta = y - lastY;
+
+        if (y <= HIDE_AFTER_Y || (navLinks && navLinks.classList.contains("open"))) {
+          navbar.classList.remove("navbar-hidden");
+          lastY = y;
+          return;
+        }
+
+        if (delta > DOWN_THRESHOLD) {
+          navbar.classList.add("navbar-hidden");
+          lastY = y;
+        } else if (delta < -UP_THRESHOLD) {
+          navbar.classList.remove("navbar-hidden");
+          lastY = y;
+        }
+      }, { passive: true });
+    })();
+  </script>
+
 </body>
 </html>
