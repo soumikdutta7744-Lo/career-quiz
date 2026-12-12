@@ -76,6 +76,7 @@
         <li><a href="#advertisement">Offers</a></li>
         <li><button type="button" class="nav-profile-link" id="openProfileModalBtn">👤 My Profile</button></li>
         <li><a href="#categories">Topics</a></li>
+          <li><a href="teacher.html">Teacher Portal</a></li>
         <li><a href="#footer">About</a></li>
         <li><button type="button" class="nav-logout-link" id="navLogoutBtn">🚪 Logout</button></li>
       </ul>
@@ -352,7 +353,7 @@
       </div>
 
       <div class="profile-uid-bar">
-        <span>Student Unique ID</span>
+        <span>For Student Special UID</span>
         <strong class="uid-chip" id="profileUidChip">🆔 ID: BQ----</strong>
       </div>
 
@@ -643,6 +644,28 @@
       const profileUidChipEl = document.getElementById("profileUidChip");
       if (profileUidChipEl) profileUidChipEl.textContent = "🆔 ID: " + myUid;
 
+      // Sync student profile to Firebase Central Student Catalog (non-blocking)
+      (function syncStudentCatalog() {
+        try {
+          if (!myUid || !student || !student.name || student.name === "Guest") return;
+          const fbUrl = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/students/" + encodeURIComponent(myUid) + ".json";
+          fetch(fbUrl, {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              uid: myUid,
+              name: student.name,
+              age: student.age,
+              gender: student.gender,
+              semester: student.semester,
+              department: student.department,
+              lastLoginAt: student.loginAt || Date.now(),
+              updatedAt: Date.now()
+            })
+          }).catch(() => {});
+        } catch (e) {}
+      })();
+
       function getMyHistory() {
         try {
           const all = JSON.parse(localStorage.getItem(SCORE_HISTORY_KEY) || "{}");
@@ -838,9 +861,10 @@
         <button type="button" class="bq-modal-close" id="closeQuizModal" aria-label="Close">✕</button>
       </div>
 
-      <div class="bq-mode-tabs">
-        <button type="button" class="bq-tab active" data-mode="solo">👤 Solo Practice</button>
-        <button type="button" class="bq-tab" data-mode="battle">⚔️ 1v1 Live Battle</button>
+      <div class="bq-mode-tabs bq-mode-tabs-3">
+        <button type="button" class="bq-tab active" data-mode="solo">👤 Solo</button>
+        <button type="button" class="bq-tab" data-mode="battle">⚔️ 1v1 Battle</button>
+        <button type="button" class="bq-tab" data-mode="exam">📝 Exam</button>
       </div>
 
       <!-- Difficulty Level Selector (Shared for Solo & Create Battle) -->
@@ -891,6 +915,18 @@
         </div>
         <p class="bq-modal-err hidden" id="battleModalErr"></p>
       </div>
+
+      <!-- Teacher Exam Action -->
+      <div class="bq-mode-panel hidden" id="examPanel">
+        <p style="font-size:0.84rem;color:var(--muted);margin:0 0 12px;text-align:center;">
+          Enter the 6-digit Exam Code shared by your teacher. Your <strong>Special UID</strong> will be recorded automatically.
+        </p>
+        <div class="bq-join-row">
+          <input type="text" id="joinExamInput" maxlength="6" inputmode="numeric" placeholder="Enter 6-digit Exam Code" />
+          <button type="button" class="btn btn-primary" id="joinExamBtn">Start →</button>
+        </div>
+        <p class="bq-modal-err hidden" id="examModalErr"></p>
+      </div>
     </div>
   </div>
 
@@ -901,6 +937,11 @@
       const tabs = document.querySelectorAll(".bq-tab");
       const soloPanel = document.getElementById("soloPanel");
       const battlePanel = document.getElementById("battlePanel");
+      const examPanel = document.getElementById("examPanel");
+      const levelSection = document.getElementById("bqLevelSection");
+      const joinExamInput = document.getElementById("joinExamInput");
+      const joinExamBtn = document.getElementById("joinExamBtn");
+      const examModalErr = document.getElementById("examModalErr");
       const levelBtns = document.querySelectorAll(".bq-level-btn");
       const launchSoloBtn = document.getElementById("launchSoloBtn");
       const createRoomBtn = document.getElementById("createRoomBtn");
@@ -942,10 +983,13 @@
         tab.addEventListener("click", function () {
           tabs.forEach(function (t) { t.classList.remove("active"); });
           tab.classList.add("active");
-          const isBattle = tab.dataset.mode === "battle";
-          soloPanel.classList.toggle("hidden", isBattle);
-          battlePanel.classList.toggle("hidden", !isBattle);
+          const m = tab.dataset.mode;
+          soloPanel.classList.toggle("hidden", m !== "solo");
+          battlePanel.classList.toggle("hidden", m !== "battle");
+          if (examPanel) examPanel.classList.toggle("hidden", m !== "exam");
+          if (levelSection) levelSection.classList.toggle("hidden", m === "exam");
           if (battleModalErr) battleModalErr.classList.add("hidden");
+          if (examModalErr) examModalErr.classList.add("hidden");
         });
       });
 
@@ -983,6 +1027,20 @@
             return;
           }
           go("quiz.html?mode=battle&action=join&room=" + encodeURIComponent(code));
+        });
+      }
+
+      if (joinExamBtn) {
+        joinExamBtn.addEventListener("click", function () {
+          const code = (joinExamInput.value || "").trim().replace(/[^0-9]/g, "");
+          if (code.length !== 6) {
+            if (examModalErr) {
+              examModalErr.textContent = "⚠️ Please enter a valid 6-digit Exam Code.";
+              examModalErr.classList.remove("hidden");
+            }
+            return;
+          }
+          go("quiz.html?mode=exam&code=" + encodeURIComponent(code));
         });
       }
     })();

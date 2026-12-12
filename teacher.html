@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Portal — BongoQuiz-Gk</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#18181B" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function(){try{var m=localStorage.getItem("bq_theme_mode_v1")||"auto";var d=m==="dark"||(m==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light");}catch(e){}})();
+  </script>
+  <script src="theme.js" defer></script>
+</head>
+<body class="teacher-body">
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-svg" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="34" r="26" fill="#FAF6F0" stroke="#1B4D3E" stroke-width="4"/>
+            <path d="M32 3 C36 9 38 13 35 17 C34 15 33 14 32 13 C31 15 29 16 29 17 C26 13 28 9 32 3 Z" fill="#F5B041"/>
+            <text x="16" y="47" font-family="Georgia, serif" font-weight="900" font-size="36" fill="#1B4D3E">B</text>
+            <path d="M22 36 C21 28 27 23 34 22 C33 29 29 34 22 36 Z" fill="#2E8B57"/>
+            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#FAF6F0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#C85A17" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">BongoQuiz<span class="accent">-Gk</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-sm btn-outline">← Home</a>
+        <button type="button" class="btn btn-sm btn-outline hidden" id="teacherLogoutBtn">🚪 Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container teacher-main">
+    <!-- TEACHER LOGIN GATE -->
+    <section class="tp-login-card" id="tpLoginCard">
+      <div class="tp-badge">👨‍🏫 TEACHER &amp; ADMIN PORTAL</div>
+      <h2>Teacher Sign In</h2>
+      <p class="tp-sub">Access the live Student Special UID Catalog, create custom online exams, and download ranked merit lists.</p>
+      <form id="tpLoginForm" class="tp-form">
+        <label for="tpPinInput">Enter Teacher Passcode</label>
+        <input type="password" id="tpPinInput" placeholder="Enter Passcode" autocomplete="off" required />
+        <p class="bq-modal-err hidden" id="tpLoginErr">⚠️ Incorrect passcode. Try again.</p>
+        <button type="submit" class="btn btn-primary btn-lg bq-full-btn">Unlock Teacher Portal →</button>
+      </form>
+    </section>
+
+    <!-- TEACHER DASHBOARD -->
+    <section class="tp-dashboard hidden" id="tpDashboard">
+      <div class="tp-tabs">
+        <button type="button" class="tp-tab active" data-tab="catalog">📋 Student Catalog</button>
+        <button type="button" class="tp-tab" data-tab="exams">📝 Create Exam</button>
+        <button type="button" class="tp-tab" data-tab="results">🏆 Live Results</button>
+      </div>
+
+      <!-- TAB 1: STUDENT SPECIAL UID CATALOG -->
+      <div class="tp-panel" id="tab-catalog">
+        <div class="tp-card">
+          <div class="tp-card-head">
+            <div>
+              <h3>Student Special UID Catalog</h3>
+              <p class="tp-sub" id="catalogCountText">Loading registered students...</p>
+            </div>
+            <div class="tp-head-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="refreshCatalogBtn">🔄 Refresh</button>
+              <button type="button" class="btn btn-android btn-sm" id="exportCatalogBtn">⬇️ Export CSV</button>
+            </div>
+          </div>
+
+          <input type="text" id="catalogSearch" class="tp-search" placeholder="Search by Special UID (e.g. BQ-...), Name, Department, or Semester..." />
+
+          <div class="tp-table-wrap">
+            <table class="tp-table">
+              <thead>
+                <tr>
+                  <th>Special UID</th>
+                  <th>Name</th>
+                  <th>Age / Gender</th>
+                  <th>Semester</th>
+                  <th>Department</th>
+                  <th>Last Active</th>
+                </tr>
+              </thead>
+              <tbody id="catalogTbody">
+                <tr><td colspan="6" style="text-align:center;color:var(--muted);">Loading...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: CREATE & MANAGE EXAMS -->
+      <div class="tp-panel hidden" id="tab-exams">
+        <div class="tp-card">
+          <h3>Create New Online Exam</h3>
+          <p class="tp-sub">Add questions below and publish to get a 6-digit Exam Code for your students.</p>
+
+          <div class="tp-grid-3">
+            <div class="tp-field">
+              <label for="exTitle">Exam Title *</label>
+              <input type="text" id="exTitle" placeholder="e.g. 4th Sem Economics Test" />
+            </div>
+            <div class="tp-field">
+              <label for="exDept">Department / Subject</label>
+              <input type="text" id="exDept" placeholder="e.g. Economics / General GK" />
+            </div>
+            <div class="tp-field">
+              <label for="exTime">Time Limit (Minutes)</label>
+              <input type="number" id="exTime" value="10" min="1" max="120" />
+            </div>
+          </div>
+
+          <div class="tp-q-builder">
+            <h4>Add Question (<span id="qCountBadge">0</span> added)</h4>
+            <input type="text" id="qText" placeholder="Write your question here..." />
+            <div class="tp-grid-2">
+              <input type="text" id="qOptA" placeholder="Option A" />
+              <input type="text" id="qOptB" placeholder="Option B" />
+              <input type="text" id="qOptC" placeholder="Option C" />
+              <input type="text" id="qOptD" placeholder="Option D" />
+            </div>
+            <div class="tp-q-footer">
+              <select id="qCorrect">
+                <option value="0">Correct Answer: Option A</option>
+                <option value="1">Correct Answer: Option B</option>
+                <option value="2">Correct Answer: Option C</option>
+                <option value="3">Correct Answer: Option D</option>
+              </select>
+              <button type="button" class="btn btn-outline btn-sm" id="addQBtn">+ Add Question</button>
+            </div>
+          </div>
+
+          <div id="draftQList" class="tp-draft-list"></div>
+
+          <p class="bq-modal-err hidden" id="examBuildErr"></p>
+          <button type="button" class="btn btn-primary btn-lg bq-full-btn" id="publishExamBtn">🚀 Publish Exam &amp; Get Code</button>
+          <div id="examPublishedBox" class="tp-published-box hidden"></div>
+        </div>
+
+        <div class="tp-card" style="margin-top:16px;">
+          <div class="tp-card-head">
+            <h3>Published Exams</h3>
+            <button type="button" class="btn btn-outline btn-sm" id="refreshExamsBtn">🔄 Refresh</button>
+          </div>
+          <div id="examsListWrap" class="tp-exams-list">Loading exams...</div>
+        </div>
+      </div>
+
+      <!-- TAB 3: LIVE EXAM RESULTS & MERIT LIST -->
+      <div class="tp-panel hidden" id="tab-results">
+        <div class="tp-card">
+          <div class="tp-card-head">
+            <div>
+              <h3>Live Exam Results &amp; Merit List</h3>
+              <p class="tp-sub">Ranked automatically by Highest Score and Fastest Time.</p>
+            </div>
+            <div class="tp-head-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="refreshResBtn">🔄 Refresh</button>
+              <button type="button" class="btn btn-android btn-sm" id="exportResBtn">⬇️ Export Merit CSV</button>
+            </div>
+          </div>
+
+          <div class="tp-field" style="margin-bottom:14px;">
+            <label for="resExamSelect">Select Published Exam</label>
+            <select id="resExamSelect">
+              <option value="">-- Select an Exam --</option>
+            </select>
+          </div>
+
+          <div class="tp-table-wrap">
+            <table class="tp-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Student Name</th>
+                  <th>Special UID</th>
+                  <th>Sem / Dept</th>
+                  <th>Score</th>
+                  <th>Accuracy</th>
+                  <th>Time</th>
+                </tr>
+              </thead>
+              <tbody id="resultsTbody">
+                <tr><td colspan="7" style="text-align:center;color:var(--muted);">Select an exam to view results.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";
+      // Default Teacher Passcode (You can change this anytime)
+      const TEACHER_PASSCODE = "BQ2026";
+      const AUTH_KEY = "bq_teacher_auth_v1";
+
+      const loginCard = document.getElementById("tpLoginCard");
+      const dashboard = document.getElementById("tpDashboard");
+      const loginForm = document.getElementById("tpLoginForm");
+      const pinInput = document.getElementById("tpPinInput");
+      const loginErr = document.getElementById("tpLoginErr");
+      const logoutBtn = document.getElementById("teacherLogoutBtn");
+
+      let allStudents = [];
+      let allExams = {};
+      let draftQuestions = [];
+      let currentMeritRows = [];
+
+      async function fbGet(path) {
+        const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`);
+        if (!res.ok) throw new Error("GET failed");
+        return await res.json();
+      }
+      async function fbPut(path, data) {
+        const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+        if (!res.ok) throw new Error("PUT failed");
+        return await res.json();
+      }
+      async function fbDelete(path) {
+        const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`, { method: "DELETE" });
+        if (!res.ok) throw new Error("DELETE failed");
+      }
+
+      function escapeHtml(s) {
+        return String(s || "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+      }
+
+      function fmtDate(ms) {
+        if (!ms) return "-";
+        const d = new Date(ms);
+        return d.toLocaleDateString("en-IN", { day: "2-digit", month: "short" }) + ", " +
+               d.toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", hour12: true });
+      }
+
+      function downloadCSV(filename, rows) {
+        const csv = rows.map((r) => r.map((v) => '"' + String(v ?? "").replace(/"/g, '""') + '"').join(",")).join("\n");
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+      }
+
+      function unlockPortal() {
+        loginCard.classList.add("hidden");
+        dashboard.classList.remove("hidden");
+        logoutBtn.classList.remove("hidden");
+        loadCatalog();
+        loadExams();
+      }
+
+      if (sessionStorage.getItem(AUTH_KEY) === "1") {
+        unlockPortal();
+      }
+
+      loginForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if ((pinInput.value || "").trim() === TEACHER_PASSCODE) {
+          sessionStorage.setItem(AUTH_KEY, "1");
+          loginErr.classList.add("hidden");
+          unlockPortal();
+        } else {
+          loginErr.classList.remove("hidden");
+        }
+      });
+
+      logoutBtn.addEventListener("click", function () {
+        sessionStorage.removeItem(AUTH_KEY);
+        window.location.reload();
+      });
+
+      // Tabs
+      document.querySelectorAll(".tp-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tp-tab").forEach((b) => b.classList.remove("active"));
+          document.querySelectorAll(".tp-panel").forEach((p) => p.classList.add("hidden"));
+          btn.classList.add("active");
+          document.getElementById("tab-" + btn.dataset.tab).classList.remove("hidden");
+        });
+      });
+
+      // ==================== TAB 1: STUDENT CATALOG ====================
+      const catalogTbody = document.getElementById("catalogTbody");
+      const catalogCountText = document.getElementById("catalogCountText");
+      const catalogSearch = document.getElementById("catalogSearch");
+
+      function renderCatalog() {
+        const q = (catalogSearch.value || "").trim().toLowerCase();
+        const list = allStudents.filter((s) => {
+          if (!q) return true;
+          return [s.uid, s.name, s.department, s.semester, s.gender].some((v) => String(v || "").toLowerCase().includes(q));
+        });
+        catalogCountText.textContent = `Total Registered: ${allStudents.length} • Showing: ${list.length}`;
+        if (list.length === 0) {
+          catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);">No students found.</td></tr>';
+          return;
+        }
+        catalogTbody.innerHTML = list.map((s) => `
+          <tr>
+            <td><strong>${escapeHtml(s.uid)}</strong></td>
+            <td>${escapeHtml(s.name)}</td>
+            <td>${escapeHtml(s.age)} / ${escapeHtml(s.gender)}</td>
+            <td>${escapeHtml(s.semester)}</td>
+            <td>${escapeHtml(s.department)}</td>
+            <td>${fmtDate(s.lastLoginAt || s.updatedAt)}</td>
+          </tr>
+        `).join("");
+      }
+
+      async function loadCatalog() {
+        catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);">Loading catalog...</td></tr>';
+        try {
+          const data = await fbGet("students");
+          allStudents = data ? Object.values(data).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)) : [];
+          renderCatalog();
+        } catch (e) {
+          catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#B91C1C;">⚠️ Permission error or offline. Please update Firebase Rules.</td></tr>';
+        }
+      }
+
+      catalogSearch.addEventListener("input", renderCatalog);
+      document.getElementById("refreshCatalogBtn").addEventListener("click", loadCatalog);
+      document.getElementById("exportCatalogBtn").addEventListener("click", () => {
+        const rows = [["Special UID", "Name", "Age", "Gender", "Semester", "Department", "Last Active"]];
+        allStudents.forEach((s) => rows.push([s.uid, s.name, s.age, s.gender, s.semester, s.department, fmtDate(s.lastLoginAt || s.updatedAt)]));
+        downloadCSV("bongoquiz-student-catalog.csv", rows);
+      });
+
+      // ==================== TAB 2: CREATE & MANAGE EXAMS ====================
+      const qCountBadge = document.getElementById("qCountBadge");
+      const draftQList = document.getElementById("draftQList");
+      const examBuildErr = document.getElementById("examBuildErr");
+      const examPublishedBox = document.getElementById("examPublishedBox");
+
+      function renderDraftQs() {
+        qCountBadge.textContent = String(draftQuestions.length);
+        if (draftQuestions.length === 0) {
+          draftQList.innerHTML = "";
+          return;
+        }
+        draftQList.innerHTML = draftQuestions.map((item, idx) => `
+          <div class="tp-draft-item">
+            <div>
+              <strong>Q${idx + 1}. ${escapeHtml(item.q)}</strong>
+              <small>Ans: ${escapeHtml(item.a)}</small>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" data-del="${idx}">✕</button>
+          </div>
+        `).join("");
+        draftQList.querySelectorAll("[data-del]").forEach((b) => {
+          b.addEventListener("click", () => {
+            draftQuestions.splice(parseInt(b.dataset.del, 10), 1);
+            renderDraftQs();
+          });
+        });
+      }
+
+      document.getElementById("addQBtn").addEventListener("click", () => {
+        const q = document.getElementById("qText").value.trim();
+        const o = [
+          document.getElementById("qOptA").value.trim(),
+          document.getElementById("qOptB").value.trim(),
+          document.getElementById("qOptC").value.trim(),
+          document.getElementById("qOptD").value.trim()
+        ];
+        const correctIdx = parseInt(document.getElementById("qCorrect").value, 10) || 0;
+        if (!q || o.some((x) => !x)) {
+          examBuildErr.textContent = "⚠️ Fill in the question and all 4 options.";
+          examBuildErr.classList.remove("hidden");
+          return;
+        }
+        examBuildErr.classList.add("hidden");
+        draftQuestions.push({ q, o, a: o[correctIdx] });
+        document.getElementById("qText").value = "";
+        document.getElementById("qOptA").value = "";
+        document.getElementById("qOptB").value = "";
+        document.getElementById("qOptC").value = "";
+        document.getElementById("qOptD").value = "";
+        renderDraftQs();
+      });
+
+      document.getElementById("publishExamBtn").addEventListener("click", async () => {
+        const title = document.getElementById("exTitle").value.trim();
+        const dept = document.getElementById("exDept").value.trim() || "General";
+        const timeLimitMin = parseInt(document.getElementById("exTime").value, 10) || 10;
+        if (!title || draftQuestions.length === 0) {
+          examBuildErr.textContent = "⚠️ Enter an Exam Title and add at least 1 question.";
+          examBuildErr.classList.remove("hidden");
+          return;
+        }
+        examBuildErr.classList.add("hidden");
+        const code = String(Math.floor(100000 + Math.random() * 900000));
+        try {
+          await fbPut(`exams/${code}`, {
+            code, title, dept, timeLimitMin,
+            createdAt: Date.now(),
+            questions: draftQuestions
+          });
+          const link = `${window.location.origin}/quiz.html?mode=exam&code=${code}`;
+          examPublishedBox.innerHTML = `✅ Exam Published! Code: <strong>${code}</strong><br><small>Direct Link: ${escapeHtml(link)}</small>`;
+          examPublishedBox.classList.remove("hidden");
+          draftQuestions = [];
+          document.getElementById("exTitle").value = "";
+          renderDraftQs();
+          loadExams();
+        } catch (e) {
+          examBuildErr.textContent = "⚠️ Failed to publish. Check Firebase Rules.";
+          examBuildErr.classList.remove("hidden");
+        }
+      });
+
+      // ==================== LOAD EXAMS & RESULTS ====================
+      const examsListWrap = document.getElementById("examsListWrap");
+      const resExamSelect = document.getElementById("resExamSelect");
+      const resultsTbody = document.getElementById("resultsTbody");
+
+      async function loadExams() {
+        try {
+          allExams = (await fbGet("exams")) || {};
+          const list = Object.values(allExams).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+          // Populate Results Dropdown
+          const prevVal = resExamSelect.value;
+          resExamSelect.innerHTML = '<option value="">-- Select an Exam --</option>' +
+            list.map((ex) => `<option value="${ex.code}">#${ex.code} — ${escapeHtml(ex.title)} (${(ex.questions || []).length} Qs)</option>`).join("");
+          if (prevVal && allExams[prevVal]) {
+            resExamSelect.value = prevVal;
+            renderResults(prevVal);
+          }
+
+          if (list.length === 0) {
+            examsListWrap.innerHTML = '<p style="color:var(--muted);font-size:0.86rem;">No exams published yet.</p>';
+            return;
+          }
+          examsListWrap.innerHTML = list.map((ex) => {
+            const subCount = ex.submissions ? Object.keys(ex.submissions).length : 0;
+            return `
+              <div class="tp-exam-row">
+                <div>
+                  <strong>${escapeHtml(ex.title)}</strong> <span class="uid-chip">#${ex.code}</span>
+                  <div class="tp-sub" style="margin:2px 0 0;">${escapeHtml(ex.dept)} • ${(ex.questions || []).length} Qs • ${ex.timeLimitMin}m • ${subCount} Submissions</div>
+                </div>
+                <div class="tp-head-actions">
+                  <button type="button" class="btn btn-outline btn-sm" data-copy="${ex.code}">📋 Copy Code</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-view="${ex.code}">🏆 Results</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-rm="${ex.code}">🗑️</button>
+                </div>
+              </div>
+            `;
+          }).join("");
+
+          examsListWrap.querySelectorAll("[data-copy]").forEach((b) => {
+            b.addEventListener("click", () => {
+              if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy);
+              b.textContent = "✅ Copied";
+              setTimeout(() => (b.textContent = "📋 Copy Code"), 1500);
+            });
+          });
+          examsListWrap.querySelectorAll("[data-view]").forEach((b) => {
+            b.addEventListener("click", () => {
+              document.querySelector('[data-tab="results"]').click();
+              resExamSelect.value = b.dataset.view;
+              renderResults(b.dataset.view);
+            });
+          });
+          examsListWrap.querySelectorAll("[data-rm]").forEach((b) => {
+            b.addEventListener("click", async () => {
+              if (!confirm("Delete Exam #" + b.dataset.rm + "?")) return;
+              await fbDelete("exams/" + b.dataset.rm);
+              loadExams();
+            });
+          });
+        } catch (e) {
+          examsListWrap.innerHTML = '<p style="color:#B91C1C;">⚠️ Could not load exams.</p>';
+        }
+      }
+
+      function renderResults(code) {
+        const ex = allExams[code];
+        if (!ex || !ex.submissions) {
+          currentMeritRows = [];
+          resultsTbody.innerHTML = '<tr><td colspan="7" style="text-align:center;color:var(--muted);">No submissions yet for this exam.</td></tr>';
+          return;
+        }
+        const subs = Object.values(ex.submissions).sort((a, b) => {
+          if (b.score !== a.score) return b.score - a.score;
+          return (a.timeSec || 9999) - (b.timeSec || 9999);
+        });
+        currentMeritRows = subs;
+        resultsTbody.innerHTML = subs.map((s, idx) => `
+          <tr>
+            <td><strong>#${idx + 1}</strong></td>
+            <td>${escapeHtml(s.name)}</td>
+            <td><strong>${escapeHtml(s.uid)}</strong></td>
+            <td>${escapeHtml(s.semester)} • ${escapeHtml(s.department)}</td>
+            <td><strong>${s.score}/${s.total}</strong></td>
+            <td>${s.accuracy}%</td>
+            <td>${s.timeSec}s</td>
+          </tr>
+        `).join("");
+      }
+
+      resExamSelect.addEventListener("change", () => renderResults(resExamSelect.value));
+      document.getElementById("refreshExamsBtn").addEventListener("click", loadExams);
+      document.getElementById("refreshResBtn").addEventListener("click", loadExams);
+      document.getElementById("exportResBtn").addEventListener("click", () => {
+        const code = resExamSelect.value;
+        if (!code || currentMeritRows.length === 0) return;
+        const rows = [["Rank", "Name", "Special UID", "Semester", "Department", "Score", "Total", "Accuracy %", "Time (sec)"]];
+        currentMeritRows.forEach((s, i) => rows.push([i + 1, s.name, s.uid, s.semester, s.department, s.score, s.total, s.accuracy, s.timeSec]));
+        downloadCSV(`exam-${code}-merit-list.csv`, rows);
+      });
+    })();
+  </script>
+</body>
+</html>

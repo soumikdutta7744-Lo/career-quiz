@@ -2588,6 +2588,14 @@ let battleState = {
   pollTimer: null
 };
 
+let examState = {
+  active: false,
+  code: null,
+  title: "",
+  timeLimitSec: 0,
+  submitted: false
+};
+
 async function fbGet(path) {
   const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`);
   if (!res.ok) throw new Error("Firebase GET failed");
@@ -2820,9 +2828,91 @@ function startQuizWithQuestions(preloadedQuestions) {
   renderQuestion();
 }
 
+async function initExamMode() {
+  const lobby = document.getElementById("battleLobby");
+  const lobbyTitle = document.getElementById("lobbyTitle");
+  const lobbySub = document.getElementById("lobbySub");
+  const roomCodeBox = document.getElementById("roomCodeBox");
+  const lobbyStatusPill = document.getElementById("lobbyStatusPill");
+  const code = (URL_PARAMS.get("code") || "").trim();
+
+  quizActive.classList.add("hidden");
+  quizResult.classList.add("hidden");
+  if (roomCodeBox) roomCodeBox.classList.add("hidden");
+  if (lobby) lobby.classList.remove("hidden");
+
+  if (!code || code.length !== 6) {
+    lobbyTitle.textContent = "Invalid Exam Code";
+    lobbySub.textContent = "Please return to Home and enter a valid 6-digit Exam Code.";
+    lobbyStatusPill.textContent = "⚠️ Missing Exam Code";
+    return;
+  }
+
+  lobbyTitle.textContent = `Loading Exam #${code}...`;
+  lobbySub.textContent = "Verifying your Special UID and fetching questions...";
+  lobbyStatusPill.textContent = "⏳ Connecting to exam server...";
+
+  try {
+    const exam = await fbGet(`exams/${code}`);
+    if (!exam || !Array.isArray(exam.questions) || exam.questions.length === 0) {
+      lobbyTitle.textContent = "Exam Not Found";
+      lobbySub.textContent = "Ask your teacher to verify the 6-digit Exam Code.";
+      lobbyStatusPill.textContent = "⚠️ No active exam with this code";
+      return;
+    }
+
+    const myUid = getStudentUid(studentProfile);
+    if (exam.submissions && exam.submissions[myUid]) {
+      const prev = exam.submissions[myUid];
+      lobbyTitle.textContent = "Exam Already Submitted";
+      lobbySub.textContent = `Exam: ${exam.title || "Online Test"} • UID: ${myUid}`;
+      lobbyStatusPill.textContent = `✅ Your Recorded Score: ${prev.score}/${prev.total} (${prev.accuracy}%)`;
+      return;
+    }
+
+    examState.active = true;
+    examState.code = code;
+    examState.title = exam.title || "Teacher Exam";
+    examState.timeLimitSec = Math.max(60, (parseInt(exam.timeLimitMin, 10) || 10) * 60);
+    examState.submitted = false;
+
+    const formattedQs = exam.questions.map((item) => ({
+      cat: exam.title || exam.dept || "Teacher Exam",
+      diff: "medium",
+      q: item.q,
+      a: item.a,
+      o: item.o
+    }));
+
+    if (lobby) lobby.classList.add("hidden");
+    startQuizWithQuestions(formattedQs);
+
+    // Override timer with countdown for Exam Mode
+    clearInterval(timerInterval);
+    let remaining = examState.timeLimitSec;
+    timerBadge.textContent = `⏳ ${formatTime(remaining)}`;
+    timerInterval = setInterval(() => {
+      remaining--;
+      if (remaining <= 0) {
+        clearInterval(timerInterval);
+        timerBadge.textContent = "⏳ 00:00";
+        if (!examState.submitted) showResult();
+      } else {
+        timerBadge.textContent = `⏳ ${formatTime(remaining)}`;
+      }
+    }, 1000);
+  } catch (e) {
+    lobbyTitle.textContent = "Connection Error";
+    lobbySub.textContent = "Could not load exam. Check your internet connection or Firebase Rules.";
+    lobbyStatusPill.textContent = "⚠️ Network / Permission Error";
+  }
+}
+
 function startQuiz() {
   if (QUIZ_MODE === "battle") {
     initBattleMode();
+  } else if (QUIZ_MODE === "exam") {
+    initExamMode();
   } else {
     startQuizWithQuestions(null);
   }
@@ -2889,6 +2979,24 @@ function showResult() {
     syncMyBattleProgress(true, elapsed);
     const baBox = document.getElementById("battleAnalysisBox");
     if (baBox) baBox.classList.remove("hidden");
+  }
+  if (examState.active && !examState.submitted) {
+    examState.submitted = true;
+    const myUid = getStudentUid(studentProfile);
+    fbPut(`exams/${examState.code}/submissions/${encodeURIComponent(myUid)}`, {
+      uid: myUid,
+      name: studentProfile.name,
+      age: studentProfile.age,
+      gender: studentProfile.gender,
+      semester: studentProfile.semester,
+      department: studentProfile.department,
+      score: score,
+      total: activeQuestions.length,
+      accuracy: percent,
+      timeSec: elapsed,
+      submittedAt: Date.now()
+    }).catch(() => {});
+    if (retakeBtn) retakeBtn.classList.add("hidden");
   }
 
   let badge = "Quiz Explorer";

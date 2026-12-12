@@ -2122,3 +2122,211 @@ body.page-leaving {
   gap: 10px;
   flex-wrap: wrap;
 }
+
+/* ==================== V23: 3-TAB QUIZ MODAL & TEACHER PORTAL ==================== */
+.bq-mode-tabs-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.teacher-main {
+  padding: 28px 16px 60px;
+  max-width: 960px;
+}
+.tp-login-card {
+  max-width: 420px;
+  margin: 40px auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+}
+.tp-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--secondary);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.tp-sub {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin: 4px 0 14px;
+}
+.tp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+.tp-form label,
+.tp-field label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text);
+  display: block;
+  margin-bottom: 4px;
+}
+.tp-form input,
+.tp-field input,
+.tp-field select,
+.tp-search,
+.tp-q-builder input,
+.tp-q-builder select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+}
+.tp-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.tp-tab {
+  flex: 1;
+  min-width: 120px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+.tp-tab.active {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+[data-theme="dark"] .tp-tab.active {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: #FFFFFF;
+}
+.tp-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+}
+.tp-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.tp-head-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tp-search {
+  margin-bottom: 14px;
+}
+.tp-table-wrap {
+  overflow-x: auto;
+}
+.tp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.tp-table th,
+.tp-table td {
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+.tp-table th {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 800;
+}
+.tp-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.tp-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+  margin: 8px 0;
+}
+.tp-q-builder {
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+.tp-q-builder h4 {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+}
+.tp-q-footer {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tp-q-footer select {
+  flex: 1;
+  min-width: 180px;
+}
+.tp-draft-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.tp-draft-item,
+.tp-exam-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.tp-draft-item small {
+  display: block;
+  color: var(--secondary);
+  font-weight: 700;
+}
+.tp-published-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(5, 150, 105, 0.12);
+  border: 1px solid rgba(5, 150, 105, 0.35);
+  color: var(--text);
+  font-size: 0.9rem;
+  text-align: center;
+}
+.tp-exams-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
