@@ -66,13 +66,13 @@
         <button type="button" class="tp-tab" data-tab="results">🏆 Live Results</button>
       </div>
 
-      <!-- TAB 1: STUDENT SPECIAL UID CATALOG -->
+      <!-- TAB 1: EXAM PARTICIPANTS CATALOG & TEMPORARY UID VERIFICATION -->
       <div class="tp-panel" id="tab-catalog">
         <div class="tp-card">
           <div class="tp-card-head">
             <div>
-              <h3>Student Special UID Catalog</h3>
-              <p class="tp-sub" id="catalogCountText">Loading registered students...</p>
+              <h3>Exam Participants Catalog</h3>
+              <p class="tp-sub" id="catalogCountText">Only students who appeared in your created exams appear here.</p>
             </div>
             <div class="tp-head-actions">
               <button type="button" class="btn btn-outline btn-sm" id="refreshCatalogBtn">🔄 Refresh</button>
@@ -80,24 +80,45 @@
             </div>
           </div>
 
-          <input type="text" id="catalogSearch" class="tp-search" placeholder="Search by Special UID (e.g. BQ-...), Name, Department, or Semester..." />
+          <input type="text" id="catalogSearch" class="tp-search" placeholder="Filter exam participants by Name or Subject..." />
 
           <div class="tp-table-wrap">
             <table class="tp-table">
               <thead>
                 <tr>
-                  <th>Special UID</th>
-                  <th>Name</th>
-                  <th>Age / Gender</th>
-                  <th>Semester</th>
-                  <th>Department</th>
-                  <th>Last Active</th>
+                  <th>Student Name</th>
+                  <th>Subject / Exam</th>
+                  <th>Score</th>
+                  <th>Date</th>
                 </tr>
               </thead>
               <tbody id="catalogTbody">
-                <tr><td colspan="6" style="text-align:center;color:var(--muted);">Loading...</td></tr>
+                <tr><td colspan="4" style="text-align:center;color:var(--muted);">Loading exam records...</td></tr>
               </tbody>
             </table>
+          </div>
+        </div>
+
+        <!-- TEMPORARY UID VERIFICATION LOOKUP (AUTO-CLEARS AFTER 4 HOURS) -->
+        <div class="tp-card" style="margin-top:16px;">
+          <div class="tp-card-head">
+            <div>
+              <h3>🔍 Verify Student Special UID</h3>
+              <p class="tp-sub">Check if a Special UID exists and its last active time. Search history auto-clears after <strong>4 hours</strong>.</p>
+            </div>
+            <div class="tp-head-actions">
+              <button type="button" class="btn btn-outline btn-sm hidden" id="clearUidHistoryBtn">🗑️ Clear All Search History</button>
+            </div>
+          </div>
+
+          <div class="bq-join-row" style="margin-bottom:12px;">
+            <input type="text" id="uidLookupInput" placeholder="Enter exact Special UID (e.g. BQ-XXXX-XXXX)" autocomplete="off" style="flex:1;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;" />
+            <button type="button" class="btn btn-primary btn-sm" id="uidLookupBtn">Search UID</button>
+          </div>
+          <p class="bq-modal-err hidden" id="uidLookupErr"></p>
+
+          <div id="uidSearchHistoryWrap">
+            <p style="font-size:0.84rem;color:var(--muted);margin:0;">No recent UID searches. Enter a Special UID above to verify.</p>
           </div>
         </div>
       </div>
@@ -643,52 +664,190 @@
         });
       });
 
-      // ==================== TAB 1: STUDENT CATALOG ====================
+      // ==================== TAB 1: EXAM PARTICIPANTS CATALOG & TEMP UID LOOKUP ====================
       const catalogTbody = document.getElementById("catalogTbody");
       const catalogCountText = document.getElementById("catalogCountText");
       const catalogSearch = document.getElementById("catalogSearch");
+
+      function fmtOnlyDate(ms) {
+        if (!ms) return "-";
+        const d = new Date(ms);
+        return d.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+      }
 
       function renderCatalog() {
         const q = (catalogSearch.value || "").trim().toLowerCase();
         const list = allStudents.filter((s) => {
           if (!q) return true;
-          return [s.uid, s.name, s.department, s.semester, s.gender].some((v) => String(v || "").toLowerCase().includes(q));
+          return [s.name, s.subject, s.examTitle, s.uid].some((v) => String(v || "").toLowerCase().includes(q));
         });
-        catalogCountText.textContent = `Total Registered: ${allStudents.length} • Showing: ${list.length}`;
+        catalogCountText.textContent = `Exam Submissions: ${allStudents.length} • Showing: ${list.length}`;
         if (list.length === 0) {
-          catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);">No students found.</td></tr>';
+          catalogTbody.innerHTML = '<tr><td colspan="4" style="text-align:center;color:var(--muted);">No students have taken any teacher-created exam yet.</td></tr>';
           return;
         }
         catalogTbody.innerHTML = list.map((s) => `
           <tr>
-            <td><strong>${escapeHtml(s.uid)}</strong></td>
-            <td>${escapeHtml(s.name)}</td>
-            <td>${escapeHtml(s.age)} / ${escapeHtml(s.gender)}</td>
-            <td>${escapeHtml(s.semester)}</td>
-            <td>${escapeHtml(s.department)}</td>
-            <td>${fmtDate(s.lastLoginAt || s.updatedAt)}</td>
+            <td><strong>${escapeHtml(s.name)}</strong></td>
+            <td>${escapeHtml(s.subject)}</td>
+            <td><strong>${s.score}/${s.total}</strong></td>
+            <td>${fmtOnlyDate(s.submittedAt)}</td>
           </tr>
         `).join("");
       }
 
       async function loadCatalog() {
-        catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);">Loading catalog...</td></tr>';
+        catalogTbody.innerHTML = '<tr><td colspan="4" style="text-align:center;color:var(--muted);">Loading exam records...</td></tr>';
         try {
-          const data = await fbGet("students");
-          allStudents = data ? Object.values(data).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)) : [];
+          const examsData = (await fbGet("exams")) || {};
+          const records = [];
+          Object.values(examsData).forEach((ex) => {
+            if (!ex || !ex.submissions) return;
+            const subj = ex.title || ex.dept || "Online Exam";
+            Object.values(ex.submissions).forEach((sub) => {
+              records.push({
+                name: sub.name || "Student",
+                uid: sub.uid || "",
+                subject: subj,
+                score: sub.score ?? 0,
+                total: sub.total ?? 0,
+                submittedAt: sub.submittedAt || 0
+              });
+            });
+          });
+          allStudents = records.sort((a, b) => (b.submittedAt || 0) - (a.submittedAt || 0));
           renderCatalog();
         } catch (e) {
-          catalogTbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#B91C1C;">⚠️ Permission error or offline. Please update Firebase Rules.</td></tr>';
+          catalogTbody.innerHTML = '<tr><td colspan="4" style="text-align:center;color:#B91C1C;">⚠️ Could not load exam records. Check connection.</td></tr>';
         }
       }
 
       catalogSearch.addEventListener("input", renderCatalog);
       document.getElementById("refreshCatalogBtn").addEventListener("click", loadCatalog);
       document.getElementById("exportCatalogBtn").addEventListener("click", () => {
-        const rows = [["Special UID", "Name", "Age", "Gender", "Semester", "Department", "Last Active"]];
-        allStudents.forEach((s) => rows.push([s.uid, s.name, s.age, s.gender, s.semester, s.department, fmtDate(s.lastLoginAt || s.updatedAt)]));
-        downloadCSV("bongoquiz-student-catalog.csv", rows);
+        const rows = [["Student Name", "Subject / Exam", "Score", "Total", "Date"]];
+        allStudents.forEach((s) => rows.push([s.name, s.subject, s.score, s.total, fmtOnlyDate(s.submittedAt)]));
+        downloadCSV("bongoquiz-exam-participants.csv", rows);
       });
+
+      // ---- TEMPORARY UID VERIFICATION (AUTO-EXPIRES IN 4 HOURS + MANUAL CLEAR) ----
+      const UID_SEARCH_KEY = "bq_tp_uid_search_v1";
+      const UID_SEARCH_TTL_MS = 4 * 60 * 60 * 1000; // 4 hours auto-clear
+      const uidLookupInput = document.getElementById("uidLookupInput");
+      const uidLookupBtn = document.getElementById("uidLookupBtn");
+      const uidLookupErr = document.getElementById("uidLookupErr");
+      const uidSearchHistoryWrap = document.getElementById("uidSearchHistoryWrap");
+      const clearUidHistoryBtn = document.getElementById("clearUidHistoryBtn");
+
+      function getUidHistory() {
+        try {
+          const raw = localStorage.getItem(UID_SEARCH_KEY);
+          const arr = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(arr)) return [];
+          const now = Date.now();
+          const valid = arr.filter((item) => item && item.searchedAt && (now - item.searchedAt) < UID_SEARCH_TTL_MS);
+          if (valid.length !== arr.length) {
+            localStorage.setItem(UID_SEARCH_KEY, JSON.stringify(valid));
+          }
+          return valid;
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function saveUidHistory(list) {
+        try {
+          localStorage.setItem(UID_SEARCH_KEY, JSON.stringify(list.slice(0, 20)));
+        } catch (e) {}
+      }
+
+      function renderUidHistory() {
+        const list = getUidHistory();
+        if (clearUidHistoryBtn) clearUidHistoryBtn.classList.toggle("hidden", list.length === 0);
+        if (!uidSearchHistoryWrap) return;
+        if (list.length === 0) {
+          uidSearchHistoryWrap.innerHTML = '<p style="font-size:0.84rem;color:var(--muted);margin:0;">No recent UID searches. Enter a Special UID above to verify.</p>';
+          return;
+        }
+        uidSearchHistoryWrap.innerHTML = list.map((item) => {
+          const remMs = Math.max(0, UID_SEARCH_TTL_MS - (Date.now() - item.searchedAt));
+          const remHrs = Math.floor(remMs / 3600000);
+          const remMins = Math.floor((remMs % 3600000) / 60000);
+          if (item.found) {
+            return `
+              <div class="tp-exam-row" style="margin-bottom:8px;">
+                <div>
+                  <strong>✅ ${escapeHtml(item.name)}</strong> <span class="uid-chip">${escapeHtml(item.uid)}</span>
+                  <div class="tp-sub" style="margin:3px 0 0;">Last Active: <strong>${escapeHtml(item.lastActive)}</strong> • Auto-clears in ${remHrs}h ${remMins}m</div>
+                </div>
+              </div>
+            `;
+          }
+          return `
+            <div class="tp-exam-row" style="margin-bottom:8px;">
+              <div>
+                <strong>❌ Not Found</strong> <span class="uid-chip">${escapeHtml(item.uid)}</span>
+                <div class="tp-sub" style="margin:3px 0 0;">No registered student with this UID • Auto-clears in ${remHrs}h ${remMins}m</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      async function handleUidLookup() {
+        const uid = (uidLookupInput.value || "").trim().toUpperCase();
+        if (!uid || uid.length < 4) {
+          uidLookupErr.textContent = "⚠️ Please enter a valid Special UID (e.g. BQ-XXXX-XXXX).";
+          uidLookupErr.classList.remove("hidden");
+          return;
+        }
+        uidLookupErr.classList.add("hidden");
+        uidLookupBtn.disabled = true;
+        uidLookupBtn.textContent = "Checking...";
+        try {
+          const stu = await fbGet("students/" + encodeURIComponent(uid));
+          const hist = getUidHistory().filter((x) => x.uid !== uid);
+          if (stu && stu.name) {
+            hist.unshift({
+              uid: stu.uid || uid,
+              found: true,
+              name: stu.name,
+              lastActive: fmtDate(stu.lastLoginAt || stu.updatedAt),
+              searchedAt: Date.now()
+            });
+          } else {
+            hist.unshift({
+              uid: uid,
+              found: false,
+              searchedAt: Date.now()
+            });
+          }
+          saveUidHistory(hist);
+          uidLookupInput.value = "";
+          renderUidHistory();
+        } catch (e) {
+          uidLookupErr.textContent = "⚠️ Could not verify UID. Check internet connection.";
+          uidLookupErr.classList.remove("hidden");
+        } finally {
+          uidLookupBtn.disabled = false;
+          uidLookupBtn.textContent = "Search UID";
+        }
+      }
+
+      if (uidLookupBtn) uidLookupBtn.addEventListener("click", handleUidLookup);
+      if (uidLookupInput) {
+        uidLookupInput.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") { e.preventDefault(); handleUidLookup(); }
+        });
+      }
+      if (clearUidHistoryBtn) {
+        clearUidHistoryBtn.addEventListener("click", () => {
+          try { localStorage.removeItem(UID_SEARCH_KEY); } catch (e) {}
+          renderUidHistory();
+        });
+      }
+      renderUidHistory();
+      setInterval(renderUidHistory, 60000);
 
       // ==================== TAB 2: CREATE & MANAGE EXAMS ====================
       const qCountBadge = document.getElementById("qCountBadge");
