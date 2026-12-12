@@ -1432,7 +1432,7 @@ function buildFreshRound(dept) {
 // ==================== STUDENT PROFILE ====================
 let studentProfile = { name: "Guest", age: "-", gender: "-", semester: "-", department: "General / Other" };
 try {
-  const saved = sessionStorage.getItem("cp_student_profile");
+  const saved = localStorage.getItem("cp_student_session_v1");
   if (saved) studentProfile = JSON.parse(saved);
 } catch (e) {}
 

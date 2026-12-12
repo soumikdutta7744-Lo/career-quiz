@@ -135,5 +135,20 @@
       });
     })();
   </script>
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("cp_student_session_v1");
+        var data = raw ? JSON.parse(raw) : null;
+        if (data && data.expiresAt && Date.now() < data.expiresAt) {
+          var cta = document.querySelector(".welcome-cta");
+          if (cta) {
+            cta.href = "main.html";
+            cta.textContent = "Continue to Dashboard (" + data.name + ") →";
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>

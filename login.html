@@ -236,6 +236,16 @@
         el.addEventListener("change", clear);
       });
 
+      // If valid 24-hour session already exists, skip login
+      try {
+        const existingRaw = localStorage.getItem("cp_student_session_v1");
+        const existing = existingRaw ? JSON.parse(existingRaw) : null;
+        if (existing && existing.expiresAt && Date.now() < existing.expiresAt) {
+          window.location.replace("main.html");
+          return;
+        }
+      } catch (e) {}
+
       // Check immediately on page open
       checkLockState();
 
@@ -283,8 +293,8 @@
         guard.attempts.push(now);
         saveGuard(guard);
 
-        const student = { name, age: String(age), gender, semester, department };
-        sessionStorage.setItem("cp_student_profile", JSON.stringify(student));
+        const student = { name, age: String(age), gender, semester, department, expiresAt: Date.now() + 24 * 60 * 60 * 1000 };
+        localStorage.setItem("cp_student_session_v1", JSON.stringify(student));
         document.body.classList.add("page-leaving");
         setTimeout(() => window.location.replace("main.html"), 210);
       });

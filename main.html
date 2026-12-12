@@ -30,12 +30,14 @@
     </div>
   </div>
 
+    <!-- 24-HOUR SESSION GUARD -->
   <script>
     (function () {
       try {
-        var raw = sessionStorage.getItem("cp_student_profile");
+        var raw = localStorage.getItem("cp_student_session_v1");
         var data = raw ? JSON.parse(raw) : null;
-        if (!data || !data.name || !data.age || !data.gender || !data.semester || !data.department) {
+        if (!data || !data.name || !data.age || !data.gender || !data.semester || !data.department || !data.expiresAt || Date.now() > data.expiresAt) {
+          localStorage.removeItem("cp_student_session_v1");
           window.location.replace("login.html");
         }
       } catch (e) {
@@ -148,6 +150,7 @@
 
             <div class="student-badge-card">
               <div class="student-badge-info" id="studentBadgeInfo">Loading student profile...</div>
+              <div class="session-pill" id="sessionTimerPill">⏱️ 24h Session Active</div>
               <div class="dept-switch-wrap">
                 <label for="deptSwitcher">Switch Department (Only editable field)</label>
                 <select id="deptSwitcher">
@@ -388,7 +391,7 @@
       // 2. Load Student Profile & Department Switcher
       let student = { name: "Guest", age: "-", gender: "-", semester: "-", department: "General / Other" };
       try {
-        const saved = sessionStorage.getItem("cp_student_profile");
+        const saved = localStorage.getItem("cp_student_session_v1");
         if (saved) student = JSON.parse(saved);
       } catch (e) {}
 
@@ -405,8 +408,26 @@
         switcher.value = student.department;
         switcher.addEventListener("change", () => {
           student.department = switcher.value;
-          try { sessionStorage.setItem("cp_student_profile", JSON.stringify(student)); } catch (e) {}
-          renderBadge();
+          try { localStorage.setItem("cp_student_session_v1", JSON.stringify(student)); } catch (e) {}
+          // Live 24-Hour Session Countdown
+      const sessionPill = document.getElementById("sessionTimerPill");
+      function updateSessionCountdown() {
+        if (!sessionPill || !student.expiresAt) return;
+        const rem = student.expiresAt - Date.now();
+        if (rem <= 0) {
+          localStorage.removeItem("cp_student_session_v1");
+          window.location.replace("login.html");
+          return;
+        }
+        const h = String(Math.floor(rem / 3600000)).padStart(2, "0");
+        const m = String(Math.floor((rem % 3600000) / 60000)).padStart(2, "0");
+        const s = String(Math.floor((rem % 60000) / 1000)).padStart(2, "0");
+        sessionPill.textContent = `⏱️ Session valid: ${h}h ${m}m ${s}s remaining`;
+      }
+      updateSessionCountdown();
+      setInterval(updateSessionCountdown, 1000);
+
+      renderBadge();
         });
       }
       renderBadge();
@@ -440,7 +461,7 @@
       // 4. Logout functionality (works immediately)
       function handleLogout() {
         try {
-          sessionStorage.removeItem("cp_student_profile");
+          localStorage.removeItem("cp_student_session_v1");
         } catch (e) {}
         document.body.classList.add("page-leaving");
         setTimeout(() => window.location.replace("login.html"), 210);

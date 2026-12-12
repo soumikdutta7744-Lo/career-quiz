@@ -784,3 +784,16 @@ body.page-leaving {
   font-size: 0.84rem;
   cursor: pointer;
 }
+
+/* ==================== 24-HOUR SESSION PILL ==================== */
+.session-pill {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: #E8F3EE;
+  color: var(--primary);
+  border: 1px solid #C2DFD3;
+}
