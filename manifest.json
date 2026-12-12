@@ -1,11 +1,11 @@
 {
-  "name": "BongoQuiz — West Bengal & College GK",
-  "short_name": "BongoQuiz",
+  "name": "BongoQuiz-Gk — All India & West Bengal GK",
+  "short_name": "BongoQuiz-Gk",
   "description": "1 Lakh+ Department-Wise West Bengal, India & World GK Quiz for College Students",
   "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#FAF6F0",
-  "theme_color": "#1B4D3E",
+  "background_color": "#F4F9FD",
+  "theme_color": "#2563EB",
   "orientation": "portrait",
   "icons": [
     {

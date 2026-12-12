@@ -3,17 +3,17 @@
 // =========================================================================
 (function () {
   const widgetHTML = `
-    <button type="button" class="ai-fab" id="aiFab" aria-label="Open BongoQuiz AI">
+    <button type="button" class="ai-fab" id="aiFab" aria-label="Open BongoQuiz-Gk AI">
       <span class="ai-fab-icon">✨</span>
-      <span class="ai-fab-label">BongoQuiz AI</span>
+      <span class="ai-fab-label">BongoQuiz-Gk AI</span>
     </button>
 
-    <section class="ai-panel hidden" id="aiPanel" role="dialog" aria-label="BongoQuiz AI Assistant">
+    <section class="ai-panel hidden" id="aiPanel" role="dialog" aria-label="BongoQuiz-Gk AI Assistant">
       <div class="ai-header">
         <div class="ai-title-wrap">
           <span class="ai-dot"></span>
           <div>
-            <h4>BongoQuiz AI</h4>
+            <h4>BongoQuiz-Gk AI</h4>
             <p>Website, West Bengal &amp; India GK Only</p>
           </div>
         </div>
@@ -22,7 +22,7 @@
 
       <div class="ai-messages" id="aiMessages">
         <div class="ai-msg bot">
-          Hi! I am <strong>BongoQuiz AI</strong>. Ask me anything about this website, <strong>20+ College Departments</strong>, <strong>West Bengal GK</strong>, or <strong>India GK</strong>.<br>
+          Hi! I am <strong>BongoQuiz-Gk AI</strong>. Ask me anything about this website, <strong>20+ College Departments</strong>, <strong>West Bengal GK</strong>, or <strong>India GK</strong>.<br>
           <span style="font-size:0.78rem;color:#5C6660;">(Note: Off-topic questions outside GK &amp; this website will be marked Not Valid.)</span>
         </div>
       </div>
@@ -38,7 +38,7 @@
         <input
           type="text"
           id="aiInput"
-          placeholder="Ask about BongoQuiz, WB or India GK..."
+          placeholder="Ask about BongoQuiz-Gk, WB or India GK..."
           maxlength="180"
           autocomplete="off"
           required
@@ -61,7 +61,7 @@
   const KB = [
     {
       keys: ["bongoquiz", "website", "about", "what is this", "purpose", "built for", "site"],
-      ans: "<strong>BongoQuiz</strong> is a Smart West Bengal &amp; College GK platform built for college students. It offers 20+ college departments, a 10,000+ question engine with anti-repeat logic (max 3 repeats), a 24-hour smart session, and instant results."
+      ans: "<strong>BongoQuiz-Gk</strong> is a Smart West Bengal &amp; College GK platform built for college students. It offers 20+ college departments, a 10,000+ question engine with anti-repeat logic (max 3 repeats), a 24-hour smart session, and instant results."
     },
     {
       keys: ["session", "24 hour", "24h", "expire", "load", "stay logged"],
@@ -161,7 +161,7 @@
     },
     {
       keys: ["hi", "hello", "hey", "namaskar", "nomoskar", "help"],
-      ans: "Hello! 👋 Ask me anything about <strong>BongoQuiz</strong>, <strong>West Bengal GK</strong>, <strong>India GK</strong>, or our <strong>20+ College Departments</strong>. (Off-topic questions are not allowed.)"
+      ans: "Hello! 👋 Ask me anything about <strong>BongoQuiz-Gk</strong>, <strong>West Bengal GK</strong>, <strong>India GK</strong>, or our <strong>20+ College Departments</strong>. (Off-topic questions are not allowed.)"
     }
   ];
 
@@ -220,7 +220,7 @@
 
     if (bestMatch && bestScore > 0) return bestMatch.ans;
 
-    return `⚠️ <strong>Not Valid Question:</strong> I am <strong>BongoQuiz AI</strong>. I can only answer questions related to this website, West Bengal GK, India GK, and our 20+ college departments. Outside topics are not allowed.`;
+    return `⚠️ <strong>Not Valid Question:</strong> I am <strong>BongoQuiz-Gk AI</strong>. I can only answer questions related to this website, West Bengal GK, India GK, and our 20+ college departments. Outside topics are not allowed.`;
   }
 
   function addMessage(html, type) {

@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Topic Details — BongoQuiz</title>
+  <title>Topic Details — BongoQuiz-Gk</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#1B4D3E" />
+  <meta name="theme-color" content="#2563EB" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>
+    (function(){try{var m=localStorage.getItem("bq_theme_mode_v1")||"auto";var d=m==="dark"||(m==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light");}catch(e){}})();
+  </script>
+  <script src="theme.js" defer></script>
 
   <!-- MICROSOFT CLARITY (CONNECTED) -->
   <script type="text/javascript">
@@ -41,15 +45,15 @@
       <a href="main.html" class="logo">
         <span class="logo-svg" aria-hidden="true">
           <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="32" cy="34" r="26" fill="#FAF6F0" stroke="#1B4D3E" stroke-width="4"/>
-            <path d="M32 3 C36 9 38 13 35 17 C34 15 33 14 32 13 C31 15 29 16 29 17 C26 13 28 9 32 3 Z" fill="#F5B041"/>
-            <text x="16" y="47" font-family="Georgia, serif" font-weight="900" font-size="36" fill="#1B4D3E">B</text>
-            <path d="M22 36 C21 28 27 23 34 22 C33 29 29 34 22 36 Z" fill="#2E8B57"/>
+            <circle cx="32" cy="34" r="26" fill="#F4F9FD" stroke="#1D4ED8" stroke-width="4"/>
+            <path d="M32 3 C36 9 38 13 35 17 C34 15 33 14 32 13 C31 15 29 16 29 17 C26 13 28 9 32 3 Z" fill="#38BDF8"/>
+            <text x="16" y="47" font-family="Georgia, serif" font-weight="900" font-size="36" fill="#2563EB">B</text>
+            <path d="M22 36 C21 28 27 23 34 22 C33 29 29 34 22 36 Z" fill="#0EA5E9"/>
             <path d="M24 39 L31 46 L48 27" fill="none" stroke="#FAF6F0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#C85A17" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 39 L31 46 L48 27" fill="none" stroke="#0EA5E9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </span>
-        <span class="brand-wordmark">Bongo<span class="accent">Quiz</span></span>
+        <span class="brand-wordmark">BongoQuiz-Gk<span class="accent">-Gk</span></span>
       </a>
       <div class="nav-actions">
         <a href="main.html#categories" class="btn btn-sm btn-outline">← Back to Topics</a>
@@ -229,7 +233,7 @@
       const id = params.get("id") || "arts";
       const data = TOPICS[id] || TOPICS.arts;
 
-      document.title = data.title.replace(/^[^a-zA-Z]+/, "") + " — BongoQuiz";
+      document.title = data.title.replace(/^[^a-zA-Z]+/, "") + " — BongoQuiz-Gk";
       document.getElementById("tdImg").src = data.img;
       document.getElementById("tdImg").alt = data.alt;
       document.getElementById("tdBadge").textContent = data.badge;
@@ -255,7 +259,7 @@
         document.body.classList.add("page-leaving");
         setTimeout(function () {
           window.location.href = href;
-        }, 210);
+        }, 85);
       });
     })();
   </script>

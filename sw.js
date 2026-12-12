@@ -1,4 +1,4 @@
-const CACHE_NAME = "bongoquiz-pwa-v1";
+const CACHE_NAME = "bongoquiz-gk-pwa-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -8,6 +8,7 @@ const CORE_ASSETS = [
   "/topic.html",
   "/style.css",
   "/script.js",
+  "/theme.js",
   "/ai-assistant.js",
   "/favicon.svg",
   "/icon-192.png",

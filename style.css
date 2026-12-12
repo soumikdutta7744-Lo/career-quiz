@@ -1,17 +1,17 @@
 /* ==================== WARM INDIAN NATURAL PALETTE ==================== */
 :root {
-  --bg: #FAF6F0;            /* Warm Ivory / Sandstone Paper */
-  --bg-soft: #F2EAE0;       /* Soft Khadi Cream */
-  --card: #FFFFFF;          /* Crisp Natural White */
-  --border: #E5D9C8;        /* Subtle Earthy Border */
-  --text: #1F2A24;          /* Deep Forest Charcoal */
-  --muted: #5C6660;         /* Muted Slate-Olive */
-  --primary: #1B4D3E;       /* Darjeeling Tea-Garden & Sundarbans Green */
-  --secondary: #C85A17;     /* Bishnupur Terracotta / Saffron */
-  --accent-soft: #FEF3E2;   /* Warm Marigold Tint */
-  --success: #1E7E4E;       /* Natural Leaf Green */
-  --danger: #C0392B;        /* Deep Sindoor Red */
-  --shadow: 0 10px 28px rgba(31, 42, 36, 0.08);
+  --bg: #F4F9FD;            /* Soft Sky Background */
+  --bg-soft: #EBF4FC;       /* Powder Blue Soft Surface */
+  --card: #FFFFFF;          /* Clean Crisp White */
+  --border: #D5E6F5;        /* Soft Sky Border */
+  --text: #1E293B;          /* Deep Slate Text */
+  --muted: #64748B;         /* Calm Slate Muted */
+  --primary: #2563EB;       /* Soft Royal Sky Blue */
+  --secondary: #0EA5E9;     /* Bright Sky Accent */
+  --accent-soft: #E0F2FE;   /* Powder Blue Pill Tint */
+  --success: #059669;       /* Clean Emerald Green */
+  --danger: #DC2626;        /* Crisp Red */
+  --shadow: 0 10px 28px rgba(37, 99, 235, 0.08);
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -40,9 +40,9 @@ body {
 .btn-sm { padding: 8px 16px; font-size: 0.88rem; }
 .btn-lg { padding: 14px 26px; font-size: 1rem; }
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary), #256B56);
+  background: linear-gradient(135deg, var(--primary), #3B82F6);
   color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(27, 77, 62, 0.22);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
 }
 .btn-outline {
   background: #FFFFFF;
@@ -56,7 +56,7 @@ body {
   min-height: 100vh;
   display: flex; align-items: center; justify-content: center;
   padding: 20px 14px;
-  background: linear-gradient(180deg, #FAF6F0 0%, #F1E8DC 100%);
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
 }
 .welcome-wrapper { width: 100%; max-width: 560px; }
 .entry-wrapper { width: 100%; max-width: 520px; }
@@ -74,7 +74,7 @@ body {
 }
 .logo-icon {
   display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
-  background: linear-gradient(135deg, var(--secondary), #E67E22); color: #FFFFFF;
+  background: linear-gradient(135deg, var(--secondary), #38BDF8); color: #FFFFFF;
 }
 .accent { color: var(--secondary); }
 .entry-pill, .hero-pill {
@@ -116,7 +116,7 @@ body {
 .req-star { color: var(--danger); font-weight: 700; }
 .name-input-wrap input, .name-input-wrap select {
   width: 100%; padding: 12px 14px; border-radius: 12px;
-  background: #FAF6F0; border: 1px solid var(--border);
+  background: var(--bg); border: 1px solid var(--border);
   color: var(--text); font-size: 0.95rem; outline: none;
 }
 .name-input-wrap input:focus, .name-input-wrap select:focus { border-color: var(--primary); background: #FFFFFF; }
@@ -205,7 +205,7 @@ body {
 }
 .option-btn.correct { border-color: var(--success); background: #E8F8F0; }
 .option-btn.wrong { border-color: var(--danger); background: #FDEDEC; }
-.option-letter { width: 26px; height: 26px; border-radius: 7px; background: #E5D9C8; color: var(--text); display: grid; place-items: center; font-weight: 700; font-size: 0.82rem; flex-shrink: 0; }
+.option-letter { width: 26px; height: 26px; border-radius: 7px; background: var(--border); color: var(--text); display: grid; place-items: center; font-weight: 700; font-size: 0.82rem; flex-shrink: 0; }
 .option-btn.correct .option-letter { background: var(--success); color: #FFFFFF; }
 .option-btn.wrong .option-letter { background: var(--danger); color: #FFFFFF; }
 .feedback-line { font-size: 0.9rem; font-weight: 600; margin-bottom: 14px; }
@@ -226,7 +226,7 @@ body {
 .result-panel h4 { font-size: 0.96rem; margin-bottom: 10px; color: var(--text); }
 .breakdown-item { margin-bottom: 10px; }
 .breakdown-label { display: flex; justify-content: space-between; font-size: 0.84rem; margin-bottom: 4px; color: var(--text); }
-.breakdown-track { height: 7px; background: #E5D9C8; border-radius: 999px; overflow: hidden; }
+.breakdown-track { height: 7px; background: var(--border); border-radius: 999px; overflow: hidden; }
 .breakdown-fill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--secondary)); }
 .review-list { list-style: none; display: grid; gap: 6px; max-height: 200px; overflow-y: auto; font-size: 0.82rem; color: var(--muted); }
 .review-list li { padding-bottom: 5px; border-bottom: 1px solid var(--border); }
@@ -363,7 +363,7 @@ body {
   background: rgba(255, 255, 255, 0.68) !important;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(27, 77, 62, 0.14) !important;
+  border: 1px solid rgba(37, 99, 235, 0.14) !important;
   box-shadow: 0 8px 24px rgba(31, 42, 36, 0.06);
 }
 
@@ -447,7 +447,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: linear-gradient(160deg, #FAF6F0 0%, #F0E6D8 100%);
+  background: linear-gradient(160deg, var(--bg) 0%, #F0E6D8 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -482,7 +482,7 @@ body {
 
 /* Smooth page exit transition when clicking internal links */
 body {
-  transition: opacity 0.22s ease, transform 0.22s ease;
+  transition: opacity 0.1s ease, transform 0.22s ease;
 }
 body.page-leaving {
   opacity: 0;
@@ -543,7 +543,7 @@ body.page-leaving {
 .topic-link-card:hover {
   transform: translateY(-3px);
   border-color: var(--primary) !important;
-  box-shadow: 0 12px 28px rgba(27, 77, 62, 0.12);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
 }
 .topic-read-more {
   display: inline-block;
@@ -648,17 +648,17 @@ body.page-leaving {
   padding: 12px 18px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.25);
-  background: linear-gradient(135deg, var(--primary), #256B56);
+  background: linear-gradient(135deg, var(--primary), #3B82F6);
   color: #FFFFFF;
   font-weight: 700;
   font-size: 0.9rem;
   cursor: pointer;
-  box-shadow: 0 10px 26px rgba(27, 77, 62, 0.32);
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.32);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 .ai-fab:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(27, 77, 62, 0.38);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.38);
 }
 .ai-fab-icon { font-size: 1.05rem; }
 
@@ -684,7 +684,7 @@ body.page-leaving {
   align-items: center;
   justify-content: space-between;
   padding: 12px 16px;
-  background: linear-gradient(135deg, var(--primary), #256B56);
+  background: linear-gradient(135deg, var(--primary), #3B82F6);
   color: #FFFFFF;
 }
 .ai-title-wrap { display: flex; align-items: center; gap: 10px; }
@@ -800,15 +800,15 @@ body.page-leaving {
 
 /* ==================== DOWNLOAD FOR ANDROID BUTTON ==================== */
 .btn-android {
-  background: linear-gradient(135deg, #C85A17, #E07A2F);
+  background: linear-gradient(135deg, #0EA5E9, #38BDF8);
   color: #FFFFFF;
-  border: 1px solid rgba(200, 90, 23, 0.35);
-  box-shadow: 0 8px 20px rgba(200, 90, 23, 0.24);
+  border: 1px solid rgba(14, 165, 233, 0.35);
+  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.24);
 }
 .btn-android:hover {
-  background: linear-gradient(135deg, #B34D10, #CC6A22);
+  background: linear-gradient(135deg, #0284C7, #0EA5E9);
   transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(200, 90, 23, 0.32);
+  box-shadow: 0 12px 24px rgba(14, 165, 233, 0.32);
 }
 .welcome-android-btn {
   width: 100%;
@@ -843,7 +843,7 @@ body.page-leaving {
   border-radius: 999px;
   background: #FFFFFF;
   color: var(--secondary);
-  border: 1px solid rgba(200, 90, 23, 0.3);
+  border: 1px solid rgba(14, 165, 233, 0.3);
 }
 .history-stats {
   display: grid;
@@ -927,4 +927,110 @@ body.page-leaving {
   margin-top: 8px;
   font-size: 0.8rem;
   font-weight: 600;
+}
+
+/* ==================== THEME 9 SOFT ANDROID BUTTON ==================== */
+.btn-android {
+  background: var(--accent-soft);
+  color: #0369A1;
+  border: 1px solid #BAE6FD;
+  box-shadow: 0 4px 14px rgba(14, 165, 233, 0.12);
+}
+.btn-android:hover {
+  background: #BAE6FD;
+  transform: translateY(-1px);
+}
+
+/* ==================== FLOATING AUTO / LIGHT / DARK TOGGLE ==================== */
+.theme-toggle-btn {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 9990;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+}
+.theme-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+/* ==================== FULL DARK MODE (AUTO SYSTEM + MANUAL) ==================== */
+[data-theme="dark"] {
+  --bg: #0B1120;
+  --bg-soft: #111827;
+  --card: #162032;
+  --border: #26354D;
+  --text: #F1F5F9;
+  --muted: #94A3B8;
+  --primary: #3B82F6;
+  --secondary: #38BDF8;
+  --accent-soft: #172554;
+  --success: #10B981;
+  --danger: #F87171;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] body,
+[data-theme="dark"] .welcome-body,
+[data-theme="dark"] .entry-body {
+  background: linear-gradient(180deg, #0B1120 0%, #0F172A 100%) !important;
+  color: var(--text);
+}
+
+[data-theme="dark"] .navbar,
+[data-theme="dark"] .welcome-card,
+[data-theme="dark"] .entry-card,
+[data-theme="dark"] .quiz-card,
+[data-theme="dark"] .arena-card,
+[data-theme="dark"] .path-card,
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] .h-stat,
+[data-theme="dark"] .history-item,
+[data-theme="dark"] .uid-chip,
+[data-theme="dark"] .wf-item,
+[data-theme="dark"] .intro-splash,
+[data-theme="dark"] .ai-drawer {
+  background: var(--card) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+[data-theme="dark"] .btn-outline {
+  background: transparent;
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+[data-theme="dark"] .btn-android {
+  background: #1E293B;
+  color: #38BDF8;
+  border-color: #334155;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  background: #0F172A !important;
+  color: #F1F5F9 !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .option-btn {
+  background: #1E293B !important;
+  color: #F1F5F9 !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .entry-pill,
+[data-theme="dark"] .hero-pill {
+  background: #172554 !important;
+  color: #7DD3FC !important;
 }

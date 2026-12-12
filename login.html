@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Student Login — BongoQuiz</title>
+  <title>Student Login — BongoQuiz-Gk</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#1B4D3E" />
+  <meta name="theme-color" content="#2563EB" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <link rel="stylesheet" href="style.css" />
+  <script>
+    (function(){try{var m=localStorage.getItem("bq_theme_mode_v1")||"auto";var d=m==="dark"||(m==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light");}catch(e){}})();
+  </script>
+  <script src="theme.js" defer></script>
   <!-- MICROSOFT CLARITY (CONNECTED) -->
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -24,25 +28,25 @@
       <div class="brand-crest" aria-hidden="true">
         <svg viewBox="0 0 120 112" xmlns="http://www.w3.org/2000/svg">
           <!-- Terracotta Bengal Temple Arch -->
-          <path d="M22 72 L22 46 Q22 24 60 8 Q98 24 98 46 L98 72" fill="none" stroke="#C85A17" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M28 70 L28 48 Q28 29 60 15 Q92 29 92 48 L92 70" fill="none" stroke="#F5B041" stroke-width="2" stroke-linecap="round"/>
+          <path d="M22 72 L22 46 Q22 24 60 8 Q98 24 98 46 L98 72" fill="none" stroke="#0EA5E9" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M28 70 L28 48 Q28 29 60 15 Q92 29 92 48 L92 70" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
           <!-- Small Gold Star -->
-          <path d="M60 20 L62 25 L67 27 L62 29 L60 34 L58 29 L53 27 L58 25 Z" fill="#F5B041"/>
+          <path d="M60 20 L62 25 L67 27 L62 29 L60 34 L58 29 L53 27 L58 25 Z" fill="#38BDF8"/>
           <!-- Bold Serif B -->
-          <text x="36" y="75" font-family="Georgia, serif" font-weight="900" font-size="50" fill="#1B4D3E">B</text>
+          <text x="36" y="75" font-family="Georgia, serif" font-weight="900" font-size="50" fill="#2563EB">B</text>
           <!-- Tea-garden Green Leaf -->
-          <path d="M44 59 C43 47 52 40 62 39 C60 49 54 56 44 59 Z" fill="#2E8B57"/>
+          <path d="M44 59 C43 47 52 40 62 39 C60 49 54 56 44 59 Z" fill="#0EA5E9"/>
           <!-- Terracotta Checkmark -->
           <path d="M47 64 L57 74 L84 46" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M47 64 L57 74 L84 46" fill="none" stroke="#C85A17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M47 64 L57 74 L84 46" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- Open Book Base -->
-          <path d="M16 74 Q38 69 60 80 Q82 69 104 74 L108 94 Q82 88 60 98 Q38 88 12 94 Z" fill="#FAF6F0" stroke="#1B4D3E" stroke-width="3.5" stroke-linejoin="round"/>
-          <line x1="60" y1="80" x2="60" y2="98" stroke="#1B4D3E" stroke-width="3.5"/>
-          <path d="M10 96 Q36 91 60 102 Q84 91 110 96" fill="none" stroke="#1B4D3E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M16 74 Q38 69 60 80 Q82 69 104 74 L108 94 Q82 88 60 98 Q38 88 12 94 Z" fill="#F4F9FD" stroke="#1D4ED8" stroke-width="3.5" stroke-linejoin="round"/>
+          <line x1="60" y1="80" x2="60" y2="98" stroke="#1D4ED8" stroke-width="3.5"/>
+          <path d="M10 96 Q36 91 60 102 Q84 91 110 96" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round"/>
         </svg>
       </div>
       <div class="entry-brand brand-wordmark">
-        <span>Bongo<span class="accent">Quiz</span></span>
+        <span>BongoQuiz-Gk<span class="accent">-Gk</span></span>
       </div>
 
       <div class="entry-pill">
@@ -51,7 +55,7 @@
 
       <h1>Enter <span class="gradient-text">Student Details</span></h1>
       <p class="entry-sub">
-        This is a <strong>1 Lakh+ Department-Wise West Bengal &amp; GK Quiz</strong>. Fill in all mandatory details below to enter the main website.
+        This is a <strong>1 Lakh+ Department-Wise All India &amp; West Bengal GK Quiz</strong>. Fill in all mandatory details below to enter the main website.
       </p>
 
       <form id="entryForm" novalidate>
@@ -321,7 +325,7 @@
         document.body.classList.add("page-leaving");
         setTimeout(function () {
           window.location.href = href;
-        }, 210);
+        }, 85);
       });
     })();
   </script>
