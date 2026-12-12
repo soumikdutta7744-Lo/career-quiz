@@ -2113,3 +2113,12 @@ body.page-leaving {
     padding: 6px 10px;
   }
 }
+
+/* ==================== V22: FOOTER FEEDBACK & COPYRIGHT ACTION ROW ==================== */
+.footer-action-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}

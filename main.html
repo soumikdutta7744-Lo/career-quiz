@@ -458,7 +458,8 @@
     <div class="footer-bottom">
       <div class="container">
         <p>© 2026 BongoQuiz-Gk • <strong>Built for College Students to Improve GK</strong> • All Rights Reserved.</p>
-        <p class="copyright-row">
+        <p class="copyright-row footer-action-row">
+          <button type="button" class="copyright-btn" id="footerFeedbackBtn">💬 Give Feedback</button>
           <button type="button" class="copyright-btn" id="copyrightBtn">⚖️ Copyright &amp; Content Claim Policy</button>
         </p>
       </div>
@@ -783,7 +784,7 @@
           localStorage.removeItem("cp_student_session_v1");
         } catch (e) {}
         document.body.classList.add("page-leaving");
-        setTimeout(() => window.location.replace("login.html"), 210);
+        setTimeout(() => window.location.replace("index.html"), 210);
       }
       const navLogoutBtn = document.getElementById("navLogoutBtn");
       const cardLogoutBtn = document.getElementById("cardLogoutBtn");
@@ -1222,6 +1223,118 @@
           lastY = y;
         }
       }, { passive: true });
+    })();
+  </script>
+
+
+  <!-- ==================== HOME FEEDBACK MODAL (OPENED FROM FOOTER) ==================== -->
+  <div class="bq-modal-backdrop hidden" id="homeFeedbackModal" role="dialog" aria-modal="true" aria-labelledby="homeFbTitle">
+    <div class="bq-modal-card">
+      <div class="bq-modal-head">
+        <h3 id="homeFbTitle">💬 Share Your Feedback</h3>
+        <button type="button" class="bq-modal-close" id="closeHomeFbModal" aria-label="Close">✕</button>
+      </div>
+      <p class="fb-sub" style="margin-top:0;">How is your experience with BongoQuiz-Gk? Tell us what we can improve!</p>
+
+      <div class="rating-row" id="homeRatingRow" style="margin:12px 0;">
+        <button type="button" class="rate-btn" data-rate="1">😞 1</button>
+        <button type="button" class="rate-btn" data-rate="2">😐 2</button>
+        <button type="button" class="rate-btn" data-rate="3">🙂 3</button>
+        <button type="button" class="rate-btn" data-rate="4">😊 4</button>
+        <button type="button" class="rate-btn active" data-rate="5">🤩 5</button>
+      </div>
+
+      <textarea
+        id="homeFeedbackText"
+        rows="3"
+        maxlength="300"
+        placeholder="Write your suggestion, bug report, or feature idea..."
+        style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:0.9rem;resize:vertical;margin-bottom:12px;"
+      ></textarea>
+
+      <button type="button" class="btn btn-primary bq-full-btn" id="submitHomeFbBtn">
+        Send Feedback ✉️
+      </button>
+      <p class="fb-status hidden" id="homeFbStatus" style="margin-top:10px;text-align:center;"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SHEET_URL = "https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec";
+      const openBtn = document.getElementById("footerFeedbackBtn");
+      const modal = document.getElementById("homeFeedbackModal");
+      const closeBtn = document.getElementById("closeHomeFbModal");
+      const ratingRow = document.getElementById("homeRatingRow");
+      const fbText = document.getElementById("homeFeedbackText");
+      const submitBtn = document.getElementById("submitHomeFbBtn");
+      const statusEl = document.getElementById("homeFbStatus");
+      let selectedRating = "5";
+
+      function openFb() {
+        if (!modal) return;
+        modal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        if (statusEl) statusEl.classList.add("hidden");
+        if (submitBtn) submitBtn.disabled = false;
+      }
+      function closeFb() {
+        if (!modal) return;
+        modal.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      if (openBtn) openBtn.addEventListener("click", openFb);
+      if (closeBtn) closeBtn.addEventListener("click", closeFb);
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeFb();
+        });
+      }
+
+      if (ratingRow) {
+        ratingRow.querySelectorAll(".rate-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            ratingRow.querySelectorAll(".rate-btn").forEach(function (b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            selectedRating = btn.dataset.rate || "5";
+          });
+        });
+      }
+
+      if (submitBtn) {
+        submitBtn.addEventListener("click", function () {
+          let student = { name: "Guest", department: "General" };
+          try {
+            const raw = localStorage.getItem("cp_student_session_v1");
+            if (raw) student = JSON.parse(raw);
+          } catch (e) {}
+
+          const comment = (fbText && fbText.value ? fbText.value.trim() : "") || "(No text comment)";
+          submitBtn.disabled = true;
+
+          try {
+            fetch(SHEET_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                name: `[HOME FEEDBACK] ${student.name} (${student.department})`,
+                topCareer: `Rating: ${selectedRating}/5`,
+                timeTaken: "-",
+                breakdown: "Footer Feedback",
+                answersSummary: comment
+              })
+            });
+          } catch (e) {}
+
+          if (fbText) fbText.value = "";
+          if (statusEl) {
+            statusEl.textContent = "✅ Thank you! Your feedback has been saved.";
+            statusEl.classList.remove("hidden");
+          }
+        });
+      }
     })();
   </script>
 
