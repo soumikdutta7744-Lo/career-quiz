@@ -588,6 +588,23 @@
         const now = Date.now();
         const session = { name: tName, loginAt: now, expiresAt: now + SESSION_DURATION_MS };
         try { localStorage.setItem(SESSION_KEY, JSON.stringify(session)); } catch (err) {}
+
+        // Log Teacher Login to Google Sheet (non-blocking)
+        try {
+          fetch("https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec", {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              name: `[TEACHER LOGIN] ${tName}`,
+              topCareer: "Teacher Portal (48h Session)",
+              timeTaken: fmtDate(now),
+              breakdown: "Teacher Sign In",
+              answersSummary: `Logged in at ${fmtDate(now)}`
+            })
+          });
+        } catch (err) {}
+
         loginErr.classList.add("hidden");
         unlockPortal(session);
       });
