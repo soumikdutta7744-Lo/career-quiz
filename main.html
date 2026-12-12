@@ -41,22 +41,6 @@
       } catch (e) {
         window.location.replace("login.html");
       }
-
-      // 6. Smooth scroll-reveal for Topic Cards
-      const revealCards = document.querySelectorAll(".reveal-card");
-      if ("IntersectionObserver" in window && revealCards.length) {
-        const revObs = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              revObs.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        revealCards.forEach((c) => revObs.observe(c));
-      } else {
-        revealCards.forEach((c) => c.classList.add("is-visible"));
-      }
     })();
   </script>
 </head>
@@ -212,7 +196,7 @@
         </div>
 
         <div class="paths-grid">
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Book_shelves_in_Library.jpg?width=640"
@@ -228,7 +212,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum,_Kolkata,_India.jpg?width=640"
@@ -244,7 +228,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_equipment_of_modern_chemistry_classroom.jpg?width=640"
@@ -260,7 +244,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Programming_code.jpg?width=640"
@@ -276,7 +260,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Business_newspaper_(Unsplash).jpg?width=640"
@@ -292,7 +276,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Darjeeling,_India,_Tea_plantation.jpg?width=640"
@@ -308,7 +292,7 @@
             </div>
           </article>
 
-          <article class="path-card glass-card reveal-card">
+          <article class="path-card glass-card topic-fade">
             <div class="topic-thumb">
               <img
                 src="https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Memorial_-_Kolkata.jpg?width=640"
@@ -473,12 +457,9 @@
 
   <script>
     (function () {
-      // Reset opacity if user navigates back via browser Back button (bfcache)
       window.addEventListener("pageshow", function () {
         document.body.classList.remove("page-leaving");
       });
-
-      // Smooth fade-out on internal page links (.html)
       document.addEventListener("click", function (e) {
         const link = e.target.closest("a[href]");
         if (!link) return;

@@ -508,15 +508,9 @@ body.page-leaving {
 .wf-item:nth-child(2), .stat-box:nth-child(2) { animation-delay: 0.16s; }
 .wf-item:nth-child(3), .stat-box:nth-child(3) { animation-delay: 0.24s; }
 
-/* Smooth scroll-reveal for Topic Cards on main.html */
-.reveal-card {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.reveal-card.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+/* Safe smooth entrance for Topic Cards (never stuck invisible) */
+.topic-fade {
+  animation: pageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 /* Smooth quiz question & result transitions */
