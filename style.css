@@ -797,3 +797,20 @@ body.page-leaving {
   color: var(--primary);
   border: 1px solid #C2DFD3;
 }
+
+/* ==================== DOWNLOAD FOR ANDROID BUTTON ==================== */
+.btn-android {
+  background: linear-gradient(135deg, #C85A17, #E07A2F);
+  color: #FFFFFF;
+  border: 1px solid rgba(200, 90, 23, 0.35);
+  box-shadow: 0 8px 20px rgba(200, 90, 23, 0.24);
+}
+.btn-android:hover {
+  background: linear-gradient(135deg, #B34D10, #CC6A22);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(200, 90, 23, 0.32);
+}
+.welcome-android-btn {
+  width: 100%;
+  margin-top: 10px;
+}
