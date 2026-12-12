@@ -1,4 +1,4 @@
-const CACHE_NAME = "bongoquiz-gk-pwa-v12";
+const CACHE_NAME = "bongoquiz-gk-pwa-v13";
 const CORE_ASSETS = [
   "/",
   "/index.html",
