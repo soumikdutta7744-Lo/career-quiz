@@ -2462,7 +2462,7 @@ function generateGlobalGK(diff) {
 }
 
 // ==================== BUILD 10-QUESTION ROUND: 5 EASY (50%) + 3 MEDIUM (30%) + 2 HARD (20%) ====================
-function buildFreshRound(dept) {
+function buildFreshRound(dept, level = "mix") {
   const counts = getRepeatCounts();
   const bank = deptBanks[dept] || deptBanks["General / Other"];
   const picked = [];
@@ -2507,11 +2507,20 @@ function buildFreshRound(dept) {
     }
   }
 
-  // Strict 50% Easy (5) | 30% Medium (3) | 20% Hard (2)
-  // 70% Department-focused (7 questions) + 30% WB/India/World GK (3 questions)
-  pickByDifficulty("easy", 5, 4);
-  pickByDifficulty("medium", 3, 2);
-  pickByDifficulty("hard", 2, 1);
+  // Level-based question distribution
+  const lv = String(level || "mix").toLowerCase();
+  if (lv === "normal" || lv === "easy") {
+    pickByDifficulty("easy", 10, 7);
+  } else if (lv === "medium") {
+    pickByDifficulty("medium", 10, 7);
+  } else if (lv === "hard") {
+    pickByDifficulty("hard", 10, 7);
+  } else {
+    // Mix: 50% Easy (5) | 30% Medium (3) | 20% Hard (2)
+    pickByDifficulty("easy", 5, 4);
+    pickByDifficulty("medium", 3, 2);
+    pickByDifficulty("hard", 2, 1);
+  }
 
   recordShownQuestions(picked);
   return shuffle(picked);
@@ -2567,8 +2576,231 @@ function formatTime(sec) {
   return `${m}:${s}`;
 }
 
-function startQuiz() {
-  activeQuestions = buildFreshRound(studentProfile.department);
+const URL_PARAMS = new URLSearchParams(window.location.search);
+const QUIZ_MODE = URL_PARAMS.get("mode") || "solo";
+const QUIZ_LEVEL = URL_PARAMS.get("level") || "mix";
+const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";
+
+let battleState = {
+  active: false,
+  roomCode: null,
+  role: null, // "host" | "guest"
+  pollTimer: null
+};
+
+async function fbGet(path) {
+  const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`);
+  if (!res.ok) throw new Error("Firebase GET failed");
+  return await res.json();
+}
+async function fbPut(path, data) {
+  const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data)
+  });
+  if (!res.ok) throw new Error("Firebase PUT failed");
+  return await res.json();
+}
+async function fbPatch(path, data) {
+  const res = await fetch(`${FIREBASE_DB_URL}/${path}.json`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data)
+  });
+  if (!res.ok) throw new Error("Firebase PATCH failed");
+  return await res.json();
+}
+
+function syncMyBattleProgress(isDone, elapsedSec) {
+  if (!battleState.active || !battleState.roomCode || !battleState.role) return;
+  const answered = userLog.length;
+  const acc = answered > 0 ? Math.round((score / answered) * 100) : 0;
+  fbPatch(`rooms/${battleState.roomCode}/${battleState.role}`, {
+    score: score,
+    qIndex: answered,
+    done: !!isDone,
+    timeSec: elapsedSec || Math.max(1, Math.floor((Date.now() - quizStartTime) / 1000)),
+    accuracy: acc
+  }).catch(() => {});
+}
+
+function updateBattleUI(room) {
+  if (!room) return;
+  const myRole = battleState.role;
+  const oppRole = myRole === "host" ? "guest" : "host";
+  const me = room[myRole] || { name: studentProfile.name, score: 0, qIndex: 0, done: false, timeSec: 0, accuracy: 0 };
+  const opp = room[oppRole] || { name: "Waiting...", score: 0, qIndex: 0, done: false, timeSec: 0, accuracy: 0 };
+  const totalQ = (room.questions && room.questions.length) || 10;
+
+  const hudMeName = document.getElementById("hudMeName");
+  const hudMeScore = document.getElementById("hudMeScore");
+  const hudMeBar = document.getElementById("hudMeBar");
+  const hudMeProg = document.getElementById("hudMeProg");
+  const hudOppName = document.getElementById("hudOppName");
+  const hudOppScore = document.getElementById("hudOppScore");
+  const hudOppBar = document.getElementById("hudOppBar");
+  const hudOppProg = document.getElementById("hudOppProg");
+
+  if (hudMeName) hudMeName.textContent = me.name + " (You)";
+  if (hudMeScore) hudMeScore.textContent = `${me.score}/${totalQ}`;
+  if (hudMeBar) hudMeBar.style.width = `${Math.round((me.qIndex / totalQ) * 100)}%`;
+  if (hudMeProg) hudMeProg.textContent = me.done ? "✅ Finished" : `Q ${Math.min(me.qIndex + 1, totalQ)}/${totalQ}`;
+
+  if (hudOppName) hudOppName.textContent = opp.name;
+  if (hudOppScore) hudOppScore.textContent = `${opp.score}/${totalQ}`;
+  if (hudOppBar) hudOppBar.style.width = `${Math.round((opp.qIndex / totalQ) * 100)}%`;
+  if (hudOppProg) hudOppProg.textContent = opp.done ? "✅ Finished" : `Q ${Math.min(opp.qIndex + 1, totalQ)}/${totalQ}`;
+
+  // Update Post-Match Real-Time Analysis if result screen is visible
+  const baBox = document.getElementById("battleAnalysisBox");
+  if (baBox && !quizResult.classList.contains("hidden")) {
+    baBox.classList.remove("hidden");
+    document.getElementById("baMeHead").textContent = me.name + " (You)";
+    document.getElementById("baOppHead").textContent = opp.name;
+    document.getElementById("baMeScore").textContent = `${me.score}/${totalQ}`;
+    document.getElementById("baOppScore").textContent = `${opp.score}/${totalQ}`;
+    document.getElementById("baMeAcc").textContent = `${me.accuracy || 0}%`;
+    document.getElementById("baOppAcc").textContent = `${opp.accuracy || 0}%`;
+    document.getElementById("baMeTime").textContent = formatTime(me.timeSec || 0);
+    document.getElementById("baOppTime").textContent = opp.done ? formatTime(opp.timeSec || 0) : "Playing...";
+    document.getElementById("baMeSpeed").textContent = ((me.timeSec || 0) / totalQ).toFixed(1) + "s";
+    document.getElementById("baOppSpeed").textContent = opp.done ? (((opp.timeSec || 0) / totalQ).toFixed(1) + "s") : "...";
+
+    const banner = document.getElementById("baWinnerBanner");
+    if (!opp.done) {
+      banner.textContent = `⏳ Waiting for ${opp.name} to finish... (Live: Q ${Math.min(opp.qIndex + 1, totalQ)}/${totalQ} • Score ${opp.score})`;
+      banner.className = "ba-winner-banner waiting";
+    } else {
+      clearInterval(battleState.pollTimer);
+      if (me.score > opp.score || (me.score === opp.score && me.timeSec < opp.timeSec)) {
+        banner.textContent = `🏆 You Won the 1v1 Battle! (${me.score} vs ${opp.score})`;
+        banner.className = "ba-winner-banner win";
+      } else if (me.score < opp.score || (me.score === opp.score && me.timeSec > opp.timeSec)) {
+        banner.textContent = `🥈 ${opp.name} Won! (${opp.score} vs ${me.score})`;
+        banner.className = "ba-winner-banner lose";
+      } else {
+        banner.textContent = `🤝 Exact Tie! Both scored ${me.score}/${totalQ}`;
+        banner.className = "ba-winner-banner tie";
+      }
+    }
+  }
+}
+
+function startBattlePolling() {
+  clearInterval(battleState.pollTimer);
+  battleState.pollTimer = setInterval(async () => {
+    try {
+      const room = await fbGet(`rooms/${battleState.roomCode}`);
+      updateBattleUI(room);
+    } catch (e) {}
+  }, 1500);
+}
+
+async function initBattleMode() {
+  const lobby = document.getElementById("battleLobby");
+  const lobbyTitle = document.getElementById("lobbyTitle");
+  const lobbySub = document.getElementById("lobbySub");
+  const roomCodeBox = document.getElementById("roomCodeBox");
+  const roomCodeDigits = document.getElementById("roomCodeDigits");
+  const lobbyStatusPill = document.getElementById("lobbyStatusPill");
+  const copyRoomCodeBtn = document.getElementById("copyRoomCodeBtn");
+  const shareRoomLinkBtn = document.getElementById("shareRoomLinkBtn");
+  const hud = document.getElementById("liveBattleHud");
+
+  quizActive.classList.add("hidden");
+  quizResult.classList.add("hidden");
+  lobby.classList.remove("hidden");
+
+  const action = URL_PARAMS.get("action") || "create";
+
+  if (action === "create") {
+    const code = String(Math.floor(100000 + Math.random() * 900000));
+    const roundQs = buildFreshRound(studentProfile.department, QUIZ_LEVEL);
+    battleState.active = true;
+    battleState.roomCode = code;
+    battleState.role = "host";
+
+    try {
+      await fbPut(`rooms/${code}`, {
+        status: "waiting",
+        level: QUIZ_LEVEL,
+        dept: studentProfile.department,
+        createdAt: Date.now(),
+        questions: roundQs,
+        host: { name: studentProfile.name, dept: studentProfile.department, score: 0, qIndex: 0, done: false, timeSec: 0, accuracy: 0 }
+      });
+
+      lobbyTitle.textContent = `Room Ready (${QUIZ_LEVEL.toUpperCase()} Level)`;
+      roomCodeDigits.textContent = code;
+      roomCodeBox.classList.remove("hidden");
+      lobbyStatusPill.textContent = "⏳ Waiting for your friend to join...";
+
+      copyRoomCodeBtn.onclick = () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(code);
+        copyRoomCodeBtn.textContent = "✅ Code Copied!";
+        setTimeout(() => (copyRoomCodeBtn.textContent = "📋 Copy Code"), 2000);
+      };
+      shareRoomLinkBtn.onclick = () => {
+        const inviteUrl = `${window.location.origin}/quiz.html?mode=battle&action=join&room=${code}`;
+        if (navigator.clipboard) navigator.clipboard.writeText(inviteUrl);
+        shareRoomLinkBtn.textContent = "✅ Link Copied!";
+        setTimeout(() => (shareRoomLinkBtn.textContent = "🔗 Copy Invite Link"), 2000);
+      };
+
+      // Poll until guest joins
+      battleState.pollTimer = setInterval(async () => {
+        try {
+          const room = await fbGet(`rooms/${code}`);
+          if (room && room.status === "playing" && room.guest) {
+            clearInterval(battleState.pollTimer);
+            lobby.classList.add("hidden");
+            hud.classList.remove("hidden");
+            startQuizWithQuestions(room.questions);
+            updateBattleUI(room);
+            startBattlePolling();
+          }
+        } catch (e) {}
+      }, 1500);
+    } catch (e) {
+      lobbyTitle.textContent = "Connection Error";
+      lobbyStatusPill.textContent = "⚠️ Could not connect to Firebase. Check internet & try again.";
+    }
+  } else {
+    const code = (URL_PARAMS.get("room") || "").trim();
+    lobbyTitle.textContent = `Joining Room #${code}...`;
+    lobbySub.textContent = "Syncing exact same questions with your friend...";
+    try {
+      const room = await fbGet(`rooms/${code}`);
+      if (!room || !room.questions) {
+        lobbyTitle.textContent = "Room Not Found";
+        lobbyStatusPill.textContent = "⚠️ Invalid or expired 6-digit Room Code.";
+        return;
+      }
+      battleState.active = true;
+      battleState.roomCode = code;
+      battleState.role = "guest";
+
+      await fbPatch(`rooms/${code}`, {
+        status: "playing",
+        guest: { name: studentProfile.name, dept: studentProfile.department, score: 0, qIndex: 0, done: false, timeSec: 0, accuracy: 0 }
+      });
+
+      lobby.classList.add("hidden");
+      hud.classList.remove("hidden");
+      startQuizWithQuestions(room.questions);
+      const freshRoom = await fbGet(`rooms/${code}`);
+      updateBattleUI(freshRoom);
+      startBattlePolling();
+    } catch (e) {
+      lobbyTitle.textContent = "Could Not Join Room";
+      lobbyStatusPill.textContent = "⚠️ Network error. Please check your connection.";
+    }
+  }
+}
+
+function startQuizWithQuestions(preloadedQuestions) {
+  activeQuestions = preloadedQuestions || buildFreshRound(studentProfile.department, QUIZ_LEVEL);
   currentIdx = 0;
   score = 0;
   userLog = [];
@@ -2586,6 +2818,14 @@ function startQuiz() {
   if (submitFeedbackBtn) submitFeedbackBtn.disabled = false;
   if (feedbackText) feedbackText.value = "";
   renderQuestion();
+}
+
+function startQuiz() {
+  if (QUIZ_MODE === "battle") {
+    initBattleMode();
+  } else {
+    startQuizWithQuestions(null);
+  }
 }
 
 function renderQuestion() {
@@ -2638,12 +2878,18 @@ function handleAnswer(clickedBtn, chosen, item) {
   userLog.push({ q: item.q, chosen, correct: item.a, ok: isCorrect, diff: item.diff });
   liveScorePill.textContent = `Score: ${score}`;
   nextBtn.disabled = false;
+  syncMyBattleProgress(false);
 }
 
 function showResult() {
   clearInterval(timerInterval);
   const elapsed = Math.max(1, Math.floor((Date.now() - quizStartTime) / 1000));
   const percent = Math.round((score / activeQuestions.length) * 100);
+  if (battleState.active) {
+    syncMyBattleProgress(true, elapsed);
+    const baBox = document.getElementById("battleAnalysisBox");
+    if (baBox) baBox.classList.remove("hidden");
+  }
 
   let badge = "Quiz Explorer";
   let icon = "📘";

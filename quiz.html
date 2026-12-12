@@ -64,6 +64,39 @@
     <div class="container">
       <div class="quiz-card" id="quizCard">
 
+        <!-- 1v1 Live Battle Waiting Lobby -->
+        <div class="battle-lobby hidden" id="battleLobby">
+          <div class="result-badge">⚔️ 1v1 LIVE REAL-TIME BATTLE</div>
+          <h3 id="lobbyTitle">Creating Live Room...</h3>
+          <p class="lobby-sub" id="lobbySub">Share this 6-digit code with your friend (nearby or anywhere).</p>
+
+          <div class="room-code-box hidden" id="roomCodeBox">
+            <span class="room-code-digits" id="roomCodeDigits">------</span>
+            <div class="room-code-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="copyRoomCodeBtn">📋 Copy Code</button>
+              <button type="button" class="btn btn-android btn-sm" id="shareRoomLinkBtn">🔗 Copy Invite Link</button>
+            </div>
+          </div>
+
+          <div class="lobby-status-pill" id="lobbyStatusPill">⏳ Connecting to live server...</div>
+          <a href="main.html" class="btn btn-outline btn-sm" style="margin-top:14px;">← Cancel &amp; Return Home</a>
+        </div>
+
+        <!-- Live Opponent HUD (Visible only in 1v1 Battle) -->
+        <div class="battle-hud hidden" id="liveBattleHud">
+          <div class="hud-player">
+            <div class="hud-top"><strong id="hudMeName">You</strong><span id="hudMeScore">0/10</span></div>
+            <div class="hud-bar"><div class="hud-fill me" id="hudMeBar" style="width:0%"></div></div>
+            <small id="hudMeProg">Q 1/10</small>
+          </div>
+          <div class="hud-vs">VS</div>
+          <div class="hud-player">
+            <div class="hud-top"><strong id="hudOppName">Opponent</strong><span id="hudOppScore">0/10</span></div>
+            <div class="hud-bar"><div class="hud-fill opp" id="hudOppBar" style="width:0%"></div></div>
+            <small id="hudOppProg">Q 1/10</small>
+          </div>
+        </div>
+
         <!-- Active Quiz Screen (Auto-starts!) -->
         <div class="quiz-active" id="quizActive">
           <div class="quiz-top">
@@ -92,6 +125,38 @@
           <h3 class="result-title" id="resultTitle">8 / 10 (80%)</h3>
           <p class="result-meta" id="resultMeta"></p>
           <p class="result-desc" id="resultDesc"></p>
+
+          <!-- Real-Time 1v1 Battle Analysis (Visible only in 1v1 Battle) -->
+          <div class="battle-analysis hidden" id="battleAnalysisBox">
+            <div class="ba-winner-banner" id="baWinnerBanner">⏳ Waiting for opponent to finish...</div>
+            <div class="ba-table">
+              <div class="ba-row ba-head">
+                <span>Metric</span>
+                <span id="baMeHead">You</span>
+                <span id="baOppHead">Opponent</span>
+              </div>
+              <div class="ba-row">
+                <span>Score</span>
+                <strong id="baMeScore">-</strong>
+                <strong id="baOppScore">-</strong>
+              </div>
+              <div class="ba-row">
+                <span>Accuracy</span>
+                <strong id="baMeAcc">-</strong>
+                <strong id="baOppAcc">-</strong>
+              </div>
+              <div class="ba-row">
+                <span>Time Taken</span>
+                <strong id="baMeTime">-</strong>
+                <strong id="baOppTime">-</strong>
+              </div>
+              <div class="ba-row">
+                <span>Avg / Question</span>
+                <strong id="baMeSpeed">-</strong>
+                <strong id="baOppSpeed">-</strong>
+              </div>
+            </div>
+          </div>
 
           <div class="result-grid">
             <div class="result-panel">

@@ -791,5 +791,164 @@
       });
     }
   </script>
+
+  <!-- ==================== QUIZ MODE & LEVEL SELECTION POP-UP MODAL ==================== -->
+  <div class="bq-modal-backdrop hidden" id="quizSetupModal" role="dialog" aria-modal="true" aria-labelledby="bqModalTitle">
+    <div class="bq-modal-card">
+      <div class="bq-modal-head">
+        <h3 id="bqModalTitle">🎯 Choose Quiz Mode &amp; Level</h3>
+        <button type="button" class="bq-modal-close" id="closeQuizModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="bq-mode-tabs">
+        <button type="button" class="bq-tab active" data-mode="solo">👤 Solo Practice</button>
+        <button type="button" class="bq-tab" data-mode="battle">⚔️ 1v1 Live Battle</button>
+      </div>
+
+      <!-- Difficulty Level Selector (Shared for Solo & Create Battle) -->
+      <div class="bq-level-section" id="bqLevelSection">
+        <label class="bq-section-label">Select Difficulty Level</label>
+        <div class="bq-level-grid" id="bqLevelGrid">
+          <button type="button" class="bq-level-btn" data-level="normal">
+            <span class="lv-dot">🟢</span>
+            <strong>Normal</strong>
+            <small>Easy &amp; Basics</small>
+          </button>
+          <button type="button" class="bq-level-btn" data-level="medium">
+            <span class="lv-dot">🟡</span>
+            <strong>Medium</strong>
+            <small>Standard Exam</small>
+          </button>
+          <button type="button" class="bq-level-btn" data-level="hard">
+            <span class="lv-dot">🔴</span>
+            <strong>Hard</strong>
+            <small>Challenging</small>
+          </button>
+          <button type="button" class="bq-level-btn active" data-level="mix">
+            <span class="lv-dot">🎲</span>
+            <strong>Mix</strong>
+            <small>All Levels</small>
+          </button>
+        </div>
+      </div>
+
+      <!-- Solo Action -->
+      <div class="bq-mode-panel" id="soloPanel">
+        <button type="button" class="btn btn-primary btn-lg bq-full-btn" id="launchSoloBtn">
+          Start Solo Quiz →
+        </button>
+      </div>
+
+      <!-- 1v1 Live Battle Action -->
+      <div class="bq-mode-panel hidden" id="battlePanel">
+        <button type="button" class="btn btn-primary btn-lg bq-full-btn" id="createRoomBtn">
+          ⚔️ Create Live Room (Get Code)
+        </button>
+
+        <div class="bq-or-divider"><span>OR JOIN A FRIEND</span></div>
+
+        <div class="bq-join-row">
+          <input type="text" id="joinRoomInput" maxlength="6" inputmode="numeric" placeholder="Enter 6-digit Room Code" />
+          <button type="button" class="btn btn-android" id="joinRoomBtn">Join →</button>
+        </div>
+        <p class="bq-modal-err hidden" id="battleModalErr"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById("quizSetupModal");
+      const closeBtn = document.getElementById("closeQuizModal");
+      const tabs = document.querySelectorAll(".bq-tab");
+      const soloPanel = document.getElementById("soloPanel");
+      const battlePanel = document.getElementById("battlePanel");
+      const levelBtns = document.querySelectorAll(".bq-level-btn");
+      const launchSoloBtn = document.getElementById("launchSoloBtn");
+      const createRoomBtn = document.getElementById("createRoomBtn");
+      const joinRoomInput = document.getElementById("joinRoomInput");
+      const joinRoomBtn = document.getElementById("joinRoomBtn");
+      const battleModalErr = document.getElementById("battleModalErr");
+
+      let selectedLevel = "mix";
+
+      function openModal() {
+        if (!modal) return;
+        modal.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add("hidden");
+        document.body.style.overflow = "";
+        if (battleModalErr) battleModalErr.classList.add("hidden");
+      }
+
+      // Intercept ALL clicks on any link/button going to quiz.html
+      document.addEventListener("click", function (e) {
+        const link = e.target.closest('a[href="quiz.html"]');
+        if (!link) return;
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        openModal();
+      }, true);
+
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) { t.classList.remove("active"); });
+          tab.classList.add("active");
+          const isBattle = tab.dataset.mode === "battle";
+          soloPanel.classList.toggle("hidden", isBattle);
+          battlePanel.classList.toggle("hidden", !isBattle);
+          if (battleModalErr) battleModalErr.classList.add("hidden");
+        });
+      });
+
+      levelBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          levelBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          selectedLevel = btn.dataset.level || "mix";
+        });
+      });
+
+      function go(url) {
+        document.body.classList.add("page-leaving");
+        setTimeout(function () { window.location.href = url; }, 85);
+      }
+
+      if (launchSoloBtn) {
+        launchSoloBtn.addEventListener("click", function () {
+          go("quiz.html?mode=solo&level=" + encodeURIComponent(selectedLevel));
+        });
+      }
+
+      if (createRoomBtn) {
+        createRoomBtn.addEventListener("click", function () {
+          go("quiz.html?mode=battle&action=create&level=" + encodeURIComponent(selectedLevel));
+        });
+      }
+
+      if (joinRoomBtn) {
+        joinRoomBtn.addEventListener("click", function () {
+          const code = (joinRoomInput.value || "").trim().replace(/[^0-9]/g, "");
+          if (code.length !== 6) {
+            battleModalErr.textContent = "⚠️ Please enter a valid 6-digit Room Code.";
+            battleModalErr.classList.remove("hidden");
+            return;
+          }
+          go("quiz.html?mode=battle&action=join&room=" + encodeURIComponent(code));
+        });
+      }
+    })();
+  </script>
+
 </body>
 </html>
