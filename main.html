@@ -121,18 +121,34 @@
         <a href="#categories" class="btn btn-outline btn-lg">Explore Topics</a>
       </div>
 
-      <div class="hero-stats">
-        <div class="stat-box">
-          <h3 class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</h3>
-          <p>Question Engine</p>
+      <div class="hero-carousel-wrap" id="heroStatsCarousel" aria-label="Platform Highlights">
+        <div class="hc-stage">
+          <button type="button" class="hc-arrow hc-prev" id="hcPrev" aria-label="Previous slide">‹</button>
+          <div class="hc-viewport" id="hcViewport">
+            <div class="hc-track" id="hcTrack">
+              <div class="hc-slide">
+                <span class="hc-eyebrow">SMART BANK</span>
+                <h3 class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</h3>
+                <p>Question Engine</p>
+              </div>
+              <div class="hc-slide">
+                <span class="hc-eyebrow">COLLEGE STREAMS</span>
+                <h3 class="bq-countup" data-target="20" data-suffix="+">20+</h3>
+                <p>Departments</p>
+              </div>
+              <div class="hc-slide">
+                <span class="hc-eyebrow">PERFORMANCE</span>
+                <h3>Zero Lag</h3>
+                <p>Smooth UI</p>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="hc-arrow hc-next" id="hcNext" aria-label="Next slide">›</button>
         </div>
-        <div class="stat-box">
-          <h3>20+</h3>
-          <p>Departments</p>
-        </div>
-        <div class="stat-box">
-          <h3>Zero Lag</h3>
-          <p>Smooth UI</p>
+        <div class="hc-dots" id="hcDots" role="tablist" aria-label="Slide indicators">
+          <button type="button" class="hc-dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button type="button" class="hc-dot" data-slide="1" aria-label="Slide 2"></button>
+          <button type="button" class="hc-dot" data-slide="2" aria-label="Slide 3"></button>
         </div>
       </div>
     </div>
@@ -164,7 +180,6 @@
             <div class="history-box" id="historyBox">
               <div class="history-head">
                 <h4>📊 My Past Scores</h4>
-                <span class="uid-chip" id="studentUidChip">🆔 ID: BQ----</span>
               </div>
 
               <div class="history-stats" id="historyStats">
@@ -178,8 +193,8 @@
               </div>
 
               <div class="backup-actions">
-                <button type="button" class="btn btn-outline btn-sm" id="copyBackupBtn">📋 Copy Backup Code</button>
-                <button type="button" class="btn btn-outline btn-sm" id="toggleRestoreBtn">📥 Restore on New Phone</button>
+                <button type="button" class="btn btn-outline btn-sm" id="copyBackupBtn">💾 Saved</button>
+                <button type="button" class="btn btn-outline btn-sm" id="toggleRestoreBtn">🔄 Sync Progress</button>
               </div>
 
               <div class="restore-panel hidden" id="restorePanel">
@@ -198,7 +213,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-tag"><span class="bq-countup" data-target="100000" data-suffix="+">1,00,000+</span> QUESTION ENGINE</span>
-          <h2 class="bq-fade-reveal">Department-Wise Topics</h2>
+          <h2 class="bq-fade-reveal bq-topic-heading">Department-Wise Topics</h2>
           <p class="bq-fade-reveal bq-fade-delay">Tap any topic card below to read full details, or switch your department inside 👤 My Profile.</p>
         </div>
 
@@ -624,6 +639,8 @@
       const backupMsg = document.getElementById("backupMsg");
 
       if (uidChip) uidChip.textContent = "🆔 ID: " + myUid;
+      const profileUidChipEl = document.getElementById("profileUidChip");
+      if (profileUidChipEl) profileUidChipEl.textContent = "🆔 ID: " + myUid;
 
       function getMyHistory() {
         try {
@@ -1063,6 +1080,92 @@
           counterObserver.observe(el);
         });
       }
+
+      // 2b. Hero Stats Carousel (Auto-Slide + Touch Swipe + Arrows + Dots + Count-Up Sync)
+      (function initHeroCarousel() {
+        const track = document.getElementById("hcTrack");
+        const viewport = document.getElementById("hcViewport");
+        const prevBtn = document.getElementById("hcPrev");
+        const nextBtn = document.getElementById("hcNext");
+        const dotsWrap = document.getElementById("hcDots");
+        if (!track || !viewport || !dotsWrap) return;
+
+        const slides = Array.from(track.querySelectorAll(".hc-slide"));
+        const dots = Array.from(dotsWrap.querySelectorAll(".hc-dot"));
+        const total = slides.length;
+        let current = 0;
+        let autoTimer = null;
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        function goToSlide(idx, animateCounter) {
+          current = (idx + total) % total;
+          track.style.transform = "translateX(-" + (current * 100) + "%)";
+          dots.forEach(function (d, i) {
+            d.classList.toggle("active", i === current);
+          });
+          if (animateCounter) {
+            const c = slides[current].querySelector(".bq-countup");
+            if (c) runCountUp(c);
+          }
+        }
+
+        function startAuto() {
+          clearInterval(autoTimer);
+          autoTimer = setInterval(function () {
+            goToSlide(current + 1, true);
+          }, 3200);
+        }
+
+        function resetAuto() {
+          clearInterval(autoTimer);
+          startAuto();
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", function () {
+            goToSlide(current - 1, true);
+            resetAuto();
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener("click", function () {
+            goToSlide(current + 1, true);
+            resetAuto();
+          });
+        }
+
+        dots.forEach(function (dot) {
+          dot.addEventListener("click", function () {
+            const targetIdx = parseInt(dot.dataset.slide || "0", 10);
+            goToSlide(targetIdx, true);
+            resetAuto();
+          });
+        });
+
+        // Mobile Touch Swipe Support
+        viewport.addEventListener("touchstart", function (e) {
+          touchStartX = e.changedTouches[0].screenX;
+          clearInterval(autoTimer);
+        }, { passive: true });
+
+        viewport.addEventListener("touchend", function (e) {
+          touchEndX = e.changedTouches[0].screenX;
+          const diff = touchStartX - touchEndX;
+          if (Math.abs(diff) > 36) {
+            if (diff > 0) goToSlide(current + 1, true);
+            else goToSlide(current - 1, true);
+          }
+          startAuto();
+        }, { passive: true });
+
+        // Pause on hover (desktop)
+        viewport.addEventListener("mouseenter", function () { clearInterval(autoTimer); });
+        viewport.addEventListener("mouseleave", startAuto);
+
+        goToSlide(0, true);
+        startAuto();
+      })();
 
       // 3. Scroll-Replay Fade Animation for "Department-Wise Topics"
       const fadeEls = document.querySelectorAll(".bq-fade-reveal");

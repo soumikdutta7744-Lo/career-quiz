@@ -3,10 +3,18 @@
 // =========================================================================
 (function () {
   const widgetHTML = `
-    <button type="button" class="ai-fab" id="aiFab" aria-label="Open BongoQuiz-Gk AI">
-      <span class="ai-fab-icon">✨</span>
-      <span class="ai-fab-label">BongoQuiz-Gk AI</span>
-    </button>
+    <div class="ai-fab-wrapper" id="aiFabWrapper">
+      <div class="ai-beckon-bubble" id="aiBeckonBubble">Ask AI <span class="ai-wave-hand">👋</span></div>
+      <button type="button" class="ai-fab ai-orb-fab" id="aiFab" aria-label="Open BongoQuiz-Gk AI">
+        <span class="ai-orb-ring" aria-hidden="true"></span>
+        <span class="ai-orb-core" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="ai-orb-star" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L14.4 9.2L21.5 11.5L14.4 13.8L12 21L9.6 13.8L2.5 11.5L9.6 9.2L12 2Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="ai-orb-tag">AI</span>
+      </button>
+    </div>
 
     <section class="ai-panel hidden" id="aiPanel" role="dialog" aria-label="BongoQuiz-Gk AI Assistant">
       <div class="ai-header">
@@ -53,6 +61,7 @@
   const aiFab = document.getElementById("aiFab");
   const aiPanel = document.getElementById("aiPanel");
   const aiClose = document.getElementById("aiClose");
+  const aiFabWrapper = document.getElementById("aiFabWrapper");
   const aiMessages = document.getElementById("aiMessages");
   const aiForm = document.getElementById("aiForm");
   const aiInput = document.getElementById("aiInput");
@@ -262,6 +271,7 @@
   }
 
   aiFab.addEventListener("click", () => {
+    if (aiFabWrapper) aiFabWrapper.classList.toggle("panel-open", aiPanel.classList.contains("hidden"));
     aiPanel.classList.toggle("hidden");
     if (!aiPanel.classList.contains("hidden")) aiInput.focus();
   });
