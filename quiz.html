@@ -25,10 +25,10 @@
         var data = raw ? JSON.parse(raw) : null;
         if (!data || !data.name || !data.age || !data.gender || !data.semester || !data.department || !data.expiresAt || Date.now() > data.expiresAt) {
           localStorage.removeItem("cp_student_session_v1");
-          window.location.replace("login.html");
+          window.location.replace("index.html");
         }
       } catch (e) {
-        window.location.replace("login.html");
+        window.location.replace("index.html");
       }
     })();
   </script>
