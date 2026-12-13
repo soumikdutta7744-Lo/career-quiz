@@ -56,6 +56,61 @@
           "ABAB BCBC CDCD EE"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In 'The Canterbury Tales', to which shrine are the pilgrims travelling?",
+        "a": "Shrine of St. Thomas Becket at Canterbury",
+        "o": [
+          "Shrine of St. Thomas Becket at Canterbury",
+          "Westminster Abbey",
+          "St. Paul's Cathedral",
+          "Glastonbury Abbey"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the Middle English allegorical poem 'Piers Plowman'?",
+        "a": "William Langland",
+        "o": [
+          "William Langland",
+          "Geoffrey Chaucer",
+          "John Gower",
+          "Pearl Poet"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did William Caxton set up the first printing press in England?",
+        "a": "1476",
+        "o": [
+          "1476",
+          "1450",
+          "1500",
+          "1492"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the name of the inn in Southwark where Chaucer's pilgrims gather?",
+        "a": "The Tabard Inn",
+        "o": [
+          "The Tabard Inn",
+          "The Boar's Head",
+          "The Mermaid Tavern",
+          "The Globe"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which verse form did Chaucer introduce into English poetry in 'Troilus and Criseyde'?",
+        "a": "Rhyme Royal (7-line stanza)",
+        "o": [
+          "Rhyme Royal (7-line stanza)",
+          "Spenserian Stanza",
+          "Ottava Rima",
+          "Terza Rima"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -111,6 +166,61 @@
           "A sudden pause in the middle of a line",
           "Repetition of vowel sounds",
           "Direct address to an absent person"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What figure of speech is used in 'The wind whispered through the trees'?",
+        "a": "Personification",
+        "o": [
+          "Personification",
+          "Simile",
+          "Metaphor",
+          "Irony"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Alliteration'?",
+        "a": "Repetition of initial consonant sounds in nearby words",
+        "o": [
+          "Repetition of initial consonant sounds in nearby words",
+          "Repetition of vowel sounds",
+          "Use of contradictory terms",
+          "Exaggeration for effect"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the term for a 14-line poem divided into an octave (8 lines) and a sestet (6 lines)?",
+        "a": "Petrarchan (Italian) Sonnet",
+        "o": [
+          "Petrarchan (Italian) Sonnet",
+          "Shakespearean Sonnet",
+          "Spenserian Sonnet",
+          "Curtal Sonnet"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In drama, what is a 'Soliloquy'?",
+        "a": "A speech by a character alone on stage revealing inner thoughts",
+        "o": [
+          "A speech by a character alone on stage revealing inner thoughts",
+          "A brief remark heard only by the audience",
+          "A dialogue between two characters",
+          "The closing speech of a play"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Caesura' in poetry?",
+        "a": "A rhythmic pause within a line of verse",
+        "o": [
+          "A rhythmic pause within a line of verse",
+          "A rhyme at the end of a line",
+          "A stanza of four lines",
+          "An unrhymed iambic line"
         ],
         "diff": "hard"
       }
@@ -170,6 +280,61 @@
           "Hyphen (-)"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous tragedy 'Macbeth'?",
+        "a": "William Shakespeare",
+        "o": [
+          "William Shakespeare",
+          "Christopher Marlowe",
+          "Ben Jonson",
+          "Thomas Middleton"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the antonym of 'Optimistic'?",
+        "a": "Pessimistic",
+        "o": [
+          "Pessimistic",
+          "Hopeful",
+          "Cheerful",
+          "Positive"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In formal letter writing, what does 'Yours faithfully' follow?",
+        "a": "Dear Sir / Madam",
+        "o": [
+          "Dear Sir / Madam",
+          "Dear John",
+          "Hi Friend",
+          "Dear Mr. Sen"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which tense is used in 'She has been studying since morning'?",
+        "a": "Present Perfect Continuous",
+        "o": [
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Simple Present"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the idiom 'Once in a blue moon' mean?",
+        "a": "Very rarely",
+        "o": [
+          "Very rarely",
+          "Every month",
+          "At midnight",
+          "Very frequently"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -229,6 +394,61 @@
           "Oliver Goldsmith"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Jacobean tragedy 'The Duchess of Malfi'?",
+        "a": "John Webster",
+        "o": [
+          "John Webster",
+          "Ben Jonson",
+          "Thomas Kyd",
+          "John Ford"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which playwright is famous for the 'Comedy of Humours' such as 'Volpone'?",
+        "a": "Ben Jonson",
+        "o": [
+          "Ben Jonson",
+          "William Shakespeare",
+          "Christopher Marlowe",
+          "John Lyly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Metaphysical poem 'To His Coy Mistress'?",
+        "a": "Andrew Marvell",
+        "o": [
+          "Andrew Marvell",
+          "John Donne",
+          "George Herbert",
+          "Richard Crashaw"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the name of the theatre associated with William Shakespeare in London?",
+        "a": "The Globe Theatre",
+        "o": [
+          "The Globe Theatre",
+          "The Rose Theatre",
+          "The Swan Theatre",
+          "The Fortune Theatre"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Areopagitica' (1644), a famous prose defense of freedom of the press?",
+        "a": "John Milton",
+        "o": [
+          "John Milton",
+          "Francis Bacon",
+          "Thomas Hobbes",
+          "John Locke"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Absurdism"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the 18th-century picaresque novel 'Tom Jones'?",
+        "a": "Henry Fielding",
+        "o": [
+          "Henry Fielding",
+          "Samuel Richardson",
+          "Tobias Smollett",
+          "Laurence Sterne"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which epistolary novel was written by Samuel Richardson in 1740?",
+        "a": "Pamela",
+        "o": [
+          "Pamela",
+          "Clarissa",
+          "Joseph Andrews",
+          "Tristram Shandy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous periodical essays in 'The Spectator' (1711)?",
+        "a": "Joseph Addison and Richard Steele",
+        "o": [
+          "Joseph Addison and Richard Steele",
+          "Jonathan Swift and Alexander Pope",
+          "Samuel Johnson and Oliver Goldsmith",
+          "Charles Lamb and William Hazlitt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous elegy 'Elegy Written in a Country Churchyard'?",
+        "a": "Thomas Gray",
+        "o": [
+          "Thomas Gray",
+          "William Collins",
+          "William Cowper",
+          "Robert Burns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which satirical allegory did John Dryden write about the Exclusion Crisis?",
+        "a": "Absalom and Achitophel",
+        "o": [
+          "Absalom and Achitophel",
+          "Mac Flecknoe",
+          "The Hind and the Panther",
+          "All for Love"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "To waste money",
           "To start a fire",
           "To wake up early"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the novel 'Oliver Twist'?",
+        "a": "Charles Dickens",
+        "o": [
+          "Charles Dickens",
+          "Jane Austen",
+          "Thomas Hardy",
+          "George Eliot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the indirect speech of: He said, 'I am happy'?",
+        "a": "He said that he was happy.",
+        "o": [
+          "He said that he was happy.",
+          "He said that I am happy.",
+          "He said that he is happy.",
+          "He told that he was happy."
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which preposition correctly fills the blank: 'He is good ___ Mathematics'?",
+        "a": "at",
+        "o": [
+          "at",
+          "in",
+          "on",
+          "with"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'One-word substitution' for 'A person who loves books'?",
+        "a": "Bibliophile",
+        "o": [
+          "Bibliophile",
+          "Philanthropist",
+          "Misogynist",
+          "Polyglot"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'RSVP' stand for on an invitation card?",
+        "a": "Please respond (Repondez s'il vous plait)",
+        "o": [
+          "Please respond (Repondez s'il vous plait)",
+          "Reserve Seat Very Promptly",
+          "Reply Soon Via Post",
+          "Request Special Visit Please"
         ],
         "diff": "medium"
       }
@@ -402,6 +732,61 @@
           "T. S. Eliot"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the famous Romantic poem 'The Rime of the Ancient Mariner'?",
+        "a": "S. T. Coleridge",
+        "o": [
+          "S. T. Coleridge",
+          "William Wordsworth",
+          "Lord Byron",
+          "John Keats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which poet is famous for 'Songs of Innocence and of Experience'?",
+        "a": "William Blake",
+        "o": [
+          "William Blake",
+          "Robert Burns",
+          "P. B. Shelley",
+          "William Wordsworth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the subtitle of William Wordsworth's autobiographical poem 'The Prelude'?",
+        "a": "Growth of a Poet's Mind",
+        "o": [
+          "Growth of a Poet's Mind",
+          "A Vision in a Dream",
+          "The Spirit of Solitude",
+          "A Tale of Two Cities"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Romantic ode 'Ode on a Grecian Urn'?",
+        "a": "John Keats",
+        "o": [
+          "John Keats",
+          "P. B. Shelley",
+          "Lord Byron",
+          "S. T. Coleridge"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which prose work by P. B. Shelley declares poets to be 'the unacknowledged legislators of the world'?",
+        "a": "A Defence of Poetry",
+        "o": [
+          "A Defence of Poetry",
+          "Biographia Literaria",
+          "Preface to Lyrical Ballads",
+          "An Apology for Poetry"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Thomas Carlyle"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Victorian novel 'Jane Eyre'?",
+        "a": "Charlotte Bronte",
+        "o": [
+          "Charlotte Bronte",
+          "Emily Bronte",
+          "Anne Bronte",
+          "Elizabeth Gaskell"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which novelist created the fictional region of 'Wessex' in novels like 'Tess of the d'Urbervilles'?",
+        "a": "Thomas Hardy",
+        "o": [
+          "Thomas Hardy",
+          "Charles Dickens",
+          "George Eliot",
+          "Anthony Trollope"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the real name of the Victorian novelist 'George Eliot'?",
+        "a": "Mary Ann Evans",
+        "o": [
+          "Mary Ann Evans",
+          "Charlotte Bronte",
+          "Elizabeth Barrett",
+          "Christina Rossetti"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Victorian play 'The Importance of Being Earnest'?",
+        "a": "Oscar Wilde",
+        "o": [
+          "Oscar Wilde",
+          "George Bernard Shaw",
+          "Henrik Ibsen",
+          "John Galsworthy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian poet developed 'Sprung Rhythm'?",
+        "a": "Gerard Manley Hopkins",
+        "o": [
+          "Gerard Manley Hopkins",
+          "Alfred Tennyson",
+          "Robert Browning",
+          "Matthew Arnold"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "IEEE Style",
           "Vancouver Style",
           "Bluebook Style"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous Indian English novel 'The Guide'?",
+        "a": "R. K. Narayan",
+        "o": [
+          "R. K. Narayan",
+          "Mulk Raj Anand",
+          "Raja Rao",
+          "Khushwant Singh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who authored 'Train to Pakistan' (1956)?",
+        "a": "Khushwant Singh",
+        "o": [
+          "Khushwant Singh",
+          "Salman Rushdie",
+          "Vikram Seth",
+          "Amitav Ghosh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the plural form of the noun 'Criterion'?",
+        "a": "Criteria",
+        "o": [
+          "Criteria",
+          "Criterions",
+          "Criterias",
+          "Criterium"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which of the following is an 'Abstract Noun'?",
+        "a": "Honesty",
+        "o": [
+          "Honesty",
+          "Table",
+          "River",
+          "Doctor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In report writing, what is an 'Executive Summary'?",
+        "a": "A brief overview of the main points and conclusions of a report",
+        "o": [
+          "A brief overview of the main points and conclusions of a report",
+          "The list of references",
+          "The title page",
+          "The raw data appendix"
         ],
         "diff": "medium"
       }
@@ -575,6 +1070,61 @@
           "Frantz Fanon"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Modernist novel 'Mrs. Dalloway'?",
+        "a": "Virginia Woolf",
+        "o": [
+          "Virginia Woolf",
+          "James Joyce",
+          "Katherine Mansfield",
+          "E. M. Forster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Irish poet wrote 'The Second Coming' and 'Sailing to Byzantium'?",
+        "a": "W. B. Yeats",
+        "o": [
+          "W. B. Yeats",
+          "T. S. Eliot",
+          "Seamus Heaney",
+          "W. H. Auden"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the novel 'A Passage to India' (1924)?",
+        "a": "E. M. Forster",
+        "o": [
+          "E. M. Forster",
+          "Rudyard Kipling",
+          "George Orwell",
+          "Joseph Conrad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who authored the influential feminist text 'A Room of One's Own' (1929)?",
+        "a": "Virginia Woolf",
+        "o": [
+          "Virginia Woolf",
+          "Simone de Beauvoir",
+          "Elaine Showalter",
+          "Judith Butler"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who coined the term 'Deconstruction' in literary theory?",
+        "a": "Jacques Derrida",
+        "o": [
+          "Jacques Derrida",
+          "Roland Barthes",
+          "Michel Foucault",
+          "Ferdinand de Saussure"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -630,6 +1180,61 @@
           "Edward Said",
           "Homi Bhabha",
           "Chandra Talpade Mohanty"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote the American play 'Death of a Salesman'?",
+        "a": "Arthur Miller",
+        "o": [
+          "Arthur Miller",
+          "Tennessee Williams",
+          "Eugene O'Neill",
+          "Edward Albee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian English writer authored 'Midnight's Children'?",
+        "a": "Salman Rushdie",
+        "o": [
+          "Salman Rushdie",
+          "Amitav Ghosh",
+          "Rohinton Mistry",
+          "Jhumpa Lahiri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous novel 'The Shadow Lines'?",
+        "a": "Amitav Ghosh",
+        "o": [
+          "Amitav Ghosh",
+          "Vikram Seth",
+          "Upamanyu Chatterjee",
+          "Shashi Tharoor"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Nigerian playwright won the Nobel Prize in Literature in 1986?",
+        "a": "Wole Soyinka",
+        "o": [
+          "Wole Soyinka",
+          "Chinua Achebe",
+          "Ben Okri",
+          "Chimamanda Ngozi Adichie"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous essay 'The Death of the Author' (1967)?",
+        "a": "Roland Barthes",
+        "o": [
+          "Roland Barthes",
+          "Michel Foucault",
+          "Jacques Lacan",
+          "Terry Eagleton"
         ],
         "diff": "hard"
       }
@@ -689,6 +1294,61 @@
           "In the same place"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the dystopian novel 'Brave New World'?",
+        "a": "Aldous Huxley",
+        "o": [
+          "Aldous Huxley",
+          "George Orwell",
+          "Ray Bradbury",
+          "Margaret Atwood"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the Latin abbreviation 'e.g.' stand for?",
+        "a": "Exempli gratia (for example)",
+        "o": [
+          "Exempli gratia (for example)",
+          "Id est (that is)",
+          "Et cetera (and so on)",
+          "Nota bene (note well)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of the word 'Ubiquitous'?",
+        "a": "Present everywhere",
+        "o": [
+          "Present everywhere",
+          "Very rare",
+          "Hidden",
+          "Ancient"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In a CV/Resume, what should be listed in reverse chronological order?",
+        "a": "Education and Work Experience (most recent first)",
+        "o": [
+          "Education and Work Experience (most recent first)",
+          "Hobbies",
+          "References",
+          "Languages"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which of the following is an example of 'Non-verbal Communication'?",
+        "a": "Eye contact and body language",
+        "o": [
+          "Eye contact and body language",
+          "Writing an email",
+          "Speaking on the phone",
+          "Reading a book"
+        ],
+        "diff": "easy"
       }
     ]
   }

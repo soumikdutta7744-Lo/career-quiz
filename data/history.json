@@ -56,6 +56,61 @@
           "Avanti"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site is famous for its unique water management system and stadium?",
+        "a": "Dholavira",
+        "o": [
+          "Dholavira",
+          "Harappa",
+          "Mohenjo-daro",
+          "Kalibangan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indus Valley site showed evidence of ploughed fields?",
+        "a": "Kalibangan",
+        "o": [
+          "Kalibangan",
+          "Lothal",
+          "Chanhudaro",
+          "Ropar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the first ruler of the Haryanka Dynasty of Magadha?",
+        "a": "Bimbisara",
+        "o": [
+          "Bimbisara",
+          "Ajatashatru",
+          "Udayin",
+          "Shishunaga"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Greek invader fought King Porus in the Battle of the Hydaspes (326 BCE)?",
+        "a": "Alexander the Great",
+        "o": [
+          "Alexander the Great",
+          "Seleucus Nicator",
+          "Menander",
+          "Demetrius"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site is located on the banks of the Ravi river?",
+        "a": "Harappa",
+        "o": [
+          "Harappa",
+          "Mohenjo-daro",
+          "Lothal",
+          "Dholavira"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Max Muller"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Mauryan emperor sent Buddhist missionaries including Mahendra and Sanghamitra to Sri Lanka?",
+        "a": "Ashoka",
+        "o": [
+          "Ashoka",
+          "Chandragupta Maurya",
+          "Bindusara",
+          "Dasharatha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the last ruler of the Mauryan Empire?",
+        "a": "Brihadratha",
+        "o": [
+          "Brihadratha",
+          "Ashoka",
+          "Samprati",
+          "Shalishuka"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Kushana ruler convened the Fourth Buddhist Council in Kashmir?",
+        "a": "Kanishka",
+        "o": [
+          "Kanishka",
+          "Kujula Kadphises",
+          "Vima Kadphises",
+          "Huvishka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the greatest ruler of the Satavahana Dynasty?",
+        "a": "Gautamiputra Satakarni",
+        "o": [
+          "Gautamiputra Satakarni",
+          "Simuka",
+          "Hala",
+          "Vashishthiputra Pulamavi"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Allahabad Pillar inscription describes the conquests of Samudragupta?",
+        "a": "Prayag Prashasti (by Harisena)",
+        "o": [
+          "Prayag Prashasti (by Harisena)",
+          "Junagadh Inscription",
+          "Hathigumpha Inscription",
+          "Aihole Inscription"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -170,6 +280,61 @@
           "Ballala Sena"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Where was Gautama Buddha born?",
+        "a": "Lumbini",
+        "o": [
+          "Lumbini",
+          "Sarnath",
+          "Bodh Gaya",
+          "Kushinagar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Chinese pilgrim visited India during Harshavardhana's reign?",
+        "a": "Hiuen Tsang (Xuanzang)",
+        "o": [
+          "Hiuen Tsang (Xuanzang)",
+          "Fa-Hien",
+          "I-Tsing",
+          "Marco Polo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who built the famous Iron Pillar near Qutb Minar in Delhi?",
+        "a": "Chandragupta II (Vikramaditya)",
+        "o": [
+          "Chandragupta II (Vikramaditya)",
+          "Ashoka",
+          "Samudragupta",
+          "Harshavardhana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient university in present-day Pakistan was a major center of learning?",
+        "a": "Taxila (Takshashila)",
+        "o": [
+          "Taxila (Takshashila)",
+          "Nalanda",
+          "Vikramashila",
+          "Odantapuri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the founder of the Gupta Dynasty?",
+        "a": "Sri Gupta",
+        "o": [
+          "Sri Gupta",
+          "Chandragupta I",
+          "Samudragupta",
+          "Chandragupta II"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -226,6 +391,61 @@
           "Iltutmish",
           "Qutb-ud-din Aibak",
           "Balban",
+          "Alauddin Khalji"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who was the founder of the Sena Dynasty of Bengal?",
+        "a": "Samanta Sena (consolidated by Vijayasena)",
+        "o": [
+          "Samanta Sena (consolidated by Vijayasena)",
+          "Ballala Sena",
+          "Lakshmana Sena",
+          "Gopala"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Turkish general invaded Bengal during the reign of Lakshmana Sena?",
+        "a": "Ikhtiyar-ud-din Muhammad bin Bakhtiyar Khalji",
+        "o": [
+          "Ikhtiyar-ud-din Muhammad bin Bakhtiyar Khalji",
+          "Qutb-ud-din Aibak",
+          "Mahmud of Ghazni",
+          "Muhammad Ghori"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first and only female ruler of the Delhi Sultanate?",
+        "a": "Razia Sultana",
+        "o": [
+          "Razia Sultana",
+          "Nur Jahan",
+          "Chand Bibi",
+          "Rudrama Devi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Delhi Sultan shifted his capital from Delhi to Daulatabad (Devagiri)?",
+        "a": "Muhammad bin Tughlaq",
+        "o": [
+          "Muhammad bin Tughlaq",
+          "Alauddin Khalji",
+          "Firoz Shah Tughlaq",
+          "Ibrahim Lodi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who established the 'Chahalgani' (Corps of Forty) nobility in the Delhi Sultanate?",
+        "a": "Iltutmish",
+        "o": [
+          "Iltutmish",
+          "Balban",
+          "Qutb-ud-din Aibak",
           "Alauddin Khalji"
         ],
         "diff": "hard"
@@ -286,6 +506,61 @@
           "Nizamuddin Ahmad"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the Battle of Haldighati fought between Maharana Pratap and Akbar's forces?",
+        "a": "1576",
+        "o": [
+          "1576",
+          "1556",
+          "1565",
+          "1582"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal emperor built the Taj Mahal in Agra?",
+        "a": "Shah Jahan",
+        "o": [
+          "Shah Jahan",
+          "Akbar",
+          "Jahangir",
+          "Aurangzeb"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal emperor abolished the Jizya tax in 1564?",
+        "a": "Akbar",
+        "o": [
+          "Akbar",
+          "Babur",
+          "Humayun",
+          "Jahangir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the British ambassador who visited Jahangir's court in 1615?",
+        "a": "Sir Thomas Roe",
+        "o": [
+          "Sir Thomas Roe",
+          "William Hawkins",
+          "Robert Clive",
+          "Warren Hastings"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Sikh Guru was executed on the orders of Mughal emperor Aurangzeb in 1675?",
+        "a": "Guru Tegh Bahadur",
+        "o": [
+          "Guru Tegh Bahadur",
+          "Guru Arjan Dev",
+          "Guru Gobind Singh",
+          "Guru Nanak"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -343,6 +618,61 @@
           "Ghiyasuddin Azam Shah"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who was the greatest ruler of the Vijayanagara Empire, author of 'Amuktamalyada'?",
+        "a": "Krishnadevaraya",
+        "o": [
+          "Krishnadevaraya",
+          "Harihara I",
+          "Deva Raya I",
+          "Bukka Raya I"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the independent Ilyas Shahi Dynasty of Bengal in 1342?",
+        "a": "Shamsuddin Ilyas Shah",
+        "o": [
+          "Shamsuddin Ilyas Shah",
+          "Alauddin Husain Shah",
+          "Sikandar Shah",
+          "Ghiyasuddin Azam Shah"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Bengali Sultan is remembered for patronizing Bengali literature and Hindu-Muslim harmony?",
+        "a": "Alauddin Husain Shah",
+        "o": [
+          "Alauddin Husain Shah",
+          "Bakhtiyar Khalji",
+          "Murshid Quli Khan",
+          "Shuja-ud-Din"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Sikh religion?",
+        "a": "Guru Nanak Dev",
+        "o": [
+          "Guru Nanak Dev",
+          "Guru Angad",
+          "Guru Gobind Singh",
+          "Kabir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the Third Battle of Panipat fought?",
+        "a": "1761",
+        "o": [
+          "1761",
+          "1526",
+          "1556",
+          "1757"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -402,6 +732,61 @@
           "G. K. Gokhale"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the Nawab of Bengal defeated in the Battle of Plassey (1757)?",
+        "a": "Siraj-ud-Daulah",
+        "o": [
+          "Siraj-ud-Daulah",
+          "Mir Jafar",
+          "Mir Qasim",
+          "Alivardi Khan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the 'Doctrine of Lapse' in British India?",
+        "a": "Lord Dalhousie",
+        "o": [
+          "Lord Dalhousie",
+          "Lord Wellesley",
+          "Lord Cornwallis",
+          "Lord Hastings"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the 'Subsidiary Alliance' system in 1798?",
+        "a": "Lord Wellesley",
+        "o": [
+          "Lord Wellesley",
+          "Lord Dalhousie",
+          "Warren Hastings",
+          "Lord Bentinck"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which peasant uprising in Bengal (1859–60) protested forced indigo cultivation?",
+        "a": "Indigo Revolt (Nil Bidroho)",
+        "o": [
+          "Indigo Revolt (Nil Bidroho)",
+          "Tebhaga Movement",
+          "Pabna Uprising",
+          "Faraizi Movement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who led the Munda Rebellion (Ulgulan) in Chotanagpur in 1899–1900?",
+        "a": "Birsa Munda",
+        "o": [
+          "Birsa Munda",
+          "Sidhu Murmu",
+          "Titu Mir",
+          "Alluri Sitarama Raju"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Ramgopal Ghosh"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In which year was the practice of 'Sati' abolished by Lord William Bentinck?",
+        "a": "1829",
+        "o": [
+          "1829",
+          "1856",
+          "1835",
+          "1817"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Arya Samaj' in 1875?",
+        "a": "Swami Dayananda Saraswati",
+        "o": [
+          "Swami Dayananda Saraswati",
+          "Swami Vivekananda",
+          "Raja Ram Mohan Roy",
+          "Jyotirao Phule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Ramakrishna Mission' in 1897?",
+        "a": "Swami Vivekananda",
+        "o": [
+          "Swami Vivekananda",
+          "Sri Ramakrishna",
+          "Swami Brahmananda",
+          "Sister Nivedita"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Satyashodhak Samaj' in Maharashtra in 1873?",
+        "a": "Jyotirao Phule",
+        "o": [
+          "Jyotirao Phule",
+          "B. R. Ambedkar",
+          "M. G. Ranade",
+          "Gopal Hari Deshmukh"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the first President of the Indian National Congress (1885)?",
+        "a": "Womesh Chunder Bonnerjee",
+        "o": [
+          "Womesh Chunder Bonnerjee",
+          "Dadabhai Naoroji",
+          "Badruddin Tyabji",
+          "George Yule"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "1938",
           "1941",
           "1943"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did Mahatma Gandhi launch the 'Non-Cooperation Movement'?",
+        "a": "1920",
+        "o": [
+          "1920",
+          "1919",
+          "1930",
+          "1942"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the 'Dandi March' (Salt Satyagraha) take place?",
+        "a": "1930",
+        "o": [
+          "1930",
+          "1920",
+          "1931",
+          "1942"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which revolutionaries threw a bomb in the Central Legislative Assembly in 1929?",
+        "a": "Bhagat Singh and Batukeshwar Dutt",
+        "o": [
+          "Bhagat Singh and Batukeshwar Dutt",
+          "Chandrashekhar Azad and Rajguru",
+          "Khudiram Bose and Prafulla Chaki",
+          "Surya Sen and Pritilata Waddedar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Anushilan Samiti' in Bengal in 1902?",
+        "a": "Pramathanath Mitra",
+        "o": [
+          "Pramathanath Mitra",
+          "Barindra Kumar Ghosh",
+          "Bagha Jatin",
+          "Rash Behari Bose"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In which year was the 'Poona Pact' signed between Mahatma Gandhi and Dr. B. R. Ambedkar?",
+        "a": "1932",
+        "o": [
+          "1932",
+          "1930",
+          "1935",
+          "1940"
         ],
         "diff": "medium"
       }
@@ -575,6 +1070,61 @@
           "1848"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who was the ruler of France executed during the French Revolution in 1793?",
+        "a": "Louis XVI",
+        "o": [
+          "Louis XVI",
+          "Louis XIV",
+          "Napoleon Bonaparte",
+          "Charles X"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which battle was Napoleon Bonaparte finally defeated in 1815?",
+        "a": "Battle of Waterloo",
+        "o": [
+          "Battle of Waterloo",
+          "Battle of Trafalgar",
+          "Battle of Austerlitz",
+          "Battle of Leipzig"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the key leader of the Unification of Italy alongside Cavour and Mazzini?",
+        "a": "Giuseppe Garibaldi",
+        "o": [
+          "Giuseppe Garibaldi",
+          "Otto von Bismarck",
+          "Metternich",
+          "Victor Emmanuel I"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did World War II begin with Germany's invasion of Poland?",
+        "a": "1939",
+        "o": [
+          "1939",
+          "1938",
+          "1941",
+          "1945"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Marshall Plan' (1947)?",
+        "a": "US economic aid program to rebuild Western Europe after WWII",
+        "o": [
+          "US economic aid program to rebuild Western Europe after WWII",
+          "A Soviet military alliance",
+          "A plan to divide Germany",
+          "A nuclear disarmament treaty"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Lord Wavell"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the first Indian Governor-General of independent India?",
+        "a": "C. Rajagopalachari",
+        "o": [
+          "C. Rajagopalachari",
+          "Dr. Rajendra Prasad",
+          "Lord Mountbatten",
+          "Sardar Vallabhbhai Patel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date did the Constitution of India come into effect?",
+        "a": "26 January 1950",
+        "o": [
+          "26 January 1950",
+          "15 August 1947",
+          "26 November 1949",
+          "2 October 1950"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who played the key role in integrating over 560 princely states into India?",
+        "a": "Sardar Vallabhbhai Patel",
+        "o": [
+          "Sardar Vallabhbhai Patel",
+          "Jawaharlal Nehru",
+          "Dr. B. R. Ambedkar",
+          "Maulana Abul Kalam Azad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'States Reorganisation Act' passed in India?",
+        "a": "1956",
+        "o": [
+          "1956",
+          "1950",
+          "1953",
+          "1960"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which movement in Bengal (1946–47) demanded two-thirds share of the harvest for sharecroppers?",
+        "a": "Tebhaga Movement",
+        "o": [
+          "Tebhaga Movement",
+          "Naxalbari Movement",
+          "Indigo Revolt",
+          "Santhal Hul"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "Michelangelo",
           "Raphael",
           "Donatello"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the American Declaration of Independence take place?",
+        "a": "1776",
+        "o": [
+          "1776",
+          "1789",
+          "1773",
+          "1812"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first President of the United States?",
+        "a": "George Washington",
+        "o": [
+          "George Washington",
+          "Thomas Jefferson",
+          "Abraham Lincoln",
+          "John Adams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which international organization was formed in 1920 after World War I?",
+        "a": "League of Nations",
+        "o": [
+          "League of Nations",
+          "United Nations",
+          "NATO",
+          "SAARC"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the Soviet Union (USSR) officially dissolve?",
+        "a": "1991",
+        "o": [
+          "1991",
+          "1989",
+          "1990",
+          "1995"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who led the Anti-Apartheid movement and became South Africa's first Black President?",
+        "a": "Nelson Mandela",
+        "o": [
+          "Nelson Mandela",
+          "Desmond Tutu",
+          "Steve Biko",
+          "Kwame Nkrumah"
         ],
         "diff": "easy"
       }

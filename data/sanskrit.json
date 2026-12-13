@@ -56,6 +56,61 @@
           "10"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Veda is primarily a collection of prose formulas and rituals for sacrifices?",
+        "a": "Yajurveda",
+        "o": [
+          "Yajurveda",
+          "Rigveda",
+          "Samaveda",
+          "Atharvaveda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Veda deals with spells, charms, medicine, and everyday life?",
+        "a": "Atharvaveda",
+        "o": [
+          "Atharvaveda",
+          "Rigveda",
+          "Yajurveda",
+          "Samaveda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Vedanga deals with etymology (derivation of words)?",
+        "a": "Nirukta",
+        "o": [
+          "Nirukta",
+          "Shiksha",
+          "Vyakarana",
+          "Chhandas"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Nirukta'?",
+        "a": "Yaska",
+        "o": [
+          "Yaska",
+          "Panini",
+          "Pingala",
+          "Lagadha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Brahmana text is associated with the Shukla Yajurveda?",
+        "a": "Shatapatha Brahmana",
+        "o": [
+          "Shatapatha Brahmana",
+          "Aitareya Brahmana",
+          "Gopatha Brahmana",
+          "Tandya Brahmana"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Chandogyopanishad"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In which Kanda of Valmiki Ramayana does Hanuman's journey to Lanka appear?",
+        "a": "Sundara Kanda",
+        "o": [
+          "Sundara Kanda",
+          "Aranya Kanda",
+          "Kishkindha Kanda",
+          "Yuddha Kanda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Parva of the Mahabharata contains the 'Bhagavad Gita'?",
+        "a": "Bhishma Parva",
+        "o": [
+          "Bhishma Parva",
+          "Udyoga Parva",
+          "Drona Parva",
+          "Shanti Parva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "How many chapters (Adhyayas) are there in the Bhagavad Gita?",
+        "a": "18",
+        "o": [
+          "18",
+          "12",
+          "10",
+          "24"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the Sanskrit poem 'Buddhacharita'?",
+        "a": "Ashvaghosha",
+        "o": [
+          "Ashvaghosha",
+          "Kalidasa",
+          "Bhasa",
+          "Harsha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Upanishad begins with the famous mantra 'Ishavasyam idam sarvam'?",
+        "a": "Isha Upanishad",
+        "o": [
+          "Isha Upanishad",
+          "Kena Upanishad",
+          "Prashna Upanishad",
+          "Mandukya Upanishad"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Vishnu Sharma",
           "Banabhatta",
           "Subandhu"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of the Sanskrit maxim 'Ahimsa Paramo Dharmah'?",
+        "a": "Non-violence is the highest duty",
+        "o": [
+          "Non-violence is the highest duty",
+          "Truth is God",
+          "Work is worship",
+          "Knowledge is wealth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Puranas are classified as 'Mahapuranas'?",
+        "a": "18",
+        "o": [
+          "18",
+          "12",
+          "10",
+          "24"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Sanskrit term for 'Grammar'?",
+        "a": "Vyakarana",
+        "o": [
+          "Vyakarana",
+          "Jyotisha",
+          "Kalpa",
+          "Shiksha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit, how many genders (Lingas) are there?",
+        "a": "Three (Pullinga, Strilinga, Napumsakalinga)",
+        "o": [
+          "Three (Pullinga, Strilinga, Napumsakalinga)",
+          "Two",
+          "Four",
+          "One"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit, how many numbers (Vachanas) exist?",
+        "a": "Three (Ekavachana, Dvivachana, Bahuvachana)",
+        "o": [
+          "Three (Ekavachana, Dvivachana, Bahuvachana)",
+          "Two",
+          "Four",
+          "One"
         ],
         "diff": "medium"
       }
@@ -229,6 +394,61 @@
           "Uttararamacharita"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who is the author of the Sanskrit play 'Uttararamacharita'?",
+        "a": "Bhavabhuti",
+        "o": [
+          "Bhavabhuti",
+          "Kalidasa",
+          "Bhasa",
+          "Shudraka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Sanskrit dramatist wrote 'Ratnavali' and 'Nagananda'?",
+        "a": "Harshavardhana",
+        "o": [
+          "Harshavardhana",
+          "Kalidasa",
+          "Vishakhadatta",
+          "Bhatta Narayana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous Sanskrit play 'Venisamhara'?",
+        "a": "Bhatta Narayana",
+        "o": [
+          "Bhatta Narayana",
+          "Bhavabhuti",
+          "Bhasa",
+          "Murari"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which play by Kalidasa is based on the love story of King Agnimitra and Malavika?",
+        "a": "Malavikagnimitram",
+        "o": [
+          "Malavikagnimitram",
+          "Vikramorvashiyam",
+          "Abhijnanashakuntalam",
+          "Raghuvamsham"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many plays are traditionally attributed to the playwright Bhasa (Trivandrum plays)?",
+        "a": "13",
+        "o": [
+          "13",
+          "7",
+          "10",
+          "18"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Vasantatilaka"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which three works of Kalidasa are known as 'Laghutrayi'?",
+        "a": "Raghuvamsha, Kumarasambhava, Meghaduta",
+        "o": [
+          "Raghuvamsha, Kumarasambhava, Meghaduta",
+          "Shakuntala, Malavika, Vikramorvashi",
+          "Kiratarjuniya, Shishupalavadha, Naishadha",
+          "Ritusamhara, Meghaduta, Kumarasambhava"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Mahakavya 'Shishupalavadha'?",
+        "a": "Magha",
+        "o": [
+          "Magha",
+          "Bharavi",
+          "Sriharsha",
+          "Kalidasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who composed the Mahakavya 'Naishadhiyacharita'?",
+        "a": "Sriharsha",
+        "o": [
+          "Sriharsha",
+          "Magha",
+          "Bharavi",
+          "Ashvaghosha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of the Sanskrit prose work 'Dashakumaracharita'?",
+        "a": "Dandin",
+        "o": [
+          "Dandin",
+          "Banabhatta",
+          "Subandhu",
+          "Vishnu Sharma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the historical chronicle of Kashmir in Sanskrit titled 'Rajatarangini'?",
+        "a": "Kalhana",
+        "o": [
+          "Kalhana",
+          "Bilhana",
+          "Banabhatta",
+          "Hemachandra"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "5",
           "6",
           "9"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Harshacharita', the biography of King Harshavardhana?",
+        "a": "Banabhatta",
+        "o": [
+          "Banabhatta",
+          "Kalhana",
+          "Dandin",
+          "Harsha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Sanskrit poet wrote 'Niti Shataka', 'Shringara Shataka', and 'Vairagya Shataka'?",
+        "a": "Bhartrihari",
+        "o": [
+          "Bhartrihari",
+          "Amaru",
+          "Jayadeva",
+          "Kalidasa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of 'Vidya Dadati Vinayam'?",
+        "a": "Knowledge gives humility",
+        "o": [
+          "Knowledge gives humility",
+          "Wealth gives power",
+          "Truth gives victory",
+          "Time heals all"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Shakespeare of India' in popular literary comparisons?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Bhasa",
+          "Bhavabhuti",
+          "Shudraka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Sanskrit text is a famous dictionary (lexicon) compiled by Amarasimha?",
+        "a": "Amarakosha",
+        "o": [
+          "Amarakosha",
+          "Nirukta",
+          "Ashtadhyayi",
+          "Kavyadarsha"
         ],
         "diff": "medium"
       }
@@ -402,6 +732,61 @@
           "Bhamaha"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who is the author of 'Kavyadarsha', an early treatise on Sanskrit poetics?",
+        "a": "Dandin",
+        "o": [
+          "Dandin",
+          "Bhamaha",
+          "Vamana",
+          "Rudrata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who propounded the 'Riti' (Style) theory in Sanskrit poetics?",
+        "a": "Vamana",
+        "o": [
+          "Vamana",
+          "Anandavardhana",
+          "Kuntaka",
+          "Kshemendra"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who propounded the 'Auchitya' (Propriety) theory in Sanskrit poetics?",
+        "a": "Kshemendra",
+        "o": [
+          "Kshemendra",
+          "Mammata",
+          "Vishwanatha",
+          "Jagannatha"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which ninth Rasa was added later to Bharata's original eight Rasas?",
+        "a": "Shanta Rasa",
+        "o": [
+          "Shanta Rasa",
+          "Bhakti Rasa",
+          "Vatsalya Rasa",
+          "Hasya Rasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous commentary 'Abhinavabharati' on Bharata's Natyashastra?",
+        "a": "Abhinavagupta",
+        "o": [
+          "Abhinavagupta",
+          "Mammata",
+          "Bhatta Lollata",
+          "Bhatta Nayaka"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Chaturthi"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Surya + Udayah'?",
+        "a": "Suryodayah",
+        "o": [
+          "Suryodayah",
+          "Suryaudayah",
+          "Suryadayah",
+          "Suryudayah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Samasa is exemplified by 'Pitambarah' (one whose garments are yellow = Vishnu)?",
+        "a": "Bahuvrihi Samasa",
+        "o": [
+          "Bahuvrihi Samasa",
+          "Karmadharaya Samasa",
+          "Dvandva Samasa",
+          "Avyayibhava Samasa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Samasa is exemplified by 'Mata-Pitarau' (Mother and Father)?",
+        "a": "Dvandva Samasa",
+        "o": [
+          "Dvandva Samasa",
+          "Tatpurusha Samasa",
+          "Dvigu Samasa",
+          "Bahuvrihi Samasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit grammar, how many Lakaras (tenses/moods) are used in classical Sanskrit?",
+        "a": "10",
+        "o": [
+          "10",
+          "6",
+          "8",
+          "12"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Laghusiddhantakaumudi', an abridged grammar for beginners?",
+        "a": "Varadaraja",
+        "o": [
+          "Varadaraja",
+          "Bhattoji Dikshita",
+          "Panini",
+          "Patanjali"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -516,6 +956,61 @@
           "10"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Brihat Samhita', an encyclopedic Sanskrit work on astronomy and architecture?",
+        "a": "Varahamihira",
+        "o": [
+          "Varahamihira",
+          "Aryabhata",
+          "Brahmagupta",
+          "Bhaskara"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient Sanskrit treatise is dedicated to Indian architecture and town planning?",
+        "a": "Vastushastra / Manasara",
+        "o": [
+          "Vastushastra / Manasara",
+          "Arthashastra",
+          "Natyashastra",
+          "Kamasutra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the 'Yoga Sutras'?",
+        "a": "Patanjali",
+        "o": [
+          "Patanjali",
+          "Kapila",
+          "Gautama",
+          "Vyasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the Sanskrit term 'Ayurveda' literally mean?",
+        "a": "Science of Life",
+        "o": [
+          "Science of Life",
+          "Science of Stars",
+          "Science of Music",
+          "Science of War"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Brahmasphutasiddhanta', introducing rules for computing with zero?",
+        "a": "Brahmagupta",
+        "o": [
+          "Brahmagupta",
+          "Aryabhata",
+          "Varahamihira",
+          "Mahavira"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -575,6 +1070,61 @@
           "Arthasamgraha"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who is the founder of the 'Vaisheshika' school of Indian philosophy?",
+        "a": "Kanada (Uluka)",
+        "o": [
+          "Kanada (Uluka)",
+          "Gautama",
+          "Kapila",
+          "Jaimini"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the 'Brahma Sutra' (Vedanta Sutra)?",
+        "a": "Badarayana",
+        "o": [
+          "Badarayana",
+          "Adi Shankaracharya",
+          "Ramanuja",
+          "Madhva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the main exponent of 'Vishishtadvaita' (Qualified Non-dualism)?",
+        "a": "Ramanujacharya",
+        "o": [
+          "Ramanujacharya",
+          "Adi Shankaracharya",
+          "Madhvacharya",
+          "Vallabhacharya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who propounded 'Dvaita' (Dualism) Vedanta?",
+        "a": "Madhvacharya",
+        "o": [
+          "Madhvacharya",
+          "Ramanujacharya",
+          "Nimbarka",
+          "Adi Shankaracharya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Nyaya philosophy, how many Pramanas (valid means of knowledge) are accepted?",
+        "a": "4 (Pratyaksha, Anumana, Upamana, Shabda)",
+        "o": [
+          "4 (Pratyaksha, Anumana, Upamana, Shabda)",
+          "2",
+          "3",
+          "6"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Prabhakara"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Samkhya philosophy, what are the two ultimate realities?",
+        "a": "Purusha and Prakriti",
+        "o": [
+          "Purusha and Prakriti",
+          "Brahman and Maya",
+          "Jiva and Ajiva",
+          "Shiva and Shakti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the three Gunas of Prakriti in Samkhya philosophy?",
+        "a": "Sattva, Rajas, Tamas",
+        "o": [
+          "Sattva, Rajas, Tamas",
+          "Dharma, Artha, Kama",
+          "Sat, Chit, Ananda",
+          "Vata, Pitta, Kapha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which heterodox (Nastika) school accepts only 'Pratyaksha' (Perception) as a valid Pramana?",
+        "a": "Charvaka (Lokayata)",
+        "o": [
+          "Charvaka (Lokayata)",
+          "Buddhism",
+          "Jainism",
+          "Nyaya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the Jain philosophical doctrine of 'Non-absolutism' (many-sidedness of reality)?",
+        "a": "Anekantavada",
+        "o": [
+          "Anekantavada",
+          "Shunyavada",
+          "Mayavada",
+          "Pratityasamutpada"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Arthasamgraha', a manual of Purva Mimamsa?",
+        "a": "Laugakshi Bhaskara",
+        "o": [
+          "Laugakshi Bhaskara",
+          "Jaimini",
+          "Shabara",
+          "Kumarila Bhatta"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "Wealth",
           "Pleasure",
           "Renunciation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which German scholar edited the famous 'Sacred Books of the East' series?",
+        "a": "Max Muller",
+        "o": [
+          "Max Muller",
+          "William Jones",
+          "H. H. Wilson",
+          "Arthur Macdonell"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the four 'Purusharthas' (aims of human life) in Indian tradition?",
+        "a": "Dharma, Artha, Kama, Moksha",
+        "o": [
+          "Dharma, Artha, Kama, Moksha",
+          "Sattva, Rajas, Tamas, Gunas",
+          "Brahmacharya, Grihastha, Vanaprastha, Sannyasa",
+          "Rig, Yajur, Sama, Atharva"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which script were the earliest Sanskrit inscriptions of Ashoka/Rudradaman written?",
+        "a": "Brahmi",
+        "o": [
+          "Brahmi",
+          "Devanagari",
+          "Kharosthi",
+          "Grantha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient Sanskrit poet is celebrated for the 'Ritu-Samhara' (Cycle of Seasons)?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Bhasa",
+          "Jayadeva",
+          "Bharavi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of 'Satyam Shivam Sundaram'?",
+        "a": "Truth, Goodness, and Beauty",
+        "o": [
+          "Truth, Goodness, and Beauty",
+          "Peace, Love, and Joy",
+          "Knowledge, Power, and Wealth",
+          "Faith, Hope, and Charity"
         ],
         "diff": "easy"
       }

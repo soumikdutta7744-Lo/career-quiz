@@ -56,6 +56,61 @@
           "Pot Hole"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Sea-Floor Spreading' hypothesis in 1960?",
+        "a": "Harry Hess",
+        "o": [
+          "Harry Hess",
+          "Alfred Wegener",
+          "W. M. Davis",
+          "Arthur Holmes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which discontinuity separates the Earth's mantle from the outer core?",
+        "a": "Gutenberg Discontinuity",
+        "o": [
+          "Gutenberg Discontinuity",
+          "Mohorovicic Discontinuity",
+          "Lehmann Discontinuity",
+          "Conrad Discontinuity"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Marble is a metamorphic rock formed from which sedimentary rock?",
+        "a": "Limestone",
+        "o": [
+          "Limestone",
+          "Sandstone",
+          "Shale",
+          "Granite"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which landform is formed by wind erosion in desert regions?",
+        "a": "Mushroom Rock (Yardang / Inselberg)",
+        "o": [
+          "Mushroom Rock (Yardang / Inselberg)",
+          "Ox-bow Lake",
+          "Moraine",
+          "Cirque"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Cirque' (Corrie)?",
+        "a": "An armchair-shaped hollow carved by glacial erosion",
+        "o": [
+          "An armchair-shaped hollow carved by glacial erosion",
+          "A volcanic crater",
+          "A river meander",
+          "A coastal sea arch"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Saffir-Simpson Scale"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which gas makes up about 78% of the Earth's atmosphere?",
+        "a": "Nitrogen",
+        "o": [
+          "Nitrogen",
+          "Oxygen",
+          "Argon",
+          "Carbon Dioxide"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What instrument is used to measure wind speed?",
+        "a": "Anemometer",
+        "o": [
+          "Anemometer",
+          "Barometer",
+          "Hygrometer",
+          "Rain Gauge"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What instrument is used to measure relative humidity?",
+        "a": "Hygrometer",
+        "o": [
+          "Hygrometer",
+          "Anemometer",
+          "Thermometer",
+          "Barometer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which atmospheric layer do radio waves reflect back to Earth?",
+        "a": "Ionosphere (Thermosphere)",
+        "o": [
+          "Ionosphere (Thermosphere)",
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which scale measures the magnitude (energy released) of an earthquake?",
+        "a": "Richter Scale (Moment Magnitude)",
+        "o": [
+          "Richter Scale (Moment Magnitude)",
+          "Mercalli Scale",
+          "Beaufort Scale",
+          "Mohs Scale"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Alluvial Soil",
           "Laterite Soil",
           "Red Soil"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which is the largest district of West Bengal by area?",
+        "a": "South 24 Parganas",
+        "o": [
+          "South 24 Parganas",
+          "Paschim Medinipur",
+          "Purba Bardhaman",
+          "Bankura"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the smallest district of West Bengal by area?",
+        "a": "Kolkata",
+        "o": [
+          "Kolkata",
+          "Howrah",
+          "Kalimpong",
+          "Dakshin Dinajpur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Farakka Barrage' built across the Ganga river?",
+        "a": "Murshidabad district, West Bengal",
+        "o": [
+          "Murshidabad district, West Bengal",
+          "Malda district",
+          "Nadia district",
+          "Hooghly district"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which river divides Jalpaiguri and Cooch Behar / flows through North Bengal?",
+        "a": "Teesta",
+        "o": [
+          "Teesta",
+          "Damodar",
+          "Ajay",
+          "Subarnarekha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plateau covers the western part of West Bengal (Purulia, Bankura)?",
+        "a": "Chotanagpur Plateau",
+        "o": [
+          "Chotanagpur Plateau",
+          "Deccan Plateau",
+          "Malwa Plateau",
+          "Shillong Plateau"
         ],
         "diff": "medium"
       }
@@ -229,6 +394,61 @@
           "Jet Stream"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which cold ocean current flows along the west coast of South America?",
+        "a": "Humboldt (Peru) Current",
+        "o": [
+          "Humboldt (Peru) Current",
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Agulhas Current"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'ITCZ' in climatology?",
+        "a": "Inter-Tropical Convergence Zone",
+        "o": [
+          "Inter-Tropical Convergence Zone",
+          "International Tropical Climate Zone",
+          "Indian Thermal Convection Zone",
+          "Internal Tropospheric Cloud Zone"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which winds blow constantly from the Subtropical High Pressure belt to the Equatorial Low?",
+        "a": "Trade Winds",
+        "o": [
+          "Trade Winds",
+          "Westerlies",
+          "Polar Easterlies",
+          "Monsoon Winds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the deepest known point in the world's oceans?",
+        "a": "Mariana Trench (Challenger Deep)",
+        "o": [
+          "Mariana Trench (Challenger Deep)",
+          "Tonga Trench",
+          "Java Trench",
+          "Puerto Rico Trench"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'La Nina'?",
+        "a": "Abnormal cooling of surface waters in the central and eastern Pacific Ocean",
+        "o": [
+          "Abnormal cooling of surface waters in the central and eastern Pacific Ocean",
+          "Abnormal warming of the Pacific Ocean",
+          "A tropical cyclone in the Atlantic",
+          "A melting glacier phenomenon"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "5' × 5'"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Lines joining places of equal atmospheric pressure on a map are called:",
+        "a": "Isobars",
+        "o": [
+          "Isobars",
+          "Isotherms",
+          "Isohyets",
+          "Contours"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Lines joining places of equal temperature on a map are called:",
+        "a": "Isotherms",
+        "o": [
+          "Isotherms",
+          "Isobars",
+          "Isohyets",
+          "Isohels"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the angle between True North and Magnetic North called?",
+        "a": "Magnetic Declination",
+        "o": [
+          "Magnetic Declination",
+          "Azimuth",
+          "Bearing",
+          "Latitude"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Cartography, what is a 'Choropleth Map'?",
+        "a": "A map using shading/colors to show statistical values by administrative area",
+        "o": [
+          "A map using shading/colors to show statistical values by administrative area",
+          "A map showing only elevation contours",
+          "A map showing transport routes",
+          "A map using dots for population"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which agency publishes official topographical maps of India?",
+        "a": "Survey of India (Dehradun)",
+        "o": [
+          "Survey of India (Dehradun)",
+          "Geological Survey of India",
+          "ISRO",
+          "Census of India"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -343,6 +618,61 @@
           "Dakshin Dinajpur"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which is the highest mountain peak in India (in Indian-administered territory)?",
+        "a": "Kangchenjunga",
+        "o": [
+          "Kangchenjunga",
+          "Nanda Devi",
+          "Kamet",
+          "Anamudi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest freshwater lake in India?",
+        "a": "Wular Lake (Jammu & Kashmir)",
+        "o": [
+          "Wular Lake (Jammu & Kashmir)",
+          "Chilika Lake",
+          "Sambhar Lake",
+          "Loktak Lake"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which river is known as 'Dakshin Ganga' (Ganga of the South)?",
+        "a": "Godavari",
+        "o": [
+          "Godavari",
+          "Krishna",
+          "Kaveri",
+          "Narmada"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is the leading producer of tea?",
+        "a": "Assam",
+        "o": [
+          "Assam",
+          "West Bengal",
+          "Tamil Nadu",
+          "Kerala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Loktak Lake' (famous for floating Phumdis) located?",
+        "a": "Manipur",
+        "o": [
+          "Manipur",
+          "Assam",
+          "Meghalaya",
+          "Tripura"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -402,6 +732,61 @@
           "Vidal de la Blache"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Stages of Economic Growth' model (5 stages)?",
+        "a": "W. W. Rostow",
+        "o": [
+          "W. W. Rostow",
+          "Alfred Weber",
+          "Gunnar Myrdal",
+          "Von Thunen"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who introduced the concept of 'Stop-and-Go Determinism' (Neo-determinism)?",
+        "a": "Griffith Taylor",
+        "o": [
+          "Griffith Taylor",
+          "Friedrich Ratzel",
+          "Ellen Churchill Semple",
+          "Vidal de la Blache"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Population Density'?",
+        "a": "Number of persons living per square kilometer",
+        "o": [
+          "Number of persons living per square kilometer",
+          "Total population of a country",
+          "Birth rate minus death rate",
+          "Ratio of rural to urban people"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Weber's Industrial Location Theory, what is an 'Isodapane'?",
+        "a": "A line joining points of equal total transport cost",
+        "o": [
+          "A line joining points of equal total transport cost",
+          "A line of equal rainfall",
+          "A line of equal population",
+          "A line of equal wages"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote the famous geographical work 'Kosmos'?",
+        "a": "Alexander von Humboldt",
+        "o": [
+          "Alexander von Humboldt",
+          "Carl Ritter",
+          "Immanuel Kant",
+          "Richard Hartshorne"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -457,6 +842,61 @@
           "Only GDP growth",
           "Only industrial output",
           "Only population density"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian state had the highest population density according to Census 2011?",
+        "a": "Bihar",
+        "o": [
+          "Bihar",
+          "West Bengal",
+          "Uttar Pradesh",
+          "Kerala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Urbanization'?",
+        "a": "The increasing proportion of population living in urban areas",
+        "o": [
+          "The increasing proportion of population living in urban areas",
+          "Migration from cities to villages",
+          "Growth of agricultural land",
+          "Decline in birth rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which type of economic activity includes agriculture, fishing, and mining?",
+        "a": "Primary Sector",
+        "o": [
+          "Primary Sector",
+          "Secondary Sector",
+          "Tertiary Sector",
+          "Quaternary Sector"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which type of economic activity includes IT services, research, and consultancy?",
+        "a": "Quaternary Sector",
+        "o": [
+          "Quaternary Sector",
+          "Primary Sector",
+          "Secondary Sector",
+          "Agricultural Sector"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the first complete Census of India conducted?",
+        "a": "1881",
+        "o": [
+          "1881",
+          "1872",
+          "1901",
+          "1951"
         ],
         "diff": "medium"
       }
@@ -516,6 +956,61 @@
           "Sprinklers"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which city is known as the 'Silicon Valley of India'?",
+        "a": "Bengaluru",
+        "o": [
+          "Bengaluru",
+          "Hyderabad",
+          "Pune",
+          "Chennai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which state is the largest producer of jute in India?",
+        "a": "West Bengal",
+        "o": [
+          "West Bengal",
+          "Bihar",
+          "Assam",
+          "Odisha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Chittaranjan Locomotive Works' located?",
+        "a": "Paschim Bardhaman, West Bengal",
+        "o": [
+          "Paschim Bardhaman, West Bengal",
+          "Howrah",
+          "Kharagpur",
+          "Durgapur"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which port in West Bengal is a major riverine port?",
+        "a": "Syama Prasad Mookerjee Port (Kolkata Port)",
+        "o": [
+          "Syama Prasad Mookerjee Port (Kolkata Port)",
+          "Paradip Port",
+          "Visakhapatnam Port",
+          "Kandla Port"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is famous for the 'Gir National Park' (Asiatic Lions)?",
+        "a": "Gujarat",
+        "o": [
+          "Gujarat",
+          "Madhya Pradesh",
+          "Rajasthan",
+          "Assam"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -575,6 +1070,61 @@
           "Near-Data Vegetation Image"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What does 'GPS' stand for?",
+        "a": "Global Positioning System",
+        "o": [
+          "Global Positioning System",
+          "Geo-Political Survey",
+          "Global Planet Satellite",
+          "Geographic Path Sensor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is India's own regional navigation satellite system called?",
+        "a": "NavIC (IRNSS)",
+        "o": [
+          "NavIC (IRNSS)",
+          "GLONASS",
+          "Galileo",
+          "BeiDou"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In GIS, which data model represents geographic features as points, lines, and polygons?",
+        "a": "Vector Data Model",
+        "o": [
+          "Vector Data Model",
+          "Raster Data Model",
+          "Grid Model",
+          "Pixel Model"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Remote Sensing, what is 'Spatial Resolution'?",
+        "a": "The size of the smallest ground object detectable by a sensor (pixel size)",
+        "o": [
+          "The size of the smallest ground object detectable by a sensor (pixel size)",
+          "The number of spectral bands",
+          "The time interval between two satellite passes",
+          "The brightness level of an image"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which type of orbit is used by most Earth-observation Remote Sensing satellites like Landsat and IRS?",
+        "a": "Sun-Synchronous Polar Orbit",
+        "o": [
+          "Sun-Synchronous Polar Orbit",
+          "Geostationary Orbit",
+          "Equatorial Orbit",
+          "Elliptical Orbit"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Bonn Convention"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the 'Environment Protection Act' enacted in India?",
+        "a": "1986",
+        "o": [
+          "1986",
+          "1972",
+          "1974",
+          "1992"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which international agreement was signed in 2015 to limit global warming well below 2°C?",
+        "a": "Paris Agreement",
+        "o": [
+          "Paris Agreement",
+          "Montreal Protocol",
+          "Ramsar Convention",
+          "Basel Convention"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eutrophication' in water bodies?",
+        "a": "Excessive nutrient enrichment leading to algal bloom and oxygen depletion",
+        "o": [
+          "Excessive nutrient enrichment leading to algal bloom and oxygen depletion",
+          "Freezing of river water",
+          "Desalination of sea water",
+          "Increase in water clarity"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which biosphere reserve in West Bengal is a UNESCO World Heritage Site?",
+        "a": "Sundarbans Biosphere Reserve",
+        "o": [
+          "Sundarbans Biosphere Reserve",
+          "Simlipal",
+          "Nokrek",
+          "Manas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'EIA' stand for in environmental management?",
+        "a": "Environmental Impact Assessment",
+        "o": [
+          "Environmental Impact Assessment",
+          "Ecological Index Analysis",
+          "Energy Infrastructure Audit",
+          "Earth Information Agency"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "Rapid industrialization at any cost",
           "Stopping all economic growth",
           "Using only fossil fuels"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gas is the most abundant Greenhouse Gas emitted by human activities?",
+        "a": "Carbon Dioxide (CO2)",
+        "o": [
+          "Carbon Dioxide (CO2)",
+          "Oxygen",
+          "Nitrogen",
+          "Helium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Afforestation'?",
+        "a": "Planting trees in an area where there was no previous tree cover",
+        "o": [
+          "Planting trees in an area where there was no previous tree cover",
+          "Cutting down forests",
+          "Burning crop residue",
+          "Mining in forest areas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated every year as 'World Environment Day'?",
+        "a": "5 June",
+        "o": [
+          "5 June",
+          "22 April",
+          "22 March",
+          "16 September"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is observed as 'Earth Day' globally?",
+        "a": "22 April",
+        "o": [
+          "22 April",
+          "5 June",
+          "1 May",
+          "10 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the '3 Rs' of waste management?",
+        "a": "Reduce, Reuse, Recycle",
+        "o": [
+          "Reduce, Reuse, Recycle",
+          "Remove, Replace, Rebuild",
+          "Read, Recall, Review",
+          "Run, Rest, Recover"
         ],
         "diff": "easy"
       }
