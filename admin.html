@@ -13,6 +13,7 @@
       --text: #FAFAFA;
       --muted: #A1A1AA;
       --accent: #10B981;
+      --warn: #F59E0B;
       --danger: #EF4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -45,7 +46,7 @@
       background: var(--surface);
       color: var(--text);
       font-weight: 600;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       cursor: pointer;
       text-decoration: none;
     }
@@ -62,29 +63,32 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 22px;
+      padding: 20px;
       margin-bottom: 18px;
     }
-    .panel h2 { font-size: 1.1rem; margin-bottom: 6px; }
-    .sub { color: var(--muted); font-size: 0.88rem; margin-bottom: 16px; }
+    .panel h2 { font-size: 1.05rem; margin-bottom: 4px; }
+    .sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 16px; }
     .input {
       width: 100%;
-      padding: 11px 14px;
+      padding: 10px 13px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       margin-bottom: 12px;
     }
-    .msg { font-size: 0.86rem; margin-top: 10px; }
+    .msg { font-size: 0.84rem; margin-top: 10px; }
     .msg.err { color: var(--danger); }
     .msg.ok { color: var(--accent); }
     .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
       margin-bottom: 18px;
+    }
+    @media (min-width: 600px) {
+      .stats { grid-template-columns: repeat(4, 1fr); }
     }
     .stat {
       background: var(--surface);
@@ -92,18 +96,49 @@
       border-radius: 12px;
       padding: 14px;
     }
-    .stat small { color: var(--muted); font-size: 0.78rem; display: block; }
-    .stat strong { font-size: 1.35rem; margin-top: 4px; display: block; }
-    .list { list-style: none; }
-    .list li {
+    .stat small { color: var(--muted); font-size: 0.76rem; display: block; }
+    .stat strong { font-size: 1.3rem; margin-top: 4px; display: block; }
+    .control-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 0;
+      gap: 12px;
+      padding: 12px 0;
       border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
     }
-    .list li:last-child { border-bottom: none; }
+    .control-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .control-info strong { display: block; font-size: 0.92rem; }
+    .control-info small { color: var(--muted); font-size: 0.8rem; }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 46px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background: #27272A;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background: #FAFAFA;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+    input:checked + .slider { background: var(--accent); }
+    input:checked + .slider.warn { background: var(--warn); }
+    input:checked + .slider:before { transform: translateX(20px); }
     .hidden { display: none !important; }
   </style>
 </head>
@@ -125,7 +160,7 @@
     <!-- Login View -->
     <div class="panel" id="loginPanel">
       <h2>Admin Authentication</h2>
-      <p class="sub">Protected by server-side Token Bucket rate limiting (max 5 attempts).</p>
+      <p class="sub">Protected by server-side Token Bucket rate limiting (5 attempts, 6 min refill per token).</p>
       <form id="adminLoginForm">
         <input type="password" id="adminPassInput" class="input" placeholder="Enter Admin Password" required autocomplete="current-password" />
         <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width:100%;">Sign In</button>
@@ -137,48 +172,196 @@
     <div id="dashView" class="hidden">
       <div class="stats">
         <div class="stat"><small>NEP 2020 Subjects</small><strong>15</strong></div>
-        <div class="stat"><small>Sem 1–4 Questions</small><strong>4,500</strong></div>
-        <div class="stat"><small>Total Static Bank</small><strong>4,710</strong></div>
-        <div class="stat"><small>Translate API</small><strong id="apiStatus">Ready</strong></div>
+        <div class="stat"><small>Sem 1–4 Bank</small><strong>4,500</strong></div>
+        <div class="stat"><small>Site Status</small><strong id="siteStatusVal" style="color:var(--accent);">Live</strong></div>
+        <div class="stat"><small>Admin Bypass</small><strong id="bypassStatusVal">OFF</strong></div>
       </div>
 
+      <!-- 1-Click Site Controls -->
       <div class="panel">
-        <h2>Quick Actions</h2>
-        <p class="sub">Manage portals and test live server endpoints.</p>
+        <h2>Live Site Controls (1-Click ON/OFF)</h2>
+        <p class="sub">Changes sync instantly to all users via Firebase. Admin Panel always stays active.</p>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Maintenance Mode</strong>
+            <small>Blocks regular visitors with a maintenance screen while keeping Admin Panel active.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleMaintenance" />
+            <span class="slider warn"></span>
+          </label>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Admin Bypass (This Phone Only)</strong>
+            <small>Allows YOU to browse and test the full website even when Maintenance Mode is ON.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleBypass" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Disable 1v1 Live Battle</strong>
+            <small>Temporarily hide the 1v1 Battle tab during server updates.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleDisableBattle" />
+            <span class="slider warn"></span>
+          </label>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Disable Ask AI Assistant</strong>
+            <small>Hide the floating AI Assistant button across the website.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleDisableAI" />
+            <span class="slider warn"></span>
+          </label>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Global Announcement Banner</strong>
+            <small>Show a top notice bar across all pages for students.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleBanner" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div style="margin-top:14px;">
+          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Message</label>
+          <input type="text" id="maintMsgInput" class="input" placeholder="e.g., Upgrading Sem 5–8 questions. Back in 10 minutes!" />
+
+          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Announcement Banner Text</label>
+          <input type="text" id="bannerTextInput" class="input" placeholder="e.g., New NEP 2020 Sem 1–4 Bengali Translate is now live!" />
+
+          <button type="button" id="saveConfigBtn" class="btn btn-primary" style="width:100%;">Save &amp; Publish Changes</button>
+          <p id="configMsg" class="msg"></p>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="panel">
+        <h2>Quick Actions &amp; Diagnostics</h2>
+        <p class="sub">Open portals or test your live server APIs.</p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;">
-          <a href="teacher.html" class="btn">Open Teacher Portal</a>
-          <a href="main.html" class="btn">Open Student Dashboard</a>
-          <button type="button" id="testTranslateBtn" class="btn btn-primary">Test Bengali Translate API</button>
+          <a href="teacher.html" class="btn">Teacher Portal</a>
+          <a href="main.html" class="btn">Student Dashboard</a>
+          <button type="button" id="testTranslateBtn" class="btn">Test Bengali Translate API</button>
         </div>
         <p id="actionMsg" class="msg"></p>
-      </div>
-
-      <div class="panel">
-        <h2>Security Checklist Active</h2>
-        <ul class="list">
-          <li><span>Server-side Password Verification (Env Var)</span><span style="color:var(--accent);">Active</span></li>
-          <li><span>Token Bucket Rate Limiter (5 tries / 30m)</span><span style="color:var(--accent);">Active</span></li>
-          <li><span>Mass Assignment Protection</span><span style="color:var(--accent);">Active</span></li>
-          <li><span>Noindex / Hidden from Search Bots</span><span style="color:var(--accent);">Active</span></li>
-        </ul>
       </div>
     </div>
   </div>
 
   <script>
+    const CONFIG_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/site_config.json";
+    const BYPASS_KEY = "bq_admin_bypass_v1";
+
     const loginPanel = document.getElementById("loginPanel");
     const dashView = document.getElementById("dashView");
     const logoutBtn = document.getElementById("logoutBtn");
     const loginForm = document.getElementById("adminLoginForm");
     const passInput = document.getElementById("adminPassInput");
     const loginMsg = document.getElementById("loginMsg");
+    const configMsg = document.getElementById("configMsg");
     const actionMsg = document.getElementById("actionMsg");
-    const apiStatus = document.getElementById("apiStatus");
+
+    const toggleMaintenance = document.getElementById("toggleMaintenance");
+    const toggleBypass = document.getElementById("toggleBypass");
+    const toggleDisableBattle = document.getElementById("toggleDisableBattle");
+    const toggleDisableAI = document.getElementById("toggleDisableAI");
+    const toggleBanner = document.getElementById("toggleBanner");
+    const maintMsgInput = document.getElementById("maintMsgInput");
+    const bannerTextInput = document.getElementById("bannerTextInput");
+    const siteStatusVal = document.getElementById("siteStatusVal");
+    const bypassStatusVal = document.getElementById("bypassStatusVal");
+
+    function syncBypassUI() {
+      const active = localStorage.getItem(BYPASS_KEY) === "1";
+      toggleBypass.checked = active;
+      bypassStatusVal.textContent = active ? "ON" : "OFF";
+      bypassStatusVal.style.color = active ? "var(--accent)" : "var(--muted)";
+    }
+
+    function syncSiteStatusUI(isMaint) {
+      siteStatusVal.textContent = isMaint ? "Maintenance" : "Live";
+      siteStatusVal.style.color = isMaint ? "var(--warn)" : "var(--accent)";
+    }
+
+    async function loadLiveConfig() {
+      syncBypassUI();
+      try {
+        const r = await fetch(CONFIG_URL + "?t=" + Date.now());
+        if (!r.ok) return;
+        const cfg = (await r.json()) || {};
+        toggleMaintenance.checked = !!cfg.maintenance;
+        toggleDisableBattle.checked = !!cfg.disableBattle;
+        toggleDisableAI.checked = !!cfg.disableAI;
+        toggleBanner.checked = !!cfg.bannerOn;
+        maintMsgInput.value = cfg.maintenanceMsg || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!";
+        bannerTextInput.value = cfg.bannerText || "";
+        syncSiteStatusUI(!!cfg.maintenance);
+      } catch (e) {}
+    }
+
+    async function saveLiveConfig() {
+      configMsg.className = "msg";
+      configMsg.textContent = "Saving to server...";
+      const payload = {
+        maintenance: toggleMaintenance.checked,
+        maintenanceMsg: maintMsgInput.value.trim() || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
+        disableBattle: toggleDisableBattle.checked,
+        disableAI: toggleDisableAI.checked,
+        bannerOn: toggleBanner.checked,
+        bannerText: bannerTextInput.value.trim(),
+        updatedAt: Date.now()
+      };
+      try {
+        const r = await fetch(CONFIG_URL, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        if (r.ok) {
+          syncSiteStatusUI(payload.maintenance);
+          configMsg.className = "msg ok";
+          configMsg.textContent = "Saved! Live website updated immediately.";
+        } else {
+          configMsg.className = "msg err";
+          configMsg.textContent = "Failed to save (check Firebase Rules for site_config).";
+        }
+      } catch (e) {
+        configMsg.className = "msg err";
+        configMsg.textContent = "Network error while saving.";
+      }
+    }
+
+    toggleBypass.addEventListener("change", () => {
+      if (toggleBypass.checked) localStorage.setItem(BYPASS_KEY, "1");
+      else localStorage.removeItem(BYPASS_KEY);
+      syncBypassUI();
+    });
+
+    document.getElementById("saveConfigBtn").addEventListener("click", saveLiveConfig);
+    [toggleMaintenance, toggleDisableBattle, toggleDisableAI, toggleBanner].forEach((el) => {
+      el.addEventListener("change", saveLiveConfig);
+    });
 
     function showDash() {
       loginPanel.classList.add("hidden");
       dashView.classList.remove("hidden");
       logoutBtn.classList.remove("hidden");
+      loadLiveConfig();
     }
     function showLogin() {
       dashView.classList.add("hidden");
@@ -242,9 +425,8 @@
         });
         const d = await r.json();
         if (r.ok && d.translated && d.translated[0]) {
-          apiStatus.textContent = "Online";
           actionMsg.className = "msg ok";
-          actionMsg.textContent = "Translated: " + d.translated[0];
+          actionMsg.textContent = "Translate API Online -> " + d.translated[0];
         } else {
           actionMsg.className = "msg err";
           actionMsg.textContent = "Translate API returned an error.";
