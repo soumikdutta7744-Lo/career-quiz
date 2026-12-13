@@ -3028,6 +3028,101 @@ async function startQuiz() {
   }
 }
 
+// ==================== V54: ENGLISH <-> BENGALI LIVE TRANSLATION ENGINE ====================
+let quizLang = "en";
+try {
+  if (localStorage.getItem("bq_quiz_lang") === "bn") quizLang = "bn";
+} catch (e) {}
+const bnTranslateCache = new Map();
+const translateQuizBtn = document.getElementById("translateQuizBtn");
+
+async function translateTextEnToBn(text) {
+  if (!text) return text;
+  const key = String(text).trim();
+  if (bnTranslateCache.has(key)) return bnTranslateCache.get(key);
+  try {
+    const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=bn&dt=t&q=" + encodeURIComponent(key);
+    const res = await fetch(url);
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data) && Array.isArray(data[0])) {
+        const translated = data[0].map((seg) => seg[0] || "").join("").trim();
+        if (translated) {
+          bnTranslateCache.set(key, translated);
+          return translated;
+        }
+      }
+    }
+  } catch (e) {}
+  try {
+    const url2 = "https://api.mymemory.translated.net/get?q=" + encodeURIComponent(key) + "&langpair=en|bn";
+    const res2 = await fetch(url2);
+    if (res2.ok) {
+      const data2 = await res2.json();
+      const translated2 = data2 && data2.responseData && data2.responseData.translatedText;
+      if (translated2) {
+        bnTranslateCache.set(key, translated2);
+        return translated2;
+      }
+    }
+  } catch (e) {}
+  return key;
+}
+
+function updateTranslateBtnUI(isLoading = false) {
+  if (!translateQuizBtn) return;
+  if (isLoading) {
+    translateQuizBtn.disabled = true;
+    translateQuizBtn.textContent = "⏳ অনুবাদ হচ্ছে...";
+    return;
+  }
+  translateQuizBtn.disabled = false;
+  if (quizLang === "bn") {
+    translateQuizBtn.classList.add("active");
+    translateQuizBtn.textContent = "🌐 English";
+  } else {
+    translateQuizBtn.classList.remove("active");
+    translateQuizBtn.textContent = "🌐 বাংলা";
+  }
+}
+
+async function applyQuizLanguageToCurrent(item, renderToken) {
+  if (!item) return;
+  const optSpans = optionsGrid.querySelectorAll(".option-text");
+  if (quizLang !== "bn") {
+    questionText.textContent = item.q;
+    optSpans.forEach((sp, i) => {
+      if (item.o[i] !== undefined) sp.textContent = item.o[i];
+    });
+    updateTranslateBtnUI(false);
+    return;
+  }
+
+  updateTranslateBtnUI(true);
+  const [qBn, ...optsBn] = await Promise.all([
+    translateTextEnToBn(item.q),
+    ...item.o.map((o) => translateTextEnToBn(o))
+  ]);
+  if (renderToken !== currentIdx || quizLang !== "bn") {
+    updateTranslateBtnUI(false);
+    return;
+  }
+  questionText.textContent = qBn;
+  optSpans.forEach((sp, i) => {
+    if (optsBn[i]) sp.textContent = optsBn[i];
+  });
+  updateTranslateBtnUI(false);
+}
+
+if (translateQuizBtn) {
+  translateQuizBtn.addEventListener("click", () => {
+    quizLang = quizLang === "bn" ? "en" : "bn";
+    try { localStorage.setItem("bq_quiz_lang", quizLang); } catch (e) {}
+    const item = activeQuestions[currentIdx];
+    applyQuizLanguageToCurrent(item, currentIdx);
+  });
+}
+
 function renderQuestion() {
   const item = activeQuestions[currentIdx];
   const letters = ["A", "B", "C", "D"];
@@ -3050,10 +3145,17 @@ function renderQuestion() {
   item.o.forEach((opt, idx) => {
     const btn = document.createElement("button");
     btn.className = "option-btn";
-    btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span>${opt}</span>`;
+    btn.dataset.orig = opt;
+    btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span class="option-text">${opt}</span>`;
     btn.addEventListener("click", () => handleAnswer(btn, opt, item));
     optionsGrid.appendChild(btn);
   });
+
+  if (quizLang === "bn") {
+    applyQuizLanguageToCurrent(item, currentIdx);
+  } else {
+    updateTranslateBtnUI(false);
+  }
 }
 
 function handleAnswer(clickedBtn, chosen, item) {
@@ -3064,14 +3166,21 @@ function handleAnswer(clickedBtn, chosen, item) {
   if (isCorrect) {
     score++;
     clickedBtn.classList.add("correct");
-    feedbackLine.textContent = "✅ Correct! Great job.";
+    feedbackLine.textContent = quizLang === "bn" ? "✅ একদম সঠিক উত্তর!" : "✅ Correct! Great job.";
     feedbackLine.className = "feedback-line ok";
   } else {
     clickedBtn.classList.add("wrong");
+    let shownAns = item.a;
     buttons.forEach((b) => {
-      if (b.textContent.slice(1) === item.a) b.classList.add("correct");
+      if (b.dataset.orig === item.a) {
+        b.classList.add("correct");
+        const sp = b.querySelector(".option-text");
+        if (sp && sp.textContent) shownAns = sp.textContent;
+      }
     });
-    feedbackLine.textContent = `❌ Oops! Correct answer: ${item.a}`;
+    feedbackLine.textContent = quizLang === "bn"
+      ? `❌ ভুল উত্তর! সঠিক উত্তর: ${shownAns}`
+      : `❌ Oops! Correct answer: ${item.a}`;
     feedbackLine.className = "feedback-line bad";
   }
 

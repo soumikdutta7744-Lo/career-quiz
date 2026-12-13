@@ -2886,3 +2886,50 @@ h1, .hero h1, .welcome-card h1 {
   font-size: 0.85rem;
   font-weight: 600;
 }
+
+
+/* ==================== V54: MODAL BUTTON SPACING FIX & BENGALI TRANSLATE BUTTON ==================== */
+.bq-nep-section {
+  margin-bottom: 18px !important;
+}
+.bq-mode-panel {
+  margin-top: 6px;
+}
+.q-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.q-meta-row .q-category-tag {
+  margin-bottom: 0;
+}
+.bq-translate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border, #27272A);
+  background: var(--bg-soft, #121215);
+  color: var(--text, #FAFAFA);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+.bq-translate-btn:hover {
+  border-color: var(--primary, #FAFAFA);
+}
+.bq-translate-btn.active {
+  background: var(--primary, #FAFAFA);
+  color: var(--bg, #09090B);
+  border-color: var(--primary, #FAFAFA);
+}
+.bq-translate-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
