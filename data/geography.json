@@ -111,6 +111,61 @@
           "A coastal sea arch"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which discontinuity separates the outer liquid core from the inner solid core of the Earth?",
+        "a": "Lehmann Discontinuity",
+        "o": [
+          "Lehmann Discontinuity",
+          "Mohorovicic Discontinuity",
+          "Gutenberg Discontinuity",
+          "Conrad Discontinuity"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which type of plate boundary is responsible for the formation of the Himalayas?",
+        "a": "Convergent Plate Boundary (Continent-Continent)",
+        "o": [
+          "Convergent Plate Boundary (Continent-Continent)",
+          "Divergent Plate Boundary",
+          "Transform Plate Boundary",
+          "Passive Margin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Sandstone transforms into which metamorphic rock under heat and pressure?",
+        "a": "Quartzite",
+        "o": [
+          "Quartzite",
+          "Marble",
+          "Slate",
+          "Gneiss"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is an 'Ox-bow Lake'?",
+        "a": "A U-shaped lake formed when a river meander is cut off from the main channel",
+        "o": [
+          "A U-shaped lake formed when a river meander is cut off from the main channel",
+          "A glacial tarn",
+          "A volcanic crater lake",
+          "A coastal lagoon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which geomorphic process refers to the breakdown of rocks in situ without movement?",
+        "a": "Weathering",
+        "o": [
+          "Weathering",
+          "Erosion",
+          "Deposition",
+          "Mass Wasting"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Mohs Scale"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which layer of the atmosphere is the coldest and burns up most meteors?",
+        "a": "Mesosphere",
+        "o": [
+          "Mesosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Thermosphere"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Albedo' in climatology?",
+        "a": "The fraction of incoming solar radiation reflected back by a surface",
+        "o": [
+          "The fraction of incoming solar radiation reflected back by a surface",
+          "The heat absorbed by oceans",
+          "The speed of jet streams",
+          "The thickness of the ozone layer"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which cloud type is associated with thunderstorms, heavy rain, and lightning?",
+        "a": "Cumulonimbus",
+        "o": [
+          "Cumulonimbus",
+          "Cirrus",
+          "Stratus",
+          "Altostratus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Ring of Fire' in the Pacific Ocean known for?",
+        "a": "High concentration of active volcanoes and earthquakes",
+        "o": [
+          "High concentration of active volcanoes and earthquakes",
+          "Highest ocean salinity",
+          "Warmest ocean currents",
+          "Largest coral reefs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Mohs Scale used to measure?",
+        "a": "Hardness of minerals",
+        "o": [
+          "Hardness of minerals",
+          "Earthquake magnitude",
+          "Wind speed",
+          "Ocean depth"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -335,6 +445,61 @@
           "Shillong Plateau"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which river is formed by the confluence of the Bhagirathi and Alaknanda at Devprayag?",
+        "a": "Ganga",
+        "o": [
+          "Ganga",
+          "Yamuna",
+          "Brahmaputra",
+          "Indus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest river island in the world, located in the Brahmaputra river (Assam)?",
+        "a": "Majuli",
+        "o": [
+          "Majuli",
+          "Sagar Island",
+          "Bhavani Island",
+          "Divar Island"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which district of West Bengal is famous for 'Terracotta' temples (Bishnupur)?",
+        "a": "Bankura",
+        "o": [
+          "Bankura",
+          "Purulia",
+          "Birbhum",
+          "Murshidabad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hill station in West Bengal is known as the 'Queen of the Hills'?",
+        "a": "Darjeeling",
+        "o": [
+          "Darjeeling",
+          "Kalimpong",
+          "Kurseong",
+          "Mirik"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which coastal resort town is located in Purba Medinipur district of West Bengal?",
+        "a": "Digha",
+        "o": [
+          "Digha",
+          "Bakkhali",
+          "Gangasagar",
+          "Fraserganj"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "A melting glacier phenomenon"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which warm ocean current flows northward along the east coast of Japan?",
+        "a": "Kuroshio Current",
+        "o": [
+          "Kuroshio Current",
+          "Oyashio Current",
+          "California Current",
+          "Peru Current"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the 'Roaring Forties'?",
+        "a": "Strong westerly winds found in the Southern Hemisphere between 40°S and 50°S",
+        "o": [
+          "Strong westerly winds found in the Southern Hemisphere between 40°S and 50°S",
+          "Tropical cyclones in the Bay of Bengal",
+          "Polar winds in the Arctic",
+          "Trade winds near the Equator"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Spring Tide'?",
+        "a": "An unusually high/low tide occurring at New Moon and Full Moon when Sun, Moon, and Earth align",
+        "o": [
+          "An unusually high/low tide occurring at New Moon and Full Moon when Sun, Moon, and Earth align",
+          "A tide that occurs only in spring season",
+          "The weakest tide of the month",
+          "A tsunami wave"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Koppen's climate classification, what does 'Aw' represent?",
+        "a": "Tropical Savanna Climate (wet and dry)",
+        "o": [
+          "Tropical Savanna Climate (wet and dry)",
+          "Tropical Rainforest",
+          "Hot Desert",
+          "Mediterranean Climate"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which strait separates Asia from North America?",
+        "a": "Bering Strait",
+        "o": [
+          "Bering Strait",
+          "Strait of Gibraltar",
+          "Strait of Malacca",
+          "Palk Strait"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Census of India"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is '1:50,000' an example of on a map?",
+        "a": "Representative Fraction (R.F.) Scale",
+        "o": [
+          "Representative Fraction (R.F.) Scale",
+          "Statement Scale",
+          "Graphical Scale",
+          "Vernier Scale"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Lines joining places of equal sunshine duration on a map are called:",
+        "a": "Isohels",
+        "o": [
+          "Isohels",
+          "Isobars",
+          "Isohyets",
+          "Isobaths"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Lines joining points of equal ocean depth on a map are called:",
+        "a": "Isobaths",
+        "o": [
+          "Isobaths",
+          "Contours",
+          "Isotherms",
+          "Isohalines"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Prismatic Compass' used for in field surveying?",
+        "a": "Measuring magnetic bearings (angles) of survey lines",
+        "o": [
+          "Measuring magnetic bearings (angles) of survey lines",
+          "Measuring elevation difference",
+          "Measuring rainfall",
+          "Measuring slope angle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which map projection is best suited for mapping polar regions?",
+        "a": "Azimuthal (Zenithal) Projection",
+        "o": [
+          "Azimuthal (Zenithal) Projection",
+          "Mercator Projection",
+          "Cylindrical Equal-Area",
+          "Sinusoidal Projection"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -673,6 +948,61 @@
           "Tripura"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which is the largest saline water lake in India (located in Rajasthan)?",
+        "a": "Sambhar Lake",
+        "o": [
+          "Sambhar Lake",
+          "Chilika Lake",
+          "Pulicat Lake",
+          "Wular Lake"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mountain range separates the Indo-Gangetic Plain from the Deccan Plateau?",
+        "a": "Vindhya and Satpura Ranges",
+        "o": [
+          "Vindhya and Satpura Ranges",
+          "Aravalli Range",
+          "Western Ghats",
+          "Eastern Ghats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the highest peak of South India (Western Ghats)?",
+        "a": "Anamudi (Kerala)",
+        "o": [
+          "Anamudi (Kerala)",
+          "Doda Betta",
+          "Mahendragiri",
+          "Guru Shikhar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is the leading producer of coffee?",
+        "a": "Karnataka",
+        "o": [
+          "Karnataka",
+          "Kerala",
+          "Tamil Nadu",
+          "Assam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which strait separates India from Sri Lanka?",
+        "a": "Palk Strait",
+        "o": [
+          "Palk Strait",
+          "Malacca Strait",
+          "Hormuz Strait",
+          "Bering Strait"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "Richard Hartshorne"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Concentric Zone Model' of urban land use (1925)?",
+        "a": "Ernest Burgess",
+        "o": [
+          "Ernest Burgess",
+          "Homer Hoyt",
+          "Harris and Ullman",
+          "Walter Christaller"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Sector Model' of urban structure (1939)?",
+        "a": "Homer Hoyt",
+        "o": [
+          "Homer Hoyt",
+          "Ernest Burgess",
+          "Chauncy Harris",
+          "Edward Ullman"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Crude Birth Rate (CBR)'?",
+        "a": "Number of live births per 1,000 population in a given year",
+        "o": [
+          "Number of live births per 1,000 population in a given year",
+          "Total births in a decade",
+          "Ratio of children to women",
+          "Percentage of young people"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Christaller's Central Place Theory, what is the 'Range of a Good'?",
+        "a": "The maximum distance consumers are willing to travel to purchase a good/service",
+        "o": [
+          "The maximum distance consumers are willing to travel to purchase a good/service",
+          "The minimum population needed to support a shop",
+          "The price of a product",
+          "The size of a city"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Anthropogeographie' (1882)?",
+        "a": "Friedrich Ratzel",
+        "o": [
+          "Friedrich Ratzel",
+          "Vidal de la Blache",
+          "Carl Ritter",
+          "Alexander von Humboldt"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -897,6 +1282,61 @@
           "1872",
           "1901",
           "1951"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian state had the lowest population density according to Census 2011?",
+        "a": "Arunachal Pradesh",
+        "o": [
+          "Arunachal Pradesh",
+          "Sikkim",
+          "Mizoram",
+          "Nagaland"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Migration'?",
+        "a": "The permanent or semi-permanent movement of people from one place to another",
+        "o": [
+          "The permanent or semi-permanent movement of people from one place to another",
+          "Daily commuting to work",
+          "Tourism",
+          "Increase in birth rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which economic sector includes manufacturing, construction, and heavy industries?",
+        "a": "Secondary Sector",
+        "o": [
+          "Secondary Sector",
+          "Primary Sector",
+          "Tertiary Sector",
+          "Quaternary Sector"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian city is the most populous metropolitan city according to Census 2011?",
+        "a": "Mumbai",
+        "o": [
+          "Mumbai",
+          "Delhi",
+          "Kolkata",
+          "Bengaluru"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Demographic Dividend'?",
+        "a": "Economic growth potential resulting from a large working-age population (15–59 years)",
+        "o": [
+          "Economic growth potential resulting from a large working-age population (15–59 years)",
+          "High death rate in old age",
+          "Declining literacy rate",
+          "Rapid rural migration"
         ],
         "diff": "medium"
       }
@@ -1011,6 +1451,61 @@
           "Assam"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is known as the 'Spice Garden of India'?",
+        "a": "Kerala",
+        "o": [
+          "Kerala",
+          "Karnataka",
+          "Andhra Pradesh",
+          "Assam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Durgapur Steel Plant' located?",
+        "a": "Paschim Bardhaman, West Bengal",
+        "o": [
+          "Paschim Bardhaman, West Bengal",
+          "Purba Bardhaman",
+          "Howrah",
+          "Bankura"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which coal field in West Bengal is the oldest coal mining area in India?",
+        "a": "Raniganj Coalfield",
+        "o": [
+          "Raniganj Coalfield",
+          "Jharia Coalfield",
+          "Bokaro Coalfield",
+          "Talcher Coalfield"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is famous for the 'Kaziranga National Park'?",
+        "a": "Assam",
+        "o": [
+          "Assam",
+          "West Bengal",
+          "Meghalaya",
+          "Arunachal Pradesh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which major railway zone has its headquarters in Kolkata (Fairlie Place)?",
+        "a": "Eastern Railway (and South Eastern Railway at Garden Reach)",
+        "o": [
+          "Eastern Railway (and South Eastern Railway at Garden Reach)",
+          "Northern Railway",
+          "Western Railway",
+          "Central Railway"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1125,6 +1620,61 @@
           "Elliptical Orbit"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In GIS, which data model represents space as a grid of cells (pixels)?",
+        "a": "Raster Data Model",
+        "o": [
+          "Raster Data Model",
+          "Vector Data Model",
+          "Network Model",
+          "TIN Model"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Georeferencing' in GIS?",
+        "a": "Assigning real-world geographic coordinates (latitude/longitude) to a map or image",
+        "o": [
+          "Assigning real-world geographic coordinates (latitude/longitude) to a map or image",
+          "Printing a map in color",
+          "Deleting layers",
+          "Calculating population density"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which is the first remote sensing satellite launched by India in 1988?",
+        "a": "IRS-1A",
+        "o": [
+          "IRS-1A",
+          "Aryabhata",
+          "Bhaskara-I",
+          "Cartosat-1"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Spectral Resolution' in Remote Sensing?",
+        "a": "The ability of a sensor to distinguish fine wavelength intervals (number and width of bands)",
+        "o": [
+          "The ability of a sensor to distinguish fine wavelength intervals (number and width of bands)",
+          "The pixel size on the ground",
+          "How often the satellite revisits an area",
+          "The altitude of the satellite"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which open-source desktop GIS software is most widely used by students and researchers?",
+        "a": "QGIS",
+        "o": [
+          "QGIS",
+          "Photoshop",
+          "AutoCAD",
+          "MS Excel"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Earth Information Agency"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is a 'Biodiversity Hotspot'?",
+        "a": "A biogeographic region with high species richness that is under severe threat from humans",
+        "o": [
+          "A biogeographic region with high species richness that is under severe threat from humans",
+          "A desert with high temperature",
+          "A volcanic island",
+          "An urban park"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Biodiversity Hotspots are partly or wholly located in India?",
+        "a": "4 (Himalaya, Western Ghats, Indo-Burma, Sundaland)",
+        "o": [
+          "4 (Himalaya, Western Ghats, Indo-Burma, Sundaland)",
+          "2",
+          "6",
+          "10"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which international treaty regulates the trade of endangered wild animals and plants?",
+        "a": "CITES",
+        "o": [
+          "CITES",
+          "Ramsar Convention",
+          "Montreal Protocol",
+          "Kyoto Protocol"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'In-situ Conservation'?",
+        "a": "Conserving species in their natural habitats (e.g., National Parks, Wildlife Sanctuaries)",
+        "o": [
+          "Conserving species in their natural habitats (e.g., National Parks, Wildlife Sanctuaries)",
+          "Conserving species in zoos or botanical gardens",
+          "Storing seeds in a lab",
+          "Cloning animals"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was 'Project Tiger' launched in India?",
+        "a": "1973",
+        "o": [
+          "1973",
+          "1972",
+          "1980",
+          "1986"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Remove, Replace, Rebuild",
           "Read, Recall, Review",
           "Run, Rest, Recover"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is observed as 'World Water Day' every year?",
+        "a": "22 March",
+        "o": [
+          "22 March",
+          "22 April",
+          "5 June",
+          "16 September"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is observed as 'World Ozone Day'?",
+        "a": "16 September",
+        "o": [
+          "16 September",
+          "5 June",
+          "22 March",
+          "1 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vermicomposting'?",
+        "a": "Using earthworms to convert organic waste into nutrient-rich compost",
+        "o": [
+          "Using earthworms to convert organic waste into nutrient-rich compost",
+          "Burning plastic waste",
+          "Filtering river water",
+          "Planting mangrove trees"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which pollutant is primarily responsible for Ozone Layer depletion?",
+        "a": "Chlorofluorocarbons (CFCs)",
+        "o": [
+          "Chlorofluorocarbons (CFCs)",
+          "Carbon Dioxide",
+          "Methane",
+          "Water Vapour"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Carbon Footprint'?",
+        "a": "The total amount of greenhouse gases emitted directly or indirectly by human activities",
+        "o": [
+          "The total amount of greenhouse gases emitted directly or indirectly by human activities",
+          "Fossilized footprints in coal",
+          "The weight of coal mined in a year",
+          "Forest area per person"
         ],
         "diff": "easy"
       }

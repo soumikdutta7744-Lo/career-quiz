@@ -111,6 +111,61 @@
           "Tandya Brahmana"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which is the most frequently praised deity (about 250 hymns) in the Rigveda?",
+        "a": "Indra",
+        "o": [
+          "Indra",
+          "Agni",
+          "Varuna",
+          "Soma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which deity is invoked in the very first hymn of the Rigveda ('Agnim ile purohitam')?",
+        "a": "Agni",
+        "o": [
+          "Agni",
+          "Indra",
+          "Surya",
+          "Rudra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Vedanga deals with phonetics and pronunciation?",
+        "a": "Shiksha",
+        "o": [
+          "Shiksha",
+          "Kalpa",
+          "Chhandas",
+          "Jyotisha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Chhandahshastra', the foundational text on Sanskrit prosody?",
+        "a": "Pingala",
+        "o": [
+          "Pingala",
+          "Yaska",
+          "Panini",
+          "Bharata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Mandala of the Rigveda contains the famous 'Purusha Sukta'?",
+        "a": "Tenth Mandala",
+        "o": [
+          "Tenth Mandala",
+          "First Mandala",
+          "Third Mandala",
+          "Seventh Mandala"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Mandukya Upanishad"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Mandala of the Rigveda contains the famous 'Gayatri Mantra'?",
+        "a": "Third Mandala (by Vishvamitra)",
+        "o": [
+          "Third Mandala (by Vishvamitra)",
+          "First Mandala",
+          "Fifth Mandala",
+          "Tenth Mandala"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "How many verses (shlokas) are traditionally counted in Valmiki's Ramayana?",
+        "a": "24,000 (Chaturvimshati-sahasri)",
+        "o": [
+          "24,000 (Chaturvimshati-sahasri)",
+          "100,000",
+          "18,000",
+          "10,000"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Mahabharata called because of its 1,00,000 verses?",
+        "a": "Shatasahasri Samhita",
+        "o": [
+          "Shatasahasri Samhita",
+          "Adi Kavya",
+          "Panchama Veda",
+          "Brihat Katha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Upanishad contains the famous story of Satyakama Jabala?",
+        "a": "Chandogya Upanishad",
+        "o": [
+          "Chandogya Upanishad",
+          "Brihadaranyaka Upanishad",
+          "Katha Upanishad",
+          "Taittiriya Upanishad"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which Upanishad contains the famous prayer 'Asato ma sadgamaya, tamaso ma jyotirgamaya'?",
+        "a": "Brihadaranyaka Upanishad",
+        "o": [
+          "Brihadaranyaka Upanishad",
+          "Isha Upanishad",
+          "Kena Upanishad",
+          "Mandukya Upanishad"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -335,6 +445,61 @@
           "One"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of the Sanskrit phrase 'Atithi Devo Bhava'?",
+        "a": "The guest is equivalent to God",
+        "o": [
+          "The guest is equivalent to God",
+          "Mother is God",
+          "Truth is eternal",
+          "Knowledge is supreme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which Upanishad is 'Atithi Devo Bhava' taken?",
+        "a": "Taittiriya Upanishad",
+        "o": [
+          "Taittiriya Upanishad",
+          "Katha Upanishad",
+          "Mundaka Upanishad",
+          "Isha Upanishad"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as 'Adi Kavi' (the first poet) in Sanskrit literature?",
+        "a": "Valmiki",
+        "o": [
+          "Valmiki",
+          "Vyasa",
+          "Kalidasa",
+          "Bhasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Sanskrit word for 'Book'?",
+        "a": "Pustakam (Grantha)",
+        "o": [
+          "Pustakam (Grantha)",
+          "Patram",
+          "Lekhani",
+          "Vidya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit, how many Persons (Purushas) are there in verb conjugation?",
+        "a": "Three (Prathama, Madhyama, Uttama)",
+        "o": [
+          "Three (Prathama, Madhyama, Uttama)",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "18"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who is the hero of Kalidasa's play 'Abhijnanashakuntalam'?",
+        "a": "King Dushyanta",
+        "o": [
+          "King Dushyanta",
+          "King Agnimitra",
+          "King Pururavas",
+          "King Udayana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the Sanskrit play 'Vikramorvashiyam'?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Bhasa",
+          "Bhavabhuti",
+          "Harsha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Shudraka's 'Mrichchhakatika', who is the noble Brahmin hero?",
+        "a": "Charudatta",
+        "o": [
+          "Charudatta",
+          "Vasantasena",
+          "Shakara",
+          "Maitreya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Sanskrit play by Bhavabhuti is famous for its predominant 'Karuna Rasa' (pathos)?",
+        "a": "Uttararamacharita",
+        "o": [
+          "Uttararamacharita",
+          "Malatimadhava",
+          "Mahaviracharita",
+          "Mudrarakshasa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which dramatic type (Rupaka) is 'Mrichchhakatika' classified as?",
+        "a": "Prakarana",
+        "o": [
+          "Prakarana",
+          "Nataka",
+          "Bhana",
+          "Prahasana"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -559,6 +779,61 @@
           "Bilhana",
           "Banabhatta",
           "Hemachandra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many cantos (Sargas) are there in Kalidasa's epic 'Raghuvamsha'?",
+        "a": "19",
+        "o": [
+          "19",
+          "17",
+          "18",
+          "22"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "How many cantos (Sargas) are there in Bharavi's 'Kiratarjuniya'?",
+        "a": "18",
+        "o": [
+          "18",
+          "19",
+          "20",
+          "22"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who is the author of the Sanskrit prose romance 'Vasavadatta'?",
+        "a": "Subandhu",
+        "o": [
+          "Subandhu",
+          "Banabhatta",
+          "Dandin",
+          "Somadeva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Kathasaritsagara', the famous collection of Indian tales in Sanskrit?",
+        "a": "Somadeva",
+        "o": [
+          "Somadeva",
+          "Gunadhya",
+          "Vishnu Sharma",
+          "Kshemendra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Kumarasambhava'?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Ashvaghosha",
+          "Bharavi",
+          "Magha"
         ],
         "diff": "easy"
       }
@@ -673,6 +948,61 @@
           "Kavyadarsha"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of 'Karmanye Vadhikaraste Ma Phaleshu Kadachana'?",
+        "a": "You have a right to perform your duty, but not to the fruits of action",
+        "o": [
+          "You have a right to perform your duty, but not to the fruits of action",
+          "Wealth comes from hard work",
+          "Always seek rewards",
+          "Avoid all action"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Brihatkatha' (originally in Paishachi Prakrit)?",
+        "a": "Gunadhya",
+        "o": [
+          "Gunadhya",
+          "Somadeva",
+          "Kshemendra",
+          "Dandin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Sanskrit poet is famous for the erotic lyric century 'Amarushataka'?",
+        "a": "Amaru",
+        "o": [
+          "Amaru",
+          "Bhartrihari",
+          "Jayadeva",
+          "Bilhana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of 'Shariramadyam Khalu Dharmasadhanam' (from Kumarasambhava)?",
+        "a": "The body is indeed the primary instrument for fulfilling duty",
+        "o": [
+          "The body is indeed the primary instrument for fulfilling duty",
+          "Mind is stronger than body",
+          "Wealth is the root of duty",
+          "Knowledge is the only tool"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Kamasutra'?",
+        "a": "Vatsyayana",
+        "o": [
+          "Vatsyayana",
+          "Kautilya",
+          "Bharata",
+          "Manu"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "Bhatta Nayaka"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who is the author of 'Kavyalankara', one of the earliest extant works on Sanskrit poetics?",
+        "a": "Bhamaha",
+        "o": [
+          "Bhamaha",
+          "Dandin",
+          "Vamana",
+          "Mammata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Rasagangadhara', a celebrated later treatise on Sanskrit poetics?",
+        "a": "Panditaraja Jagannatha",
+        "o": [
+          "Panditaraja Jagannatha",
+          "Vishwanatha",
+          "Mammata",
+          "Appayya Dikshita"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "According to Vishwanatha in 'Sahityadarpana', what is the definition of Kavya?",
+        "a": "Vakyam rasatmakam kavyam (Sentence whose soul is Rasa)",
+        "o": [
+          "Vakyam rasatmakam kavyam (Sentence whose soul is Rasa)",
+          "Shabdarthau sahitau kavyam",
+          "Ritiratmakavyasya",
+          "Kavyasyatma dhvanih"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Rasa theory, what is the 'Sthayibhava' (permanent emotion) of 'Shringara Rasa'?",
+        "a": "Rati (Love)",
+        "o": [
+          "Rati (Love)",
+          "Hasa",
+          "Shoka",
+          "Krodha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Sthayibhava' of 'Vira Rasa' (Heroic sentiment)?",
+        "a": "Utsaha (Energy/Enthusiasm)",
+        "o": [
+          "Utsaha (Energy/Enthusiasm)",
+          "Bhaya",
+          "Vismaya",
+          "Jugupsa"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Patanjali"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Maha + Ishah'?",
+        "a": "Maheshah",
+        "o": [
+          "Maheshah",
+          "Mahishah",
+          "Mahashah",
+          "Mahoshah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Iti + Adi'?",
+        "a": "Ityadi",
+        "o": [
+          "Ityadi",
+          "Itadi",
+          "Iteadi",
+          "Itiyadi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Samasa has a numeral as its first member (e.g., 'Panchavati', 'Triloki')?",
+        "a": "Dvigu Samasa",
+        "o": [
+          "Dvigu Samasa",
+          "Dvandva Samasa",
+          "Bahuvrihi Samasa",
+          "Avyayibhava Samasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Sutras (aphorisms) are approximately in Panini's 'Ashtadhyayi'?",
+        "a": "About 4,000 (3,995)",
+        "o": [
+          "About 4,000 (3,995)",
+          "1,000",
+          "10,000",
+          "500"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who are the 'Munitraya' (Three Sages) of Sanskrit grammar?",
+        "a": "Panini, Katyayana, and Patanjali",
+        "o": [
+          "Panini, Katyayana, and Patanjali",
+          "Valmiki, Vyasa, and Kalidasa",
+          "Bhamaha, Dandin, and Vamana",
+          "Gautama, Kanada, and Kapila"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1011,6 +1451,61 @@
           "Mahavira"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which ancient Sanskrit text by Bhaskara II deals with algebra?",
+        "a": "Bijaganita",
+        "o": [
+          "Bijaganita",
+          "Lilavati",
+          "Siddhanta Shiromani",
+          "Aryabhatiya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Ashtanga Hridaya', one of the great triad (Brihattrayi) of Ayurveda?",
+        "a": "Vagbhata",
+        "o": [
+          "Vagbhata",
+          "Charaka",
+          "Sushruta",
+          "Madhavakara"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Patanjali's Ashtanga Yoga, what is 'Pranayama'?",
+        "a": "Regulation and control of breath (vital energy)",
+        "o": [
+          "Regulation and control of breath (vital energy)",
+          "Physical postures",
+          "Moral restraints",
+          "Deep meditation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Ayurveda, what are the three 'Doshas' (bodily humours)?",
+        "a": "Vata, Pitta, and Kapha",
+        "o": [
+          "Vata, Pitta, and Kapha",
+          "Sattva, Rajas, and Tamas",
+          "Prana, Apana, and Samana",
+          "Agni, Vayu, and Jala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is credited with writing 'Vrikshayurveda' (ancient Indian plant science)?",
+        "a": "Surapala",
+        "o": [
+          "Surapala",
+          "Charaka",
+          "Varahamihira",
+          "Kautilya"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -1125,6 +1620,61 @@
           "6"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Nyaya philosophy, what is 'Anumana'?",
+        "a": "Inference (logical deduction)",
+        "o": [
+          "Inference (logical deduction)",
+          "Direct perception",
+          "Verbal testimony",
+          "Comparison"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Advaita Vedanta, what is the illusion/power that projects the world of multiplicity?",
+        "a": "Maya",
+        "o": [
+          "Maya",
+          "Prakriti",
+          "Pudgala",
+          "Shunya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the founder of the 'Madhyamaka' (Shunyavada) school of Buddhist philosophy?",
+        "a": "Nagarjuna",
+        "o": [
+          "Nagarjuna",
+          "Vasubandhu",
+          "Asanga",
+          "Dignaga"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Vaisheshika philosophy, how many 'Padarthas' (categories) were originally enumerated by Kanada?",
+        "a": "6 (later 7 with Abhava)",
+        "o": [
+          "6 (later 7 with Abhava)",
+          "4",
+          "9",
+          "12"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which school of Indian philosophy is divided into Purva (Karma-kanda) and Uttara (Jnana-kanda)?",
+        "a": "Mimamsa (Purva Mimamsa & Vedanta)",
+        "o": [
+          "Mimamsa (Purva Mimamsa & Vedanta)",
+          "Nyaya & Vaisheshika",
+          "Samkhya & Yoga",
+          "Buddhism & Jainism"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Kumarila Bhatta"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is the famous Mahavakya 'Aham Brahmasmi' from?",
+        "a": "Brihadaranyaka Upanishad",
+        "o": [
+          "Brihadaranyaka Upanishad",
+          "Chandogya Upanishad",
+          "Mandukya Upanishad",
+          "Aitareya Upanishad"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the famous Mahavakya 'Tat Tvam Asi' (That Thou Art) from?",
+        "a": "Chandogya Upanishad",
+        "o": [
+          "Chandogya Upanishad",
+          "Katha Upanishad",
+          "Isha Upanishad",
+          "Taittiriya Upanishad"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Indian philosophy, what is 'Syadvada'?",
+        "a": "The Jain doctrine of conditional/relative predication",
+        "o": [
+          "The Jain doctrine of conditional/relative predication",
+          "The Buddhist doctrine of momentariness",
+          "The Nyaya theory of causation",
+          "The Vedanta theory of non-duality"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Pratityasamutpada' in Buddhist philosophy?",
+        "a": "Dependent Origination (cause-and-effect chain)",
+        "o": [
+          "Dependent Origination (cause-and-effect chain)",
+          "Eternal soul",
+          "Atomic theory",
+          "Vedic authority"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote the famous Advaita Vedanta commentary 'Shariraka Bhashya' on the Brahma Sutras?",
+        "a": "Adi Shankaracharya",
+        "o": [
+          "Adi Shankaracharya",
+          "Ramanuja",
+          "Madhva",
+          "Sadananda"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Peace, Love, and Joy",
           "Knowledge, Power, and Wealth",
           "Faith, Hope, and Charity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was Sanskrit College, Calcutta founded?",
+        "a": "1824",
+        "o": [
+          "1824",
+          "1800",
+          "1857",
+          "1817"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who served as the famous Principal of Sanskrit College, Calcutta and opened it to all castes?",
+        "a": "Ishwar Chandra Vidyasagar",
+        "o": [
+          "Ishwar Chandra Vidyasagar",
+          "Raja Ram Mohan Roy",
+          "Haraprasad Shastri",
+          "Radhakanta Deb"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated in India as 'World Sanskrit Day' (Vishva Samskrita Dinam)?",
+        "a": "Shravana Purnima (Raksha Bandhan)",
+        "o": [
+          "Shravana Purnima (Raksha Bandhan)",
+          "Basant Panchami",
+          "Guru Purnima",
+          "Makar Sankranti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous Indian state has Sanskrit as one of its official languages?",
+        "a": "Uttarakhand (and Himachal Pradesh)",
+        "o": [
+          "Uttarakhand (and Himachal Pradesh)",
+          "West Bengal",
+          "Maharashtra",
+          "Tamil Nadu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the Sanskrit word 'Gurukul' literally mean?",
+        "a": "Family/abode of the teacher (Guru)",
+        "o": [
+          "Family/abode of the teacher (Guru)",
+          "A royal palace",
+          "A library",
+          "A temple"
         ],
         "diff": "easy"
       }

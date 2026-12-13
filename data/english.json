@@ -111,6 +111,61 @@
           "Terza Rima"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "How many pilgrims (including Chaucer himself) are described in the General Prologue to 'The Canterbury Tales'?",
+        "a": "30 (29 pilgrims + Chaucer)",
+        "o": [
+          "30 (29 pilgrims + Chaucer)",
+          "24",
+          "12",
+          "40"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Old English poem is a lament of an exiled warrior over the transience of life?",
+        "a": "The Wanderer",
+        "o": [
+          "The Wanderer",
+          "Beowulf",
+          "The Battle of Maldon",
+          "Caedmon's Hymn"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Le Morte d'Arthur' (1485)?",
+        "a": "Sir Thomas Malory",
+        "o": [
+          "Sir Thomas Malory",
+          "Geoffrey Chaucer",
+          "John Gower",
+          "William Caxton"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which medieval literary genre used allegorical characters like 'Everyman' to teach Christian morals?",
+        "a": "Morality Play",
+        "o": [
+          "Morality Play",
+          "Miracle Play",
+          "Mystery Play",
+          "Masque"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the earliest known English poet by name, composer of a 9-line hymn?",
+        "a": "Caedmon",
+        "o": [
+          "Caedmon",
+          "Cynewulf",
+          "Bede",
+          "Aldhelm"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -221,6 +276,61 @@
           "A rhyme at the end of a line",
           "A stanza of four lines",
           "An unrhymed iambic line"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Hyperbole' in literature?",
+        "a": "Deliberate exaggeration for emphasis or effect",
+        "o": [
+          "Deliberate exaggeration for emphasis or effect",
+          "Understatement",
+          "Direct comparison",
+          "Imitation of natural sounds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Onomatopoeia'?",
+        "a": "Words that imitate natural sounds (e.g., buzz, hiss, bang)",
+        "o": [
+          "Words that imitate natural sounds (e.g., buzz, hiss, bang)",
+          "Repetition of vowel sounds",
+          "Giving human traits to objects",
+          "A play on words"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dramatic Irony'?",
+        "a": "When the audience knows something crucial that a character on stage does not",
+        "o": [
+          "When the audience knows something crucial that a character on stage does not",
+          "When a character says the opposite of what they mean",
+          "When the ending is completely happy",
+          "When two characters argue"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In poetry, what is a 'Heroic Couplet'?",
+        "a": "Two successive rhyming lines in Iambic Pentameter",
+        "o": [
+          "Two successive rhyming lines in Iambic Pentameter",
+          "A 4-line unrhymed stanza",
+          "A 3-line rhyming stanza",
+          "A poem with no rhyme"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Catharsis' as defined by Aristotle in 'Poetics'?",
+        "a": "The purging or purification of pity and fear in the audience of a tragedy",
+        "o": [
+          "The purging or purification of pity and fear in the audience of a tragedy",
+          "The tragic flaw of the hero",
+          "The sudden reversal of fortune",
+          "The comic relief scene"
         ],
         "diff": "hard"
       }
@@ -335,6 +445,61 @@
           "Very frequently"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous tragedy 'Hamlet'?",
+        "a": "William Shakespeare",
+        "o": [
+          "William Shakespeare",
+          "Christopher Marlowe",
+          "Ben Jonson",
+          "John Webster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the synonym of 'Diligent'?",
+        "a": "Hardworking",
+        "o": [
+          "Hardworking",
+          "Lazy",
+          "Careless",
+          "Rude"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which article correctly fills the blank: 'He is ___ honest man'?",
+        "a": "an",
+        "o": [
+          "an",
+          "a",
+          "the",
+          "no article"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the idiom 'A piece of cake' mean?",
+        "a": "Something very easy to do",
+        "o": [
+          "Something very easy to do",
+          "A birthday party",
+          "A difficult task",
+          "A small share"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In formal writing, what is a 'Topic Sentence'?",
+        "a": "The sentence that states the main idea of a paragraph",
+        "o": [
+          "The sentence that states the main idea of a paragraph",
+          "The last sentence of an essay",
+          "A footnote",
+          "The title of a book"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "John Locke"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Renaissance revenge tragedy 'The Spanish Tragedy'?",
+        "a": "Thomas Kyd",
+        "o": [
+          "Thomas Kyd",
+          "Christopher Marlowe",
+          "William Shakespeare",
+          "John Webster"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which poet wrote the sonnet sequence 'Astrophel and Stella'?",
+        "a": "Sir Philip Sidney",
+        "o": [
+          "Sir Philip Sidney",
+          "Edmund Spenser",
+          "William Shakespeare",
+          "Michael Drayton"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Utopia' (1516)?",
+        "a": "Sir Thomas More",
+        "o": [
+          "Sir Thomas More",
+          "Francis Bacon",
+          "Thomas Hobbes",
+          "Erasmus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of the English Essay'?",
+        "a": "Francis Bacon",
+        "o": [
+          "Francis Bacon",
+          "Charles Lamb",
+          "Joseph Addison",
+          "Michel de Montaigne"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Milton's 'Paradise Lost', who is the chief fallen angel who leads the rebellion in Heaven?",
+        "a": "Satan (Lucifer)",
+        "o": [
+          "Satan (Lucifer)",
+          "Beelzebub",
+          "Moloch",
+          "Gabriel"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "All for Love"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the famous 18th-century comedy 'She Stoops to Conquer'?",
+        "a": "Oliver Goldsmith",
+        "o": [
+          "Oliver Goldsmith",
+          "Richard Brinsley Sheridan",
+          "William Congreve",
+          "John Gay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the comedy of manners 'The School for Scandal'?",
+        "a": "Richard Brinsley Sheridan",
+        "o": [
+          "Richard Brinsley Sheridan",
+          "Oliver Goldsmith",
+          "William Wycherley",
+          "George Etherege"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which 18th-century novel by Laurence Sterne is famous for its experimental, non-linear narration?",
+        "a": "Tristram Shandy",
+        "o": [
+          "Tristram Shandy",
+          "Tom Jones",
+          "Moll Flanders",
+          "Roderick Random"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Vicar of Wakefield'?",
+        "a": "Oliver Goldsmith",
+        "o": [
+          "Oliver Goldsmith",
+          "Henry Fielding",
+          "Samuel Johnson",
+          "Tobias Smollett"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which 18th-century biography was written by James Boswell?",
+        "a": "The Life of Samuel Johnson",
+        "o": [
+          "The Life of Samuel Johnson",
+          "The Life of Alexander Pope",
+          "The Life of John Milton",
+          "The Life of Jonathan Swift"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -673,6 +948,61 @@
           "Request Special Visit Please"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the novel 'A Tale of Two Cities'?",
+        "a": "Charles Dickens",
+        "o": [
+          "Charles Dickens",
+          "Jane Austen",
+          "William Thackeray",
+          "Thomas Hardy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the antonym of 'Abundant'?",
+        "a": "Scarce",
+        "o": [
+          "Scarce",
+          "Plentiful",
+          "Rich",
+          "Ample"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which of the following is a 'Compound Sentence'?",
+        "a": "I wanted to go, but it started raining.",
+        "o": [
+          "I wanted to go, but it started raining.",
+          "Although it rained, I went.",
+          "Running fast, he won.",
+          "He went home."
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'One-word substitution' for 'A speech delivered without prior preparation'?",
+        "a": "Extempore (Impromptu)",
+        "o": [
+          "Extempore (Impromptu)",
+          "Soliloquy",
+          "Monologue",
+          "Epilogue"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'BCC' stand for in an email?",
+        "a": "Blind Carbon Copy",
+        "o": [
+          "Blind Carbon Copy",
+          "Back Carbon Copy",
+          "Basic Client Copy",
+          "Bulk Central Copy"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "An Apology for Poetry"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the famous Romantic poem 'Tintern Abbey'?",
+        "a": "William Wordsworth",
+        "o": [
+          "William Wordsworth",
+          "S. T. Coleridge",
+          "John Keats",
+          "P. B. Shelley"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Romantic poet wrote 'Kubla Khan'?",
+        "a": "S. T. Coleridge",
+        "o": [
+          "S. T. Coleridge",
+          "William Blake",
+          "Lord Byron",
+          "P. B. Shelley"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the famous Romantic narrative poem 'Childe Harold's Pilgrimage'?",
+        "a": "Lord Byron",
+        "o": [
+          "Lord Byron",
+          "P. B. Shelley",
+          "John Keats",
+          "Walter Scott"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the historical novel 'Ivanhoe'?",
+        "a": "Sir Walter Scott",
+        "o": [
+          "Sir Walter Scott",
+          "Jane Austen",
+          "Mary Shelley",
+          "Charles Dickens"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which essayist wrote 'Essays of Elia' during the Romantic Age?",
+        "a": "Charles Lamb",
+        "o": [
+          "Charles Lamb",
+          "William Hazlitt",
+          "Thomas De Quincey",
+          "Leigh Hunt"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Matthew Arnold"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Victorian novel 'Vanity Fair'?",
+        "a": "William Makepeace Thackeray",
+        "o": [
+          "William Makepeace Thackeray",
+          "Charles Dickens",
+          "Anthony Trollope",
+          "Thomas Hardy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian novel by George Eliot is set in a fictional provincial town?",
+        "a": "Middlemarch",
+        "o": [
+          "Middlemarch",
+          "Hard Times",
+          "Barchester Towers",
+          "North and South"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous dramatic monologue 'My Last Duchess'?",
+        "a": "Robert Browning",
+        "o": [
+          "Robert Browning",
+          "Alfred Tennyson",
+          "Matthew Arnold",
+          "D. G. Rossetti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian poet wrote 'Dover Beach'?",
+        "a": "Matthew Arnold",
+        "o": [
+          "Matthew Arnold",
+          "Alfred Tennyson",
+          "Robert Browning",
+          "Algernon Charles Swinburne"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Victorian treatise 'On Liberty' (1859)?",
+        "a": "John Stuart Mill",
+        "o": [
+          "John Stuart Mill",
+          "Thomas Carlyle",
+          "John Ruskin",
+          "Charles Darwin"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "The list of references",
           "The title page",
           "The raw data appendix"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous Indian English novel 'A Suitable Boy'?",
+        "a": "Vikram Seth",
+        "o": [
+          "Vikram Seth",
+          "Salman Rushdie",
+          "Amitav Ghosh",
+          "Rohinton Mistry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who authored 'The White Tiger', which won the Man Booker Prize in 2008?",
+        "a": "Aravind Adiga",
+        "o": [
+          "Aravind Adiga",
+          "Kiran Desai",
+          "Arundhati Roy",
+          "Chetan Bhagat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Choose the correctly spelled English word:",
+        "a": "Embarrassment",
+        "o": [
+          "Embarrassment",
+          "Embarassment",
+          "Embarrasment",
+          "Embarasment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In English grammar, what is an 'Antecedent'?",
+        "a": "The noun to which a pronoun refers",
+        "o": [
+          "The noun to which a pronoun refers",
+          "A verb in past tense",
+          "An adjective at the end of a sentence",
+          "A type of preposition"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which citation style is standard in Psychology and Social Sciences?",
+        "a": "APA Style",
+        "o": [
+          "APA Style",
+          "MLA Style",
+          "Chicago Style",
+          "IEEE Style"
         ],
         "diff": "medium"
       }
@@ -1125,6 +1620,61 @@
           "Ferdinand de Saussure"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Modernist novel 'Sons and Lovers'?",
+        "a": "D. H. Lawrence",
+        "o": [
+          "D. H. Lawrence",
+          "James Joyce",
+          "Virginia Woolf",
+          "Aldous Huxley"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous novella 'Heart of Darkness' (1899)?",
+        "a": "Joseph Conrad",
+        "o": [
+          "Joseph Conrad",
+          "E. M. Forster",
+          "Rudyard Kipling",
+          "Graham Greene"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which British playwright wrote 'Look Back in Anger' (1956), launching the 'Angry Young Men' movement?",
+        "a": "John Osborne",
+        "o": [
+          "John Osborne",
+          "Harold Pinter",
+          "Samuel Beckett",
+          "George Bernard Shaw"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the influential critical work 'Course in General Linguistics' (father of Structuralism)?",
+        "a": "Ferdinand de Saussure",
+        "o": [
+          "Ferdinand de Saussure",
+          "Jacques Derrida",
+          "Roland Barthes",
+          "Roman Jakobson"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Second Sex' (1949), a foundational text of modern feminism?",
+        "a": "Simone de Beauvoir",
+        "o": [
+          "Simone de Beauvoir",
+          "Virginia Woolf",
+          "Betty Friedan",
+          "Kate Millett"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Terry Eagleton"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the American novel 'The Old Man and the Sea'?",
+        "a": "Ernest Hemingway",
+        "o": [
+          "Ernest Hemingway",
+          "F. Scott Fitzgerald",
+          "John Steinbeck",
+          "Mark Twain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which American poet wrote 'The Road Not Taken'?",
+        "a": "Robert Frost",
+        "o": [
+          "Robert Frost",
+          "Walt Whitman",
+          "Emily Dickinson",
+          "Langston Hughes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Indian English poetry collection 'Summer in Calcutta'?",
+        "a": "Kamala Das",
+        "o": [
+          "Kamala Das",
+          "Sarojini Naidu",
+          "Eunice de Souza",
+          "Imtiaz Dharker"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Inheritance of Loss' (Booker Prize 2006)?",
+        "a": "Kiran Desai",
+        "o": [
+          "Kiran Desai",
+          "Anita Desai",
+          "Arundhati Roy",
+          "Jhumpa Lahiri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the postcolonial concepts of 'Hybridity' and 'Mimicry'?",
+        "a": "Homi K. Bhabha",
+        "o": [
+          "Homi K. Bhabha",
+          "Edward Said",
+          "Gayatri Spivak",
+          "Frantz Fanon"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Writing an email",
           "Speaking on the phone",
           "Reading a book"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the allegorical novella 'Animal Farm'?",
+        "a": "George Orwell",
+        "o": [
+          "George Orwell",
+          "Aldous Huxley",
+          "William Golding",
+          "H. G. Wells"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the Latin abbreviation 'i.e.' stand for?",
+        "a": "Id est (that is)",
+        "o": [
+          "Id est (that is)",
+          "Exempli gratia (for example)",
+          "Et cetera (and so on)",
+          "In situ"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of the word 'Pragmatic'?",
+        "a": "Practical and realistic",
+        "o": [
+          "Practical and realistic",
+          "Overly emotional",
+          "Theoretical only",
+          "Stubborn"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In communication skills, what is 'Active Listening'?",
+        "a": "Fully concentrating, understanding, and responding thoughtfully to the speaker",
+        "o": [
+          "Fully concentrating, understanding, and responding thoughtfully to the speaker",
+          "Interrupting to share your own story",
+          "Hearing background noise",
+          "Reading while someone talks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Cover Letter'?",
+        "a": "A short letter sent with a resume explaining your suitability for a job",
+        "o": [
+          "A short letter sent with a resume explaining your suitability for a job",
+          "A letter of resignation",
+          "A recommendation from a teacher",
+          "A company invoice"
         ],
         "diff": "easy"
       }

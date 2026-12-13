@@ -111,6 +111,61 @@
           "Dholavira"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Indus Valley site is known as the 'Mound of the Dead'?",
+        "a": "Mohenjo-daro",
+        "o": [
+          "Mohenjo-daro",
+          "Harappa",
+          "Lothal",
+          "Rakhigarhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which metal was NOT known to the people of the Indus Valley Civilization?",
+        "a": "Iron",
+        "o": [
+          "Iron",
+          "Copper",
+          "Bronze",
+          "Gold"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the famous ruler of Magadha who founded the city of Pataliputra (Kusumapura)?",
+        "a": "Udayin",
+        "o": [
+          "Udayin",
+          "Bimbisara",
+          "Ajatashatru",
+          "Mahapadma Nanda"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which dynasty ruled Magadha immediately before the Mauryas?",
+        "a": "Nanda Dynasty",
+        "o": [
+          "Nanda Dynasty",
+          "Haryanka Dynasty",
+          "Shishunaga Dynasty",
+          "Shunga Dynasty"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site is the largest Harappan site in India (located in Haryana)?",
+        "a": "Rakhigarhi",
+        "o": [
+          "Rakhigarhi",
+          "Lothal",
+          "Kalibangan",
+          "Dholavira"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Aihole Inscription"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who was the founder of the Shunga Dynasty after overthrowing the last Mauryan ruler?",
+        "a": "Pushyamitra Shunga",
+        "o": [
+          "Pushyamitra Shunga",
+          "Agnimitra",
+          "Vasudeva Kanva",
+          "Simuka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indo-Greek king is famous for his philosophical dialogue with Buddhist monk Nagasena in 'Milinda Panha'?",
+        "a": "Menander I (Milinda)",
+        "o": [
+          "Menander I (Milinda)",
+          "Demetrius",
+          "Antialcidas",
+          "Eucratides"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Gupta ruler is called the 'Napoleon of India' by historian V. A. Smith?",
+        "a": "Samudragupta",
+        "o": [
+          "Samudragupta",
+          "Chandragupta I",
+          "Chandragupta II",
+          "Skandagupta"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gupta emperor successfully repelled the Huna invasions?",
+        "a": "Skandagupta",
+        "o": [
+          "Skandagupta",
+          "Kumaragupta I",
+          "Samudragupta",
+          "Chandragupta I"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who built the famous Sanchi Stupa originally in the 3rd century BCE?",
+        "a": "Emperor Ashoka",
+        "o": [
+          "Emperor Ashoka",
+          "Chandragupta Maurya",
+          "Kanishka",
+          "Harshavardhana"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -335,6 +445,61 @@
           "Chandragupta II"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Where did Gautama Buddha attain 'Mahaparinirvana' (passing away)?",
+        "a": "Kushinagar",
+        "o": [
+          "Kushinagar",
+          "Bodh Gaya",
+          "Sarnath",
+          "Lumbini"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient South Indian dynasty is famous for its Chola bronze sculptures and naval expeditions?",
+        "a": "Chola Dynasty",
+        "o": [
+          "Chola Dynasty",
+          "Pandya Dynasty",
+          "Chera Dynasty",
+          "Pallava Dynasty"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who built the famous Brihadeeswarar Temple at Thanjavur?",
+        "a": "Rajaraja Chola I",
+        "o": [
+          "Rajaraja Chola I",
+          "Rajendra Chola I",
+          "Narasimhavarman I",
+          "Pulakeshin II"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Pallava rock-cut temples at Mahabalipuram?",
+        "a": "Narasimhavarman I (Mamalla)",
+        "o": [
+          "Narasimhavarman I (Mamalla)",
+          "Mahendravarman I",
+          "Simhavishnu",
+          "Rajaraja I"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Chalukya king defeated Harshavardhana on the banks of the Narmada river?",
+        "a": "Pulakeshin II",
+        "o": [
+          "Pulakeshin II",
+          "Pulakeshin I",
+          "Vikramaditya I",
+          "Kirtivarman"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "Alauddin Khalji"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Pala ruler of Bengal is credited with patronizing Nalanda and expanding the empire to its peak?",
+        "a": "Devapala",
+        "o": [
+          "Devapala",
+          "Gopala",
+          "Mahipala",
+          "Ramapala"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Khalji Dynasty in the Delhi Sultanate?",
+        "a": "Jalal-ud-din Firuz Khalji",
+        "o": [
+          "Jalal-ud-din Firuz Khalji",
+          "Alauddin Khalji",
+          "Qutb-ud-din Mubarak Shah",
+          "Bakhtiyar Khalji"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Delhi Sultan introduced 'Token Currency' of copper/brass coins?",
+        "a": "Muhammad bin Tughlaq",
+        "o": [
+          "Muhammad bin Tughlaq",
+          "Alauddin Khalji",
+          "Firoz Shah Tughlaq",
+          "Balban"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the last ruler of the Delhi Sultanate defeated by Babur at Panipat (1526)?",
+        "a": "Ibrahim Lodi",
+        "o": [
+          "Ibrahim Lodi",
+          "Sikandar Lodi",
+          "Bahlul Lodi",
+          "Daulat Khan Lodi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Delhi Sultan introduced the Persian court customs of 'Sijda' and 'Paibos'?",
+        "a": "Ghiyas-ud-din Balban",
+        "o": [
+          "Ghiyas-ud-din Balban",
+          "Iltutmish",
+          "Alauddin Khalji",
+          "Firoz Shah Tughlaq"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Guru Nanak"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the Second Battle of Panipat fought between Akbar's forces and Hemu?",
+        "a": "1556",
+        "o": [
+          "1556",
+          "1526",
+          "1576",
+          "1761"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal emperor founded the syncretic spiritual order 'Din-i-Ilahi'?",
+        "a": "Akbar",
+        "o": [
+          "Akbar",
+          "Jahangir",
+          "Shah Jahan",
+          "Babur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was Akbar's famous revenue minister who introduced the 'Dahsala' (Zabti) land revenue system?",
+        "a": "Raja Todar Mal",
+        "o": [
+          "Raja Todar Mal",
+          "Birbal",
+          "Man Singh",
+          "Abul Fazl"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Baburnama' (Tuzuk-i-Baburi), the autobiography of Babur?",
+        "a": "Babur (in Chagatai Turkish)",
+        "o": [
+          "Babur (in Chagatai Turkish)",
+          "Gulbadan Begum",
+          "Abul Fazl",
+          "Jahangir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Humayun-nama', the biography of Mughal emperor Humayun?",
+        "a": "Gulbadan Begum",
+        "o": [
+          "Gulbadan Begum",
+          "Nur Jahan",
+          "Jahanara Begum",
+          "Zeb-un-Nissa"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "1526",
           "1556",
           "1757"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the famous Sufi saint whose dargah is located in Ajmer?",
+        "a": "Khwaja Moinuddin Chishti",
+        "o": [
+          "Khwaja Moinuddin Chishti",
+          "Nizamuddin Auliya",
+          "Baba Farid",
+          "Salim Chishti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the famous poet-saint of the Bhakti movement who composed 'Dohas' promoting Hindu-Muslim unity?",
+        "a": "Kabir",
+        "o": [
+          "Kabir",
+          "Tulsidas",
+          "Surdas",
+          "Tukaram"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who built the 'Red Fort' (Lal Qila) and 'Jama Masjid' in Delhi?",
+        "a": "Shah Jahan",
+        "o": [
+          "Shah Jahan",
+          "Akbar",
+          "Aurangzeb",
+          "Humayun"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Nawab of Bengal who shifted the capital from Dhaka to Murshidabad?",
+        "a": "Murshid Quli Khan",
+        "o": [
+          "Murshid Quli Khan",
+          "Alivardi Khan",
+          "Siraj-ud-Daulah",
+          "Shuja-ud-Din"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did Vasco da Gama reach Calicut (Kozhikode) in India?",
+        "a": "1498",
+        "o": [
+          "1498",
+          "1492",
+          "1500",
+          "1510"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "Alluri Sitarama Raju"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the Battle of Buxar fought?",
+        "a": "1764",
+        "o": [
+          "1764",
+          "1757",
+          "1761",
+          "1773"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Act of 1773 created the post of Governor-General of Bengal (first held by Warren Hastings)?",
+        "a": "Regulating Act of 1773",
+        "o": [
+          "Regulating Act of 1773",
+          "Pitt's India Act 1784",
+          "Charter Act 1813",
+          "Charter Act 1833"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the 'Ryotwari System' of land revenue in Madras and Bombay Presidencies?",
+        "a": "Thomas Munro (and Alexander Read)",
+        "o": [
+          "Thomas Munro (and Alexander Read)",
+          "Lord Cornwallis",
+          "Holt Mackenzie",
+          "Warren Hastings"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who introduced the 'Mahalwari System' in North-Western Provinces?",
+        "a": "Holt Mackenzie (1822)",
+        "o": [
+          "Holt Mackenzie (1822)",
+          "Lord Cornwallis",
+          "Thomas Munro",
+          "Lord Dalhousie"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who led the Revolt of 1857 in Jhansi?",
+        "a": "Rani Lakshmibai",
+        "o": [
+          "Rani Lakshmibai",
+          "Begum Hazrat Mahal",
+          "Nana Saheb",
+          "Kunwar Singh"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "George Yule"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Hindu College' (now Presidency University) founded in Calcutta?",
+        "a": "1817",
+        "o": [
+          "1817",
+          "1800",
+          "1828",
+          "1857"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which British education dispatch of 1854 is known as the 'Magna Carta of English Education in India'?",
+        "a": "Wood's Despatch",
+        "o": [
+          "Wood's Despatch",
+          "Macaulay's Minute",
+          "Hunter Commission",
+          "Sadler Commission"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Aligarh Movement' and Muhammadan Anglo-Oriental College (1875)?",
+        "a": "Sir Syed Ahmad Khan",
+        "o": [
+          "Sir Syed Ahmad Khan",
+          "Maulana Azad",
+          "Shaukat Ali",
+          "Muhammad Iqbal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman President of the Indian National Congress (1917)?",
+        "a": "Annie Besant",
+        "o": [
+          "Annie Besant",
+          "Sarojini Naidu",
+          "Nellie Sengupta",
+          "Indira Gandhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman President of the Indian National Congress (1925)?",
+        "a": "Sarojini Naidu",
+        "o": [
+          "Sarojini Naidu",
+          "Annie Besant",
+          "Sucheta Kripalani",
+          "Aruna Asaf Ali"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1011,6 +1451,61 @@
           "1940"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the Partition of Bengal annulled (cancelled)?",
+        "a": "1911",
+        "o": [
+          "1911",
+          "1905",
+          "1909",
+          "1919"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the capital of British India shifted from Calcutta to New Delhi?",
+        "a": "1911",
+        "o": [
+          "1911",
+          "1905",
+          "1919",
+          "1947"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who gave the slogan 'Give me blood, and I shall give you freedom'?",
+        "a": "Netaji Subhas Chandra Bose",
+        "o": [
+          "Netaji Subhas Chandra Bose",
+          "Bhagat Singh",
+          "Mahatma Gandhi",
+          "Bal Gangadhar Tilak"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where did Netaji Subhas Chandra Bose establish the Provisional Government of Free India (Azad Hind) in 1943?",
+        "a": "Singapore",
+        "o": [
+          "Singapore",
+          "Tokyo",
+          "Berlin",
+          "Rangoon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which incident in 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+        "a": "Chauri Chaura Incident",
+        "o": [
+          "Chauri Chaura Incident",
+          "Jallianwala Bagh Massacre",
+          "Kakori Train Action",
+          "Simon Commission Protest"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1125,6 +1620,61 @@
           "A nuclear disarmament treaty"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What was the famous slogan of the French Revolution (1789)?",
+        "a": "Liberty, Equality, Fraternity",
+        "o": [
+          "Liberty, Equality, Fraternity",
+          "No Taxation Without Representation",
+          "Peace, Land, Bread",
+          "Blood and Iron"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Communist Manifesto' (1848)?",
+        "a": "Karl Marx and Friedrich Engels",
+        "o": [
+          "Karl Marx and Friedrich Engels",
+          "Vladimir Lenin",
+          "Adam Smith",
+          "Jean-Jacques Rousseau"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which event sparked the outbreak of World War I in June 1914?",
+        "a": "Assassination of Archduke Franz Ferdinand in Sarajevo",
+        "o": [
+          "Assassination of Archduke Franz Ferdinand in Sarajevo",
+          "Invasion of Poland",
+          "Bombing of Pearl Harbor",
+          "Sinking of Lusitania"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the United States drop atomic bombs on Hiroshima and Nagasaki?",
+        "a": "1945",
+        "o": [
+          "1945",
+          "1944",
+          "1943",
+          "1946"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Policy of Appeasement' associated with before WWII?",
+        "a": "British/French concessions to Hitler (e.g., Munich Agreement 1938)",
+        "o": [
+          "British/French concessions to Hitler (e.g., Munich Agreement 1938)",
+          "Soviet industrialization",
+          "US isolationism",
+          "German blitzkrieg"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Santhal Hul"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the first President of the Republic of India?",
+        "a": "Dr. Rajendra Prasad",
+        "o": [
+          "Dr. Rajendra Prasad",
+          "Dr. S. Radhakrishnan",
+          "Jawaharlal Nehru",
+          "C. Rajagopalachari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the First Five-Year Plan launched in India?",
+        "a": "1951",
+        "o": [
+          "1951",
+          "1947",
+          "1950",
+          "1956"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Panchsheel Agreement' signed between India and China?",
+        "a": "1954",
+        "o": [
+          "1954",
+          "1949",
+          "1962",
+          "1971"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did the Bangladesh Liberation War take place?",
+        "a": "1971",
+        "o": [
+          "1971",
+          "1965",
+          "1947",
+          "1975"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which constitutional amendment in 1976 added the words 'Socialist', 'Secular', and 'Integrity' to the Indian Preamble?",
+        "a": "42nd Amendment",
+        "o": [
+          "42nd Amendment",
+          "44th Amendment",
+          "1st Amendment",
+          "73rd Amendment"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Desmond Tutu",
           "Steve Biko",
           "Kwame Nkrumah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who invented the Steam Engine (improved commercially in 1769) that powered the Industrial Revolution?",
+        "a": "James Watt",
+        "o": [
+          "James Watt",
+          "Thomas Edison",
+          "George Stephenson",
+          "Richard Arkwright"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the 'Universal Declaration of Human Rights' get adopted by the UN?",
+        "a": "1948",
+        "o": [
+          "1948",
+          "1945",
+          "1950",
+          "1960"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which movement in Europe (14th–17th century) marked the revival of art, science, and classical learning?",
+        "a": "The Renaissance",
+        "o": [
+          "The Renaissance",
+          "The Reformation",
+          "The Enlightenment",
+          "Feudalism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who started the Protestant Reformation in Germany in 1517?",
+        "a": "Martin Luther",
+        "o": [
+          "Martin Luther",
+          "John Calvin",
+          "King Henry VIII",
+          "Erasmus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did India conduct its first nuclear test ('Smiling Buddha') at Pokhran?",
+        "a": "1974",
+        "o": [
+          "1974",
+          "1998",
+          "1962",
+          "1984"
         ],
         "diff": "easy"
       }
