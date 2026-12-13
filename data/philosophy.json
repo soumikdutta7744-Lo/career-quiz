@@ -1,0 +1,695 @@
+{
+  "subject": "Philosophy",
+  "sem1": {
+    "major": [
+      {
+        "q": "What does the Greek word 'Philosophia' literally mean?",
+        "a": "Love of Wisdom",
+        "o": [
+          "Love of Wisdom",
+          "Study of Nature",
+          "Science of Logic",
+          "Art of Rhetoric"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which branch of philosophy deals with the nature, origin, and limits of human knowledge?",
+        "a": "Epistemology",
+        "o": [
+          "Epistemology",
+          "Metaphysics",
+          "Ethics",
+          "Aesthetics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which branch of philosophy studies the fundamental nature of reality and being?",
+        "a": "Metaphysics (Ontology)",
+        "o": [
+          "Metaphysics (Ontology)",
+          "Logic",
+          "Epistemology",
+          "Ethics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Indian Philosophy, what is the Sanskrit term for 'Philosophy' meaning direct vision of truth?",
+        "a": "Darshana",
+        "o": [
+          "Darshana",
+          "Veda",
+          "Karma",
+          "Samsara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian philosophical school is purely materialistic and rejects the authority of the Vedas?",
+        "a": "Charvaka (Lokayata)",
+        "o": [
+          "Charvaka (Lokayata)",
+          "Nyaya",
+          "Samkhya",
+          "Vedanta"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who is the founder of Western Philosophy known for the 'Socratic Method' of questioning?",
+        "a": "Socrates",
+        "o": [
+          "Socrates",
+          "Aristotle",
+          "Thales",
+          "Pythagoras"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the pre-Socratic Greek philosopher considered the first Western philosopher, claiming 'All is water'?",
+        "a": "Thales of Miletus",
+        "o": [
+          "Thales of Miletus",
+          "Heraclitus",
+          "Parmenides",
+          "Democritus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Greek philosopher famously said 'You cannot step into the same river twice' (doctrine of constant flux)?",
+        "a": "Heraclitus",
+        "o": [
+          "Heraclitus",
+          "Parmenides",
+          "Plato",
+          "Epicurus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is Plato's 'Theory of Forms' (Ideas)?",
+        "a": "Non-physical, eternal, perfect archetypes are the truest reality behind changing physical objects",
+        "o": [
+          "Non-physical, eternal, perfect archetypes are the truest reality behind changing physical objects",
+          "Only matter exists",
+          "Knowledge comes only from sense experience",
+          "All truth is relative"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian school of philosophy teaches 'Shunyavada' (Emptiness / Voidness of intrinsic nature)?",
+        "a": "Madhyamaka Buddhism (Nagarjuna)",
+        "o": [
+          "Madhyamaka Buddhism (Nagarjuna)",
+          "Advaita Vedanta",
+          "Nyaya",
+          "Vaisheshika"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Ethics' (Moral Philosophy) concerned with?",
+        "a": "Questions of right and wrong, duty, virtue, and good conduct",
+        "o": [
+          "Questions of right and wrong, duty, virtue, and good conduct",
+          "Rules of grammar",
+          "Laws of physics",
+          "History of kings"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous philosophical work 'Nicomachean Ethics'?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Plato",
+          "Immanuel Kant",
+          "John Stuart Mill"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aesthetics' in Philosophy?",
+        "a": "The study of beauty, art, and taste",
+        "o": [
+          "The study of beauty, art, and taste",
+          "The study of numbers",
+          "The study of politics",
+          "The study of mind"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of Modern Western Philosophy'?",
+        "a": "Rene Descartes",
+        "o": [
+          "Rene Descartes",
+          "Francis Bacon",
+          "John Locke",
+          "Immanuel Kant"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does Descartes' famous statement 'Cogito, ergo sum' mean?",
+        "a": "I think, therefore I am",
+        "o": [
+          "I think, therefore I am",
+          "I see, therefore I know",
+          "Knowledge is power",
+          "Everything changes"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who are the three great 'Continental Rationalists' of Modern Western Philosophy?",
+        "a": "Descartes, Spinoza, and Leibniz",
+        "o": [
+          "Descartes, Spinoza, and Leibniz",
+          "Locke, Berkeley, and Hume",
+          "Kant, Hegel, and Marx",
+          "Plato, Aristotle, and Socrates"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who are the three great 'British Empiricists'?",
+        "a": "John Locke, George Berkeley, and David Hume",
+        "o": [
+          "John Locke, George Berkeley, and David Hume",
+          "Descartes, Spinoza, and Leibniz",
+          "Hobbes, Rousseau, and Kant",
+          "Russell, Moore, and Wittgenstein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which philosopher described the human mind at birth as a 'Tabula Rasa' (blank slate)?",
+        "a": "John Locke",
+        "o": [
+          "John Locke",
+          "Rene Descartes",
+          "Baruch Spinoza",
+          "Gottfried Leibniz"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which philosopher famously asserted 'Esse est percipi' (To be is to be perceived)?",
+        "a": "George Berkeley",
+        "o": [
+          "George Berkeley",
+          "David Hume",
+          "John Locke",
+          "Immanuel Kant"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which philosopher claimed that David Hume awoke him from his 'dogmatic slumber'?",
+        "a": "Immanuel Kant",
+        "o": [
+          "Immanuel Kant",
+          "G. W. F. Hegel",
+          "Arthur Schopenhauer",
+          "Friedrich Nietzsche"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Monadology' associated with?",
+        "a": "Gottfried Wilhelm Leibniz",
+        "o": [
+          "Gottfried Wilhelm Leibniz",
+          "Baruch Spinoza",
+          "Rene Descartes",
+          "David Hume"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which philosopher equated God with Nature ('Deus sive Natura') in his Pantheism?",
+        "a": "Baruch Spinoza",
+        "o": [
+          "Baruch Spinoza",
+          "Rene Descartes",
+          "John Locke",
+          "Thomas Hobbes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What did David Hume argue about the concept of 'Causation' (Cause and Effect)?",
+        "a": "It is based on custom/habit of constant conjunction, not logical necessity",
+        "o": [
+          "It is based on custom/habit of constant conjunction, not logical necessity",
+          "It is an innate idea",
+          "It is proven by mathematics",
+          "It is created by language"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is Immanuel Kant's 'Copernican Revolution' in Epistemology?",
+        "a": "The mind actively structures experience rather than passively conforming to objects",
+        "o": [
+          "The mind actively structures experience rather than passively conforming to objects",
+          "The Earth revolves around the Sun",
+          "Only senses provide knowledge",
+          "God does not exist"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who authored 'Critique of Pure Reason' (1781)?",
+        "a": "Immanuel Kant",
+        "o": [
+          "Immanuel Kant",
+          "G. W. F. Hegel",
+          "David Hume",
+          "Rene Descartes"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Rationalism'?",
+        "a": "The view that reason is the primary source of knowledge",
+        "o": [
+          "The view that reason is the primary source of knowledge",
+          "The view that only sense experience gives knowledge",
+          "The belief that nothing can be known",
+          "The belief in luck"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Empiricism'?",
+        "a": "The view that all knowledge originates primarily from sensory experience",
+        "o": [
+          "The view that all knowledge originates primarily from sensory experience",
+          "The view that ideas are innate",
+          "The rejection of science",
+          "Belief in pure intuition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Skepticism' in Philosophy?",
+        "a": "Questioning or doubting the possibility of certain knowledge",
+        "o": [
+          "Questioning or doubting the possibility of certain knowledge",
+          "Blind acceptance of authority",
+          "Worship of nature",
+          "Strict materialism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dualism' (as proposed by Descartes)?",
+        "a": "The belief that mind and body are two fundamentally distinct substances",
+        "o": [
+          "The belief that mind and body are two fundamentally distinct substances",
+          "The belief that only matter exists",
+          "The belief that only mind exists",
+          "The belief in two gods"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'An Essay Concerning Human Understanding' (1690)?",
+        "a": "John Locke",
+        "o": [
+          "John Locke",
+          "David Hume",
+          "George Berkeley",
+          "Francis Bacon"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "In Traditional (Aristotelian) Logic, how many terms does a standard Categorical Syllogism contain?",
+        "a": "Three (Major term, Minor term, Middle term)",
+        "o": [
+          "Three (Major term, Minor term, Middle term)",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Symbolic Logic, what is the truth value of a Conjunction (p • q) if p is True and q is False?",
+        "a": "False",
+        "o": [
+          "False",
+          "True",
+          "Uncertain",
+          "Both True and False"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Symbolic Logic, when is a Material Implication (p ⊃ q) False?",
+        "a": "Only when p is True and q is False",
+        "o": [
+          "Only when p is True and q is False",
+          "When both are False",
+          "When p is False and q is True",
+          "When both are True"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Square of Opposition' in Aristotelian Logic used to show?",
+        "a": "Logical relationships among A, E, I, and O categorical propositions",
+        "o": [
+          "Logical relationships among A, E, I, and O categorical propositions",
+          "Mathematical geometry",
+          "Scientific experiments",
+          "Ethical virtues"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fallacy occurs when someone attacks the person making an argument instead of the argument itself?",
+        "a": "Ad Hominem",
+        "o": [
+          "Ad Hominem",
+          "Straw Man",
+          "Slippery Slope",
+          "Post Hoc"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "In Aristotelian Logic, what type of proposition is 'All humans are mortal'?",
+        "a": "Universal Affirmative (A)",
+        "o": [
+          "Universal Affirmative (A)",
+          "Universal Negative (E)",
+          "Particular Affirmative (I)",
+          "Particular Negative (O)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Contradictory' of an A proposition ('All S is P')?",
+        "a": "O proposition ('Some S is not P')",
+        "o": [
+          "O proposition ('Some S is not P')",
+          "E proposition",
+          "I proposition",
+          "Another A proposition"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Modus Ponens' in deductive logic?",
+        "a": "If p then q; p; therefore q",
+        "o": [
+          "If p then q; p; therefore q",
+          "If p then q; not q; therefore not p",
+          "p or q; not p; therefore q",
+          "If p then q; q; therefore p"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who formulated the five 'Methods of Induction' (Agreement, Difference, Joint, Residues, Concomitant Variation)?",
+        "a": "John Stuart Mill",
+        "o": [
+          "John Stuart Mill",
+          "Aristotle",
+          "Gottlob Frege",
+          "Bertrand Russell"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is a 'Tautology' in Symbolic Logic?",
+        "a": "A compound statement that is True under every possible truth-value assignment",
+        "o": [
+          "A compound statement that is True under every possible truth-value assignment",
+          "A statement that is always False",
+          "A contingent statement",
+          "An invalid syllogism"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is the difference between Deductive and Inductive reasoning?",
+        "a": "Deduction guarantees the conclusion if premises are true; Induction makes the conclusion probable",
+        "o": [
+          "Deduction guarantees the conclusion if premises are true; Induction makes the conclusion probable",
+          "Deduction is always false",
+          "Induction is used only in math",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Straw Man' fallacy?",
+        "a": "Misrepresenting or exaggerating an opponent's argument to make it easier to attack",
+        "o": [
+          "Misrepresenting or exaggerating an opponent's argument to make it easier to attack",
+          "Appealing to authority",
+          "Using circular reasoning",
+          "Attacking a person's character"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Critical Thinking'?",
+        "a": "Objective analysis and evaluation of evidence and arguments to form a reasoned judgment",
+        "o": [
+          "Objective analysis and evaluation of evidence and arguments to form a reasoned judgment",
+          "Criticizing everyone harshly",
+          "Memorizing facts without questioning",
+          "Agreeing with the majority"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian school of philosophy developed an elaborate system of logic and debate (Panchavayava)?",
+        "a": "Nyaya",
+        "o": [
+          "Nyaya",
+          "Charvaka",
+          "Yoga",
+          "Advaita"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In logic, what is a 'Valid' argument?",
+        "a": "An argument where it is impossible for the premises to be true and the conclusion false",
+        "o": [
+          "An argument where it is impossible for the premises to be true and the conclusion false",
+          "An argument with true premises only",
+          "An argument everyone agrees with",
+          "A long persuasive speech"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Who propounded the 'Categorical Imperative' in Deontological Ethics?",
+        "a": "Immanuel Kant",
+        "o": [
+          "Immanuel Kant",
+          "Jeremy Bentham",
+          "John Stuart Mill",
+          "Aristotle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the core principle of 'Utilitarianism' (Consequentialism)?",
+        "a": "An action is right if it maximizes overall happiness/utility for the greatest number",
+        "o": [
+          "An action is right if it maximizes overall happiness/utility for the greatest number",
+          "Duty must be followed regardless of consequences",
+          "Only individual self-interest matters",
+          "Moral rules come only from tradition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is Aristotle's 'Golden Mean' in Virtue Ethics?",
+        "a": "Virtue lies in the balanced middle between two extremes (excess and deficiency)",
+        "o": [
+          "Virtue lies in the balanced middle between two extremes (excess and deficiency)",
+          "Accumulating gold",
+          "Following strict rules",
+          "Maximizing pleasure"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Principia Ethica' (1903) and introduced the 'Naturalistic Fallacy'?",
+        "a": "G. E. Moore",
+        "o": [
+          "G. E. Moore",
+          "A. J. Ayer",
+          "R. M. Hare",
+          "W. D. Ross"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Indian Ethics (Bhagavad Gita), what does 'Nishkama Karma' mean?",
+        "a": "Performing one's duty selflessly without attachment to personal rewards/fruits",
+        "o": [
+          "Performing one's duty selflessly without attachment to personal rewards/fruits",
+          "Renouncing all physical work",
+          "Working only for wealth",
+          "Following rituals blindly"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "How did John Stuart Mill modify Jeremy Bentham's Utilitarianism?",
+        "a": "By distinguishing between higher (qualitative) and lower (quantitative) pleasures",
+        "o": [
+          "By distinguishing between higher (qualitative) and lower (quantitative) pleasures",
+          "By rejecting happiness completely",
+          "By turning it into Kantianism",
+          "By banning all pleasures"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Applied Ethics'?",
+        "a": "Application of ethical theories to real-world issues like bioethics, environment, and AI",
+        "o": [
+          "Application of ethical theories to real-world issues like bioethics, environment, and AI",
+          "Pure abstract metaphysics",
+          "Symbolic logic",
+          "History of ancient Greece"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Environmental Ethics' argue regarding nature?",
+        "a": "Non-human nature and ecosystems have moral value and deserve ethical consideration",
+        "o": [
+          "Non-human nature and ecosystems have moral value and deserve ethical consideration",
+          "Nature exists only for unlimited human exploitation",
+          "Only cities need protection",
+          "Ethics applies only to politics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Euthanasia' debated under in Applied Ethics?",
+        "a": "Bioethics / Medical Ethics",
+        "o": [
+          "Bioethics / Medical Ethics",
+          "Business Ethics",
+          "Media Ethics",
+          "Sports Ethics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the modern Indian thinker who popularized 'Practical Vedanta' and Universal Brotherhood?",
+        "a": "Swami Vivekananda",
+        "o": [
+          "Swami Vivekananda",
+          "Charvaka",
+          "Gautama",
+          "Kanada"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Corporate Social Responsibility (CSR)' in Business Ethics?",
+        "a": "A company's ethical obligation to contribute positively to society and the environment",
+        "o": [
+          "A company's ethical obligation to contribute positively to society and the environment",
+          "Maximizing profit by any means",
+          "Avoiding taxes legally",
+          "Advertising products"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Humanism'?",
+        "a": "A philosophical stance emphasizing human dignity, reason, compassion, and welfare",
+        "o": [
+          "A philosophical stance emphasizing human dignity, reason, compassion, and welfare",
+          "Worship of machines",
+          "Belief that humans are insignificant",
+          "Strict isolationism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Religion of Man' (1931) emphasizing universal human creative spirit?",
+        "a": "Rabindranath Tagore",
+        "o": [
+          "Rabindranath Tagore",
+          "Swami Vivekananda",
+          "Sri Aurobindo",
+          "S. Radhakrishnan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Altruism'?",
+        "a": "Selfless concern for the well-being of others",
+        "o": [
+          "Selfless concern for the well-being of others",
+          "Extreme selfishness",
+          "Indifference to society",
+          "Material greed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Existentialism' (associated with Jean-Paul Sartre) summarized by?",
+        "a": "Existence precedes essence (humans create their own meaning through choices)",
+        "o": [
+          "Existence precedes essence (humans create their own meaning through choices)",
+          "Essence precedes existence",
+          "Fate controls everything",
+          "Only science is real"
+        ],
+        "diff": "medium"
+      }
+    ]
+  }
+}

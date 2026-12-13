@@ -1,0 +1,695 @@
+{
+  "subject": "Political Science",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who is regarded as the 'Father of Political Science'?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Plato",
+          "Socrates",
+          "Niccolo Machiavelli"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Greek philosopher wrote 'The Republic'?",
+        "a": "Plato",
+        "o": [
+          "Plato",
+          "Aristotle",
+          "Thucydides",
+          "Herodotus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who defined Politics as 'the authoritative allocation of values for a society'?",
+        "a": "David Easton",
+        "o": [
+          "David Easton",
+          "Harold Lasswell",
+          "Gabriel Almond",
+          "Robert Dahl"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who famously stated 'Man is by nature a political animal'?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Plato",
+          "Thomas Hobbes",
+          "John Locke"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Leviathan' (1651), advocating absolute sovereignty to escape the state of nature?",
+        "a": "Thomas Hobbes",
+        "o": [
+          "Thomas Hobbes",
+          "John Locke",
+          "Jean-Jacques Rousseau",
+          "Montesquieu"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What are the four essential elements of a modern State?",
+        "a": "Population, Territory, Government, and Sovereignty",
+        "o": [
+          "Population, Territory, Government, and Sovereignty",
+          "Army, Police, Tax, and Courts",
+          "Parliament, President, PM, and Media",
+          "Religion, Language, Culture, and Law"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who propounded the Monistic (Legal) Theory of Sovereignty in 'Lectures on Jurisprudence'?",
+        "a": "John Austin",
+        "o": [
+          "John Austin",
+          "Harold Laski",
+          "Jean Bodin",
+          "A. V. Dicey"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as the first modern thinker to systematically define 'Sovereignty' in 'Six Books of the Commonwealth'?",
+        "a": "Jean Bodin",
+        "o": [
+          "Jean Bodin",
+          "Thomas Hobbes",
+          "Hugo Grotius",
+          "John Locke"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which thinker wrote 'Two Treatises of Government' (1689) and is called the Father of Liberalism?",
+        "a": "John Locke",
+        "o": [
+          "John Locke",
+          "Thomas Hobbes",
+          "J. S. Mill",
+          "Jeremy Bentham"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Positive Liberty' as distinguished by Isaiah Berlin?",
+        "a": "Freedom to realize one's potential and be one's own master",
+        "o": [
+          "Freedom to realize one's potential and be one's own master",
+          "Absence of all external laws",
+          "Right to own private property only",
+          "Freedom from taxation"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which Article of the Indian Constitution abolishes 'Untouchability'?",
+        "a": "Article 17",
+        "o": [
+          "Article 17",
+          "Article 14",
+          "Article 19",
+          "Article 21"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Fundamental Rights are currently guaranteed by the Constitution of India?",
+        "a": "6",
+        "o": [
+          "6",
+          "7",
+          "5",
+          "8"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the minimum age required to vote in general elections in India?",
+        "a": "18 years",
+        "o": [
+          "18 years",
+          "21 years",
+          "16 years",
+          "25 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country has the longest written constitution in the world?",
+        "a": "India",
+        "o": [
+          "India",
+          "United States",
+          "United Kingdom",
+          "France"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which part of the Indian Constitution is described as the 'Magna Carta of India'?",
+        "a": "Part III (Fundamental Rights)",
+        "o": [
+          "Part III (Fundamental Rights)",
+          "Part II (Citizenship)",
+          "Part IV (DPSP)",
+          "Part V (The Union)"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Which Article of the Indian Constitution is called the 'Heart and Soul of the Constitution' by Dr. B. R. Ambedkar?",
+        "a": "Article 32 (Right to Constitutional Remedies)",
+        "o": [
+          "Article 32 (Right to Constitutional Remedies)",
+          "Article 14",
+          "Article 21",
+          "Article 368"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which country's constitution did India borrow the concept of 'Directive Principles of State Policy' (DPSP)?",
+        "a": "Ireland",
+        "o": [
+          "Ireland",
+          "USA",
+          "UK",
+          "Canada"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution contains the 22 officially recognized languages?",
+        "a": "Eighth Schedule",
+        "o": [
+          "Eighth Schedule",
+          "Seventh Schedule",
+          "Ninth Schedule",
+          "Tenth Schedule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Basic Structure Doctrine' established by the Supreme Court in the Kesavananda Bharati case?",
+        "a": "1973",
+        "o": [
+          "1973",
+          "1950",
+          "1967",
+          "1976"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article empowers the Parliament of India to amend the Constitution?",
+        "a": "Article 368",
+        "o": [
+          "Article 368",
+          "Article 352",
+          "Article 356",
+          "Article 324"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who is the ex-officio Chairman of the Rajya Sabha in India?",
+        "a": "Vice-President of India",
+        "o": [
+          "Vice-President of India",
+          "Prime Minister",
+          "President of India",
+          "Speaker of Lok Sabha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the maximum strength of the Lok Sabha as provided by the Constitution (after 104th Amendment)?",
+        "a": "550",
+        "o": [
+          "550",
+          "545",
+          "552",
+          "500"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who appoints the Chief Justice of India?",
+        "a": "President of India",
+        "o": [
+          "President of India",
+          "Prime Minister",
+          "Parliament",
+          "Law Minister"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with 'President's Rule' in states?",
+        "a": "Article 356",
+        "o": [
+          "Article 356",
+          "Article 352",
+          "Article 360",
+          "Article 370"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment Act lowered the voting age in India from 21 to 18 years (1988)?",
+        "a": "61st Amendment Act",
+        "o": [
+          "61st Amendment Act",
+          "42nd Amendment Act",
+          "44th Amendment Act",
+          "73rd Amendment Act"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who was the Chairman of the Constituent Assembly of India?",
+        "a": "Dr. Rajendra Prasad",
+        "o": [
+          "Dr. Rajendra Prasad",
+          "Dr. B. R. Ambedkar",
+          "Jawaharlal Nehru",
+          "Sachchidananda Sinha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Fundamental Duties are listed under Article 51A of the Indian Constitution?",
+        "a": "11",
+        "o": [
+          "11",
+          "10",
+          "6",
+          "12"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which body conducts free and fair elections to Parliament and State Legislatures in India?",
+        "a": "Election Commission of India (Article 324)",
+        "o": [
+          "Election Commission of India (Article 324)",
+          "Supreme Court",
+          "NITI Aayog",
+          "UPSC"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the tenure of a member of the Rajya Sabha?",
+        "a": "6 years",
+        "o": [
+          "6 years",
+          "5 years",
+          "4 years",
+          "2 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which writ literally means 'To have the body of' and protects against illegal detention?",
+        "a": "Habeas Corpus",
+        "o": [
+          "Habeas Corpus",
+          "Mandamus",
+          "Quo Warranto",
+          "Certiorari"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Which ancient Indian political thinker proposed the 'Saptanga Theory' (Seven Limbs of the State)?",
+        "a": "Kautilya (Chanakya)",
+        "o": [
+          "Kautilya (Chanakya)",
+          "Manu",
+          "Shukra",
+          "Kamandaka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Hind Swaraj' (1909), outlining his critique of modern Western civilization?",
+        "a": "Mahatma Gandhi",
+        "o": [
+          "Mahatma Gandhi",
+          "Jawaharlal Nehru",
+          "Bal Gangadhar Tilak",
+          "Rabindranath Tagore"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Annihilation of Caste' (1936)?",
+        "a": "Dr. B. R. Ambedkar",
+        "o": [
+          "Dr. B. R. Ambedkar",
+          "Jyotirao Phule",
+          "Periyar E. V. Ramasamy",
+          "Mahatma Gandhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who propounded the philosophy of 'Radical Humanism' in modern Indian political thought?",
+        "a": "M. N. Roy",
+        "o": [
+          "M. N. Roy",
+          "Aurobindo Ghosh",
+          "Subhas Chandra Bose",
+          "Jayaprakash Narayan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Prince' (1513), separating politics from traditional religious ethics?",
+        "a": "Niccolo Machiavelli",
+        "o": [
+          "Niccolo Machiavelli",
+          "Thomas Hobbes",
+          "Jean Bodin",
+          "Montesquieu"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the 'Mandala Theory' of Kautilya related to?",
+        "a": "Inter-state relations and foreign policy",
+        "o": [
+          "Inter-state relations and foreign policy",
+          "Tax collection",
+          "Village administration",
+          "Judicial hierarchy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who gave the concept of 'Total Revolution' (Sampoorna Kranti) in the 1970s?",
+        "a": "Jayaprakash Narayan",
+        "o": [
+          "Jayaprakash Narayan",
+          "Ram Manohar Lohia",
+          "Vinoba Bhave",
+          "M. N. Roy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'A Theory of Justice' (1971), introducing the 'Veil of Ignorance'?",
+        "a": "John Rawls",
+        "o": [
+          "John Rawls",
+          "Robert Nozick",
+          "Amartya Sen",
+          "Michael Sandel"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which thinker is associated with 'Utilitarianism' ('greatest happiness of the greatest number')?",
+        "a": "Jeremy Bentham",
+        "o": [
+          "Jeremy Bentham",
+          "Immanuel Kant",
+          "Karl Marx",
+          "Edmund Burke"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'General Will' theory of popular sovereignty?",
+        "a": "Jean-Jacques Rousseau",
+        "o": [
+          "Jean-Jacques Rousseau",
+          "Thomas Hobbes",
+          "John Locke",
+          "John Stuart Mill"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What does 'Secularism' mean in the Indian Constitutional context?",
+        "a": "Equal respect and neutrality of the State towards all religions",
+        "o": [
+          "Equal respect and neutrality of the State towards all religions",
+          "Banning all religions",
+          "Favoring one state religion",
+          "Rule by religious leaders"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the three-tier structure of Panchayati Raj in India?",
+        "a": "Gram Panchayat, Panchayat Samiti, and Zilla Parishad",
+        "o": [
+          "Gram Panchayat, Panchayat Samiti, and Zilla Parishad",
+          "Lok Sabha, Rajya Sabha, Vidhan Sabha",
+          "District, State, Centre",
+          "Mayor, Governor, President"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Amendment gave constitutional status to Urban Local Bodies (Municipalities) in 1992?",
+        "a": "74th Constitutional Amendment Act",
+        "o": [
+          "74th Constitutional Amendment Act",
+          "73rd Amendment",
+          "42nd Amendment",
+          "86th Amendment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the constitutional head of a State in India?",
+        "a": "Governor",
+        "o": [
+          "Governor",
+          "Chief Minister",
+          "Chief Justice of High Court",
+          "Speaker"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'PIL' in the Indian judicial system?",
+        "a": "Public Interest Litigation",
+        "o": [
+          "Public Interest Litigation",
+          "Private Investigation Law",
+          "Parliamentary Inquiry List",
+          "Police Information Log"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Who wrote 'Politics Among Nations' (1948), the foundational text of Classical Realism in International Relations?",
+        "a": "Hans J. Morgenthau",
+        "o": [
+          "Hans J. Morgenthau",
+          "Kenneth Waltz",
+          "E. H. Carr",
+          "Joseph Nye"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the chief proponent of 'Neorealism' (Structural Realism) in 'Theory of International Politics' (1979)?",
+        "a": "Kenneth Waltz",
+        "o": [
+          "Kenneth Waltz",
+          "Hans Morgenthau",
+          "Robert Keohane",
+          "Alexander Wendt"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What does 'Soft Power' (coined by Joseph Nye) mean in International Relations?",
+        "a": "Ability to attract and persuade others through culture, values, and diplomacy rather than force",
+        "o": [
+          "Ability to attract and persuade others through culture, values, and diplomacy rather than force",
+          "Military strength",
+          "Nuclear deterrence",
+          "Economic sanctions"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "How many permanent members (P5) with veto power are in the UN Security Council?",
+        "a": "5 (USA, UK, France, Russia, China)",
+        "o": [
+          "5 (USA, UK, France, Russia, China)",
+          "6",
+          "10",
+          "15"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country is NOT a member of SAARC?",
+        "a": "China",
+        "o": [
+          "China",
+          "India",
+          "Bangladesh",
+          "Nepal"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the 'Comparative Method' in Political Science primarily used for?",
+        "a": "Comparing political institutions, processes, and behaviors across countries",
+        "o": [
+          "Comparing political institutions, processes, and behaviors across countries",
+          "Counting votes in one city",
+          "Drafting local laws",
+          "Studying ancient coins"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country is the classic example of a 'Presidential System' of government?",
+        "a": "United States of America",
+        "o": [
+          "United States of America",
+          "United Kingdom",
+          "India",
+          "Japan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country is known as the 'Mother of Parliaments' with an unwritten constitution?",
+        "a": "United Kingdom",
+        "o": [
+          "United Kingdom",
+          "France",
+          "Germany",
+          "Switzerland"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which country are 'Referendum' and 'Initiative' (Direct Democracy) most extensively practiced?",
+        "a": "Switzerland",
+        "o": [
+          "Switzerland",
+          "India",
+          "China",
+          "Russia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who pioneered the 'Structural-Functional Approach' in Comparative Politics?",
+        "a": "Gabriel Almond",
+        "o": [
+          "Gabriel Almond",
+          "Karl Marx",
+          "Max Weber",
+          "Plato"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Where is the International Court of Justice (ICJ) headquartered?",
+        "a": "The Hague, Netherlands",
+        "o": [
+          "The Hague, Netherlands",
+          "New York, USA",
+          "Geneva, Switzerland",
+          "Vienna, Austria"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ASEAN' stand for?",
+        "a": "Association of Southeast Asian Nations",
+        "o": [
+          "Association of Southeast Asian Nations",
+          "Asian Security and Economic Alliance Network",
+          "Alliance of South Asian Nations",
+          "Association of Southern European Nations"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which organization is India's premier policy think tank that replaced the Planning Commission in 2015?",
+        "a": "NITI Aayog",
+        "o": [
+          "NITI Aayog",
+          "Finance Commission",
+          "Election Commission",
+          "UPSC"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NHRC' stand for in India?",
+        "a": "National Human Rights Commission",
+        "o": [
+          "National Human Rights Commission",
+          "National Health Research Council",
+          "National Highway Regulatory Committee",
+          "National Heritage Restoration Center"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date is 'Human Rights Day' observed globally every year?",
+        "a": "10 December",
+        "o": [
+          "10 December",
+          "24 October",
+          "5 June",
+          "26 January"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

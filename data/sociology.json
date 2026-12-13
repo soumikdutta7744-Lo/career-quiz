@@ -1,0 +1,695 @@
+{
+  "subject": "Sociology",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who coined the term 'Sociology' in 1838 and is called the Father of Sociology?",
+        "a": "Auguste Comte",
+        "o": [
+          "Auguste Comte",
+          "Emile Durkheim",
+          "Karl Marx",
+          "Max Weber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is Comte's 'Law of Three Stages' of human intellectual development?",
+        "a": "Theological, Metaphysical, and Positive (Scientific) stages",
+        "o": [
+          "Theological, Metaphysical, and Positive (Scientific) stages",
+          "Ancient, Medieval, and Modern",
+          "Feudal, Capitalist, and Socialist",
+          "Oral, Print, and Digital"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who introduced the concept of 'Sociological Imagination' (linking personal troubles to public issues)?",
+        "a": "C. Wright Mills",
+        "o": [
+          "C. Wright Mills",
+          "Talcott Parsons",
+          "Robert K. Merton",
+          "Erving Goffman"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Socialization' in Sociology?",
+        "a": "The lifelong process by which individuals learn the norms, values, and roles of their society",
+        "o": [
+          "The lifelong process by which individuals learn the norms, values, and roles of their society",
+          "Attending parties",
+          "Using social media",
+          "Migrating to a city"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who distinguished between 'Primary Groups' (family, close friends) and 'Secondary Groups'?",
+        "a": "Charles Horton Cooley",
+        "o": [
+          "Charles Horton Cooley",
+          "Ferdinand Tonnies",
+          "W. G. Sumner",
+          "Georg Simmel"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the difference between 'Ascribed Status' and 'Achieved Status'?",
+        "a": "Ascribed status is assigned at birth; Achieved status is earned through effort",
+        "o": [
+          "Ascribed status is assigned at birth; Achieved status is earned through effort",
+          "Ascribed is earned at college",
+          "Achieved is inherited",
+          "Both mean the exact same thing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the terms 'Folkways' and 'Mores' in 'Folkways' (1906)?",
+        "a": "William Graham Sumner",
+        "o": [
+          "William Graham Sumner",
+          "Herbert Spencer",
+          "Emile Durkheim",
+          "Max Weber"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ethnocentrism'?",
+        "a": "Judging other cultures by the standards and values of one's own culture",
+        "o": [
+          "Judging other cultures by the standards and values of one's own culture",
+          "Respecting all cultures equally",
+          "Studying ethnic music",
+          "Living in a multicultural city"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cultural Lag' (coined by William F. Ogburn)?",
+        "a": "When non-material culture (laws, beliefs) takes time to catch up with rapid material/technological change",
+        "o": [
+          "When non-material culture (laws, beliefs) takes time to catch up with rapid material/technological change",
+          "Forgetting ancient history",
+          "Slow internet speed",
+          "Loss of regional languages"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Looking-Glass Self' theory of self-development?",
+        "a": "Charles Horton Cooley",
+        "o": [
+          "Charles Horton Cooley",
+          "George Herbert Mead",
+          "Sigmund Freud",
+          "Jean Piaget"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is the primary and most fundamental agency of socialization for a child?",
+        "a": "The Family",
+        "o": [
+          "The Family",
+          "The Workplace",
+          "Political Parties",
+          "Mass Media"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Nuclear Family'?",
+        "a": "A family unit consisting of parents and their unmarried children",
+        "o": [
+          "A family unit consisting of parents and their unmarried children",
+          "A three-generation joint family",
+          "A single individual living alone",
+          "A neighborhood community"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Control'?",
+        "a": "Mechanisms (formal laws and informal norms) used by society to regulate individual behavior",
+        "o": [
+          "Mechanisms (formal laws and informal norms) used by society to regulate individual behavior",
+          "Controlling social media accounts",
+          "Government censorship only",
+          "Military rule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Culture' in sociological terms?",
+        "a": "Shared beliefs, values, language, customs, norms, and material artifacts of a society",
+        "o": [
+          "Shared beliefs, values, language, customs, norms, and material artifacts of a society",
+          "Only classical music and dance",
+          "Only formal education",
+          "Only religious rituals"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Role Conflict'?",
+        "a": "Tension arising when the demands of two or more different social roles clash",
+        "o": [
+          "Tension arising when the demands of two or more different social roles clash",
+          "Disagreement between two friends",
+          "Unemployment",
+          "A debate in parliament"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who is considered the Father of Indian Sociology?",
+        "a": "G. S. Ghurye",
+        "o": [
+          "G. S. Ghurye",
+          "M. N. Srinivas",
+          "A. R. Desai",
+          "D. P. Mukerji"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the famous sociological concepts of 'Sanskritization' and 'Dominant Caste'?",
+        "a": "M. N. Srinivas",
+        "o": [
+          "M. N. Srinivas",
+          "G. S. Ghurye",
+          "Andre Beteille",
+          "Louis Dumont"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Homo Hierarchicus' (1966), analyzing the Indian caste system around purity and pollution?",
+        "a": "Louis Dumont",
+        "o": [
+          "Louis Dumont",
+          "M. N. Srinivas",
+          "S. C. Dube",
+          "Irawati Karve"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Endogamy' in the traditional Indian caste system?",
+        "a": "The rule requiring marriage within one's own caste or sub-caste",
+        "o": [
+          "The rule requiring marriage within one's own caste or sub-caste",
+          "Marrying outside one's clan/gotra",
+          "Having multiple spouses",
+          "Inter-caste marriage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Social Background of Indian Nationalism' (1948) from a Marxist sociological perspective?",
+        "a": "A. R. Desai",
+        "o": [
+          "A. R. Desai",
+          "G. S. Ghurye",
+          "M. N. Srinivas",
+          "Radhakamal Mukerjee"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who studied kinship organization across India in her classic work 'Kinship Organization in India' (1953)?",
+        "a": "Irawati Karve",
+        "o": [
+          "Irawati Karve",
+          "Leela Dube",
+          "Veena Das",
+          "Sharmila Rege"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Exogamy'?",
+        "a": "The custom of marrying outside a specific social group (such as one's Gotra or village)",
+        "o": [
+          "The custom of marrying outside a specific social group (such as one's Gotra or village)",
+          "Marrying within one's family",
+          "Marrying within one's caste",
+          "Remaining unmarried"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Indian Village' (1955), a pioneering study of Shamirpet village?",
+        "a": "S. C. Dube",
+        "o": [
+          "S. C. Dube",
+          "M. N. Srinivas",
+          "McKim Marriott",
+          "Oscar Lewis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Jajmani System' in traditional rural India?",
+        "a": "A hereditary system of reciprocal economic and ritual service exchange between castes in a village",
+        "o": [
+          "A hereditary system of reciprocal economic and ritual service exchange between castes in a village",
+          "A modern banking system",
+          "A British land tax",
+          "A Panchayat election method"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the terms 'Little Tradition' and 'Great Tradition' (later applied to Indian villages by McKim Marriott)?",
+        "a": "Robert Redfield",
+        "o": [
+          "Robert Redfield",
+          "Louis Dumont",
+          "Max Weber",
+          "Talcott Parsons"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Unity in Diversity' in the context of Indian society?",
+        "a": "Coexistence of diverse languages, religions, regions, and cultures within one shared nationhood",
+        "o": [
+          "Coexistence of diverse languages, religions, regions, and cultures within one shared nationhood",
+          "Everyone speaking one single language",
+          "Abolishing regional festivals",
+          "Uniformity in food habits"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution prohibits discrimination on grounds of religion, race, caste, sex, or place of birth?",
+        "a": "Article 15",
+        "o": [
+          "Article 15",
+          "Article 19",
+          "Article 25",
+          "Article 32"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Communalism' in Indian society?",
+        "a": "An ideology that uses religious identity to create political division and hostility between communities",
+        "o": [
+          "An ideology that uses religious identity to create political division and hostility between communities",
+          "Living in a community",
+          "Celebrating festivals together",
+          "Community service"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Scheduled Tribes (ST)' refer to in India?",
+        "a": "Indigenous tribal communities (Adivasis) listed under Article 342 for constitutional protection and welfare",
+        "o": [
+          "Indigenous tribal communities (Adivasis) listed under Article 342 for constitutional protection and welfare",
+          "Urban factory workers",
+          "Migrant students",
+          "Government officers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Urban-Rural Continuum'?",
+        "a": "The gradual transition and interdependence between rural villages and urban cities rather than a sharp divide",
+        "o": [
+          "The gradual transition and interdependence between rural villages and urban cities rather than a sharp divide",
+          "Total separation of village and city",
+          "Demolition of villages",
+          "Building highways only"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Who defined 'Social Facts' as ways of acting, thinking, and feeling external to and coercive over the individual?",
+        "a": "Emile Durkheim",
+        "o": [
+          "Emile Durkheim",
+          "Max Weber",
+          "Karl Marx",
+          "Auguste Comte"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Emile Durkheim's classic study 'Suicide' (1897), what is 'Anomic Suicide' caused by?",
+        "a": "Normlessness or sudden breakdown of social regulation during economic/social crisis",
+        "o": [
+          "Normlessness or sudden breakdown of social regulation during economic/social crisis",
+          "Excessive integration into a group",
+          "Physical illness",
+          "Lack of education"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Protestant Ethic and the Spirit of Capitalism' (1905)?",
+        "a": "Max Weber",
+        "o": [
+          "Max Weber",
+          "Karl Marx",
+          "Emile Durkheim",
+          "Georg Simmel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Karl Marx's theory, what is 'Historical Materialism'?",
+        "a": "The view that material economic conditions and modes of production drive historical and social change",
+        "o": [
+          "The view that material economic conditions and modes of production drive historical and social change",
+          "History is driven only by great kings",
+          "Ideas alone shape society",
+          "Religion determines economics"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What did Max Weber mean by 'Verstehen' in sociological methodology?",
+        "a": "Interpretive understanding of social action from the actor's subjective point of view",
+        "o": [
+          "Interpretive understanding of social action from the actor's subjective point of view",
+          "Statistical counting only",
+          "Laboratory experiments",
+          "Biological evolution"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "According to Karl Marx, what are the two main antagonistic classes in Capitalist society?",
+        "a": "Bourgeoisie (owners of means of production) and Proletariat (working class)",
+        "o": [
+          "Bourgeoisie (owners of means of production) and Proletariat (working class)",
+          "Brahmins and Kshatriyas",
+          "Kings and Peasants",
+          "Teachers and Students"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What did Emile Durkheim distinguish between in 'The Division of Labour in Society'?",
+        "a": "Mechanical Solidarity (traditional) and Organic Solidarity (modern)",
+        "o": [
+          "Mechanical Solidarity (traditional) and Organic Solidarity (modern)",
+          "Primary and Secondary groups",
+          "Gemeinschaft and Gesellschaft",
+          "Class and Status"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are Max Weber's three types of 'Legitimate Authority'?",
+        "a": "Traditional, Charismatic, and Rational-Legal Authority",
+        "o": [
+          "Traditional, Charismatic, and Rational-Legal Authority",
+          "Military, Economic, and Religious",
+          "Monarchy, Oligarchy, and Democracy",
+          "Local, State, and National"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who distinguished between 'Manifest Functions' (intended) and 'Latent Functions' (unintended) in Functionalism?",
+        "a": "Robert K. Merton",
+        "o": [
+          "Robert K. Merton",
+          "Talcott Parsons",
+          "Emile Durkheim",
+          "Herbert Spencer"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who formulated the 'AGIL' paradigm (Adaptation, Goal Attainment, Integration, Latency) in Structural Functionalism?",
+        "a": "Talcott Parsons",
+        "o": [
+          "Talcott Parsons",
+          "Robert K. Merton",
+          "Ralf Dahrendorf",
+          "Jeffrey Alexander"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Social Stratification'?",
+        "a": "The structured ranking of people in society into hierarchical layers based on wealth, power, or status",
+        "o": [
+          "The structured ranking of people in society into hierarchical layers based on wealth, power, or status",
+          "Building multi-story apartments",
+          "Dividing a country into districts",
+          "Sorting books in a library"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Mobility'?",
+        "a": "Movement of individuals or groups from one social stratum/position to another",
+        "o": [
+          "Movement of individuals or groups from one social stratum/position to another",
+          "Travelling by train",
+          "Using a mobile phone",
+          "Changing one's house"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bureaucracy' according to Max Weber?",
+        "a": "A rational-legal administrative system characterized by hierarchy, written rules, and specialization",
+        "o": [
+          "A rational-legal administrative system characterized by hierarchy, written rules, and specialization",
+          "Corrupt politics only",
+          "Informal family business",
+          "Village panchayat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Alienation' in Marxist sociology?",
+        "a": "The estrangement of workers from their labor, products, fellow workers, and human potential",
+        "o": [
+          "The estrangement of workers from their labor, products, fellow workers, and human potential",
+          "Moving to a foreign country",
+          "Studying outer space",
+          "Retiring from a job"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Gender' as distinct from 'Sex' in Sociology?",
+        "a": "Socially constructed roles, behaviors, and expectations associated with being male or female",
+        "o": [
+          "Socially constructed roles, behaviors, and expectations associated with being male or female",
+          "Biological anatomy only",
+          "Genetic chromosomes",
+          "Age group"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "What is a 'Hypothesis' in Social Research?",
+        "a": "A testable tentative statement predicting a relationship between two or more variables",
+        "o": [
+          "A testable tentative statement predicting a relationship between two or more variables",
+          "The final conclusion of a book",
+          "A random guess with no basis",
+          "A list of references"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which research method involves the researcher immersing themselves in a community to observe daily life firsthand?",
+        "a": "Participant Observation (Ethnography)",
+        "o": [
+          "Participant Observation (Ethnography)",
+          "Mail Questionnaire",
+          "Secondary Data Analysis",
+          "Telephone Survey"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Random Sampling'?",
+        "a": "A probability sampling method where every member of the population has an equal chance of being selected",
+        "o": [
+          "A probability sampling method where every member of the population has an equal chance of being selected",
+          "Picking only your friends",
+          "Choosing the first 10 people you see",
+          "Selecting only wealthy people"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between 'Primary Data' and 'Secondary Data'?",
+        "a": "Primary data is collected firsthand by the researcher; Secondary data is already collected by others (e.g., Census)",
+        "o": [
+          "Primary data is collected firsthand by the researcher; Secondary data is already collected by others (e.g., Census)",
+          "Primary data is always older",
+          "Secondary data is collected by interviews",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Triangulation' mean in Sociological Research?",
+        "a": "Using multiple methods, data sources, or researchers to cross-verify findings and increase validity",
+        "o": [
+          "Using multiple methods, data sources, or researchers to cross-verify findings and increase validity",
+          "Drawing triangles on graphs",
+          "Interviewing only three people",
+          "Dividing a survey into three pages"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the difference between a 'Questionnaire' and an 'Interview Schedule'?",
+        "a": "A questionnaire is filled out by the respondent; an interview schedule is filled out by the researcher while asking questions",
+        "o": [
+          "A questionnaire is filled out by the respondent; an interview schedule is filled out by the researcher while asking questions",
+          "They are identical",
+          "Schedules are only online",
+          "Questionnaires have no questions"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which measure of central tendency is the middle value when data is arranged in ascending order?",
+        "a": "Median",
+        "o": [
+          "Median",
+          "Mean",
+          "Mode",
+          "Standard Deviation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Qualitative Research' primarily focused on?",
+        "a": "Understanding meanings, experiences, words, and social contexts in depth",
+        "o": [
+          "Understanding meanings, experiences, words, and social contexts in depth",
+          "Only large-scale numerical statistics",
+          "Chemical testing",
+          "Financial accounting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Snowball Sampling' most useful for?",
+        "a": "Studying hard-to-reach or hidden populations where existing participants recruit others",
+        "o": [
+          "Studying hard-to-reach or hidden populations where existing participants recruit others",
+          "National census",
+          "School attendance",
+          "Counting voters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Informed Consent' in research ethics?",
+        "a": "Ensuring participants voluntarily agree to take part after knowing the study's purpose, risks, and confidentiality",
+        "o": [
+          "Ensuring participants voluntarily agree to take part after knowing the study's purpose, risks, and confidentiality",
+          "Forcing people to answer surveys",
+          "Hiding the study's purpose always",
+          "Publishing real names without permission"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Globalization' in sociological terms?",
+        "a": "Increasing worldwide interconnectedness of economies, cultures, technologies, and societies",
+        "o": [
+          "Increasing worldwide interconnectedness of economies, cultures, technologies, and societies",
+          "Closing national borders",
+          "Ending international trade",
+          "Banning the internet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Digital Divide'?",
+        "a": "The gap between individuals/regions that have access to modern digital technology/internet and those who do not",
+        "o": [
+          "The gap between individuals/regions that have access to modern digital technology/internet and those who do not",
+          "Splitting a hard drive",
+          "Two different phone brands",
+          "Social media arguments"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Patriarchy'?",
+        "a": "A social system in which men hold primary power and predominate in roles of leadership and authority",
+        "o": [
+          "A social system in which men hold primary power and predominate in roles of leadership and authority",
+          "Rule by elders of any gender",
+          "A matrilineal society",
+          "Equal gender representation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Change'?",
+        "a": "Significant alteration over time in social structures, institutions, norms, and cultural patterns",
+        "o": [
+          "Significant alteration over time in social structures, institutions, norms, and cultural patterns",
+          "Changing clothes daily",
+          "Weather changes",
+          "Daily traffic flow"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Secularization' in Sociology?",
+        "a": "The process by which religion loses its overarching authority over public institutions and everyday life",
+        "o": [
+          "The process by which religion loses its overarching authority over public institutions and everyday life",
+          "Building more temples",
+          "Banning all festivals",
+          "Translating scriptures"
+        ],
+        "diff": "medium"
+      }
+    ]
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "subject": "Education",
+  "sem1": {
+    "major": [
+      {
+        "q": "From which Latin roots is the word 'Education' derived (meaning to nourish / to draw out)?",
+        "a": "Educare and Educere",
+        "o": [
+          "Educare and Educere",
+          "Logos and Sophia",
+          "Demos and Kratos",
+          "Psyche and Logos"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who defined Education as 'the manifestation of the perfection already in man'?",
+        "a": "Swami Vivekananda",
+        "o": [
+          "Swami Vivekananda",
+          "Rabindranath Tagore",
+          "Mahatma Gandhi",
+          "Sri Aurobindo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who defined Education as 'by education I mean an all-round drawing out of the best in child and man — body, mind and spirit'?",
+        "a": "Mahatma Gandhi",
+        "o": [
+          "Mahatma Gandhi",
+          "Jawaharlal Nehru",
+          "Dr. S. Radhakrishnan",
+          "Swami Vivekananda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the four pillars of learning identified by the UNESCO Delors Commission Report (1996)?",
+        "a": "Learning to Know, Learning to Do, Learning to Live Together, Learning to Be",
+        "o": [
+          "Learning to Know, Learning to Do, Learning to Live Together, Learning to Be",
+          "Reading, Writing, Arithmetic, Science",
+          "Primary, Secondary, Higher, Research",
+          "Memory, Logic, Ethics, Art"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which philosophy of education emphasizes 'Back to Nature' and child-centered learning (Jean-Jacques Rousseau's 'Emile')?",
+        "a": "Naturalism",
+        "o": [
+          "Naturalism",
+          "Idealism",
+          "Pragmatism",
+          "Realism"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who is the chief exponent of 'Pragmatism' and 'Learning by Doing' in Education?",
+        "a": "John Dewey",
+        "o": [
+          "John Dewey",
+          "Plato",
+          "Rousseau",
+          "Aristotle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between 'Formal' and 'Informal' Education?",
+        "a": "Formal education is structured in schools/colleges with fixed curriculum; Informal occurs naturally through family and life",
+        "o": [
+          "Formal education is structured in schools/colleges with fixed curriculum; Informal occurs naturally through family and life",
+          "Informal education gives degrees",
+          "Formal education has no teachers",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian philosopher founded 'Santiniketan' (Patha Bhavana) emphasizing education in harmony with nature?",
+        "a": "Rabindranath Tagore",
+        "o": [
+          "Rabindranath Tagore",
+          "Swami Vivekananda",
+          "Mahatma Gandhi",
+          "Ishwar Chandra Vidyasagar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was Mahatma Gandhi's scheme of craft-centered Basic Education (1937) called?",
+        "a": "Nai Talim (Wardha Scheme of Education)",
+        "o": [
+          "Nai Talim (Wardha Scheme of Education)",
+          "Wood's Despatch",
+          "Sargent Plan",
+          "Kothari Scheme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which philosophy of education emphasizes eternal spiritual values and self-realization (Plato, Vivekananda)?",
+        "a": "Idealism",
+        "o": [
+          "Idealism",
+          "Naturalism",
+          "Pragmatism",
+          "Materialism"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which year was the 'National Education Policy (NEP)' of India approved by the Union Cabinet?",
+        "a": "2020",
+        "o": [
+          "2020",
+          "2018",
+          "2019",
+          "2022"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the new curricular and pedagogical structure of school education introduced by NEP 2020?",
+        "a": "5 + 3 + 3 + 4",
+        "o": [
+          "5 + 3 + 3 + 4",
+          "10 + 2",
+          "8 + 4",
+          "6 + 3 + 3"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution makes free and compulsory education (age 6–14) a Fundamental Right?",
+        "a": "Article 21A",
+        "o": [
+          "Article 21A",
+          "Article 14",
+          "Article 19",
+          "Article 45"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Right of Children to Free and Compulsory Education (RTE) Act' enacted?",
+        "a": "2009 (implemented 1 April 2010)",
+        "o": [
+          "2009 (implemented 1 April 2010)",
+          "2002",
+          "2005",
+          "2015"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'UGC' stand for in Indian higher education?",
+        "a": "University Grants Commission",
+        "o": [
+          "University Grants Commission",
+          "Universal Grading Council",
+          "Union Graduate Committee",
+          "United Governance Center"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who proposed the 'Four Stages of Cognitive Development' (Sensorimotor, Preoperational, Concrete, Formal Operational)?",
+        "a": "Jean Piaget",
+        "o": [
+          "Jean Piaget",
+          "Lev Vygotsky",
+          "B. F. Skinner",
+          "Sigmund Freud"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Trial and Error Theory of Learning' using cats in a puzzle box?",
+        "a": "Edward L. Thorndike",
+        "o": [
+          "Edward L. Thorndike",
+          "Ivan Pavlov",
+          "B. F. Skinner",
+          "Wolfgang Kohler"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who discovered 'Classical Conditioning' through experiments on dogs?",
+        "a": "Ivan Pavlov",
+        "o": [
+          "Ivan Pavlov",
+          "B. F. Skinner",
+          "Albert Bandura",
+          "John B. Watson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed 'Operant Conditioning' emphasizing reinforcement and punishment?",
+        "a": "B. F. Skinner",
+        "o": [
+          "B. F. Skinner",
+          "Ivan Pavlov",
+          "Jean Piaget",
+          "Carl Rogers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the concept of 'Zone of Proximal Development (ZPD)' and 'Scaffolding' in Sociocultural Learning?",
+        "a": "Lev Vygotsky",
+        "o": [
+          "Lev Vygotsky",
+          "Jean Piaget",
+          "Jerome Bruner",
+          "Howard Gardner"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What are Thorndike's three primary 'Laws of Learning'?",
+        "a": "Law of Readiness, Law of Exercise, and Law of Effect",
+        "o": [
+          "Law of Readiness, Law of Exercise, and Law of Effect",
+          "Law of Sight, Sound, and Touch",
+          "Law of Memory, Logic, and Speed",
+          "Law of Reward, Rest, and Play"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Theory of Multiple Intelligences' (8+ intelligences like linguistic, musical, interpersonal)?",
+        "a": "Howard Gardner",
+        "o": [
+          "Howard Gardner",
+          "Charles Spearman",
+          "Robert Sternberg",
+          "Alfred Binet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the formula for calculating 'Intelligence Quotient (IQ)' (by Stern/Terman)?",
+        "a": "(Mental Age / Chronological Age) × 100",
+        "o": [
+          "(Mental Age / Chronological Age) × 100",
+          "(Chronological Age / Mental Age) × 100",
+          "Mental Age + Chronological Age",
+          "Mental Age × 10"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Hierarchy of Needs' theory of motivation (culminating in Self-Actualization)?",
+        "a": "Abraham Maslow",
+        "o": [
+          "Abraham Maslow",
+          "Sigmund Freud",
+          "Erik Erikson",
+          "B. F. Skinner"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Insightful Learning' theory (Gestalt Psychology) using chimpanzees (Sultan)?",
+        "a": "Wolfgang Kohler",
+        "o": [
+          "Wolfgang Kohler",
+          "Ivan Pavlov",
+          "E. L. Thorndike",
+          "Albert Bandura"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Educational Psychology'?",
+        "a": "The application of psychological principles to understand and improve teaching and learning",
+        "o": [
+          "The application of psychological principles to understand and improve teaching and learning",
+          "Treating severe psychiatric disorders only",
+          "Studying animal habitats",
+          "History of schools"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between 'Intrinsic' and 'Extrinsic' Motivation?",
+        "a": "Intrinsic comes from internal interest/joy; Extrinsic comes from external rewards like grades or prizes",
+        "o": [
+          "Intrinsic comes from internal interest/joy; Extrinsic comes from external rewards like grades or prizes",
+          "Extrinsic is always better",
+          "Intrinsic means studying for money",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Adolescence' famously called by psychologist G. Stanley Hall?",
+        "a": "A period of 'Storm and Stress'",
+        "o": [
+          "A period of 'Storm and Stress'",
+          "The Golden Age of Calm",
+          "The Silent Stage",
+          "Late Adulthood"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Inclusive Education'?",
+        "a": "Educating all children, including those with disabilities or special needs, together in mainstream classrooms",
+        "o": [
+          "Educating all children, including those with disabilities or special needs, together in mainstream classrooms",
+          "Separating students by marks",
+          "Online-only classes",
+          "Private tutoring"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'EQ' stand for in modern psychology and education?",
+        "a": "Emotional Quotient (Emotional Intelligence)",
+        "o": [
+          "Emotional Quotient (Emotional Intelligence)",
+          "Education Quality",
+          "Exam Qualification",
+          "Equal Questioning"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Which ancient Indian education system was centered on residential learning at the teacher's home?",
+        "a": "Vedic / Gurukul System",
+        "o": [
+          "Vedic / Gurukul System",
+          "Maktab System",
+          "Monitorial System",
+          "Factory System"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the initiation ceremony into Buddhist monastic education called?",
+        "a": "Pabbajja (followed later by Upasampada)",
+        "o": [
+          "Pabbajja (followed later by Upasampada)",
+          "Upanayana",
+          "Bismillah",
+          "Samavartana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which British minute of 1835 strongly advocated English as the medium of higher education in India?",
+        "a": "Macaulay's Minute on Education",
+        "o": [
+          "Macaulay's Minute on Education",
+          "Wood's Despatch",
+          "Hunter Commission",
+          "Sargent Report"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which commission was the first education commission of independent India (1948–49) focusing on University Education?",
+        "a": "Radhakrishnan Commission (University Education Commission)",
+        "o": [
+          "Radhakrishnan Commission (University Education Commission)",
+          "Mudaliar Commission",
+          "Kothari Commission",
+          "Hunter Commission"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which commission (1964–66) gave the famous report 'Education and National Development' and recommended the 10+2+3 pattern?",
+        "a": "Kothari Commission (Education Commission)",
+        "o": [
+          "Kothari Commission (Education Commission)",
+          "Mudaliar Commission",
+          "Sadler Commission",
+          "Hartog Committee"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What was the Secondary Education Commission (1952–53) popularly called?",
+        "a": "Mudaliar Commission (Dr. A. Lakshmanaswami Mudaliar)",
+        "o": [
+          "Mudaliar Commission (Dr. A. Lakshmanaswami Mudaliar)",
+          "Kothari Commission",
+          "Radhakrishnan Commission",
+          "Yashpal Committee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the first 'National Policy on Education (NPE)' of independent India formulated?",
+        "a": "1968 (followed by 1986, revised 1992)",
+        "o": [
+          "1968 (followed by 1986, revised 1992)",
+          "1950",
+          "1975",
+          "2000"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which commission of 1917–19 specifically studied the problems of Calcutta University?",
+        "a": "Sadler Commission (Calcutta University Commission)",
+        "o": [
+          "Sadler Commission (Calcutta University Commission)",
+          "Hunter Commission",
+          "Raleigh Commission",
+          "Wardha Committee"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In medieval Islamic education in India, what was the primary school attached to a mosque called?",
+        "a": "Maktab (and Madrasa for higher learning)",
+        "o": [
+          "Maktab (and Madrasa for higher learning)",
+          "Gurukul",
+          "Vihara",
+          "Pathshala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which committee (1993) submitted the famous report 'Learning Without Burden'?",
+        "a": "Yashpal Committee",
+        "o": [
+          "Yashpal Committee",
+          "Kothari Commission",
+          "Rammurti Committee",
+          "Kasturirangan Committee"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who chaired the drafting committee of India's National Education Policy (NEP) 2020?",
+        "a": "Dr. K. Kasturirangan",
+        "o": [
+          "Dr. K. Kasturirangan",
+          "Dr. D. S. Kothari",
+          "Prof. Yashpal",
+          "Dr. A. P. J. Abdul Kalam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NCERT' stand for?",
+        "a": "National Council of Educational Research and Training",
+        "o": [
+          "National Council of Educational Research and Training",
+          "National Center for Exam Review and Testing",
+          "New Council of Engineering Research",
+          "National College Education Registry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NAAC' stand for in Indian higher education?",
+        "a": "National Assessment and Accreditation Council",
+        "o": [
+          "National Assessment and Accreditation Council",
+          "National Academic Admission Committee",
+          "National Arts and Culture Council",
+          "National Association of Allied Colleges"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ABC' stand for under NEP 2020 for college students?",
+        "a": "Academic Bank of Credits",
+        "o": [
+          "Academic Bank of Credits",
+          "All-India Board of Colleges",
+          "Annual Basic Curriculum",
+          "Assessment Board of Courses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SWAYAM' launched by the Government of India?",
+        "a": "A free national MOOC (Massive Open Online Courses) digital learning platform",
+        "o": [
+          "A free national MOOC (Massive Open Online Courses) digital learning platform",
+          "A scholarship bank",
+          "A sports tournament",
+          "A textbook printing press"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Who developed the famous 'Taxonomy of Educational Objectives' (Cognitive Domain: Remember, Understand, Apply, Analyze, Evaluate, Create)?",
+        "a": "Benjamin Bloom (revised by Anderson & Krathwohl)",
+        "o": [
+          "Benjamin Bloom (revised by Anderson & Krathwohl)",
+          "Jean Piaget",
+          "B. F. Skinner",
+          "John Dewey"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between 'Formative Evaluation' and 'Summative Evaluation'?",
+        "a": "Formative is ongoing during learning for feedback; Summative is at the end of a course for grading",
+        "o": [
+          "Formative is ongoing during learning for feedback; Summative is at the end of a course for grading",
+          "Summative happens every day",
+          "Formative is only the final board exam",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Reliability' of an educational test?",
+        "a": "The consistency and stability with which a test measures whatever it measures",
+        "o": [
+          "The consistency and stability with which a test measures whatever it measures",
+          "How hard the test is",
+          "How long the test takes",
+          "Whether the test is printed in color"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Validity' of an educational test?",
+        "a": "The degree to which a test actually measures what it is intended to measure",
+        "o": [
+          "The degree to which a test actually measures what it is intended to measure",
+          "The number of questions",
+          "The passing marks",
+          "How fast students finish"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Micro-Teaching' (developed at Stanford University by Dwight Allen)?",
+        "a": "A scaled-down teacher training technique focusing on one teaching skill at a time with small groups and feedback",
+        "o": [
+          "A scaled-down teacher training technique focusing on one teaching skill at a time with small groups and feedback",
+          "Teaching tiny children only",
+          "Using microscopes in class",
+          "Teaching 500 students at once"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Sociology of Education' primarily concerned with?",
+        "a": "How social institutions, class, gender, and culture influence education and vice versa",
+        "o": [
+          "How social institutions, class, gender, and culture influence education and vice versa",
+          "Memorizing dates",
+          "Designing school buildings",
+          "Lab experiments"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Guidance' vs 'Counselling' in Education?",
+        "a": "Guidance is broader informational help for all students; Counselling is deeper, personalized psychological support for specific problems",
+        "o": [
+          "Guidance is broader informational help for all students; Counselling is deeper, personalized psychological support for specific problems",
+          "They are unrelated to students",
+          "Counselling is only for choosing colleges",
+          "Guidance is only for medical doctors"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Norm-Referenced Test'?",
+        "a": "A test that compares a student's performance against the average performance of a peer group (e.g., percentile rank)",
+        "o": [
+          "A test that compares a student's performance against the average performance of a peer group (e.g., percentile rank)",
+          "A test based only on pass/fail criteria",
+          "An oral viva only",
+          "A self-assessment diary"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is a 'Criterion-Referenced Test'?",
+        "a": "A test that measures a student's performance against a fixed set of predetermined learning standards",
+        "o": [
+          "A test that measures a student's performance against a fixed set of predetermined learning standards",
+          "Ranking students against each other",
+          "Comparing two schools",
+          "Measuring IQ only"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Educational Statistics, what does 'Standard Deviation (SD)' measure?",
+        "a": "The dispersion or spread of scores around the mean",
+        "o": [
+          "The dispersion or spread of scores around the mean",
+          "The highest score only",
+          "The average score",
+          "The most frequent score"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What does 'ICT' stand for in modern education?",
+        "a": "Information and Communication Technology",
+        "o": [
+          "Information and Communication Technology",
+          "Indian College Testing",
+          "Internal Classroom Training",
+          "International Curriculum Team"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Blended Learning'?",
+        "a": "Combining traditional face-to-face classroom teaching with online/digital learning",
+        "o": [
+          "Combining traditional face-to-face classroom teaching with online/digital learning",
+          "Mixing two subjects together",
+          "Studying without books",
+          "Group sports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lifelong Learning'?",
+        "a": "Continuous, voluntary, and self-motivated pursuit of knowledge throughout one's life",
+        "o": [
+          "Continuous, voluntary, and self-motivated pursuit of knowledge throughout one's life",
+          "Studying only until age 21",
+          "Memorizing textbooks",
+          "Attending only primary school"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'MOOC' stand for?",
+        "a": "Massive Open Online Course",
+        "o": [
+          "Massive Open Online Course",
+          "Modern Offline Open College",
+          "Multiple Option Online Class",
+          "Master of Open Curriculum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pedagogy'?",
+        "a": "The art, science, and profession of teaching and instructional methods",
+        "o": [
+          "The art, science, and profession of teaching and instructional methods",
+          "The study of children's medicine",
+          "The study of ancient ruins",
+          "The management of school finances"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

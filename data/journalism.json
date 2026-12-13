@@ -1,0 +1,695 @@
+{
+  "subject": "Journalism & Mass Communication",
+  "sem1": {
+    "major": [
+      {
+        "q": "Which was the first newspaper printed in India (1780, Calcutta)?",
+        "a": "Hicky's Bengal Gazette (by James Augustus Hicky)",
+        "o": [
+          "Hicky's Bengal Gazette (by James Augustus Hicky)",
+          "Samachar Darpan",
+          "The Times of India",
+          "The Hindu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed the famous linear 'SMCR' model of communication (Source, Message, Channel, Receiver)?",
+        "a": "David Berlo",
+        "o": [
+          "David Berlo",
+          "Harold Lasswell",
+          "Wilbur Schramm",
+          "Marshall McLuhan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who formulated the classic communication formula: 'Who says What, in Which Channel, to Whom, with What Effect'?",
+        "a": "Harold Lasswell",
+        "o": [
+          "Harold Lasswell",
+          "Claude Shannon",
+          "George Gerbner",
+          "Denis McQuail"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the famous phrases 'The Medium is the Message' and 'Global Village'?",
+        "a": "Marshall McLuhan",
+        "o": [
+          "Marshall McLuhan",
+          "Noam Chomsky",
+          "Walter Lippmann",
+          "Wilbur Schramm"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed the 'Mathematical Model of Communication' introducing the concept of 'Noise' (1949)?",
+        "a": "Claude Shannon and Warren Weaver",
+        "o": [
+          "Claude Shannon and Warren Weaver",
+          "David Berlo",
+          "Aristotle",
+          "Westley and MacLean"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Intrapersonal Communication'?",
+        "a": "Communication within oneself (internal thoughts, self-reflection)",
+        "o": [
+          "Communication within oneself (internal thoughts, self-reflection)",
+          "Talking between two people",
+          "Broadcasting on TV",
+          "Addressing a large crowd"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gatekeeping' in Mass Communication (coined by Kurt Lewin, applied to news by David Manning White)?",
+        "a": "The process of filtering, selecting, and editing which news stories reach the public",
+        "o": [
+          "The process of filtering, selecting, and editing which news stories reach the public",
+          "Guarding a TV studio door",
+          "Blocking websites",
+          "Selling newspapers at a gate"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Agenda-Setting Theory' (McCombs and Shaw, 1972)?",
+        "a": "Media may not tell people what to think, but it powerfully tells them what to think about",
+        "o": [
+          "Media may not tell people what to think, but it powerfully tells them what to think about",
+          "Planning a meeting schedule",
+          "Writing advertisements",
+          "Controlling internet speed"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Feedback' in the communication process?",
+        "a": "The receiver's response to the sender's message, completing the communication loop",
+        "o": [
+          "The receiver's response to the sender's message, completing the communication loop",
+          "Static noise on radio",
+          "The newspaper headline",
+          "The TV antenna"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Four Theories of the Press' (Authoritarian, Libertarian, Social Responsibility, Soviet Communist)?",
+        "a": "Fred Siebert, Theodore Peterson, and Wilbur Schramm",
+        "o": [
+          "Fred Siebert, Theodore Peterson, and Wilbur Schramm",
+          "Marshall McLuhan",
+          "Noam Chomsky",
+          "Joseph Pulitzer"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Why is the Press/Media popularly called the 'Fourth Estate'?",
+        "a": "Because it acts as an independent watchdog alongside the Legislature, Executive, and Judiciary",
+        "o": [
+          "Because it acts as an independent watchdog alongside the Legislature, Executive, and Judiciary",
+          "Because it owns real estate",
+          "Because it prints four editions a day",
+          "Because it started in the 4th century"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian newspaper was founded in 1868 in Bengal by Sisir Kumar Ghosh and Motilal Ghosh?",
+        "a": "Amrita Bazar Patrika",
+        "o": [
+          "Amrita Bazar Patrika",
+          "The Statesman",
+          "Anandabazar Patrika",
+          "The Hindu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'TRP' stand for in Television Broadcasting?",
+        "a": "Television Rating Point",
+        "o": [
+          "Television Rating Point",
+          "Total Radio Power",
+          "Telecast Relay Protocol",
+          "Top Reporter Prize"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the '5 Ws and 1 H' rule of journalism?",
+        "a": "Who, What, When, Where, Why, and How",
+        "o": [
+          "Who, What, When, Where, Why, and How",
+          "Write, Watch, Wait, Work, Win, Help",
+          "Web, Wire, World, Weekly, Word, Headline",
+          "None of these"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'World Press Freedom Day'?",
+        "a": "3 May",
+        "o": [
+          "3 May",
+          "16 November",
+          "13 February",
+          "5 June"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "What is the 'Inverted Pyramid' style of news writing?",
+        "a": "Presenting the most important information (Lead) first, followed by supporting details in decreasing order of importance",
+        "o": [
+          "Presenting the most important information (Lead) first, followed by supporting details in decreasing order of importance",
+          "Hiding the main news at the very end",
+          "Writing only in bullet points",
+          "Writing fictional stories"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Byline' in a newspaper article?",
+        "a": "The line that gives the name of the reporter/writer of the article",
+        "o": [
+          "The line that gives the name of the reporter/writer of the article",
+          "The title of the newspaper",
+          "The date and city of the story",
+          "The caption under a photo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Dateline' at the beginning of a news story?",
+        "a": "The city/place and date from which the news story is filed (e.g., KOLKATA, Dec 13:)",
+        "o": [
+          "The city/place and date from which the news story is filed (e.g., KOLKATA, Dec 13:)",
+          "The deadline to submit an article",
+          "The reporter's phone number",
+          "The newspaper's price"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Beat' in news reporting?",
+        "a": "A specific subject area or institution regularly covered by a reporter (e.g., Crime, Sports, Politics, Education)",
+        "o": [
+          "A specific subject area or institution regularly covered by a reporter (e.g., Crime, Sports, Politics, Education)",
+          "The rhythm of a radio jingle",
+          "Breaking a story first",
+          "Printing speed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Yellow Journalism'?",
+        "a": "Sensationalized, exaggerated, or poorly researched reporting aimed at boosting sales/clicks",
+        "o": [
+          "Sensationalized, exaggerated, or poorly researched reporting aimed at boosting sales/clicks",
+          "Printing on yellow paper",
+          "Environmental journalism",
+          "Financial news"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is a 'Masthead' (or Flag/Nameplate) on the front page of a newspaper?",
+        "a": "The prominently displayed title/logo of the newspaper at the top of page one",
+        "o": [
+          "The prominently displayed title/logo of the newspaper at the top of page one",
+          "The editorial column",
+          "The weather forecast",
+          "The classified ads section"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Scoop' (or Exclusive) in journalism?",
+        "a": "An important news story published or broadcast by one news outlet ahead of all rivals",
+        "o": [
+          "An important news story published or broadcast by one news outlet ahead of all rivals",
+          "A type of camera lens",
+          "A printing error",
+          "A press conference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is an 'Editorial' in a newspaper?",
+        "a": "An unsigned opinion piece expressing the official viewpoint of the newspaper's editorial board",
+        "o": [
+          "An unsigned opinion piece expressing the official viewpoint of the newspaper's editorial board",
+          "A paid advertisement",
+          "A sports scoreboard",
+          "A hard news report"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Embargo' mean in journalism?",
+        "a": "A request/agreement not to publish a press release or news story before a specified date and time",
+        "o": [
+          "A request/agreement not to publish a press release or news story before a specified date and time",
+          "Banning a journalist permanently",
+          "A foreign news desk",
+          "Printing extra copies"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sub-editing' (Copy Editing)?",
+        "a": "Checking copy for factual accuracy, grammar, clarity, house style, and writing sharp headlines",
+        "o": [
+          "Checking copy for factual accuracy, grammar, clarity, house style, and writing sharp headlines",
+          "Reporting from the field",
+          "Selling ad space",
+          "Operating the printing press"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which is India's largest news agency, founded in 1947?",
+        "a": "PTI (Press Trust of India)",
+        "o": [
+          "PTI (Press Trust of India)",
+          "Reuters",
+          "Associated Press",
+          "AFP"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'RNI' (now PRGI) stand for in Indian print media?",
+        "a": "Registrar of Newspapers for India",
+        "o": [
+          "Registrar of Newspapers for India",
+          "Radio Network of India",
+          "Regional News Institute",
+          "Reporters National Index"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Citizen Journalism'?",
+        "a": "Ordinary members of the public collecting, reporting, and sharing news using smartphones and social media",
+        "o": [
+          "Ordinary members of the public collecting, reporting, and sharing news using smartphones and social media",
+          "Reporting only about city mayors",
+          "Government press releases",
+          "Only print newspapers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which prestigious international award is given for excellence in Journalism and Literature (established 1917)?",
+        "a": "Pulitzer Prize",
+        "o": [
+          "Pulitzer Prize",
+          "Oscar Award",
+          "Grammy Award",
+          "Booker Prize"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hard News' vs 'Soft News'?",
+        "a": "Hard news covers urgent, serious events (politics, disasters); Soft news covers human interest, lifestyle, and entertainment",
+        "o": [
+          "Hard news covers urgent, serious events (politics, disasters); Soft news covers human interest, lifestyle, and entertainment",
+          "Hard news is longer than 5 pages",
+          "Soft news is only on radio",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "In which year was 'All India Radio (AIR)' officially named Akashvani / started broadcasting in India?",
+        "a": "1936 (named All India Radio; Akashvani adopted 1956)",
+        "o": [
+          "1936 (named All India Radio; Akashvani adopted 1956)",
+          "1947",
+          "1959",
+          "1920"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did 'Doordarshan' (television broadcasting) begin in India (New Delhi)?",
+        "a": "1959 (15 September)",
+        "o": [
+          "1959 (15 September)",
+          "1947",
+          "1975",
+          "1982"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Prasar Bharati' (established 1997)?",
+        "a": "India's autonomous public service broadcaster overseeing Doordarshan and All India Radio",
+        "o": [
+          "India's autonomous public service broadcaster overseeing Doordarshan and All India Radio",
+          "A private news channel",
+          "A film censor board",
+          "A newspaper union"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Sound Bite' in broadcast journalism?",
+        "a": "A short, impactful recorded audio/video clip of someone speaking inserted into a news report",
+        "o": [
+          "A short, impactful recorded audio/video clip of someone speaking inserted into a news report",
+          "A microphone glitch",
+          "Background music",
+          "A radio commercial"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'PCR' stand for in a television news studio?",
+        "a": "Production Control Room",
+        "o": [
+          "Production Control Room",
+          "Public Camera Recorder",
+          "Press Conference Room",
+          "Program Content Register"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'FM' in radio broadcasting?",
+        "a": "Frequency Modulation",
+        "o": [
+          "Frequency Modulation",
+          "Fast Media",
+          "Full Music",
+          "Fixed Medium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'PTC' (Piece to Camera) in TV journalism?",
+        "a": "When a reporter speaks directly to the camera from the location of a news event",
+        "o": [
+          "When a reporter speaks directly to the camera from the location of a news event",
+          "Press Trust Channel",
+          "Post Telecast Cut",
+          "Public Television Camera"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Community Radio'?",
+        "a": "Low-power, non-profit radio stations run by and for local communities (e.g., farmers, campus students)",
+        "o": [
+          "Low-power, non-profit radio stations run by and for local communities (e.g., farmers, campus students)",
+          "National satellite radio",
+          "International shortwave radio",
+          "Commercial music channels"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SITE' (1975–76) famous for in Indian Mass Communication history?",
+        "a": "Satellite Instructional Television Experiment (educational TV for rural Indian villages)",
+        "o": [
+          "Satellite Instructional Television Experiment (educational TV for rural Indian villages)",
+          "South Indian Television Enterprise",
+          "Standard Internet Transmission Engine",
+          "Studio Image Testing Equipment"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is a 'Rundown' in a TV newsroom?",
+        "a": "The minute-by-minute chronological plan/script order of all stories and segments in a news bulletin",
+        "o": [
+          "The minute-by-minute chronological plan/script order of all stories and segments in a news bulletin",
+          "A camera tripod",
+          "Breaking news ticker",
+          "A studio blackout"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which Indian filmmaker directed the landmark 1955 film 'Pather Panchali' and won an Honorary Oscar?",
+        "a": "Satyajit Ray",
+        "o": [
+          "Satyajit Ray",
+          "Ritwik Ghatak",
+          "Mrinal Sen",
+          "Dadasaheb Phalke"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of Indian Cinema' (director of 'Raja Harishchandra', 1913)?",
+        "a": "Dadasaheb Phalke",
+        "o": [
+          "Dadasaheb Phalke",
+          "Satyajit Ray",
+          "Bimal Roy",
+          "V. Shantaram"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'CBFC' stand for in Indian cinema?",
+        "a": "Central Board of Film Certification",
+        "o": [
+          "Central Board of Film Certification",
+          "Cinema Broadcast Funding Council",
+          "Central Bureau of Film Creators",
+          "Cultural Board of Film Critics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Documentary Film'?",
+        "a": "A non-fictional motion picture intended to document reality for instruction, education, or historical record",
+        "o": [
+          "A non-fictional motion picture intended to document reality for instruction, education, or historical record",
+          "A fantasy animation",
+          "A musical romance",
+          "A TV advertisement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date is 'World Radio Day' observed every year?",
+        "a": "13 February",
+        "o": [
+          "13 February",
+          "3 May",
+          "16 November",
+          "21 February"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Which Article of the Indian Constitution implicitly guarantees 'Freedom of the Press'?",
+        "a": "Article 19(1)(a) (Freedom of Speech and Expression)",
+        "o": [
+          "Article 19(1)(a) (Freedom of Speech and Expression)",
+          "Article 14",
+          "Article 21",
+          "Article 32"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Defamation' (Libel & Slander) in Media Law?",
+        "a": "Publishing or speaking a false statement that harms a person's reputation",
+        "o": [
+          "Publishing or speaking a false statement that harms a person's reputation",
+          "Criticizing a bad movie",
+          "Quoting a public speech accurately",
+          "Reporting weather news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between 'Libel' and 'Slander'?",
+        "a": "Libel is written/published/broadcast defamation; Slander is spoken/transient defamation",
+        "o": [
+          "Libel is written/published/broadcast defamation; Slander is spoken/transient defamation",
+          "Libel is always spoken",
+          "Slander is always printed",
+          "Both are copyright laws"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Press Council of India (PCI)'?",
+        "a": "A statutory, quasi-judicial body that preserves press freedom and maintains journalistic ethics in print media",
+        "o": [
+          "A statutory, quasi-judicial body that preserves press freedom and maintains journalistic ethics in print media",
+          "A government news channel",
+          "A printing press factory",
+          "A private ad agency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Public Relations (PR)'?",
+        "a": "Strategic communication process that builds mutually beneficial relationships between organizations and their publics",
+        "o": [
+          "Strategic communication process that builds mutually beneficial relationships between organizations and their publics",
+          "Paid television commercials only",
+          "Investigative crime reporting",
+          "Writing fiction"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the 'AIDA' model in Advertising?",
+        "a": "Attention, Interest, Desire, Action",
+        "o": [
+          "Attention, Interest, Desire, Action",
+          "Audio, Image, Design, Art",
+          "Audience, Idea, Data, Agency",
+          "Advertise, Inform, Deliver, Achieve"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Press Release' in Public Relations?",
+        "a": "An official written statement delivered to news media to announce newsworthy information",
+        "o": [
+          "An official written statement delivered to news media to announce newsworthy information",
+          "A paid newspaper ad",
+          "A confidential internal memo",
+          "A court order"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Paid News'?",
+        "a": "Any news or analysis appearing in media for a price in cash or kind disguised as genuine editorial content",
+        "o": [
+          "Any news or analysis appearing in media for a price in cash or kind disguised as genuine editorial content",
+          "Subscribing to a newspaper",
+          "Paying a reporter's salary",
+          "Clearly labeled advertisements"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ASCI' stand for in Indian Advertising?",
+        "a": "Advertising Standards Council of India",
+        "o": [
+          "Advertising Standards Council of India",
+          "All-India Sales Communication Institute",
+          "Association of Studio Creators of India",
+          "Agency for Social Content Index"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Media Convergence' in the digital age?",
+        "a": "The merging of traditional media (print, radio, TV) with digital/internet platforms on a single device",
+        "o": [
+          "The merging of traditional media (print, radio, TV) with digital/internet platforms on a single device",
+          "Closing down all newspapers",
+          "Printing in color",
+          "Broadcasting only on AM radio"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Fact-Checking' in digital journalism?",
+        "a": "Verifying the accuracy of claims, images, and videos before or after publication to combat misinformation",
+        "o": [
+          "Verifying the accuracy of claims, images, and videos before or after publication to combat misinformation",
+          "Counting words in an article",
+          "Checking spelling only",
+          "Increasing social media likes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Clickbait'?",
+        "a": "Sensationalized or misleading headlines designed solely to attract clicks and web traffic",
+        "o": [
+          "Sensationalized or misleading headlines designed solely to attract clicks and web traffic",
+          "A genuine breaking news alert",
+          "A camera shutter",
+          "A podcast intro"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deepfake' media?",
+        "a": "AI-generated synthetic video or audio that realistically manipulates a person's face or voice",
+        "o": [
+          "AI-generated synthetic video or audio that realistically manipulates a person's face or voice",
+          "Deep-sea photography",
+          "High-resolution cinema",
+          "Old black-and-white film"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SEO' stand for in Digital Journalism?",
+        "a": "Search Engine Optimization",
+        "o": [
+          "Search Engine Optimization",
+          "Social Editorial Office",
+          "Standard Electronic Output",
+          "Studio Editing Operation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated in India as 'National Press Day' (commemorating the Press Council of India)?",
+        "a": "16 November",
+        "o": [
+          "16 November",
+          "3 May",
+          "15 August",
+          "26 January"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}
