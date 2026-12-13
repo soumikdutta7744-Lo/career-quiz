@@ -1,4 +1,4 @@
-const CACHE_NAME = "bongoquiz-gk-pwa-v21";
+const CACHE_NAME = "bongoquiz-gk-pwa-v22";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -35,7 +35,7 @@ self.addEventListener("activate", (event) => {
 
 // Network-first strategy so website updates always show immediately in the app
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
+  if (event.request.method !== "GET" || event.request.url.includes("/api/")) return;
   event.respondWith(
     fetch(event.request)
       .then((res) => {

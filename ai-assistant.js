@@ -241,9 +241,18 @@
     return div;
   }
 
+  let lastAskTimestamp = 0;
   async function handleQuery(text) {
-    const clean = text.trim();
+    const clean = text.trim().slice(0, 260);
     if (!clean) return;
+
+    const now = Date.now();
+    if (now - lastAskTimestamp < 2500) {
+      addMessage("⏳ Please wait 2–3 seconds before sending the next question.", "bot");
+      return;
+    }
+    lastAskTimestamp = now;
+
     const safeUser = clean.replace(/</g, "&lt;").replace(/>/g, "&gt;");
     addMessage(safeUser, "user");
 
@@ -256,6 +265,12 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ question: clean })
       });
+      if (res.status === 429) {
+        const rlData = await res.json().catch(() => ({}));
+        thinkingEl.innerHTML = "⏳ <strong>Rate Limit:</strong> " + (rlData.error || "Please wait a moment before asking again.");
+        aiMessages.scrollTop = aiMessages.scrollHeight;
+        return;
+      }
       if (res.ok) {
         const data = await res.json();
         if (data && data.answer) {

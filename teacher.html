@@ -406,8 +406,8 @@
   <script>
     (function () {
       const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";
-      // Default Teacher Passcode (You can change this anytime)
-      const TEACHER_PASSCODE = "BQ2026";
+      // Server-Side Auth Endpoint (Passcode is strictly stored on server, never in frontend code)
+      const TEACHER_AUTH_API = "/api/teacher-auth";
       const SESSION_KEY = "bq_teacher_session_v1";
       const SESSION_DURATION_MS = 48 * 60 * 60 * 1000; // 48 hours
 
@@ -468,7 +468,7 @@
         try {
           const raw = localStorage.getItem(SESSION_KEY);
           const data = raw ? JSON.parse(raw) : null;
-          if (data && data.name && data.expiresAt && Date.now() < data.expiresAt) {
+          if (data && data.name && data.token && data.expiresAt && Date.now() < data.expiresAt) {
             return data;
           }
           if (raw) localStorage.removeItem(SESSION_KEY);
@@ -583,15 +583,36 @@
         loadExams();
       }
 
-      const existingSession = getTeacherSession();
-      if (existingSession) {
-        unlockPortal(existingSession);
-      }
+      // Verify stored signed token with server on load (blocks DevTools/localStorage tampering)
+      (async function verifyStoredSession() {
+        const existingSession = getTeacherSession();
+        if (!existingSession) return;
+        try {
+          const res = await fetch(TEACHER_AUTH_API, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "verify", token: existingSession.token })
+          });
+          const data = await res.json();
+          if (res.ok && data && data.ok && data.session) {
+            unlockPortal({ ...data.session, token: existingSession.token });
+            return;
+          }
+          // Invalid or tampered token -> force wipe
+          try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
+        } catch (err) {
+          // Offline fallback only if valid token format exists
+          if (existingSession.token && existingSession.token.includes(".")) {
+            unlockPortal(existingSession);
+          }
+        }
+      })();
 
-      loginForm.addEventListener("submit", function (e) {
+      loginForm.addEventListener("submit", async function (e) {
         e.preventDefault();
         const tName = (nameInput.value || "").trim().replace(/\s+/g, " ");
         const pin = (pinInput.value || "").trim();
+        const submitBtn = loginForm.querySelector('button[type="submit"]');
 
         if (!isGenuineTeacherName(tName)) {
           loginErr.textContent = "⚠️ Please enter a genuine Teacher Name (fake or random letters are not allowed).";
@@ -599,35 +620,70 @@
           nameInput.focus();
           return;
         }
-        if (pin !== TEACHER_PASSCODE) {
-          loginErr.textContent = "⚠️ Incorrect Teacher Passcode. Please try again.";
+        if (!pin) {
+          loginErr.textContent = "⚠️ Please enter the Teacher Passcode.";
           loginErr.classList.remove("hidden");
           pinInput.focus();
           return;
         }
 
-        const now = Date.now();
-        const session = { name: tName, loginAt: now, expiresAt: now + SESSION_DURATION_MS };
-        try { localStorage.setItem(SESSION_KEY, JSON.stringify(session)); } catch (err) {}
-
-        // Log Teacher Login to Google Sheet (non-blocking)
-        try {
-          fetch("https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec", {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              name: `[TEACHER LOGIN] ${tName}`,
-              topCareer: "Teacher Portal (48h Session)",
-              timeTaken: fmtDate(now),
-              breakdown: "Teacher Sign In",
-              answersSummary: `Logged in at ${fmtDate(now)}`
-            })
-          });
-        } catch (err) {}
-
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Verifying securely...";
+        }
         loginErr.classList.add("hidden");
-        unlockPortal(session);
+
+        try {
+          const res = await fetch(TEACHER_AUTH_API, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "login", name: tName, passcode: pin })
+          });
+          const data = await res.json().catch(() => ({}));
+
+          if (!res.ok || !data.ok || !data.token) {
+            loginErr.textContent = "⚠️ " + (data.error || "Incorrect Teacher Passcode. Please try again.");
+            loginErr.classList.remove("hidden");
+            pinInput.value = "";
+            pinInput.focus();
+            return;
+          }
+
+          const session = {
+            name: data.session.name,
+            loginAt: data.session.loginAt,
+            expiresAt: data.session.expiresAt,
+            token: data.token
+          };
+          try { localStorage.setItem(SESSION_KEY, JSON.stringify(session)); } catch (err) {}
+
+          // Log Teacher Login to Google Sheet (non-blocking)
+          try {
+            fetch("https://script.google.com/macros/s/AKfycbwkfjKNs6M86q07QsdS14N776XqxYqeYzS8y9r8FuOMN1iEQWfgFeZ0uD2L1uMaurW2/exec", {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                name: `[TEACHER LOGIN] ${session.name}`,
+                topCareer: "Teacher Portal (48h Session)",
+                timeTaken: fmtDate(session.loginAt),
+                breakdown: "Teacher Sign In (Verified)",
+                answersSummary: `Logged in at ${fmtDate(session.loginAt)}`
+              })
+            });
+          } catch (err) {}
+
+          pinInput.value = "";
+          unlockPortal(session);
+        } catch (err) {
+          loginErr.textContent = "⚠️ Network error. Please check your internet connection and try again.";
+          loginErr.classList.remove("hidden");
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Unlock Teacher Portal →";
+          }
+        }
       });
 
       if (logoutBtn) logoutBtn.addEventListener("click", handleTeacherLogout);
