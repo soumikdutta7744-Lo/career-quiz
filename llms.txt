@@ -1,0 +1,17 @@
+# BongoQuiz-Gk
+
+> BongoQuiz-Gk is a fast, mobile-friendly All India and West Bengal General Knowledge (GK) quiz platform and online examination portal built for college students and teachers.
+
+## Core Pages
+- [Home](https://bongoquiz-gk.vercel.app/): Overview of BongoQuiz-Gk, student entry, teacher portal access, and Android APK download.
+- [Main Dashboard](https://bongoquiz-gk.vercel.app/main.html): Subject-wise GK practice, topic explorer, progress tracking, and AI study assistant.
+- [Quiz Arena](https://bongoquiz-gk.vercel.app/quiz.html): Distraction-free 10-question smart GK rounds and 6-digit code live exams.
+- [Topic Explorer](https://bongoquiz-gk.vercel.app/topic.html): Curated GK topics covering West Bengal Special, All India GK, Arts & Literature, Humanities & History, Science & Nature, Tech & Computer, and Commerce & Economy.
+- [Student Login](https://bongoquiz-gk.vercel.app/login.html): Student profile creation and unique UID-based progress tracking.
+- [Teacher Portal](https://bongoquiz-gk.vercel.app/teacher.html): Private teacher dashboard for creating timed 6-digit online exams and reviewing student results.
+
+## Key Features
+- Academic stream-wise GK practice tailored to college departments.
+- Large dynamic question bank covering West Bengal and All India GK.
+- Teacher-isolated online exam creation and real-time student result tracking.
+- Progressive Web App (PWA) support with light/dark theme and Android APK availability.
