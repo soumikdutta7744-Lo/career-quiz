@@ -40,42 +40,63 @@
     applyTheme(next);
   }
 
+  function findHamburgerButton(navContainer) {
+    if (!navContainer) return null;
+    const selectors = [
+      "#menuToggle", ".menu-toggle", "#hamburgerBtn", ".hamburger",
+      ".nav-toggle", "#navToggle", "button[aria-label*='Menu']", "button[aria-label*='menu']"
+    ];
+    for (const sel of selectors) {
+      const el = navContainer.querySelector(sel);
+      if (el) return el;
+    }
+    // Fallback: any direct or nested button inside navContainer that is not our theme button
+    const btns = Array.from(navContainer.querySelectorAll("button")).filter(
+      (b) => b.id !== "bqNavThemeBtn" && !b.closest(".nav-links")
+    );
+    return btns.length ? btns[btns.length - 1] : null;
+  }
+
   function ensureNavbarThemeToggle() {
     if (window.location.pathname.toLowerCase().includes("admin.html")) return;
-    // Check if a visible theme toggle already exists outside the collapsed mobile nav-links
     const existing = document.querySelector("#themeToggleBtn, [data-theme-toggle]");
     const insideCollapsedMenu = existing && existing.closest(".nav-links");
     if (existing && !insideCollapsedMenu) return;
-    if (document.getElementById("bqNavThemeBtn")) return;
 
     const navContainer = document.querySelector(".nav-container, .navbar .container, header .container");
     if (!navContainer) return;
 
-    const btn = document.createElement("button");
-    btn.id = "bqNavThemeBtn";
-    btn.type = "button";
-    btn.setAttribute("aria-label", "Switch Theme (Auto, Light, Dark)");
-    btn.style.cssText = [
-      "display:inline-flex", "align-items:center", "gap:5px",
-      "padding:6px 11px", "border-radius:999px",
-      "border:1px solid var(--border, #E2E8F0)",
-      "background:var(--surface, #F8FAFC)", "color:var(--text, #0F172A)",
-      "font-size:0.78rem", "font-weight:700", "cursor:pointer",
-      "margin-left:auto", "margin-right:8px", "white-space:nowrap",
-      "box-shadow:0 1px 4px rgba(0,0,0,0.06)"
-    ].join(";");
-    btn.addEventListener("click", cycleTheme);
+    let btn = document.getElementById("bqNavThemeBtn");
+    if (!btn) {
+      btn = document.createElement("button");
+      btn.id = "bqNavThemeBtn";
+      btn.type = "button";
+      btn.setAttribute("aria-label", "Switch Theme (Auto, Light, Dark)");
+      btn.style.cssText = [
+        "display:inline-flex", "align-items:center", "gap:5px",
+        "padding:6px 11px", "border-radius:999px",
+        "border:1px solid var(--border, #E2E8F0)",
+        "background:var(--surface, #F8FAFC)", "color:var(--text, #0F172A)",
+        "font-size:0.78rem", "font-weight:700", "cursor:pointer",
+        "margin-left:auto", "margin-right:8px", "white-space:nowrap",
+        "box-shadow:0 1px 4px rgba(0,0,0,0.06)"
+      ].join(";");
+      btn.addEventListener("click", cycleTheme);
+    }
 
-    const menuBtn = navContainer.querySelector(".menu-toggle, #menuToggle, .hamburger, button[aria-label*='Menu'], button[aria-label*='menu']");
-    if (menuBtn && menuBtn.parentNode === navContainer) {
-      navContainer.insertBefore(btn, menuBtn);
+    const menuBtn = findHamburgerButton(navContainer);
+    if (menuBtn && menuBtn.parentNode) {
+      // Ensure Theme Toggle sits LEFT of the 3-bar button, and 3-bar sits on the far RIGHT
+      menuBtn.style.position = menuBtn.style.position || "relative";
+      menuBtn.style.marginLeft = "0";
+      menuBtn.parentNode.insertBefore(btn, menuBtn);
     } else {
       navContainer.appendChild(btn);
     }
     applyTheme(getSavedMode());
   }
 
-  // Per-Login 1-Time Hero Badge/Intro Animation (Keeps 3-card stat carousel running!)
+  // Per-Login 1-Time Hero Badge/Intro Animation (3-card stat carousel stays active!)
   function applyPerLoginHeroAnimationRule() {
     const KEY = "bq_hero_intro_played_v1";
     try {
@@ -115,12 +136,13 @@
   });
 })();
 
-/* ==================== V61: FLOATING NOTICE BUBBLE, NOTICE BOARD, REAL-TIME SYNC & TOPIC IMAGE HEALER ==================== */
+/* ==================== V62: WATER-DROP NOTICE, SIDE BUBBLE, 3-BAR RED DOT & NOTICE BOARD ==================== */
 (function () {
   const isAdminPage = window.location.pathname.toLowerCase().includes("admin.html");
   const CONFIG_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/site_config.json";
   const BYPASS_KEY = "bq_admin_bypass_v1";
-  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v1";
+  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v2";
+  const SEEN_NOTICE_KEY = "bq_seen_notice_board_id_v1";
   let lastConfig = null;
   let lastConfigStr = "";
   let sseSource = null;
@@ -141,7 +163,129 @@
     } catch (e) { return "Notice"; }
   }
 
-  // ---------- 1. OFFLINE TOP BAR ----------
+  function getLatestNoticeId(cfg) {
+    if (!cfg) return "";
+    if (Array.isArray(cfg.notices) && cfg.notices.length > 0 && cfg.notices[0].id) {
+      return String(cfg.notices[0].id);
+    }
+    if (cfg.bannerOn && cfg.bannerText) {
+      return String(cfg.updatedAt || cfg.bannerText);
+    }
+    return "";
+  }
+
+  function injectWaterDropKeyframes() {
+    if (document.getElementById("bqWaterDropStyles")) return;
+    const st = document.createElement("style");
+    st.id = "bqWaterDropStyles";
+    st.textContent = `
+      @keyframes bqDropFall {
+        0% { transform: translate(-50%, -44px) scale(0.55); opacity: 0; }
+        55% { transform: translate(-50%, 6px) scale(1.06, 0.92); opacity: 1; }
+        100% { transform: translate(-50%, 0) scale(1, 1); opacity: 1; }
+      }
+      @keyframes bqDropExpand {
+        0% { width: 44px; height: 44px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; padding: 0; }
+        45% { width: 52px; height: 42px; border-radius: 26px; padding: 0; }
+        100% { width: 224px; height: 50px; border-radius: 14px; padding: 0 16px; }
+      }
+      @keyframes bqLabelFadeIn {
+        0%, 55% { opacity: 0; transform: translateX(-6px); }
+        100% { opacity: 1; transform: translateX(0); }
+      }
+      #bqWaterDropNotice {
+        position: fixed;
+        top: 76px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 99995;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: #0F5132;
+        color: #ECFDF5;
+        border: 2px solid #10B981;
+        box-shadow: 0 10px 28px rgba(15, 81, 50, 0.34);
+        cursor: pointer;
+        overflow: hidden;
+        white-space: nowrap;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        animation: bqDropFall 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards,
+                   bqDropExpand 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
+      }
+      #bqWaterDropNotice .bq-wd-text {
+        font-size: 0.92rem;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        animation: bqLabelFadeIn 0.75s ease forwards;
+      }
+      #bqWaterDropNotice .bq-wd-icon {
+        font-size: 1.2rem;
+        line-height: 1;
+        flex-shrink: 0;
+      }
+    `;
+    document.head.appendChild(st);
+  }
+
+  // ---------- 1. RED DOT ON THREE-BAR (☰) MENU BUTTON ----------
+  function updateMenuRedDot(cfg) {
+    const latestId = getLatestNoticeId(cfg);
+    let hasUnread = false;
+    if (latestId && cfg && cfg.bannerOn && cfg.bannerText) {
+      try {
+        hasUnread = localStorage.getItem(SEEN_NOTICE_KEY) !== latestId;
+      } catch (e) { hasUnread = true; }
+    }
+
+    const navContainer = document.querySelector(".nav-container, .navbar .container, header .container");
+    let menuBtn = null;
+    if (navContainer) {
+      menuBtn = navContainer.querySelector("#menuToggle, .menu-toggle, #hamburgerBtn, .hamburger, .nav-toggle, #navToggle, button[aria-label*='Menu'], button[aria-label*='menu']");
+      if (!menuBtn) {
+        const btns = Array.from(navContainer.querySelectorAll("button")).filter(
+          (b) => b.id !== "bqNavThemeBtn" && !b.closest(".nav-links")
+        );
+        if (btns.length) menuBtn = btns[btns.length - 1];
+      }
+    }
+
+    if (menuBtn) {
+      menuBtn.style.position = "relative";
+      let dot = document.getElementById("bqMenuRedDot");
+      if (hasUnread) {
+        if (!dot) {
+          dot = document.createElement("span");
+          dot.id = "bqMenuRedDot";
+          dot.style.cssText = [
+            "position:absolute", "top:-3px", "right:-3px",
+            "width:11px", "height:11px", "border-radius:50%",
+            "background:#EF4444", "border:2px solid #FFFFFF",
+            "pointer-events:none", "z-index:2"
+          ].join(";");
+          menuBtn.appendChild(dot);
+        }
+      } else if (dot) {
+        dot.remove();
+      }
+    }
+
+    const menuItemDot = document.getElementById("bqNoticeMenuItemDot");
+    if (menuItemDot) {
+      menuItemDot.style.display = hasUnread ? "inline-block" : "none";
+    }
+  }
+
+  function markNoticesAsRead() {
+    const latestId = getLatestNoticeId(lastConfig);
+    if (latestId) {
+      try { localStorage.setItem(SEEN_NOTICE_KEY, latestId); } catch (e) {}
+    }
+    updateMenuRedDot(lastConfig);
+  }
+
+  // ---------- 2. OFFLINE TOP BAR ----------
   function setOfflineBanner(isOffline) {
     let bar = document.getElementById("bqOfflineBanner");
     if (!isOffline) {
@@ -165,73 +309,52 @@
     document.body.style.paddingTop = bar.offsetHeight + "px";
   }
 
-  // ---------- 2. CENTER POP-UP NOTICE -> AUTO-MINIMIZE TO DRAGGABLE SIDE BUBBLE ----------
+  // ---------- 3. WATER-DROP "NEW NOTICE" -> AUTO-MINIMIZE TO LEFT SIDE BUBBLE ----------
   function removeNoticeUI() {
     if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
-    ["bqNoticePopup", "bqNoticeBubble", "bqBubbleDismissZone"].forEach((id) => {
+    ["bqWaterDropNotice", "bqNoticeBubble", "bqBubbleDismissZone"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.remove();
     });
   }
 
-  function showNoticePopup(text, noticeId, autoMinimize) {
-    const existing = document.getElementById("bqNoticePopup");
+  function showWaterDropNotice(noticeId, autoMinimize) {
+    injectWaterDropKeyframes();
+    const existing = document.getElementById("bqWaterDropNotice");
     if (existing) existing.remove();
     const bubble = document.getElementById("bqNoticeBubble");
     if (bubble) bubble.style.display = "none";
 
-    const overlay = document.createElement("div");
-    overlay.id = "bqNoticePopup";
-    overlay.style.cssText = [
-      "position:fixed", "inset:0", "z-index:99995",
-      "background:rgba(9,9,11,0.58)", "backdrop-filter:blur(3px)",
-      "display:flex", "align-items:center", "justify-content:center",
-      "padding:20px", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
-    ].join(";");
+    const drop = document.createElement("div");
+    drop.id = "bqWaterDropNotice";
+    drop.title = "Tap to open Notice Board";
+    drop.innerHTML = `<span class="bq-wd-icon">📢</span><span class="bq-wd-text">New Notice</span>`;
+    document.body.appendChild(drop);
 
-    overlay.innerHTML = `
-      <div style="max-width:380px;width:100%;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-top:4px solid #10B981;border-radius:16px;padding:22px 20px;box-shadow:0 20px 45px rgba(0,0,0,0.45);text-align:center;">
-        <div style="display:inline-flex;align-items:center;gap:6px;background:#064E3B;color:#A7F3D0;padding:4px 11px;border-radius:999px;font-size:0.74rem;font-weight:700;margin-bottom:12px;">
-          📢 Notice Announcement
-        </div>
-        <p style="font-size:0.96rem;line-height:1.58;color:#F1F5F9;margin-bottom:18px;word-break:break-word;">${escHtml(text)}</p>
-        <div style="display:flex;gap:8px;justify-content:center;">
-          <button type="button" id="bqNoticeMinBtn" style="flex:1;padding:9px 14px;border-radius:10px;border:none;background:#10B981;color:#052E16;font-weight:700;font-size:0.85rem;cursor:pointer;">OK (Minimize)</button>
-          <button type="button" id="bqNoticeAllBtn" style="padding:9px 14px;border-radius:10px;border:1px solid #374151;background:#1F2937;color:#E2E8F0;font-weight:600;font-size:0.85rem;cursor:pointer;">Notice Board</button>
-        </div>
-      </div>
-    `;
-    document.body.appendChild(overlay);
-
-    const minimizeNow = () => {
+    const minimizeToSide = () => {
       if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
-      overlay.remove();
-      showFloatingBubble(text, noticeId);
+      if (drop.parentNode) drop.remove();
+      showFloatingBubble(noticeId);
     };
 
-    document.getElementById("bqNoticeMinBtn").addEventListener("click", minimizeNow);
-    document.getElementById("bqNoticeAllBtn").addEventListener("click", () => {
-      minimizeNow();
+    drop.addEventListener("click", () => {
+      minimizeToSide();
       openNoticeBoardModal();
-    });
-    overlay.addEventListener("click", (e) => {
-      if (e.target === overlay) minimizeNow();
     });
 
     if (autoMinimize) {
       if (autoMinTimer) clearTimeout(autoMinTimer);
-      autoMinTimer = setTimeout(minimizeNow, 4500);
+      autoMinTimer = setTimeout(minimizeToSide, 4200);
     }
   }
 
-  function showFloatingBubble(text, noticeId) {
+  function showFloatingBubble(noticeId) {
     let bubble = document.getElementById("bqNoticeBubble");
     if (bubble) {
       bubble.style.display = "flex";
       return;
     }
 
-    // Bottom X Dismiss Zone (shown only while dragging)
     let dismissZone = document.getElementById("bqBubbleDismissZone");
     if (!dismissZone) {
       dismissZone = document.createElement("div");
@@ -252,18 +375,18 @@
 
     bubble = document.createElement("div");
     bubble.id = "bqNoticeBubble";
-    bubble.title = "Tap to read notice • Drag to bottom ✕ to close";
+    bubble.title = "Tap for New Notice • Drag to bottom ✕ to close";
     bubble.style.cssText = [
-      "position:fixed", "left:14px", "top:42%", "z-index:99994",
-      "width:50px", "height:50px", "border-radius:50%",
+      "position:fixed", "left:12px", "top:42%", "z-index:99994",
+      "width:48px", "height:48px", "border-radius:50%",
       "background:#0F5132", "color:#ECFDF5", "border:2px solid #10B981",
       "display:flex", "align-items:center", "justify-content:center",
       "cursor:grab", "user-select:none", "touch-action:none",
       "box-shadow:0 6px 18px rgba(0,0,0,0.32)"
     ].join(";");
     bubble.innerHTML = `
-      <span style="font-size:1.25rem;line-height:1;">📢</span>
-      <span style="position:absolute;top:-2px;right:-2px;width:13px;height:13px;border-radius:50%;background:#EF4444;border:2px solid #FFFFFF;"></span>
+      <span style="font-size:1.2rem;line-height:1;">📢</span>
+      <span style="position:absolute;top:-2px;right:-2px;width:12px;height:12px;border-radius:50%;background:#EF4444;border:2px solid #FFFFFF;"></span>
     `;
     document.body.appendChild(bubble);
 
@@ -271,15 +394,11 @@
     let moved = false;
     let startX = 0, startY = 0, origX = 0, origY = 0;
 
-    function getPoint(e) {
-      return e.touches ? e.touches[0] : e;
-    }
+    function getPoint(e) { return e.touches ? e.touches[0] : e; }
 
     function isOverDismissZone(cx, cy) {
       const r = dismissZone.getBoundingClientRect();
-      const dx = cx - (r.left + r.width / 2);
-      const dy = cy - (r.top + r.height / 2);
-      return Math.hypot(dx, dy) < 58;
+      return Math.hypot(cx - (r.left + r.width / 2), cy - (r.top + r.height / 2)) < 58;
     }
 
     function onStart(e) {
@@ -307,12 +426,12 @@
       }
       if (!moved) return;
       if (e.cancelable) e.preventDefault();
-      const nx = Math.max(6, Math.min(window.innerWidth - 56, origX + dx));
-      const ny = Math.max(6, Math.min(window.innerHeight - 56, origY + dy));
+      const nx = Math.max(6, Math.min(window.innerWidth - 54, origX + dx));
+      const ny = Math.max(6, Math.min(window.innerHeight - 54, origY + dy));
       bubble.style.left = nx + "px";
       bubble.style.top = ny + "px";
 
-      if (isOverDismissZone(nx + 25, ny + 25)) {
+      if (isOverDismissZone(nx + 24, ny + 24)) {
         dismissZone.style.background = "#DC2626";
         dismissZone.style.transform = "translateX(-50%) scale(1.18)";
       } else {
@@ -330,21 +449,21 @@
       dismissZone.style.background = "rgba(24,24,27,0.92)";
 
       if (!moved) {
-        showNoticePopup(text, noticeId, false);
+        // Tapping side bubble re-shows the top water-drop New Notice
+        showWaterDropNotice(noticeId, true);
         return;
       }
 
       const rect = bubble.getBoundingClientRect();
-      if (isOverDismissZone(rect.left + 25, rect.top + 25)) {
+      if (isOverDismissZone(rect.left + 24, rect.top + 24)) {
         try { sessionStorage.setItem(DISMISSED_NOTICE_KEY, noticeId); } catch (e) {}
         removeNoticeUI();
         return;
       }
 
-      // Snap neatly to left or right edge
-      bubble.style.transition = "left 0.2s ease";
-      const snapLeft = (rect.left + 25) < (window.innerWidth / 2) ? 12 : (window.innerWidth - 62);
-      bubble.style.left = snapLeft + "px";
+      // Snap back neatly to the left side
+      bubble.style.transition = "left 0.22s ease";
+      bubble.style.left = "12px";
     }
 
     bubble.addEventListener("mousedown", onStart);
@@ -356,11 +475,12 @@
   }
 
   function handleNoticeDisplay(cfg) {
+    updateMenuRedDot(cfg);
     if (!cfg || !cfg.bannerOn || !cfg.bannerText) {
       removeNoticeUI();
       return;
     }
-    const noticeId = String(cfg.updatedAt || cfg.bannerText);
+    const noticeId = getLatestNoticeId(cfg);
     try {
       if (sessionStorage.getItem(DISMISSED_NOTICE_KEY) === noticeId) {
         removeNoticeUI();
@@ -368,20 +488,21 @@
       }
     } catch (e) {}
 
-    const seenKey = "bq_notice_popped_" + noticeId;
+    const poppedKey = "bq_wd_popped_" + noticeId;
     let alreadyPopped = false;
-    try { alreadyPopped = sessionStorage.getItem(seenKey) === "1"; } catch (e) {}
+    try { alreadyPopped = sessionStorage.getItem(poppedKey) === "1"; } catch (e) {}
 
     if (!alreadyPopped) {
-      try { sessionStorage.setItem(seenKey, "1"); } catch (e) {}
-      showNoticePopup(cfg.bannerText, noticeId, true);
+      try { sessionStorage.setItem(poppedKey, "1"); } catch (e) {}
+      showWaterDropNotice(noticeId, true);
     } else {
-      showFloatingBubble(cfg.bannerText, noticeId);
+      showFloatingBubble(noticeId);
     }
   }
 
-  // ---------- 3. NOTICE BOARD INSIDE ☰ THREE-BAR MENU ----------
+  // ---------- 4. NOTICE BOARD INSIDE ☰ THREE-BAR MENU ----------
   function openNoticeBoardModal() {
+    markNoticesAsRead();
     const old = document.getElementById("bqNoticeBoardModal");
     if (old) old.remove();
 
@@ -431,7 +552,7 @@
     if (!navLinks || document.getElementById("bqMenuNoticeBoardLi")) return;
     const li = document.createElement("li");
     li.id = "bqMenuNoticeBoardLi";
-    li.innerHTML = `<a href="#notice-board" id="bqMenuNoticeBoardLink">📢 Notice Board</a>`;
+    li.innerHTML = `<a href="#notice-board" id="bqMenuNoticeBoardLink" style="display:inline-flex;align-items:center;gap:6px;">📢 Notice Board <span id="bqNoticeMenuItemDot" style="display:none;width:8px;height:8px;border-radius:50%;background:#EF4444;"></span></a>`;
     navLinks.appendChild(li);
     document.getElementById("bqMenuNoticeBoardLink").addEventListener("click", (e) => {
       e.preventDefault();
@@ -440,7 +561,7 @@
     });
   }
 
-  // ---------- 4. CLEAN SLATE + AMBER MAINTENANCE OVERLAY ----------
+  // ---------- 5. MAINTENANCE OVERLAY ----------
   function showMaintenanceScreen(msg) {
     let ov = document.getElementById("bqMaintenanceOverlay");
     const safeMsg = escHtml(msg || "BongoQuiz-Gk is currently being upgraded. Please check back in a few minutes.");
@@ -534,6 +655,7 @@
     const serialized = JSON.stringify(cfg);
     if (serialized === lastConfigStr) {
       applyDynamicFeatureStyles();
+      updateMenuRedDot(cfg);
       return;
     }
     lastConfigStr = serialized;
@@ -582,7 +704,7 @@
     } catch (e) {}
   }
 
-  // ---------- 5. TOPIC IMAGE AUTO-HEALER (100% OFFLINE SVG ARTWORK) ----------
+  // ---------- 6. TOPIC IMAGE AUTO-HEALER (100% OFFLINE SVG ARTWORK) ----------
   function makeTopicSvgDataUri(title, subtitle, c1, c2, accent, iconPath) {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
