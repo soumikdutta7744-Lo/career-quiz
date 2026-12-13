@@ -2644,3 +2644,156 @@ h1, .hero h1, .welcome-card h1 {
 [data-theme="dark"] .welcome-card {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28) !important;
 }
+
+/* ==================== V36: NATURAL EDITORIAL TEAL PALETTE + DARK MENU FIX + MOTION SPRINGS ==================== */
+/* 1. Replace Saffron/Orange with Natural Deep Botanical Teal (Hand-Crafted Editorial Palette) */
+:root {
+  --secondary: #0F766E !important;      /* Deep Botanical Teal */
+  --secondary-hover: #115E59;
+  --accent-soft: #F0FDFA !important;    /* Soft Mint-Paper Tint */
+}
+[data-theme="dark"] {
+  --secondary: #2DD4BF !important;      /* Calm Natural Teal for Dark Mode */
+  --secondary-hover: #14B8A6;
+  --accent-soft: #134E4A !important;
+}
+
+/* Override hardcoded orange/saffron buttons & accents */
+.btn-android,
+.btn-apk {
+  background: #0F766E !important;
+  color: #FFFFFF !important;
+  border: 1px solid #0D9488 !important;
+}
+.btn-android:hover,
+.btn-apk:hover {
+  background: #115E59 !important;
+}
+[data-theme="dark"] .btn-android,
+[data-theme="dark"] .btn-apk {
+  background: #0F766E !important;
+  color: #F0FDFA !important;
+  border: 1px solid #14B8A6 !important;
+}
+[data-theme="dark"] .btn-android:hover,
+[data-theme="dark"] .btn-apk:hover {
+  background: #115E59 !important;
+}
+
+.hc-stat-num,
+.highlight-underline,
+.accent {
+  color: var(--secondary) !important;
+}
+.hc-dot.active {
+  background: var(--secondary) !important;
+}
+.ai-orb-ring {
+  background: conic-gradient(from 0deg, #18181B, #0F766E, #14B8A6, #18181B) !important;
+}
+[data-theme="dark"] .ai-orb-ring {
+  background: conic-gradient(from 0deg, #1E293B, #14B8A6, #2DD4BF, #1E293B) !important;
+}
+
+/* 2. Fix Dark Mode Mobile Menu (No White Background & No Invisible My Profile) */
+.nav-links {
+  background: var(--card) !important;
+  border-color: var(--border) !important;
+}
+[data-theme="dark"] .nav-links {
+  background: #162032 !important;
+  border-bottom: 1px solid #26354D !important;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45) !important;
+}
+.nav-links a,
+.nav-profile-link,
+.nav-logout-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 10px !important;
+  border-radius: 10px !important;
+  color: var(--text) !important;
+  font-weight: 600 !important;
+  font-size: 0.94rem !important;
+  transition: background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease, transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+.nav-links a:hover,
+.nav-profile-link:hover {
+  background: var(--bg-soft) !important;
+  color: var(--secondary) !important;
+}
+[data-theme="dark"] .nav-links a,
+[data-theme="dark"] .nav-profile-link {
+  color: #F1F5F9 !important;
+}
+[data-theme="dark"] .nav-links a:hover,
+[data-theme="dark"] .nav-profile-link:hover {
+  background: rgba(45, 212, 191, 0.12) !important;
+  color: #2DD4BF !important;
+}
+.nav-logout-link {
+  color: #DC2626 !important;
+}
+[data-theme="dark"] .nav-logout-link {
+  color: #F87171 !important;
+}
+.nav-logout-link:hover {
+  background: rgba(220, 38, 38, 0.08) !important;
+}
+
+/* 3. Crisp Inline SVG Icon Sizing & Alignment */
+.ui-ico {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  opacity: 0.85;
+  transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease;
+}
+.btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+}
+.btn:hover .ui-ico-arrow {
+  transform: translateX(4px);
+}
+.nav-links a:hover .ui-ico,
+.nav-profile-link:hover .ui-ico {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+/* 4. Motion.dev-Style Spring Physics & Micro-Animations */
+@keyframes motionDrawerSpring {
+  0% { opacity: 0; transform: translateY(-10px) scaleY(0.96); }
+  100% { opacity: 1; transform: translateY(0) scaleY(1); }
+}
+@keyframes motionItemFade {
+  0% { opacity: 0; transform: translateX(-8px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+.nav-links.open {
+  transform-origin: top center;
+  animation: motionDrawerSpring 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.nav-links.open li {
+  animation: motionItemFade 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.nav-links.open li:nth-child(1) { animation-delay: 0.03s; }
+.nav-links.open li:nth-child(2) { animation-delay: 0.06s; }
+.nav-links.open li:nth-child(3) { animation-delay: 0.09s; }
+.nav-links.open li:nth-child(4) { animation-delay: 0.12s; }
+.nav-links.open li:nth-child(5) { animation-delay: 0.15s; }
+.nav-links.open li:nth-child(6) { animation-delay: 0.18s; }
+.nav-links.open li:nth-child(7) { animation-delay: 0.21s; }
+
+/* Tactile Spring Press on Buttons & Cards */
+.btn:active,
+.nav-profile-link:active,
+.nav-logout-link:active,
+.path-card:active {
+  transform: scale(0.97) !important;
+  transition: transform 0.1s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
