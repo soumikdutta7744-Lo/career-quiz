@@ -111,6 +111,61 @@
           "C. Wright Mills"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who is known for 'Formal Sociology' and studying the sociological significance of group size (Dyad vs Triad)?",
+        "a": "Georg Simmel",
+        "o": [
+          "Georg Simmel",
+          "Emile Durkheim",
+          "Karl Marx",
+          "Auguste Comte"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Social Structure' in Sociology?",
+        "a": "The stable, patterned arrangement of social institutions, roles, statuses, and relationships in society",
+        "o": [
+          "The stable, patterned arrangement of social institutions, roles, statuses, and relationships in society",
+          "Only physical buildings",
+          "A temporary traffic jam",
+          "Weather patterns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Interaction'?",
+        "a": "The dynamic process by which people act and react in relation to others in everyday life",
+        "o": [
+          "The dynamic process by which people act and react in relation to others in everyday life",
+          "Reading a book alone",
+          "Sleeping",
+          "Walking in an empty forest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anticipatory Socialization' (Robert K. Merton)?",
+        "a": "Rehearsing and adopting the values and behaviors of a group one aspires to join in the future",
+        "o": [
+          "Rehearsing and adopting the values and behaviors of a group one aspires to join in the future",
+          "Forgetting old habits",
+          "Childhood play only",
+          "Retirement"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who coined the term 'Positivism' advocating the use of natural science methods to study society?",
+        "a": "Auguste Comte",
+        "o": [
+          "Auguste Comte",
+          "Max Weber",
+          "Karl Marx",
+          "Georg Simmel"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Urban vs rural only"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Subculture' in Sociology?",
+        "a": "A smaller cultural group within a larger society that shares distinct values, norms, or lifestyles (e.g., youth subcultures)",
+        "o": [
+          "A smaller cultural group within a larger society that shares distinct values, norms, or lifestyles (e.g., youth subcultures)",
+          "An inferior culture",
+          "A dead ancient culture",
+          "A global culture"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Counterculture'?",
+        "a": "A subculture whose values and norms directly reject and oppose those of the mainstream dominant society",
+        "o": [
+          "A subculture whose values and norms directly reject and oppose those of the mainstream dominant society",
+          "A shopping counter",
+          "Traditional folk art",
+          "National anthem"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Role Strain'?",
+        "a": "Stress experienced within a SINGLE social role when it has competing demands (e.g., a student balancing exams and projects)",
+        "o": [
+          "Stress experienced within a SINGLE social role when it has competing demands (e.g., a student balancing exams and projects)",
+          "Conflict between two different roles",
+          "Unemployment",
+          "Family vacation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Norm' in Sociology?",
+        "a": "Shared social rules and expectations that guide appropriate behavior in specific situations",
+        "o": [
+          "Shared social rules and expectations that guide appropriate behavior in specific situations",
+          "A mathematical average",
+          "A personal secret",
+          "A biological instinct"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Taboo'?",
+        "a": "A deeply ingrained, sacred social prohibition against a specific act considered morally abhorrent",
+        "o": [
+          "A deeply ingrained, sacred social prohibition against a specific act considered morally abhorrent",
+          "A minor table manner",
+          "A fashion trend",
+          "A sports rule"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "Total isolation of groups",
           "Armed conflict",
           "Strict segregation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Polygamy'?",
+        "a": "A marriage system in which an individual has more than one spouse at the same time (Polygyny or Polyandry)",
+        "o": [
+          "A marriage system in which an individual has more than one spouse at the same time (Polygyny or Polyandry)",
+          "Having one spouse",
+          "Remaining single",
+          "Divorce"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kinship' in Sociology?",
+        "a": "The web of social relationships formed through blood (consanguineal), marriage (affinal), or adoption",
+        "o": [
+          "The web of social relationships formed through blood (consanguineal), marriage (affinal), or adoption",
+          "Friendship at college",
+          "Political party membership",
+          "Office colleagues"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Cohesion'?",
+        "a": "The strength of relationships, trust, and sense of solidarity among members of a community or society",
+        "o": [
+          "The strength of relationships, trust, and sense of solidarity among members of a community or society",
+          "Physical glue",
+          "Economic inflation",
+          "Strict censorship"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stereotype'?",
+        "a": "An oversimplified, fixed, and often unfair generalization about a particular group of people",
+        "o": [
+          "An oversimplified, fixed, and often unfair generalization about a particular group of people",
+          "An accurate scientific fact",
+          "A type of audio system",
+          "A legal law"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Prejudice' vs 'Discrimination'?",
+        "a": "Prejudice is a biased attitude/belief; Discrimination is unfair action/treatment based on that bias",
+        "o": [
+          "Prejudice is a biased attitude/belief; Discrimination is unfair action/treatment based on that bias",
+          "Both mean positive support",
+          "Discrimination is only a thought",
+          "There is no difference"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "M. N. Srinivas"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Religion and Society among the Coorgs of South India' (1952), introducing 'Sanskritization'?",
+        "a": "M. N. Srinivas",
+        "o": [
+          "M. N. Srinivas",
+          "G. S. Ghurye",
+          "S. C. Dube",
+          "Andre Beteille"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Indological Approach' to studying Indian society using classical Sanskrit texts?",
+        "a": "G. S. Ghurye (and Louis Dumont)",
+        "o": [
+          "G. S. Ghurye (and Louis Dumont)",
+          "A. R. Desai",
+          "M. N. Srinivas",
+          "S. C. Dube"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as a pioneer of the 'Marxian Perspective' in Indian Sociology along with A. R. Desai?",
+        "a": "D. P. Mukerji (and Ramkrishna Mukherjee)",
+        "o": [
+          "D. P. Mukerji (and Ramkrishna Mukherjee)",
+          "Louis Dumont",
+          "McKim Marriott",
+          "Robert Redfield"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Dominant Caste' according to M. N. Srinivas?",
+        "a": "A caste that is numerically strong, owns substantial land/economic power, and wields local political influence",
+        "o": [
+          "A caste that is numerically strong, owns substantial land/economic power, and wields local political influence",
+          "Always only the Brahmin caste",
+          "The poorest caste",
+          "An urban corporate group"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Modernization of Indian Tradition' (1973) written by?",
+        "a": "Yogendra Singh",
+        "o": [
+          "Yogendra Singh",
+          "M. N. Srinivas",
+          "G. S. Ghurye",
+          "T. K. Oommen"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Banning caste names"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Patrilocal' residence after marriage?",
+        "a": "The custom where a newly married couple resides with or near the husband's parents/family",
+        "o": [
+          "The custom where a newly married couple resides with or near the husband's parents/family",
+          "Living with the wife's parents",
+          "Living in a separate new city",
+          "Living separately"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Neolocal' residence?",
+        "a": "The custom where a newly married couple establishes an independent household separate from both sets of parents",
+        "o": [
+          "The custom where a newly married couple establishes an independent household separate from both sets of parents",
+          "Living with the husband's parents",
+          "Living with the wife's parents",
+          "Living in a hostel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tribal Integration' (Panchsheel for Tribals, articulated by Jawaharlal Nehru)?",
+        "a": "Developing tribal communities along the lines of their own genius without imposing outside culture or isolating them",
+        "o": [
+          "Developing tribal communities along the lines of their own genius without imposing outside culture or isolating them",
+          "Forcing tribes to abandon their language",
+          "Total isolation forever",
+          "Industrial mining in all forests"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Agrarian Structure' in Rural Sociology?",
+        "a": "The pattern of land ownership, tenancy, and class relations (landlords, peasants, landless laborers) in rural India",
+        "o": [
+          "The pattern of land ownership, tenancy, and class relations (landlords, peasants, landless laborers) in rural India",
+          "Only crop prices",
+          "Urban factory layout",
+          "School syllabus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Green Revolution's' major sociological impact in rural India?",
+        "a": "Increased agricultural output but also widened economic inequality between rich farmers and landless laborers",
+        "o": [
+          "Increased agricultural output but also widened economic inequality between rich farmers and landless laborers",
+          "Ended all poverty instantly",
+          "Abolished all farms",
+          "Reduced food production"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -673,6 +948,61 @@
           "Leela Dube"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Mandal Commission' (1979–80) famous for in Indian society?",
+        "a": "Recommending 27% reservation in central government jobs and education for Socially and Educationally Backward Classes (OBCs)",
+        "o": [
+          "Recommending 27% reservation in central government jobs and education for Socially and Educationally Backward Classes (OBCs)",
+          "Reforming school exams",
+          "Drafting the Constitution",
+          "Building highways"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Domestic Violence Act' enacted in India in which year?",
+        "a": "2005 (Protection of Women from Domestic Violence Act)",
+        "o": [
+          "2005 (Protection of Women from Domestic Violence Act)",
+          "1961",
+          "1986",
+          "2015"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Child Labour' legally prohibited for under Indian law (Child Labour Act, amended 2016)?",
+        "a": "Employment of children below 14 years in all occupations and adolescents (14–18) in hazardous occupations",
+        "o": [
+          "Employment of children below 14 years in all occupations and adolescents (14–18) in hazardous occupations",
+          "Helping with homework",
+          "Playing sports",
+          "Attending school"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Self-Help Group (SHG)' in rural India?",
+        "a": "Small voluntary associations of rural people (mostly women) pooling savings and accessing micro-credit for empowerment",
+        "o": [
+          "Small voluntary associations of rural people (mostly women) pooling savings and accessing micro-credit for empowerment",
+          "A political party",
+          "A private bank",
+          "A coaching center"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Exclusion'?",
+        "a": "The process by which certain groups are systematically blocked from rights, opportunities, and resources available to others",
+        "o": [
+          "The process by which certain groups are systematically blocked from rights, opportunities, and resources available to others",
+          "Choosing to stay home on Sunday",
+          "Going on a solo trip",
+          "Retiring early"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "George Herbert Mead"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Karl Marx's theory, what is 'Surplus Value'?",
+        "a": "The extra value produced by workers' labor beyond what they are paid in wages, appropriated by capitalists as profit",
+        "o": [
+          "The extra value produced by workers' labor beyond what they are paid in wages, appropriated by capitalists as profit",
+          "Government tax revenue",
+          "Discount on goods",
+          "Bank interest only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Emile Durkheim's 'Suicide', what is 'Egoistic Suicide' caused by?",
+        "a": "Low social integration and weak ties to family, community, or society",
+        "o": [
+          "Low social integration and weak ties to family, community, or society",
+          "Excessive group loyalty",
+          "Sudden economic boom",
+          "Strict prison rules"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Max Weber's stratification theory, what are the three distinct dimensions of inequality?",
+        "a": "Class (economic), Status (social honor/prestige), and Party (political power)",
+        "o": [
+          "Class (economic), Status (social honor/prestige), and Party (political power)",
+          "Caste, Religion, and Language",
+          "Age, Height, and Weight",
+          "Land, Gold, and Cattle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Action' according to Max Weber?",
+        "a": "Human behavior to which the acting individual attaches a subjective meaning and which takes account of others",
+        "o": [
+          "Human behavior to which the acting individual attaches a subjective meaning and which takes account of others",
+          "Reflexes like blinking",
+          "Accidental collision of two cyclists",
+          "Falling asleep"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Mind, Self, and Society' (1934), the foundational text of Symbolic Interactionism?",
+        "a": "George Herbert Mead",
+        "o": [
+          "George Herbert Mead",
+          "Charles Cooley",
+          "Erving Goffman",
+          "Herbert Blumer"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Auguste Comte"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Structural Functionalism'?",
+        "a": "A macro-sociological perspective viewing society as a complex system of interdependent parts working together for stability",
+        "o": [
+          "A macro-sociological perspective viewing society as a complex system of interdependent parts working together for stability",
+          "Viewing society only as violent war",
+          "Studying only individual dreams",
+          "Rejecting all institutions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Conflict Theory' (rooted in Karl Marx)?",
+        "a": "A macro-sociological perspective viewing society as an arena of inequality that generates conflict and social change",
+        "o": [
+          "A macro-sociological perspective viewing society as an arena of inequality that generates conflict and social change",
+          "Viewing society as perfectly harmonious",
+          "Ignoring economic class",
+          "Studying only small-group gestures"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dysfunction' according to Robert K. Merton?",
+        "a": "Any social pattern or consequence that disrupts the stability or smooth functioning of society",
+        "o": [
+          "Any social pattern or consequence that disrupts the stability or smooth functioning of society",
+          "A useful tradition",
+          "A manifest function",
+          "A legal reform"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Capital' (Pierre Bourdieu & Robert Putnam)?",
+        "a": "The networks of relationships, trust, and reciprocity that enable individuals and communities to gain advantages",
+        "o": [
+          "The networks of relationships, trust, and reciprocity that enable individuals and communities to gain advantages",
+          "Cash in a bank account",
+          "Factory machines",
+          "Gold jewelry"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cultural Capital' (coined by Pierre Bourdieu)?",
+        "a": "Non-financial social assets like education, accent, tastes, and credentials that promote social mobility",
+        "o": [
+          "Non-financial social assets like education, accent, tastes, and credentials that promote social mobility",
+          "Money spent on tourism",
+          "Museum ticket prices",
+          "Government arts budget"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "Government ministries",
           "The police force",
           "Private stock exchanges"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intergenerational Mobility'?",
+        "a": "Change in social class or status between different generations (e.g., a farmer's child becoming a doctor)",
+        "o": [
+          "Change in social class or status between different generations (e.g., a farmer's child becoming a doctor)",
+          "Changing jobs within one year",
+          "Moving to a new apartment",
+          "Retiring from work"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Glass Ceiling' in Gender Sociology?",
+        "a": "An invisible barrier preventing women and minorities from rising to top leadership positions despite qualifications",
+        "o": [
+          "An invisible barrier preventing women and minorities from rising to top leadership positions despite qualifications",
+          "A transparent roof in an office",
+          "A safety law",
+          "A hiring bonus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Consumerism'?",
+        "a": "A social and economic order encouraging the acquisition of goods and services in ever-increasing amounts",
+        "o": [
+          "A social and economic order encouraging the acquisition of goods and services in ever-increasing amounts",
+          "Consumer protection law",
+          "Minimalist living",
+          "Organic farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Movement'?",
+        "a": "A sustained, organized collective effort by ordinary people to bring about or resist social or political change",
+        "o": [
+          "A sustained, organized collective effort by ordinary people to bring about or resist social or political change",
+          "A daily morning walk",
+          "A wedding procession",
+          "A sports match"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Meritocracy'?",
+        "a": "A social system in which advancement and rewards are based on individual ability, talent, and achievement rather than birth",
+        "o": [
+          "A social system in which advancement and rewards are based on individual ability, talent, and achievement rather than birth",
+          "Rule by heredity",
+          "Rule by wealth alone",
+          "Rule by lottery"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Interviewing respondents"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Survey Research'?",
+        "a": "Collecting standardized data from a sample of respondents using questionnaires or structured interviews",
+        "o": [
+          "Collecting standardized data from a sample of respondents using questionnaires or structured interviews",
+          "Studying one single person's diary",
+          "Observing animals in a zoo",
+          "Reading ancient poetry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cluster Sampling'?",
+        "a": "Dividing a large geographic population into clusters (e.g., villages/schools), randomly selecting some clusters, and surveying them",
+        "o": [
+          "Dividing a large geographic population into clusters (e.g., villages/schools), randomly selecting some clusters, and surveying them",
+          "Selecting every 5th name on a list",
+          "Interviewing only friends",
+          "Asking volunteers online"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Systematic Sampling'?",
+        "a": "Selecting every $k$-th member from an ordered list after a random starting point",
+        "o": [
+          "Selecting every $k$-th member from an ordered list after a random starting point",
+          "Picking names from a hat",
+          "Dividing into strata",
+          "Snowball referrals"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Validity' vs 'Reliability' in Social Research?",
+        "a": "Validity means measuring what you intend to measure; Reliability means getting consistent results on repeated measurements",
+        "o": [
+          "Validity means measuring what you intend to measure; Reliability means getting consistent results on repeated measurements",
+          "Both mean the exact same thing",
+          "Reliability means the data is true",
+          "Validity means the survey is fast"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ethnography'?",
+        "a": "Qualitative research involving prolonged immersion and detailed written description of a culture or community's way of life",
+        "o": [
+          "Qualitative research involving prolonged immersion and detailed written description of a culture or community's way of life",
+          "Statistical software",
+          "Map drawing",
+          "DNA testing"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "An invalid survey"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which measure of central tendency is the arithmetic average of all values?",
+        "a": "Mean",
+        "o": [
+          "Mean",
+          "Median",
+          "Mode",
+          "Range"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Structured' vs 'Unstructured' Interview?",
+        "a": "Structured uses a fixed list of identical questions; Unstructured is open-ended and conversational",
+        "o": [
+          "Structured uses a fixed list of identical questions; Unstructured is open-ended and conversational",
+          "Structured has no questions",
+          "Unstructured is always written",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Secondary Data Analysis'?",
+        "a": "Analyzing existing data originally collected by another researcher or agency (e.g., Census, NFHS, NSSO)",
+        "o": [
+          "Analyzing existing data originally collected by another researcher or agency (e.g., Census, NFHS, NSSO)",
+          "Collecting new surveys",
+          "Doing a second pilot study",
+          "Interviewing two people"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Plagiarism' in social science research?",
+        "a": "Presenting another scholar's ideas, data, or words as one's own without proper citation",
+        "o": [
+          "Presenting another scholar's ideas, data, or words as one's own without proper citation",
+          "Using a bibliography",
+          "Quoting with quotation marks",
+          "Conducting fieldwork"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coding' in Qualitative Data Analysis?",
+        "a": "Labeling and categorizing themes, concepts, and patterns found in interview transcripts or field notes",
+        "o": [
+          "Labeling and categorizing themes, concepts, and patterns found in interview transcripts or field notes",
+          "Writing Python software",
+          "Encrypting passwords",
+          "Numbering pages"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "A music recording studio",
           "A fast Wi-Fi router",
           "A video conferencing app"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Glocalization' (coined by Roland Robertson)?",
+        "a": "The blending of global products/ideas with local cultural tastes (e.g., McDonald's serving McAloo Tikki in India)",
+        "o": [
+          "The blending of global products/ideas with local cultural tastes (e.g., McDonald's serving McAloo Tikki in India)",
+          "Rejecting all global brands",
+          "Only local village trade",
+          "Moving abroad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Slum Rehabilitation'?",
+        "a": "Policies and programs aimed at providing safe housing, sanitation, and basic amenities to slum residents",
+        "o": [
+          "Policies and programs aimed at providing safe housing, sanitation, and basic amenities to slum residents",
+          "Demolishing homes without alternatives",
+          "Building luxury hotels",
+          "Increasing rent"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NGO' in social development?",
+        "a": "Non-Governmental Organization (non-profit voluntary citizen group working on social/environmental issues)",
+        "o": [
+          "Non-Governmental Organization (non-profit voluntary citizen group working on social/environmental issues)",
+          "National Government Office",
+          "New Global Organization",
+          "National Grant Office"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Corporate Governance'?",
+        "a": "The system of rules, ethical practices, and accountability by which companies are directed and controlled",
+        "o": [
+          "The system of rules, ethical practices, and accountability by which companies are directed and controlled",
+          "Government owning all shops",
+          "Advertising campaigns",
+          "Tax evasion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Media Activism' (Hashtag Activism)?",
+        "a": "Using social media platforms to raise awareness, mobilize support, and campaign for social or political causes",
+        "o": [
+          "Using social media platforms to raise awareness, mobilize support, and campaign for social or political causes",
+          "Posting vacation selfies",
+          "Online gaming",
+          "E-commerce shopping"
         ],
         "diff": "easy"
       }

@@ -111,6 +111,61 @@
           "Learning only myths"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Pedagogy of the Oppressed' (1968), criticizing the 'Banking Concept of Education'?",
+        "a": "Paulo Freire",
+        "o": [
+          "Paulo Freire",
+          "John Dewey",
+          "Ivan Illich",
+          "Jean-Jacques Rousseau"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Deschooling Society' (1971), critiquing institutionalized schooling?",
+        "a": "Ivan Illich",
+        "o": [
+          "Ivan Illich",
+          "Paulo Freire",
+          "John Dewey",
+          "Maria Montessori"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What does 'Existentialism' in Education emphasize?",
+        "a": "Individual freedom, personal choice, self-responsibility, and authentic self-discovery",
+        "o": [
+          "Individual freedom, personal choice, self-responsibility, and authentic self-discovery",
+          "Strict uniformity",
+          "Rote memorization",
+          "Vocational factory training"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as the 'Father of Modern Pedagogy' (author of 'Didactica Magna')?",
+        "a": "John Amos Comenius",
+        "o": [
+          "John Amos Comenius",
+          "Johann Pestalozzi",
+          "Friedrich Froebel",
+          "John Locke"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Tri-polar Process of Education' (John Dewey)?",
+        "a": "Interaction among three poles: the Teacher, the Learner, and the Social Environment/Curriculum",
+        "o": [
+          "Interaction among three poles: the Teacher, the Learner, and the Social Environment/Curriculum",
+          "Only Teacher and Student",
+          "Three exams per year",
+          "Primary, Secondary, College"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Social aim ignores students"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Bi-polar Process of Education' (Sir John Adams)?",
+        "a": "A conscious interaction between two poles: the Educator (teacher) and the Educand (learner)",
+        "o": [
+          "A conscious interaction between two poles: the Educator (teacher) and the Educand (learner)",
+          "Online and offline classes",
+          "Two semesters",
+          "Theory and practical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Curriculum' in Education (derived from Latin 'currere', meaning racecourse)?",
+        "a": "The totality of all planned learning experiences (academic and co-curricular) provided by an educational institution",
+        "o": [
+          "The totality of all planned learning experiences (academic and co-curricular) provided by an educational institution",
+          "Only the list of textbooks",
+          "Only the final exam paper",
+          "The school timetable"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Co-curricular Activities'?",
+        "a": "Activities like debates, sports, NSS, music, and clubs that complement academics for holistic development",
+        "o": [
+          "Activities like debates, sports, NSS, music, and clubs that complement academics for holistic development",
+          "Extra tuition classes",
+          "Final exams",
+          "Punishments"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who established 'Sriniketan' (1922) for rural reconstruction and vocational education alongside Santiniketan?",
+        "a": "Rabindranath Tagore",
+        "o": [
+          "Rabindranath Tagore",
+          "Mahatma Gandhi",
+          "Swami Vivekananda",
+          "Raja Ram Mohan Roy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Value Education'?",
+        "a": "Teaching universal human values like honesty, empathy, respect, peace, and civic responsibility",
+        "o": [
+          "Teaching universal human values like honesty, empathy, respect, peace, and civic responsibility",
+          "Calculating market prices",
+          "Accounting",
+          "Stock trading"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "Pure ancient philosophy",
           "Only poetry reading",
           "Abstract mathematics only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'ECCE' in NEP 2020?",
+        "a": "Early Childhood Care and Education (ages 3–8, foundational stage)",
+        "o": [
+          "Early Childhood Care and Education (ages 3–8, foundational stage)",
+          "Electronic College Credit Exam",
+          "English Communication Course",
+          "Extra Curricular Center"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'PARAKH' stand for under NEP 2020?",
+        "a": "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+        "o": [
+          "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+          "Primary Academic Research Hub",
+          "Public Assessment Registry",
+          "Practical Arts Review"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Samagra Shiksha'?",
+        "a": "An integrated centrally sponsored scheme for school education from pre-school to Class 12",
+        "o": [
+          "An integrated centrally sponsored scheme for school education from pre-school to Class 12",
+          "A university scholarship",
+          "An engineering entrance test",
+          "A private school chain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Adult Education' (Literacy & Lifelong Learning)?",
+        "a": "Educational programs designed for adults who missed formal schooling or wish to acquire new skills",
+        "o": [
+          "Educational programs designed for adults who missed formal schooling or wish to acquire new skills",
+          "Only PhD research",
+          "Primary school for kids",
+          "Sports coaching"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'CBSE' stand for?",
+        "a": "Central Board of Secondary Education",
+        "o": [
+          "Central Board of Secondary Education",
+          "Council of Basic School Exams",
+          "Central Bureau of Student Education",
+          "College Board of Science Education"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "Abraham Maslow"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Discovery Learning' theory and 'Spiral Curriculum'?",
+        "a": "Jerome Bruner",
+        "o": [
+          "Jerome Bruner",
+          "Jean Piaget",
+          "B. F. Skinner",
+          "Robert Gagne"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Nine Events of Instruction' and 'Hierarchy of Learning' (8 types of learning)?",
+        "a": "Robert Gagne",
+        "o": [
+          "Robert Gagne",
+          "Jerome Bruner",
+          "David Ausubel",
+          "Albert Bandura"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who proposed 'Meaningful Verbal Learning' and the use of 'Advance Organizers'?",
+        "a": "David Ausubel",
+        "o": [
+          "David Ausubel",
+          "B. F. Skinner",
+          "Ivan Pavlov",
+          "E. L. Thorndike"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Sigmund Freud's psychoanalytic theory, what are the three parts of personality?",
+        "a": "Id (pleasure principle), Ego (reality principle), and Superego (moral conscience)",
+        "o": [
+          "Id (pleasure principle), Ego (reality principle), and Superego (moral conscience)",
+          "Conscious, Active, Passive",
+          "Brain, Heart, Soul",
+          "Alpha, Beta, Gamma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Triarchic Theory of Intelligence' (Analytical, Creative, and Practical Intelligence)?",
+        "a": "Robert Sternberg",
+        "o": [
+          "Robert Sternberg",
+          "Howard Gardner",
+          "Charles Spearman",
+          "Alfred Binet"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Physical paralysis"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Constructivism' in Educational Psychology (Piaget, Vygotsky)?",
+        "a": "Learners actively construct their own understanding and knowledge through experiences and reflection",
+        "o": [
+          "Learners actively construct their own understanding and knowledge through experiences and reflection",
+          "Teachers pouring facts into passive heads",
+          "Pure rote memorization",
+          "Conditioning via rewards only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Negative Reinforcement' in Operant Conditioning?",
+        "a": "Removing an unpleasant stimulus to strengthen a desired behavior (NOT the same as punishment)",
+        "o": [
+          "Removing an unpleasant stimulus to strengthen a desired behavior (NOT the same as punishment)",
+          "Scolding a student",
+          "Giving extra homework as punishment",
+          "Ignoring good work"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Forgetting Curve' (discovered by Hermann Ebbinghaus)?",
+        "a": "A graph showing how rapidly memory retention declines over time without review or practice",
+        "o": [
+          "A graph showing how rapidly memory retention declines over time without review or practice",
+          "A math graph",
+          "A growth chart",
+          "An IQ curve"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dyscalculia'?",
+        "a": "A specific learning difficulty affecting a person's ability to understand numbers and perform mathematical calculations",
+        "o": [
+          "A specific learning difficulty affecting a person's ability to understand numbers and perform mathematical calculations",
+          "Difficulty reading words",
+          "Difficulty writing neatly",
+          "Hearing loss"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dysgraphia'?",
+        "a": "A specific learning disability affecting handwriting, spelling, and organizing written expression",
+        "o": [
+          "A specific learning disability affecting handwriting, spelling, and organizing written expression",
+          "Difficulty with math",
+          "Difficulty with reading",
+          "Color blindness"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "Only getting 100% marks",
           "Physical height and weight",
           "Never feeling sad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Metacognition'?",
+        "a": "Thinking about one's own thinking — awareness and regulation of one's own learning strategies",
+        "o": [
+          "Thinking about one's own thinking — awareness and regulation of one's own learning strategies",
+          "Memorizing fast",
+          "Group discussion",
+          "Physical exercise"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Growth Mindset' (coined by Carol Dweck)?",
+        "a": "The belief that abilities and intelligence can be developed through effort, good strategies, and learning from mistakes",
+        "o": [
+          "The belief that abilities and intelligence can be developed through effort, good strategies, and learning from mistakes",
+          "Belief that intelligence is fixed at birth",
+          "Avoiding difficult tasks",
+          "Never making mistakes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'ADHD' in educational psychology?",
+        "a": "Attention-Deficit/Hyperactivity Disorder",
+        "o": [
+          "Attention-Deficit/Hyperactivity Disorder",
+          "Advanced Digital Health Device",
+          "Academic Development Hub",
+          "Active Daily Habit Disorder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Emotional Intelligence' (popularized by Daniel Goleman)?",
+        "a": "The ability to recognize, understand, manage, and use emotions positively in oneself and with others",
+        "o": [
+          "The ability to recognize, understand, manage, and use emotions positively in oneself and with others",
+          "High math score",
+          "Never showing emotions",
+          "Memorizing dictionary words"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Active Recall' in study techniques?",
+        "a": "Actively testing oneself and retrieving information from memory (e.g., via quizzes/flashcards) rather than passive rereading",
+        "o": [
+          "Actively testing oneself and retrieving information from memory (e.g., via quizzes/flashcards) rather than passive rereading",
+          "Highlighting entire pages",
+          "Reading notes silently once",
+          "Listening to music"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "A tax reform"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which ancient Indian university in present-day Bihar was destroyed around 1193 CE and recently revived as an international university?",
+        "a": "Nalanda University",
+        "o": [
+          "Nalanda University",
+          "Taxila University",
+          "Vallabhi University",
+          "Odantapuri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Charter Act of 1813 first allocated ₹1 lakh annually for the promotion of education in British India?",
+        "a": "Charter Act of 1813",
+        "o": [
+          "Charter Act of 1813",
+          "Regulating Act of 1773",
+          "Charter Act of 1833",
+          "Government of India Act 1858"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Downward Filtration Theory' associated with Lord Macaulay?",
+        "a": "Educating a small elite upper class in English with the assumption that knowledge would trickle down to the masses",
+        "o": [
+          "Educating a small elite upper class in English with the assumption that knowledge would trickle down to the masses",
+          "Filtering drinking water in schools",
+          "Universal primary education",
+          "Vocational training for farmers"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which committee (1929) highlighted the problems of 'Wastage and Stagnation' in Indian primary education?",
+        "a": "Hartog Committee",
+        "o": [
+          "Hartog Committee",
+          "Hunter Commission",
+          "Sadler Commission",
+          "Kothari Commission"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What was the 'Three-Language Formula' recommended by the Kothari Commission (1964–66) and NPE 1968?",
+        "a": "Regional language/mother tongue, Hindi (or another Indian language in Hindi states), and English",
+        "o": [
+          "Regional language/mother tongue, Hindi (or another Indian language in Hindi states), and English",
+          "Sanskrit, Latin, Greek",
+          "Only English and Hindi",
+          "Three foreign languages"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "1968"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the 'National Council of Educational Research and Training (NCERT)' established?",
+        "a": "1961",
+        "o": [
+          "1961",
+          "1947",
+          "1956",
+          "1986"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was 'Indira Gandhi National Open University (IGNOU)' established?",
+        "a": "1985",
+        "o": [
+          "1985",
+          "1968",
+          "1975",
+          "1992"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Navodaya Vidyalaya' (JNV) scheme introduced under NPE 1986?",
+        "a": "Residential co-educational schools providing quality modern education to talented rural children free of cost",
+        "o": [
+          "Residential co-educational schools providing quality modern education to talented rural children free of cost",
+          "Private urban schools",
+          "Night schools for adults",
+          "Engineering colleges"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment (2002) inserted Article 21A making elementary education a Fundamental Right?",
+        "a": "86th Constitutional Amendment Act",
+        "o": [
+          "86th Constitutional Amendment Act",
+          "42nd Amendment",
+          "73rd Amendment",
+          "61st Amendment"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'RMSA' (launched 2009, now part of Samagra Shiksha) stand for?",
+        "a": "Rashtriya Madhyamik Shiksha Abhiyan (for secondary education)",
+        "o": [
+          "Rashtriya Madhyamik Shiksha Abhiyan (for secondary education)",
+          "Regional Medical School Act",
+          "Rural Management Study Agency",
+          "National Math Science Association"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "5 September",
           "14 November",
           "26 January"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NTA' stand for in Indian entrance examinations (CUET, NEET, JEE, UGC-NET)?",
+        "a": "National Testing Agency",
+        "o": [
+          "National Testing Agency",
+          "National Teachers Association",
+          "New Training Authority",
+          "National Textbook Agency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'CUET' stand for?",
+        "a": "Common University Entrance Test",
+        "o": [
+          "Common University Entrance Test",
+          "Central Undergraduate Exam Track",
+          "College Union Education Test",
+          "Combined Urban Engineering Test"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gross Enrolment Ratio (GER)' in Higher Education?",
+        "a": "The percentage of the eligible age group (18–23 years) enrolled in higher education institutions",
+        "o": [
+          "The percentage of the eligible age group (18–23 years) enrolled in higher education institutions",
+          "Total number of schools",
+          "Pass percentage in Class 10",
+          "Teacher-student ratio"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is NEP 2020's target for Gross Enrolment Ratio (GER) in Higher Education by 2035?",
+        "a": "50%",
+        "o": [
+          "50%",
+          "25%",
+          "75%",
+          "100%"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'NET' stand for in UGC-NET?",
+        "a": "National Eligibility Test",
+        "o": [
+          "National Eligibility Test",
+          "National Education Track",
+          "New Exam Technology",
+          "National Engineering Test"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Testing only one chapter"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Bloom's Revised Taxonomy (2001), what is the highest-order cognitive skill?",
+        "a": "Creating",
+        "o": [
+          "Creating",
+          "Remembering",
+          "Understanding",
+          "Applying"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Diagnostic Evaluation'?",
+        "a": "Assessment conducted to identify specific learning gaps, misconceptions, and root causes of a student's difficulties",
+        "o": [
+          "Assessment conducted to identify specific learning gaps, misconceptions, and root causes of a student's difficulties",
+          "Final annual grading",
+          "Entrance ranking",
+          "Attendance counting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Placement Evaluation'?",
+        "a": "Assessment conducted before instruction begins to determine a learner's entry-level skills and suitable placement (e.g., entrance tests)",
+        "o": [
+          "Assessment conducted before instruction begins to determine a learner's entry-level skills and suitable placement (e.g., entrance tests)",
+          "Final board exam",
+          "Mid-term quiz",
+          "Lab viva"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Content Validity' of an achievement test?",
+        "a": "Ensuring the test questions adequately represent all topics and objectives covered in the syllabus",
+        "o": [
+          "Ensuring the test questions adequately represent all topics and objectives covered in the syllabus",
+          "Making the test look neat",
+          "Having 100 questions",
+          "Giving easy marks"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Item Analysis' in educational measurement?",
+        "a": "Evaluating individual test questions for their difficulty level and discrimination index (how well they distinguish high vs low scorers)",
+        "o": [
+          "Evaluating individual test questions for their difficulty level and discrimination index (how well they distinguish high vs low scorers)",
+          "Counting answer sheets",
+          "Buying lab items",
+          "Checking attendance"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Total number of students"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Educational Guidance'?",
+        "a": "Assisting students in choosing appropriate courses, study habits, and overcoming academic difficulties",
+        "o": [
+          "Assisting students in choosing appropriate courses, study habits, and overcoming academic difficulties",
+          "Treating medical illness",
+          "Choosing a wedding date",
+          "Legal advice"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vocational Guidance'?",
+        "a": "Helping individuals understand their aptitudes and interests to choose, prepare for, and succeed in a suitable career",
+        "o": [
+          "Helping individuals understand their aptitudes and interests to choose, prepare for, and succeed in a suitable career",
+          "Teaching carpentry only",
+          "School sports",
+          "Library management"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Directive' vs 'Non-Directive' Counselling (Carl Rogers)?",
+        "a": "Directive is counselor-centered (giving advice); Non-Directive is client-centered (helping the student find their own solution)",
+        "o": [
+          "Directive is counselor-centered (giving advice); Non-Directive is client-centered (helping the student find their own solution)",
+          "Both force the student to obey",
+          "Non-directive uses no talking",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Educational Statistics, what is a 'Percentile Rank'?",
+        "a": "The percentage of scores in a distribution that fall at or below a given score",
+        "o": [
+          "The percentage of scores in a distribution that fall at or below a given score",
+          "Percentage of marks out of 100",
+          "The average mark",
+          "The highest mark"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Skewness' in a frequency distribution?",
+        "a": "Asymmetry in a distribution where scores pile up more toward one end (positively or negatively skewed)",
+        "o": [
+          "Asymmetry in a distribution where scores pile up more toward one end (positively or negatively skewed)",
+          "A perfectly symmetrical bell curve",
+          "The total number of students",
+          "The range of scores"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "11 November",
           "14 November",
           "5 October"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Synchronous' vs 'Asynchronous' Online Learning?",
+        "a": "Synchronous happens live in real time (e.g., Zoom/Meet); Asynchronous is self-paced (e.g., recorded videos, quizzes)",
+        "o": [
+          "Synchronous happens live in real time (e.g., Zoom/Meet); Asynchronous is self-paced (e.g., recorded videos, quizzes)",
+          "Synchronous needs no internet",
+          "Asynchronous is always live",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Assistive Technology' in Inclusive Education?",
+        "a": "Tools like screen readers, Braille displays, hearing aids, and speech-to-text software that help learners with disabilities",
+        "o": [
+          "Tools like screen readers, Braille displays, hearing aids, and speech-to-text software that help learners with disabilities",
+          "Fast gaming PCs",
+          "CCTV cameras",
+          "Projectors only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peer Assessment'?",
+        "a": "Students evaluating and giving constructive feedback on each other's work using clear criteria",
+        "o": [
+          "Students evaluating and giving constructive feedback on each other's work using clear criteria",
+          "Teachers grading teachers",
+          "Parents writing exams",
+          "Automated grading"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Portfolio Assessment'?",
+        "a": "Evaluating a purposeful collection of a student's work over time showing growth, effort, and achievement",
+        "o": [
+          "Evaluating a purposeful collection of a student's work over time showing growth, effort, and achievement",
+          "A single 1-hour MCQ test",
+          "Attendance record",
+          "Uniform inspection"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Micro-credential' in modern higher education?",
+        "a": "A short, focused certification verifying mastery of a specific skill or competency",
+        "o": [
+          "A short, focused certification verifying mastery of a specific skill or competency",
+          "A tiny paper certificate",
+          "A 4-year degree",
+          "A school ID card"
         ],
         "diff": "easy"
       }

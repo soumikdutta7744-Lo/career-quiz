@@ -111,6 +111,61 @@
           "Only print media works"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Spiral of Silence' theory (people stay silent when they feel their opinion is in the minority)?",
+        "a": "Elisabeth Noelle-Neumann",
+        "o": [
+          "Elisabeth Noelle-Neumann",
+          "Marshall McLuhan",
+          "George Gerbner",
+          "Harold Lasswell"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Public Opinion' (1922), introducing the concept of 'Stereotypes' and 'Pictures in Our Heads'?",
+        "a": "Walter Lippmann",
+        "o": [
+          "Walter Lippmann",
+          "Noam Chomsky",
+          "Joseph Pulitzer",
+          "Denis McQuail"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Aristotle's Model of Communication' centered on?",
+        "a": "Speaker -> Speech -> Audience (persuasive public speaking / Rhetoric)",
+        "o": [
+          "Speaker -> Speech -> Audience (persuasive public speaking / Rhetoric)",
+          "Digital social media",
+          "Two-way telephone calls",
+          "Print newspapers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Group Communication'?",
+        "a": "Interaction among three or more people working together toward a shared goal (e.g., committee meeting, classroom discussion)",
+        "o": [
+          "Interaction among three or more people working together toward a shared goal (e.g., committee meeting, classroom discussion)",
+          "Talking to oneself",
+          "TV broadcast",
+          "Private diary"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Encoding' and 'Decoding' in the communication process?",
+        "a": "Encoding is turning thoughts into a message/symbols; Decoding is the receiver interpreting those symbols back into meaning",
+        "o": [
+          "Encoding is turning thoughts into a message/symbols; Decoding is the receiver interpreting those symbols back into meaning",
+          "Computer programming only",
+          "Encrypting passwords",
+          "Printing newspapers"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Harold Lasswell"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Proxemics' in Non-Verbal Communication (coined by Edward T. Hall)?",
+        "a": "The study of how physical space and distance between people communicate meaning",
+        "o": [
+          "The study of how physical space and distance between people communicate meaning",
+          "Body gestures",
+          "Voice pitch",
+          "Use of time"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Paralanguage' (Vocalics) in communication?",
+        "a": "Non-verbal vocal cues like tone, pitch, volume, speed, and pauses that affect how words are understood",
+        "o": [
+          "Non-verbal vocal cues like tone, pitch, volume, speed, and pauses that affect how words are understood",
+          "Sign language",
+          "Written essays",
+          "Foreign languages"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Chronemics' in Non-Verbal Communication?",
+        "a": "The role of time (punctuality, waiting time, pace) in communication",
+        "o": [
+          "The role of time (punctuality, waiting time, pace) in communication",
+          "Body posture",
+          "Eye contact",
+          "Clothing style"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Diffusion of Innovations Theory' (Everett Rogers)?",
+        "a": "Explains how new ideas, technologies, or practices spread through a society over time (Innovators to Laggards)",
+        "o": [
+          "Explains how new ideas, technologies, or practices spread through a society over time (Innovators to Laggards)",
+          "Spreading rumors",
+          "Printing ink drying",
+          "Radio signal fading"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Physical Noise' vs 'Psychological Noise'?",
+        "a": "Physical noise is external sound/distraction; Psychological noise is internal mental distraction like stress or bias",
+        "o": [
+          "Physical noise is external sound/distraction; Psychological noise is internal mental distraction like stress or bias",
+          "Both come from loudspeakers",
+          "Psychological noise is radio static",
+          "There is no difference"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -335,6 +445,61 @@
           "Communication through personal space"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which iconic Indian English newspaper was founded in 1838 in Bombay (originally 'The Bombay Times')?",
+        "a": "The Times of India",
+        "o": [
+          "The Times of India",
+          "The Hindu",
+          "The Statesman",
+          "Hindustan Times"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian newspaper was founded in Madras (Chennai) in 1878?",
+        "a": "The Hindu",
+        "o": [
+          "The Hindu",
+          "The Times of India",
+          "The Telegraph",
+          "Deccan Herald"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which English daily newspaper was founded in Kolkata in 1875 (merging 'The Friend of India')?",
+        "a": "The Statesman",
+        "o": [
+          "The Statesman",
+          "The Telegraph",
+          "The Hindu",
+          "Indian Express"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Traditional Folk Media' in India (e.g., Jatra, Baul, Puppetry, Street Theatre)?",
+        "a": "Indigenous, culturally rooted live performance media used for entertainment and social awareness",
+        "o": [
+          "Indigenous, culturally rooted live performance media used for entertainment and social awareness",
+          "Cable TV",
+          "Social media reels",
+          "FM Radio"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Information Overload'?",
+        "a": "Difficulty in understanding an issue and making decisions due to receiving too much information at once",
+        "o": [
+          "Difficulty in understanding an issue and making decisions due to receiving too much information at once",
+          "Slow internet",
+          "No news available",
+          "Printing too few copies"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "Both are identical in size"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is a 'Nut Graf' (Nutshell Paragraph) in a feature story?",
+        "a": "The paragraph that explains the core theme, context, and why the story matters right now",
+        "o": [
+          "The paragraph that explains the core theme, context, and why the story matters right now",
+          "The headline",
+          "The photo credit",
+          "The last sentence"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Embargoed News' vs 'Breaking News'?",
+        "a": "Breaking news is urgent, unfolding events reported immediately; Embargoed news is held until a specified release time",
+        "o": [
+          "Breaking news is urgent, unfolding events reported immediately; Embargoed news is held until a specified release time",
+          "Both are delayed by a week",
+          "Breaking news is always sports",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Stringer' vs 'Staff Correspondent'?",
+        "a": "A staff correspondent is a full-time salaried employee; a stringer is a freelance/part-time reporter paid per story",
+        "o": [
+          "A staff correspondent is a full-time salaried employee; a stringer is a freelance/part-time reporter paid per story",
+          "Both are editors",
+          "Stringers work only in studios",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Follow-up Story' in journalism?",
+        "a": "A subsequent report updating readers on new developments in a major story covered earlier",
+        "o": [
+          "A subsequent report updating readers on new developments in a major story covered earlier",
+          "Copying another paper",
+          "Writing an obituary",
+          "A book review"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Human Interest Story'?",
+        "a": "A feature story focusing on personal experiences, emotions, struggles, or triumphs of real people",
+        "o": [
+          "A feature story focusing on personal experiences, emotions, struggles, or triumphs of real people",
+          "Stock market numbers",
+          "Weather charts",
+          "Parliament bill text"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -559,6 +779,61 @@
           "Conducting an interview",
           "Taking news photos",
           "Selling subscriptions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Deck' (or Sub-head / Standfirst) in newspaper design?",
+        "a": "A brief summary line placed just below the main headline to give additional detail",
+        "o": [
+          "A brief summary line placed just below the main headline to give additional detail",
+          "The newspaper's price",
+          "The page footer",
+          "An ad box"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Jump Line' in a printed newspaper?",
+        "a": "A line like 'Continued on Page 6' directing the reader where the rest of a front-page story continues",
+        "o": [
+          "A line like 'Continued on Page 6' directing the reader where the rest of a front-page story continues",
+          "A sports headline",
+          "A breaking news banner",
+          "A photo border"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dummy Page' in newspaper production?",
+        "a": "A preliminary layout blueprint showing where stories, headlines, photos, and ads will be placed on a page",
+        "o": [
+          "A preliminary layout blueprint showing where stories, headlines, photos, and ads will be placed on a page",
+          "A blank back page",
+          "A fake news story",
+          "An old archive page"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Stylebook' (e.g., AP Stylebook) in a newsroom?",
+        "a": "A standardized reference guide for spelling, punctuation, capitalization, abbreviations, and formatting",
+        "o": [
+          "A standardized reference guide for spelling, punctuation, capitalization, abbreviations, and formatting",
+          "A fashion magazine",
+          "A list of reporters",
+          "A printing manual"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Editorial Independence'?",
+        "a": "The freedom of editors and journalists to make news decisions without interference from owners, advertisers, or government",
+        "o": [
+          "The freedom of editors and journalists to make news decisions without interference from owners, advertisers, or government",
+          "Working from home",
+          "Writing without facts",
+          "Banning letters to the editor"
         ],
         "diff": "easy"
       }
@@ -673,6 +948,61 @@
           "A printing machine"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Press Conference'?",
+        "a": "An organized media event where an official, organization, or public figure makes an announcement and answers journalists' questions",
+        "o": [
+          "An organized media event where an official, organization, or public figure makes an announcement and answers journalists' questions",
+          "A printing factory",
+          "A private dinner",
+          "A newspaper union"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Obituary' in a newspaper?",
+        "a": "A published notice and biographical tribute reporting a person's death and life achievements",
+        "o": [
+          "A published notice and biographical tribute reporting a person's death and life achievements",
+          "A wedding announcement",
+          "A movie review",
+          "A weather alert"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Letters to the Editor'?",
+        "a": "A column where readers share their opinions, feedback, and reactions to published stories and public issues",
+        "o": [
+          "A column where readers share their opinions, feedback, and reactions to published stories and public issues",
+          "Internal office emails",
+          "Job applications",
+          "Paid advertisements"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Columnist' in journalism?",
+        "a": "A writer who regularly contributes signed opinion, analysis, or commentary pieces on a specific topic",
+        "o": [
+          "A writer who regularly contributes signed opinion, analysis, or commentary pieces on a specific topic",
+          "A page designer",
+          "A camera operator",
+          "A news anchor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'News Value' (e.g., Timeliness, Proximity, Impact, Prominence, Conflict)?",
+        "a": "Criteria editors use to judge how newsworthy and important an event is to their audience",
+        "o": [
+          "Criteria editors use to judge how newsworthy and important an event is to their audience",
+          "The cover price of a newspaper",
+          "Ad revenue per page",
+          "Printing cost"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "1991"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Anchor' (News Presenter) in television journalism?",
+        "a": "The studio host who introduces, connects, and presents news segments and interviews live or recorded",
+        "o": [
+          "The studio host who introduces, connects, and presents news segments and interviews live or recorded",
+          "A camera stand",
+          "A sound engineer",
+          "A newspaper editor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'OB Van' (Outside Broadcast Van) in TV news?",
+        "a": "A mobile production vehicle equipped with satellite/live-streaming gear for broadcasting live from field locations",
+        "o": [
+          "A mobile production vehicle equipped with satellite/live-streaming gear for broadcasting live from field locations",
+          "An office bus",
+          "A newspaper delivery truck",
+          "A studio lighting rig"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Live-U' / 'Mojo Backpack' used for in modern TV news?",
+        "a": "Transmitting live HD video directly from the field over bonded 4G/5G cellular networks without needing a giant satellite van",
+        "o": [
+          "Transmitting live HD video directly from the field over bonded 4G/5G cellular networks without needing a giant satellite van",
+          "Carrying printed scripts",
+          "Charging studio lights",
+          "Storing old tapes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'SFX' in radio and television production?",
+        "a": "Sound Effects (natural or artificial sounds added to enhance realism and storytelling)",
+        "o": [
+          "Sound Effects (natural or artificial sounds added to enhance realism and storytelling)",
+          "Special Film Extra",
+          "Studio Frequency X",
+          "Screen Format Extension"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cutaway' shot in video editing?",
+        "a": "A brief shot of something related to the scene (e.g., listener's reaction, hands, surroundings) used to cover edits smoothly",
+        "o": [
+          "A brief shot of something related to the scene (e.g., listener's reaction, hands, surroundings) used to cover edits smoothly",
+          "Deleting the whole video",
+          "Zooming out completely",
+          "Ending the broadcast"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Keeping videos under 3 minutes"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Close-Up (CU)' shot used for in film and TV?",
+        "a": "Framing a subject's face tightly to highlight emotion, expression, and detail",
+        "o": [
+          "Framing a subject's face tightly to highlight emotion, expression, and detail",
+          "Showing a whole city skyline",
+          "Showing a wide landscape",
+          "Showing only feet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is an 'Establishing Shot' (Wide/Long Shot)?",
+        "a": "A wide opening shot that shows the overall location and setting of a scene",
+        "o": [
+          "A wide opening shot that shows the overall location and setting of a scene",
+          "A tight shot of eyes",
+          "End credits",
+          "Audio-only intro"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Chroma Key' (Green Screen) in a TV studio?",
+        "a": "A visual effects technique replacing a solid green/blue background with virtual sets, maps, or graphics",
+        "o": [
+          "A visual effects technique replacing a solid green/blue background with virtual sets, maps, or graphics",
+          "Adjusting microphone volume",
+          "Printing color photos",
+          "Lighting a dark room"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Radio Jockey (RJ)'?",
+        "a": "A host who presents music, talk shows, listener calls, and entertainment on a radio station",
+        "o": [
+          "A host who presents music, talk shows, listener calls, and entertainment on a radio station",
+          "A radio repair technician",
+          "A print editor",
+          "A film director"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Public Service Broadcasting'?",
+        "a": "Broadcasting funded/mandated to inform, educate, and serve the public interest rather than purely commercial profit",
+        "o": [
+          "Broadcasting funded/mandated to inform, educate, and serve the public interest rather than purely commercial profit",
+          "Only paid ads",
+          "Private movie channels",
+          "Social media influencers"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "Early morning 5 AM",
           "Midnight 2 AM",
           "Afternoon 2 PM"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali filmmaker directed 'Meghe Dhaka Tara' and 'Subarnarekha'?",
+        "a": "Ritwik Ghatak",
+        "o": [
+          "Ritwik Ghatak",
+          "Satyajit Ray",
+          "Mrinal Sen",
+          "Tapan Sinha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which National Film Award is India's highest honor in cinema (instituted in 1969)?",
+        "a": "Dadasaheb Phalke Award",
+        "o": [
+          "Dadasaheb Phalke Award",
+          "Filmfare Award",
+          "IIFA Award",
+          "Pulitzer Prize"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Storyboard' in film and video production?",
+        "a": "A sequence of drawn frames/sketches planning each shot visually before filming begins",
+        "o": [
+          "A sequence of drawn frames/sketches planning each shot visually before filming begins",
+          "A wooden notice board",
+          "The final movie poster",
+          "The ticket counter"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Post-Production' in filmmaking and TV?",
+        "a": "All work done after shooting ends — video editing, sound mixing, color grading, and graphics",
+        "o": [
+          "All work done after shooting ends — video editing, sound mixing, color grading, and graphics",
+          "Writing the script",
+          "Casting actors",
+          "Setting up cameras"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Binge-Watching' in the OTT era?",
+        "a": "Watching multiple episodes of a television or web series continuously in a single sitting",
+        "o": [
+          "Watching multiple episodes of a television or web series continuously in a single sitting",
+          "Watching live news",
+          "Listening to radio",
+          "Reading newspapers"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Fact-checking a speech"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Fair Dealing' (or Fair Use) in Copyright Law?",
+        "a": "Limited legal use of copyrighted material without permission for purposes like news reporting, criticism, review, or education",
+        "o": [
+          "Limited legal use of copyrighted material without permission for purposes like news reporting, criticism, review, or education",
+          "Copying an entire book for sale",
+          "Pirating movies",
+          "Removing author credits"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Right to Privacy' (recognized as a Fundamental Right under Article 21 in the 2017 Puttaswamy judgment) relevant to in Media Ethics?",
+        "a": "Journalists must respect individuals' private lives unless there is an overriding genuine public interest",
+        "o": [
+          "Journalists must respect individuals' private lives unless there is an overriding genuine public interest",
+          "Banning all news",
+          "Hiding government budgets",
+          "Closing social media"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Shield Law' / 'Protection of Sources' in Journalism Ethics?",
+        "a": "The ethical principle (and legal protection in some countries) that journalists should protect the identity of confidential sources",
+        "o": [
+          "The ethical principle (and legal protection in some countries) that journalists should protect the identity of confidential sources",
+          "Wearing helmets in riots",
+          "Antivirus software",
+          "Copyright registration"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Corporate Reputation Management' in PR?",
+        "a": "Monitoring, building, and protecting public trust and positive perception of an organization over time",
+        "o": [
+          "Monitoring, building, and protecting public trust and positive perception of an organization over time",
+          "Printing flyers only",
+          "Selling stocks",
+          "Filing tax returns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Media Trial' vs 'Sub Judice'?",
+        "a": "'Sub Judice' means a case is currently under judicial consideration, restricting media from publishing prejudicial commentary",
+        "o": [
+          "'Sub Judice' means a case is currently under judicial consideration, restricting media from publishing prejudicial commentary",
+          "Sub Judice means a closed case",
+          "Media can pass prison sentences",
+          "There is no relation"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "A personal diary"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Brand Equity' in Advertising and Marketing?",
+        "a": "The commercial value and consumer trust derived from brand recognition and positive brand reputation",
+        "o": [
+          "The commercial value and consumer trust derived from brand recognition and positive brand reputation",
+          "Equal price for all brands",
+          "Factory building cost",
+          "Number of employees"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Target Audience' in Advertising and PR?",
+        "a": "The specific demographic or group of people a message, ad, or campaign is designed to reach",
+        "o": [
+          "The specific demographic or group of people a message, ad, or campaign is designed to reach",
+          "Everyone on Earth",
+          "Only company employees",
+          "Competitor brands"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jingle' in Radio/TV Advertising?",
+        "a": "A short, catchy musical tune or slogan designed to make a brand memorable",
+        "o": [
+          "A short, catchy musical tune or slogan designed to make a brand memorable",
+          "A news headline",
+          "A newspaper column",
+          "A legal disclaimer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Public Service Advertisement (PSA)'?",
+        "a": "A non-commercial ad created to raise public awareness on social issues (e.g., road safety, vaccination, blood donation)",
+        "o": [
+          "A non-commercial ad created to raise public awareness on social issues (e.g., road safety, vaccination, blood donation)",
+          "A luxury car ad",
+          "A mobile phone sale",
+          "A movie trailer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lobbying' in Public Relations?",
+        "a": "Attempting to influence lawmakers or government officials on specific legislation or policy decisions",
+        "o": [
+          "Attempting to influence lawmakers or government officials on specific legislation or policy decisions",
+          "Waiting in a hotel lobby",
+          "Writing movie reviews",
+          "Hosting a radio show"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Illegal piracy",
           "Paid stock photos only",
           "Government news only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Reverse Image Search' used for in Fact-Checking?",
+        "a": "Finding the original source, date, and context of a viral photo to check if it is old or manipulated",
+        "o": [
+          "Finding the original source, date, and context of a viral photo to check if it is old or manipulated",
+          "Flipping a photo upside down",
+          "Deleting blurry images",
+          "Adding filters"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Paywall' on a digital news website?",
+        "a": "A system restricting access to full articles unless the reader buys a digital subscription",
+        "o": [
+          "A system restricting access to full articles unless the reader buys a digital subscription",
+          "A physical wall",
+          "A payment app",
+          "A free blog"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hyperlocal Journalism'?",
+        "a": "News coverage focused intensively on a very specific small community, neighborhood, town, or village",
+        "o": [
+          "News coverage focused intensively on a very specific small community, neighborhood, town, or village",
+          "International war reporting",
+          "Space news",
+          "National stock market"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Podcast' vs 'Vlog'?",
+        "a": "A Podcast is primarily audio-based episodic content; a Vlog (Video Blog) is video-based content",
+        "o": [
+          "A Podcast is primarily audio-based episodic content; a Vlog (Video Blog) is video-based content",
+          "Both are printed books",
+          "Vlog is audio only",
+          "Podcast is newspaper only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Editorial Cartoon'?",
+        "a": "A satirical illustration expressing a sharp visual commentary on current political or social events",
+        "o": [
+          "A satirical illustration expressing a sharp visual commentary on current political or social events",
+          "A children's comic strip only",
+          "A technical diagram",
+          "A weather map"
         ],
         "diff": "easy"
       }

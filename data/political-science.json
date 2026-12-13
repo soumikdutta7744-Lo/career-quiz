@@ -111,6 +111,61 @@
           "Studying only ancient texts"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Open Society and Its Enemies' (1945), criticizing Plato, Hegel, and Marx as enemies of liberal democracy?",
+        "a": "Karl Popper",
+        "o": [
+          "Karl Popper",
+          "Isaiah Berlin",
+          "Hannah Arendt",
+          "John Rawls"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which political theorist wrote 'The Origins of Totalitarianism' (1951)?",
+        "a": "Hannah Arendt",
+        "o": [
+          "Hannah Arendt",
+          "Simone de Beauvoir",
+          "Mary Wollstonecraft",
+          "Rosa Luxemburg"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Normative Political Theory' primarily concerned with?",
+        "a": "Values, ideals, and what ought to be (e.g., justice, liberty, equality)",
+        "o": [
+          "Values, ideals, and what ought to be (e.g., justice, liberty, equality)",
+          "Only statistical election data",
+          "Military tactics",
+          "Budget accounting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Empirical Political Theory' primarily focused on?",
+        "a": "Observing, measuring, and explaining actual political behavior and facts as they are",
+        "o": [
+          "Observing, measuring, and explaining actual political behavior and facts as they are",
+          "Philosophical utopias only",
+          "Religious texts",
+          "Poetry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who defined Democracy as 'government of the people, by the people, for the people'?",
+        "a": "Abraham Lincoln",
+        "o": [
+          "Abraham Lincoln",
+          "Winston Churchill",
+          "Thomas Jefferson",
+          "Mahatma Gandhi"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Rule by majority religion"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'De Jure' vs 'De Facto' Sovereignty?",
+        "a": "De Jure is legal/constitutional sovereignty; De Facto is actual practical control/power",
+        "o": [
+          "De Jure is legal/constitutional sovereignty; De Facto is actual practical control/power",
+          "De Jure is military rule",
+          "De Facto is written law",
+          "Both mean the exact same thing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Political Equality'?",
+        "a": "Equal political rights for all citizens, such as 'one person, one vote' and equal right to contest elections",
+        "o": [
+          "Equal political rights for all citizens, such as 'one person, one vote' and equal right to contest elections",
+          "Equal salary for everyone",
+          "Equal height",
+          "Same profession for all"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Rights of Man' (1791) defending the French Revolution?",
+        "a": "Thomas Paine",
+        "o": [
+          "Thomas Paine",
+          "Edmund Burke",
+          "John Locke",
+          "Thomas Hobbes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Welfare Liberalism' (Modern Liberalism, associated with T. H. Green and L. T. Hobhouse)?",
+        "a": "Advocating positive state intervention to remove poverty and ensure social welfare alongside liberty",
+        "o": [
+          "Advocating positive state intervention to remove poverty and ensure social welfare alongside liberty",
+          "Zero government intervention",
+          "Abolishing private property",
+          "Absolute monarchy"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Natural Rights' theory (John Locke)?",
+        "a": "Rights inherent to all human beings by nature (Life, Liberty, Property) prior to the formation of the state",
+        "o": [
+          "Rights inherent to all human beings by nature (Life, Liberty, Property) prior to the formation of the state",
+          "Rights granted only by a king",
+          "Rights limited to landowners",
+          "Rights given by employers"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "30 years",
           "25 years",
           "40 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Freedom of Religion' (conscience and free profession)?",
+        "a": "Article 25",
+        "o": [
+          "Article 25",
+          "Article 14",
+          "Article 17",
+          "Article 32"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution prohibits 'Human Trafficking and Forced Labour (Begar)'?",
+        "a": "Article 23",
+        "o": [
+          "Article 23",
+          "Article 21",
+          "Article 19",
+          "Article 15"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article prohibits employment of children below 14 years in factories, mines, or hazardous jobs?",
+        "a": "Article 24",
+        "o": [
+          "Article 24",
+          "Article 21A",
+          "Article 25",
+          "Article 29"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the term of the Lok Sabha under normal circumstances?",
+        "a": "5 years",
+        "o": [
+          "5 years",
+          "6 years",
+          "4 years",
+          "3 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who administers the oath of office to the President of India?",
+        "a": "Chief Justice of India",
+        "o": [
+          "Chief Justice of India",
+          "Prime Minister",
+          "Speaker of Lok Sabha",
+          "Vice-President of India"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "Article 280"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow the 'Concurrent List' and 'Joint Sitting of Parliament'?",
+        "a": "Australia",
+        "o": [
+          "Australia",
+          "Canada",
+          "USA",
+          "Ireland"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow 'Federation with a Strong Centre' and 'Residuary Powers with the Centre'?",
+        "a": "Canada",
+        "o": [
+          "Canada",
+          "USA",
+          "Australia",
+          "Germany"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow 'Fundamental Duties' (42nd Amendment, 1976)?",
+        "a": "USSR (Soviet Union)",
+        "o": [
+          "USSR (Soviet Union)",
+          "USA",
+          "UK",
+          "France"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution divides legislative powers into Union, State, and Concurrent Lists?",
+        "a": "Seventh Schedule",
+        "o": [
+          "Seventh Schedule",
+          "Eighth Schedule",
+          "Tenth Schedule",
+          "Twelfth Schedule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Uniform Civil Code' under DPSP?",
+        "a": "Article 44",
+        "o": [
+          "Article 44",
+          "Article 40",
+          "Article 45",
+          "Article 50"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "86th Amendment Act"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution directs the State to organize 'Village Panchayats' under DPSP?",
+        "a": "Article 40",
+        "o": [
+          "Article 40",
+          "Article 44",
+          "Article 48",
+          "Article 51"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who can remove a Judge of the Supreme Court of India?",
+        "a": "President of India, only after an impeachment address passed by both Houses of Parliament by special majority",
+        "o": [
+          "President of India, only after an impeachment address passed by both Houses of Parliament by special majority",
+          "Prime Minister alone",
+          "Chief Justice alone",
+          "Law Minister"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Zero Hour' in the Indian Parliament?",
+        "a": "An informal period immediately following Question Hour where MPs raise urgent matters of public importance without prior notice",
+        "o": [
+          "An informal period immediately following Question Hour where MPs raise urgent matters of public importance without prior notice",
+          "Midnight session",
+          "Time when Parliament is closed",
+          "Voting time"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'No-Confidence Motion' in the Lok Sabha?",
+        "a": "A motion moved by the opposition to test whether the Council of Ministers still enjoys the majority support of the Lok Sabha",
+        "o": [
+          "A motion moved by the opposition to test whether the Council of Ministers still enjoys the majority support of the Lok Sabha",
+          "A motion to pass the budget",
+          "A motion to elect the Speaker",
+          "A motion to adjourn for lunch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (1978) removed the 'Right to Property' from Fundamental Rights and made it a legal right under Article 300A?",
+        "a": "44th Amendment Act",
+        "o": [
+          "44th Amendment Act",
+          "42nd Amendment Act",
+          "61st Amendment Act",
+          "73rd Amendment Act"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "SSC",
           "NITI Aayog",
           "Election Commission"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Attorney General of India' (Article 76)?",
+        "a": "The highest law officer and chief legal advisor to the Government of India",
+        "o": [
+          "The highest law officer and chief legal advisor to the Government of India",
+          "The Chief Justice of India",
+          "The Union Law Minister",
+          "The Speaker of Lok Sabha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which writ literally means 'By what authority' and challenges a person's legal right to hold a public office?",
+        "a": "Quo Warranto",
+        "o": [
+          "Quo Warranto",
+          "Habeas Corpus",
+          "Mandamus",
+          "Certiorari"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Preamble' of the Indian Constitution?",
+        "a": "The introductory statement outlining the philosophy, objectives, and core values of the Constitution",
+        "o": [
+          "The introductory statement outlining the philosophy, objectives, and core values of the Constitution",
+          "The final appendix",
+          "The list of states",
+          "The emergency rules"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the ex-officio Chairperson of NITI Aayog?",
+        "a": "Prime Minister of India",
+        "o": [
+          "Prime Minister of India",
+          "President of India",
+          "Finance Minister",
+          "Home Minister"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many members can the President of India nominate to the Rajya Sabha from fields like literature, science, art, and social service?",
+        "a": "12",
+        "o": [
+          "12",
+          "2",
+          "6",
+          "20"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "Max Weber"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Gulamgiri' (Slavery, 1873), challenging caste hierarchy in India?",
+        "a": "Jyotirao Phule",
+        "o": [
+          "Jyotirao Phule",
+          "Dr. B. R. Ambedkar",
+          "Periyar",
+          "Raja Ram Mohan Roy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who led the 'Self-Respect Movement' in Tamil Nadu advocating rationalism and social equality?",
+        "a": "Periyar E. V. Ramasamy",
+        "o": [
+          "Periyar E. V. Ramasamy",
+          "C. N. Annadurai",
+          "Narayana Guru",
+          "Jyotirao Phule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who gave the famous slogan 'One Caste, One Religion, One God for Mankind'?",
+        "a": "Sree Narayana Guru",
+        "o": [
+          "Sree Narayana Guru",
+          "Swami Vivekananda",
+          "Mahatma Gandhi",
+          "Dayananda Saraswati"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Discovery of India' (1946) while imprisoned at Ahmednagar Fort?",
+        "a": "Jawaharlal Nehru",
+        "o": [
+          "Jawaharlal Nehru",
+          "Mahatma Gandhi",
+          "Subhas Chandra Bose",
+          "Maulana Abul Kalam Azad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Indian Struggle' (1935), chronicling India's freedom movement?",
+        "a": "Netaji Subhas Chandra Bose",
+        "o": [
+          "Netaji Subhas Chandra Bose",
+          "Jawaharlal Nehru",
+          "Lala Lajpat Rai",
+          "Bhagat Singh"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Rosa Luxemburg"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Sarvodaya' in Gandhian political thought?",
+        "a": "Universal uplift or welfare of all, including the poorest and weakest",
+        "o": [
+          "Universal uplift or welfare of all, including the poorest and weakest",
+          "Rule of the wealthy",
+          "Industrialization only",
+          "Military expansion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gram Swaraj' as envisioned by Mahatma Gandhi?",
+        "a": "Self-reliant, decentralized, self-governing village republics",
+        "o": [
+          "Self-reliant, decentralized, self-governing village republics",
+          "Centralized urban planning",
+          "British colonial administration",
+          "Corporate farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Why I Am an Atheist' (1930) while in Lahore Central Jail?",
+        "a": "Shaheed Bhagat Singh",
+        "o": [
+          "Shaheed Bhagat Singh",
+          "Chandrashekhar Azad",
+          "Subhas Chandra Bose",
+          "M. N. Roy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Seven Revolutions' (Sapta Kranti) and 'Chaukhamba Raj' (Four-Pillar State)?",
+        "a": "Ram Manohar Lohia",
+        "o": [
+          "Ram Manohar Lohia",
+          "Jayaprakash Narayan",
+          "Acharya Narendra Dev",
+          "M. N. Roy"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Subjection of Women' (1869), a landmark text in liberal feminism?",
+        "a": "John Stuart Mill",
+        "o": [
+          "John Stuart Mill",
+          "Jeremy Bentham",
+          "Thomas Hobbes",
+          "Jean-Jacques Rousseau"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "National Official Tax Agency",
           "Notice of Total Assembly",
           "New Option To Apply"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Decentralization' in governance?",
+        "a": "Transferring administrative, financial, and decision-making powers from central government to local bodies",
+        "o": [
+          "Transferring administrative, financial, and decision-making powers from central government to local bodies",
+          "Concentrating all power in the capital",
+          "Abolishing state governments",
+          "Privatizing courts"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Election Model Code of Conduct (MCC)'?",
+        "a": "A set of guidelines issued by the Election Commission to regulate political parties and candidates for free and fair elections",
+        "o": [
+          "A set of guidelines issued by the Election Commission to regulate political parties and candidates for free and fair elections",
+          "A dress code for voters",
+          "A law passed by Parliament",
+          "A TV channel rule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Pressure Group' (Interest Group)?",
+        "a": "An organized group that seeks to influence public policy without directly contesting elections (e.g., trade unions, student unions)",
+        "o": [
+          "An organized group that seeks to influence public policy without directly contesting elections (e.g., trade unions, student unions)",
+          "A political party in power",
+          "A judicial bench",
+          "A police unit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Judicial Activism'?",
+        "a": "Proactive role played by the judiciary in protecting citizens' rights and enforcing public welfare when the executive/legislature fails to act",
+        "o": [
+          "Proactive role played by the judiciary in protecting citizens' rights and enforcing public welfare when the executive/legislature fails to act",
+          "Judges contesting elections",
+          "Closing down courts",
+          "Delaying trials"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'EVM' stand for in Indian elections?",
+        "a": "Electronic Voting Machine",
+        "o": [
+          "Electronic Voting Machine",
+          "Election Verification Method",
+          "Executive Voting Model",
+          "Electoral Value Monitor"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "John Mearsheimer"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Collective Security' in International Relations (embodied in the UN Charter)?",
+        "a": "An attack on one member state is treated as an attack on all, met with a collective response",
+        "o": [
+          "An attack on one member state is treated as an attack on all, met with a collective response",
+          "Each country fighting alone",
+          "Disbanding the UN",
+          "Economic isolation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bipolarity' in International Relations?",
+        "a": "A global power distribution dominated by two rival superpowers (e.g., USA and USSR during the Cold War)",
+        "o": [
+          "A global power distribution dominated by two rival superpowers (e.g., USA and USSR during the Cold War)",
+          "One single superpower",
+          "Five equal powers",
+          "No nation-states"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Multipolarity'?",
+        "a": "A global order where power is distributed among three or more major centers/powers",
+        "o": [
+          "A global order where power is distributed among three or more major centers/powers",
+          "Two rival superpowers",
+          "One global empire",
+          "A single trade bloc"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Clash of Civilizations' (1996)?",
+        "a": "Samuel P. Huntington",
+        "o": [
+          "Samuel P. Huntington",
+          "Francis Fukuyama",
+          "Joseph Nye",
+          "Kenneth Waltz"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The End of History and the Last Man' (1992), arguing liberal democracy was the final form of human government?",
+        "a": "Francis Fukuyama",
+        "o": [
+          "Francis Fukuyama",
+          "Samuel Huntington",
+          "Noam Chomsky",
+          "Henry Kissinger"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Francis Fukuyama"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is a 'Unitary State' (e.g., UK, France, Japan)?",
+        "a": "A state governed as a single entity where the central government holds supreme authority and local bodies derive power from it",
+        "o": [
+          "A state governed as a single entity where the central government holds supreme authority and local bodies derive power from it",
+          "A federation of 50 states",
+          "A confederation of independent nations",
+          "A military alliance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'First-Past-The-Post (FPTP)' electoral system (used in Indian Lok Sabha elections)?",
+        "a": "The candidate who gets the highest number of votes in a constituency wins, even without 50% majority",
+        "o": [
+          "The candidate who gets the highest number of votes in a constituency wins, even without 50% majority",
+          "Proportional party list",
+          "Two-round runoff always",
+          "Indirect election"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Political Culture' (Almond and Verba, 'The Civic Culture')?",
+        "a": "The pattern of shared attitudes, beliefs, and orientations of citizens toward their political system",
+        "o": [
+          "The pattern of shared attitudes, beliefs, and orientations of citizens toward their political system",
+          "Traditional folk dances",
+          "Government buildings",
+          "Election budgets"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Party System: One-Party, Two-Party, Multi-Party'?",
+        "a": "Classification of political systems based on the number of effective competing political parties (India is Multi-Party; USA is Two-Party)",
+        "o": [
+          "Classification of political systems based on the number of effective competing political parties (India is Multi-Party; USA is Two-Party)",
+          "Number of ministers in cabinet",
+          "Number of states in a country",
+          "Number of election phases"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Modern Democracies' (1921)?",
+        "a": "Lord James Bryce",
+        "o": [
+          "Lord James Bryce",
+          "A. V. Dicey",
+          "Harold Laski",
+          "Robert Dahl"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "UNESCO",
           "FAO",
           "IMF"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'BIMSTEC' stand for?",
+        "a": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+        "o": [
+          "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+          "British Indian Maritime Security Treaty",
+          "Bengal International Trade Council",
+          "Bilateral India-Myanmar Economic Center"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'QUAD' in Indo-Pacific diplomacy?",
+        "a": "Quadrilateral Security Dialogue comprising India, USA, Japan, and Australia",
+        "o": [
+          "Quadrilateral Security Dialogue comprising India, USA, Japan, and Australia",
+          "Four European nations",
+          "Four South American nations",
+          "A UN peacekeeping force"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'G20'?",
+        "a": "An intergovernmental forum of 19 major economies plus the European Union and African Union (India hosted the 2023 Summit)",
+        "o": [
+          "An intergovernmental forum of 19 major economies plus the European Union and African Union (India hosted the 2023 Summit)",
+          "A military alliance",
+          "A European bank",
+          "A climate treaty only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Track II Diplomacy'?",
+        "a": "Informal, unofficial dialogue between non-governmental experts, academics, and retired officials to resolve international conflicts",
+        "o": [
+          "Informal, unofficial dialogue between non-governmental experts, academics, and retired officials to resolve international conflicts",
+          "Official meetings between Prime Ministers",
+          "Military parades",
+          "UN Security Council vetoes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Panchsheel' (Five Principles of Peaceful Coexistence, 1954)?",
+        "a": "Mutual respect for sovereignty, non-aggression, non-interference, equality, and peaceful coexistence",
+        "o": [
+          "Mutual respect for sovereignty, non-aggression, non-interference, equality, and peaceful coexistence",
+          "Five nuclear treaties",
+          "Five trade tariffs",
+          "Five UN organs"
         ],
         "diff": "easy"
       }

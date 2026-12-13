@@ -111,6 +111,61 @@
           "Mind and Body"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Indian Philosophy, what does 'Rta' signify in the Vedic worldview?",
+        "a": "The cosmic, natural, and moral order governing the universe",
+        "o": [
+          "The cosmic, natural, and moral order governing the universe",
+          "Material wealth",
+          "Illusion",
+          "Logical fallacy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Buddhist Philosophy, what is the 'Middle Path' (Madhyama Pratipad)?",
+        "a": "Avoiding the two extremes of sensual indulgence and severe self-mortification",
+        "o": [
+          "Avoiding the two extremes of sensual indulgence and severe self-mortification",
+          "Following only rituals",
+          "Accepting both eternalism and nihilism",
+          "Political neutrality"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Jain Philosophy, what is 'Ahimsa'?",
+        "a": "Complete non-violence in thought, word, and deed toward all living beings",
+        "o": [
+          "Complete non-violence in thought, word, and deed toward all living beings",
+          "Only vegetarianism",
+          "Avoiding war only",
+          "Silent meditation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which branch of philosophy investigates the nature of mind, consciousness, and its relation to the physical brain?",
+        "a": "Philosophy of Mind",
+        "o": [
+          "Philosophy of Mind",
+          "Aesthetics",
+          "Social Philosophy",
+          "Logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Epistemic Justification' in Epistemology?",
+        "a": "Having good, rational reasons or evidence to support a belief as true knowledge",
+        "o": [
+          "Having good, rational reasons or evidence to support a belief as true knowledge",
+          "Guessing correctly by luck",
+          "Believing rumors",
+          "Memorizing a book"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Thales"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who was the ancient Greek philosopher who founded 'Epicureanism', teaching that modest pleasure and absence of pain (Ataraxia) is the highest good?",
+        "a": "Epicurus",
+        "o": [
+          "Epicurus",
+          "Zeno of Citium",
+          "Aristotle",
+          "Diogenes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Stoic' school of philosophy in Athens?",
+        "a": "Zeno of Citium",
+        "o": [
+          "Zeno of Citium",
+          "Epicurus",
+          "Socrates",
+          "Pythagoras"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient Greek philosopher is famous for his paradoxes of motion (e.g., Achilles and the Tortoise)?",
+        "a": "Zeno of Elea",
+        "o": [
+          "Zeno of Elea",
+          "Heraclitus",
+          "Thales",
+          "Anaxagoras"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is Plato's 'Allegory of the Cave' (in The Republic) illustrating?",
+        "a": "The difference between sensory illusion (shadows) and true philosophical enlightenment (the Sun/Forms)",
+        "o": [
+          "The difference between sensory illusion (shadows) and true philosophical enlightenment (the Sun/Forms)",
+          "Cave architecture",
+          "Ancient mining",
+          "Political elections"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hylomorphism' in Aristotle's Metaphysics?",
+        "a": "Every physical substance is a compound of both Matter (Hyle) and Form (Morphe)",
+        "o": [
+          "Every physical substance is a compound of both Matter (Hyle) and Form (Morphe)",
+          "Only forms exist",
+          "Only atoms exist",
+          "Mind and body are separate"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "Aristotle",
           "Xenophon only",
           "Homer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Determinism' in Philosophy?",
+        "a": "The view that every event, including human choices, is completely caused by preceding events and natural laws",
+        "o": [
+          "The view that every event, including human choices, is completely caused by preceding events and natural laws",
+          "Complete random chance",
+          "Absolute free will",
+          "Belief in magic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Free Will'?",
+        "a": "The capacity of rational agents to make genuinely independent choices not completely forced by external causes",
+        "o": [
+          "The capacity of rational agents to make genuinely independent choices not completely forced by external causes",
+          "Free education",
+          "No laws in society",
+          "Following instincts only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nihilism'?",
+        "a": "The philosophical viewpoint that life has no intrinsic objective meaning, purpose, or absolute moral values",
+        "o": [
+          "The philosophical viewpoint that life has no intrinsic objective meaning, purpose, or absolute moral values",
+          "Optimism about progress",
+          "Worship of nature",
+          "Strict religious faith"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pantheism'?",
+        "a": "The belief that God and the entire universe/nature are identical (all is God)",
+        "o": [
+          "The belief that God and the entire universe/nature are identical (all is God)",
+          "Belief in many separate gods",
+          "Denial of God",
+          "Belief in a distant creator outside the universe"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Agnosticism'?",
+        "a": "The view that the existence or non-existence of God is currently unknown or unknowable by human reason",
+        "o": [
+          "The view that the existence or non-existence of God is currently unknown or unknowable by human reason",
+          "Certainty that God does not exist",
+          "Certainty that God exists",
+          "Worship of ancestors"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "Noumena are physical objects"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is Rene Descartes' 'Pineal Gland' theory famous for?",
+        "a": "His attempt to explain how the non-physical mind interacts with the physical body",
+        "o": [
+          "His attempt to explain how the non-physical mind interacts with the physical body",
+          "Explaining digestion",
+          "Explaining gravity",
+          "Explaining memory loss"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Occasionalism' (associated with Nicolas Malebranche)?",
+        "a": "The theory that God directly coordinates mind and body events on every occasion, rather than them interacting directly",
+        "o": [
+          "The theory that God directly coordinates mind and body events on every occasion, rather than them interacting directly",
+          "Occasional studying",
+          "Empirical testing",
+          "Skepticism"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is John Locke's 'Representative Realism' (Causal Theory of Perception)?",
+        "a": "We directly perceive mental 'ideas' caused by external physical objects, which represent those objects",
+        "o": [
+          "We directly perceive mental 'ideas' caused by external physical objects, which represent those objects",
+          "External objects do not exist",
+          "We see objects with zero mental processing",
+          "Everything is a dream"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Why did George Berkeley reject Locke's concept of 'Material Substance'?",
+        "a": "Because an unperceived material substratum cannot be sensed or conceived ('Esse est percipi')",
+        "o": [
+          "Because an unperceived material substratum cannot be sensed or conceived ('Esse est percipi')",
+          "Because he was a materialist",
+          "Because he rejected God",
+          "Because he was a Marxist"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is David Hume's 'Bundle Theory of the Self'?",
+        "a": "There is no permanent, unchanging 'self' — only a rapid bundle or stream of distinct perceptions",
+        "o": [
+          "There is no permanent, unchanging 'self' — only a rapid bundle or stream of distinct perceptions",
+          "The soul is eternal",
+          "The brain is a machine",
+          "The self is a monad"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -559,6 +779,61 @@
           "Knowledge gained only through experiments",
           "Historical facts",
           "Personal opinions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is Immanuel Kant's 'Synthetic A Priori' knowledge?",
+        "a": "Knowledge that is both informative (synthetic) and universally necessary (a priori), such as mathematics and basic physics",
+        "o": [
+          "Knowledge that is both informative (synthetic) and universally necessary (a priori), such as mathematics and basic physics",
+          "Mere dictionary definitions",
+          "Random guesses",
+          "Unreliable rumors"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is G. W. F. Hegel's 'Dialectical Method'?",
+        "a": "Development of thought and history through Thesis, Antithesis, and Synthesis",
+        "o": [
+          "Development of thought and history through Thesis, Antithesis, and Synthesis",
+          "Empirical observation only",
+          "Cartesian doubt",
+          "Syllogistic logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The World as Will and Representation' (1818), famously influenced by the Upanishads?",
+        "a": "Arthur Schopenhauer",
+        "o": [
+          "Arthur Schopenhauer",
+          "Friedrich Nietzsche",
+          "Immanuel Kant",
+          "David Hume"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Logical Positivism' (Vienna Circle, A. J. Ayer) famous for?",
+        "a": "The Verification Principle: a statement is meaningful only if it is analytically true or empirically verifiable",
+        "o": [
+          "The Verification Principle: a statement is meaningful only if it is analytically true or empirically verifiable",
+          "Defending metaphysics",
+          "Rejecting science",
+          "Promoting mysticism"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Problems of Philosophy' (1912) and co-authored 'Principia Mathematica'?",
+        "a": "Bertrand Russell",
+        "o": [
+          "Bertrand Russell",
+          "Ludwig Wittgenstein",
+          "G. E. Moore",
+          "Karl Popper"
         ],
         "diff": "easy"
       }
@@ -673,6 +948,61 @@
           "Ancient origin"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Innate Ideas' (supported by Rationalists like Descartes)?",
+        "a": "Ideas or principles that the human mind possesses from birth, prior to experience",
+        "o": [
+          "Ideas or principles that the human mind possesses from birth, prior to experience",
+          "Ideas learned in school",
+          "Ideas from newspapers",
+          "Sensory impressions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Induction Problem' (raised by David Hume)?",
+        "a": "Just because the sun rose every day in the past does not logically guarantee it will rise tomorrow without circular reasoning",
+        "o": [
+          "Just because the sun rose every day in the past does not logically guarantee it will rise tomorrow without circular reasoning",
+          "A math equation",
+          "A grammar rule",
+          "A political crisis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Solipsism of the Present Moment'?",
+        "a": "Skeptical doubt that only the present conscious experience can be known with certainty",
+        "o": [
+          "Skeptical doubt that only the present conscious experience can be known with certainty",
+          "Planning for the future",
+          "Studying history",
+          "Social cooperation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Analytic Philosophy' (dominant in 20th-century Anglophone philosophy)?",
+        "a": "A style of philosophy emphasizing logical rigor, clarity of argument, and careful analysis of language",
+        "o": [
+          "A style of philosophy emphasizing logical rigor, clarity of argument, and careful analysis of language",
+          "Emotional poetry",
+          "Pure mysticism",
+          "Mythology"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Occam's Razor' (William of Ockham)?",
+        "a": "Among competing explanations, the simplest one with the fewest unnecessary assumptions is usually preferable",
+        "o": [
+          "Among competing explanations, the simplest one with the fewest unnecessary assumptions is usually preferable",
+          "Always choose the most complex theory",
+          "Reject all explanations",
+          "A mathematical formula"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "~~p ≡ ~p"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Aristotelian Logic, how many Figures of a Categorical Syllogism exist based on the position of the Middle Term?",
+        "a": "4 Figures",
+        "o": [
+          "4 Figures",
+          "2 Figures",
+          "3 Figures",
+          "6 Figures"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Barbara' (AAA-1) in Traditional Logic?",
+        "a": "The most famous valid syllogism mood in the First Figure (All M is P; All S is M; therefore All S is P)",
+        "o": [
+          "The most famous valid syllogism mood in the First Figure (All M is P; All S is M; therefore All S is P)",
+          "A logical fallacy",
+          "An invalid mood",
+          "A symbolic operator"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Symbolic Logic, what is a 'Biconditional' (p ≡ q) True when?",
+        "a": "When p and q have the exact SAME truth value (both True or both False)",
+        "o": [
+          "When p and q have the exact SAME truth value (both True or both False)",
+          "Only when p is True",
+          "When p and q have opposite truth values",
+          "Never"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Disjunctive Syllogism' (DS)?",
+        "a": "p v q; ~p; therefore q",
+        "o": [
+          "p v q; ~p; therefore q",
+          "p ⊃ q; p; therefore q",
+          "p • q; therefore p",
+          "p ⊃ q; q ⊃ r; therefore p ⊃ r"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hypothetical Syllogism' (HS)?",
+        "a": "p ⊃ q; q ⊃ r; therefore p ⊃ r",
+        "o": [
+          "p ⊃ q; q ⊃ r; therefore p ⊃ r",
+          "p v q; ~p; therefore q",
+          "p ⊃ q; ~q; therefore ~p",
+          "p • q; therefore q"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Appealing to popularity"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Aristotelian Logic, what type of proposition is 'Some politicians are not honest'?",
+        "a": "Particular Negative (O)",
+        "o": [
+          "Particular Negative (O)",
+          "Universal Affirmative (A)",
+          "Universal Negative (E)",
+          "Particular Affirmative (I)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In the Square of Opposition, what is the relation between A ('All S is P') and E ('No S is P')?",
+        "a": "Contraries (both cannot be true together, though both can be false)",
+        "o": [
+          "Contraries (both cannot be true together, though both can be false)",
+          "Contradictories",
+          "Subcontraries",
+          "Subalterns"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Conversion' in Immediate Inference?",
+        "a": "Swapping the subject and predicate terms of a proposition (valid for E and I propositions)",
+        "o": [
+          "Swapping the subject and predicate terms of a proposition (valid for E and I propositions)",
+          "Adding 'not' to the predicate",
+          "Changing A to O",
+          "Repeating the same sentence"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Slippery Slope' fallacy?",
+        "a": "Claiming that a small first step will inevitably trigger a chain of disastrous events without sufficient evidence",
+        "o": [
+          "Claiming that a small first step will inevitably trigger a chain of disastrous events without sufficient evidence",
+          "Attacking the person",
+          "Using circular reasoning",
+          "Appealing to pity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Appeal to Ignorance' (Ad Ignorantiam)?",
+        "a": "Claiming a proposition is true simply because it has not been proven false (or vice versa)",
+        "o": [
+          "Claiming a proposition is true simply because it has not been proven false (or vice versa)",
+          "Appealing to an expert",
+          "Using statistics",
+          "Checking sources"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1011,6 +1451,61 @@
           "A poetic metaphor"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Red Herring' fallacy?",
+        "a": "Introducing an irrelevant topic to divert attention away from the original issue being debated",
+        "o": [
+          "Introducing an irrelevant topic to divert attention away from the original issue being debated",
+          "A fish species",
+          "A valid logical proof",
+          "A strong counter-evidence"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Appeal to Authority' (Ad Verecundiam) fallacy?",
+        "a": "Relying on the opinion of an unqualified authority or celebrity instead of actual evidence",
+        "o": [
+          "Relying on the opinion of an unqualified authority or celebrity instead of actual evidence",
+          "Citing a peer-reviewed scientist in their own field",
+          "Doing an experiment",
+          "Using logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Equivocation' fallacy?",
+        "a": "Using a key word with two different meanings within the same argument to mislead",
+        "o": [
+          "Using a key word with two different meanings within the same argument to mislead",
+          "Using clear definitions",
+          "Speaking two languages",
+          "Being fair to both sides"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Confirmation Bias' in critical thinking?",
+        "a": "The tendency to search for, interpret, and remember only information that confirms one's pre-existing beliefs",
+        "o": [
+          "The tendency to search for, interpret, and remember only information that confirms one's pre-existing beliefs",
+          "Checking both sides fairly",
+          "Admitting when wrong",
+          "Scientific peer review"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Venn Diagram' used for in Logic?",
+        "a": "Visually testing the validity of categorical syllogisms using overlapping circles",
+        "o": [
+          "Visually testing the validity of categorical syllogisms using overlapping circles",
+          "Drawing maps",
+          "Measuring temperature",
+          "Calculating interest"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1125,6 +1620,61 @@
           "Based on social status"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Meta-ethics' concerned with?",
+        "a": "The nature, meaning, and objectivity of moral language and moral judgments (e.g., what does 'good' mean?)",
+        "o": [
+          "The nature, meaning, and objectivity of moral language and moral judgments (e.g., what does 'good' mean?)",
+          "Specific rules for doctors",
+          "Traffic laws",
+          "Daily etiquette"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Emotivism' (A. J. Ayer, C. L. Stevenson) in Meta-ethics?",
+        "a": "Moral statements (like 'stealing is wrong') merely express emotional approval or disapproval, not factual truths",
+        "o": [
+          "Moral statements (like 'stealing is wrong') merely express emotional approval or disapproval, not factual truths",
+          "Morality is pure math",
+          "Morality comes from biology",
+          "Moral facts are physical objects"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Prescriptivism' (R. M. Hare) in Meta-ethics?",
+        "a": "Moral judgments function primarily as universalizable prescriptions or commands ('Do X')",
+        "o": [
+          "Moral judgments function primarily as universalizable prescriptions or commands ('Do X')",
+          "Describing history",
+          "Expressing only emotions",
+          "Rejecting all duties"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Act Utilitarianism' vs 'Rule Utilitarianism'?",
+        "a": "Act evaluates each individual action's consequences; Rule follows general moral rules that maximize utility overall",
+        "o": [
+          "Act evaluates each individual action's consequences; Rule follows general moral rules that maximize utility overall",
+          "Act is Kantian; Rule is Aristotelian",
+          "Both ignore consequences",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Indian Ethics, what is 'Loka-samgraha' (emphasized in the Bhagavad Gita)?",
+        "a": "Acting for the welfare, cohesion, and upliftment of the entire world/society",
+        "o": [
+          "Acting for the welfare, cohesion, and upliftment of the entire world/society",
+          "Personal greed",
+          "Withdrawing to a cave",
+          "Political conquest"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Ecosystem-centered ethics"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Deterrent Theory of Punishment'?",
+        "a": "Punishment is justified primarily to discourage the offender and others in society from committing future crimes",
+        "o": [
+          "Punishment is justified primarily to discourage the offender and others in society from committing future crimes",
+          "Revenge only",
+          "Forgiveness only",
+          "Education only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biocentrism' in Environmental Ethics?",
+        "a": "The ethical view that all individual living organisms have inherent moral value",
+        "o": [
+          "The ethical view that all individual living organisms have inherent moral value",
+          "Only humans matter",
+          "Only rivers matter",
+          "Only machines matter"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ecocentrism' (Aldo Leopold's 'Land Ethic')?",
+        "a": "An environmental ethic placing intrinsic value on entire ecosystems, including both living and non-living components",
+        "o": [
+          "An environmental ethic placing intrinsic value on entire ecosystems, including both living and non-living components",
+          "Human-centered ethics",
+          "Economic growth first",
+          "Urban planning"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Informed Consent' in Medical Ethics (Bioethics)?",
+        "a": "A patient's right to receive full information about a medical procedure's risks and benefits before voluntarily agreeing",
+        "o": [
+          "A patient's right to receive full information about a medical procedure's risks and benefits before voluntarily agreeing",
+          "Doctor deciding secretly",
+          "Free medicine",
+          "Hospital billing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gandhian Sarvodaya Ethics' rooted in?",
+        "a": "Truth (Satya), Non-violence (Ahimsa), and selfless service to the last person (Antyodaya)",
+        "o": [
+          "Truth (Satya), Non-violence (Ahimsa), and selfless service to the last person (Antyodaya)",
+          "Utilitarian pleasure",
+          "Material accumulation",
+          "Strict legalism"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Pursuing maximum physical pleasure",
           "Doubting everything",
           "Living in total luxury"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Integrity' in personal and professional ethics?",
+        "a": "Consistently adhering to strong moral principles and honesty even when no one is watching",
+        "o": [
+          "Consistently adhering to strong moral principles and honesty even when no one is watching",
+          "Following rules only when watched",
+          "Winning at any cost",
+          "Being popular"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Conflict of Interest' in Professional Ethics?",
+        "a": "A situation where personal or financial interests could compromise a professional's impartial judgment or duty",
+        "o": [
+          "A situation where personal or financial interests could compromise a professional's impartial judgment or duty",
+          "Two coworkers disagreeing",
+          "Working overtime",
+          "Changing jobs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Moral Courage'?",
+        "a": "The willingness to stand up for what is ethically right despite fear of social disapproval or personal cost",
+        "o": [
+          "The willingness to stand up for what is ethically right despite fear of social disapproval or personal cost",
+          "Physical strength only",
+          "Following the crowd",
+          "Avoiding all risks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Animal Rights' (popularized by Peter Singer in 'Animal Liberation')?",
+        "a": "The ethical argument that sentient animals deserve moral consideration and freedom from unnecessary suffering",
+        "o": [
+          "The ethical argument that sentient animals deserve moral consideration and freedom from unnecessary suffering",
+          "Owning pets",
+          "Building zoos",
+          "Hunting laws"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Digital Privacy' as an ethical right?",
+        "a": "An individual's right to control how their personal data is collected, stored, shared, and used online",
+        "o": [
+          "An individual's right to control how their personal data is collected, stored, shared, and used online",
+          "Sharing passwords publicly",
+          "Free Wi-Fi",
+          "Posting daily photos"
         ],
         "diff": "easy"
       }
