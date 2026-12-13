@@ -166,6 +166,61 @@
           "Georg Simmel"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Society: An Introductory Analysis' (1949), defining society as a 'web of social relationships'?",
+        "a": "R. M. MacIver and Charles H. Page",
+        "o": [
+          "R. M. MacIver and Charles H. Page",
+          "Auguste Comte",
+          "Karl Marx",
+          "Max Weber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Community' vs 'Association' in Sociology (MacIver & Page)?",
+        "a": "Community is a natural, broad territorial group sharing a common life; Association is deliberately created for specific goals",
+        "o": [
+          "Community is a natural, broad territorial group sharing a common life; Association is deliberately created for specific goals",
+          "Both mean the exact same thing",
+          "Association is a village",
+          "Community is a private company"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Status Set' (Robert K. Merton)?",
+        "a": "All the different social statuses an individual holds simultaneously (e.g., student, daughter, citizen, athlete)",
+        "o": [
+          "All the different social statuses an individual holds simultaneously (e.g., student, daughter, citizen, athlete)",
+          "Only one's job title",
+          "Social media status updates",
+          "Income level"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Master Status' in Sociology?",
+        "a": "A dominant social status that overrides other statuses in shaping a person's social identity and how others view them",
+        "o": [
+          "A dominant social status that overrides other statuses in shaping a person's social identity and how others view them",
+          "A university master's degree",
+          "The highest income",
+          "A landlord"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sociological Perspective' (Peter Berger: 'seeing the general in the particular')?",
+        "a": "Recognizing how broader social patterns, institutions, and history shape individual lives and choices",
+        "o": [
+          "Recognizing how broader social patterns, institutions, and history shape individual lives and choices",
+          "Studying only psychology",
+          "Blaming individuals for everything",
+          "Ignoring society"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "A sports rule"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Acculturation'?",
+        "a": "Cultural modification of a group or individual resulting from prolonged firsthand contact with another culture",
+        "o": [
+          "Cultural modification of a group or individual resulting from prolonged firsthand contact with another culture",
+          "Total isolation",
+          "Genetic mutation",
+          "Forgetting one's name"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Diffusion' in Cultural Sociology?",
+        "a": "The spread of cultural traits, ideas, foods, or technologies from one society to another",
+        "o": [
+          "The spread of cultural traits, ideas, foods, or technologies from one society to another",
+          "Gas spreading in physics",
+          "Cultural conflict",
+          "Banning imports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Solidarity'?",
+        "a": "The degree of cohesion, mutual dependence, and shared unity binding members of a society together",
+        "o": [
+          "The degree of cohesion, mutual dependence, and shared unity binding members of a society together",
+          "Living alone",
+          "Economic competition",
+          "Individualism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Primary Socialization' vs 'Secondary Socialization'?",
+        "a": "Primary occurs in early childhood (family); Secondary occurs later in life through schools, peers, and workplaces",
+        "o": [
+          "Primary occurs in early childhood (family); Secondary occurs later in life through schools, peers, and workplaces",
+          "Primary is in college",
+          "Secondary is in infancy",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Total Institution' (coined by Erving Goffman)?",
+        "a": "A closed, strictly regulated setting cut off from wider society where residents live and undergo resocialization (e.g., prison, army barracks)",
+        "o": [
+          "A closed, strictly regulated setting cut off from wider society where residents live and undergo resocialization (e.g., prison, army barracks)",
+          "A large university",
+          "A shopping mall",
+          "A public park"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Both mean positive support",
           "Discrimination is only a thought",
           "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Polyandry'?",
+        "a": "A rare form of marriage in which one woman has more than one husband at the same time",
+        "o": [
+          "A rare form of marriage in which one woman has more than one husband at the same time",
+          "One man having multiple wives",
+          "One man and one woman",
+          "Divorce"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Polygyny'?",
+        "a": "A form of marriage in which one man has more than one wife at the same time",
+        "o": [
+          "A form of marriage in which one man has more than one wife at the same time",
+          "One woman having multiple husbands",
+          "Monogamy",
+          "Celibacy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Norm: Formal vs Informal'?",
+        "a": "Formal norms are written laws with official penalties; Informal norms are unwritten customs and etiquette",
+        "o": [
+          "Formal norms are written laws with official penalties; Informal norms are unwritten customs and etiquette",
+          "Informal norms lead to prison",
+          "Formal norms are table manners",
+          "Both are unwritten"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Socialization Agent: Mass Media'?",
+        "a": "TV, internet, films, and social media that powerfully shape attitudes, language, and aspirations",
+        "o": [
+          "TV, internet, films, and social media that powerfully shape attitudes, language, and aspirations",
+          "Only textbooks",
+          "Only parents",
+          "Only courts"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pluralism' in Multicultural Society?",
+        "a": "A state in which diverse ethnic, religious, and cultural groups maintain their distinct identities while participating equally in society",
+        "o": [
+          "A state in which diverse ethnic, religious, and cultural groups maintain their distinct identities while participating equally in society",
+          "Forced uniformity",
+          "Segregation",
+          "Cultural erasure"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "T. K. Oommen"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'De-Sanskritization' in Indian Sociology?",
+        "a": "When upper castes adopt practices, occupations, or lifestyles traditionally associated with non-Brahmin or modern secular groups",
+        "o": [
+          "When upper castes adopt practices, occupations, or lifestyles traditionally associated with non-Brahmin or modern secular groups",
+          "Learning Sanskrit",
+          "Moving to villages",
+          "Building temples"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Social Change in Modern India' (1966)?",
+        "a": "M. N. Srinivas",
+        "o": [
+          "M. N. Srinivas",
+          "G. S. Ghurye",
+          "A. R. Desai",
+          "Louis Dumont"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Indian Sadhus' and 'The Scheduled Tribes' (calling tribes 'Backward Hindus')?",
+        "a": "G. S. Ghurye",
+        "o": [
+          "G. S. Ghurye",
+          "Verrier Elwin",
+          "S. C. Dube",
+          "Andre Beteille"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who conducted the famous study 'Tanjore Village' (Kumbapettai) analyzing caste and agrarian change?",
+        "a": "Kathleen Gough",
+        "o": [
+          "Kathleen Gough",
+          "M. N. Srinivas",
+          "Irawati Karve",
+          "Leela Dube"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Little Community' (Robert Redfield)?",
+        "a": "A small, self-sufficient, homogeneous, and distinctive traditional village community",
+        "o": [
+          "A small, self-sufficient, homogeneous, and distinctive traditional village community",
+          "A small urban flat",
+          "An online group",
+          "A school class"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Reduced food production"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Bride Price' vs 'Dowry' in Indian kinship?",
+        "a": "Bride price is payment/gifts from the groom's family to the bride's family (common in several tribes); Dowry is transferred from the bride's side to the groom's",
+        "o": [
+          "Bride price is payment/gifts from the groom's family to the bride's family (common in several tribes); Dowry is transferred from the bride's side to the groom's",
+          "Both are identical",
+          "Bride price is illegal dowry",
+          "Dowry is only in tribes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gotra Exogamy' in Hindu marriage?",
+        "a": "The traditional rule prohibiting marriage between individuals belonging to the same ancestral lineage/Gotra",
+        "o": [
+          "The traditional rule prohibiting marriage between individuals belonging to the same ancestral lineage/Gotra",
+          "Marrying within the same Gotra",
+          "Inter-religious marriage",
+          "Civil marriage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Land Reforms' in post-independence India (e.g., Operation Barga in West Bengal)?",
+        "a": "Abolition of Zamindari, tenancy security for sharecroppers, and land ceiling laws to reduce rural inequality",
+        "o": [
+          "Abolition of Zamindari, tenancy security for sharecroppers, and land ceiling laws to reduce rural inequality",
+          "Building skyscrapers",
+          "Increasing land taxes",
+          "Privatizing rivers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was 'Operation Barga' (1978) in West Bengal?",
+        "a": "A landmark land reform program legally registering sharecroppers (Bargadars) to secure their tenure and fair crop share",
+        "o": [
+          "A landmark land reform program legally registering sharecroppers (Bargadars) to secure their tenure and fair crop share",
+          "A military operation",
+          "A flood rescue mission",
+          "A tea plantation scheme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Caste Association' (e.g., studied by Rudolph & Rudolph in 'The Modernity of Tradition')?",
+        "a": "Modern voluntary associations formed along caste lines to mobilize education, welfare, and political representation",
+        "o": [
+          "Modern voluntary associations formed along caste lines to mobilize education, welfare, and political representation",
+          "Traditional village council only",
+          "Religious monastery",
+          "Foreign NGO"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Choosing to stay home on Sunday",
           "Going on a solo trip",
           "Retiring early"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Beti Bachao, Beti Padhao' scheme aimed at?",
+        "a": "Addressing the declining Child Sex Ratio and promoting girls' survival, protection, and education",
+        "o": [
+          "Addressing the declining Child Sex Ratio and promoting girls' survival, protection, and education",
+          "Providing free mobile phones",
+          "Building highways",
+          "Sports scholarships only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'MGNREGA' (2005) in rural India?",
+        "a": "Mahatma Gandhi National Rural Employment Guarantee Act, guaranteeing 100 days of wage employment per rural household",
+        "o": [
+          "Mahatma Gandhi National Rural Employment Guarantee Act, guaranteeing 100 days of wage employment per rural household",
+          "A crop insurance scheme",
+          "A college scholarship",
+          "A housing loan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Linguistic Diversity' in India?",
+        "a": "Coexistence of hundreds of spoken languages and dialects across Indo-Aryan, Dravidian, Austroasiatic, and Tibeto-Burman families",
+        "o": [
+          "Coexistence of hundreds of spoken languages and dialects across Indo-Aryan, Dravidian, Austroasiatic, and Tibeto-Burman families",
+          "Speaking only English",
+          "Banning regional scripts",
+          "One single dialect"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tribal Displacement' often caused by in modern India?",
+        "a": "Large development projects like dams, mining, and industrial corridors displacing forest-dwelling communities",
+        "o": [
+          "Large development projects like dams, mining, and industrial corridors displacing forest-dwelling communities",
+          "Seasonal festivals",
+          "School admissions",
+          "Organic farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Panchayati Raj's' sociological role in rural India?",
+        "a": "Grassroots democratic empowerment, local self-governance, and inclusion of women, SC, and ST leaders",
+        "o": [
+          "Grassroots democratic empowerment, local self-governance, and inclusion of women, SC, and ST leaders",
+          "Collecting income tax",
+          "Running railways",
+          "Foreign policy"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Herbert Blumer"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Karl Marx's theory, what is 'False Consciousness'?",
+        "a": "When the working class adopts the dominant ruling class's ideology and fails to recognize its own exploitation",
+        "o": [
+          "When the working class adopts the dominant ruling class's ideology and fails to recognize its own exploitation",
+          "Forgetting facts",
+          "Dreaming",
+          "Scientific error"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Emile Durkheim's 'Suicide', what is 'Fatalistic Suicide' caused by?",
+        "a": "Excessive regulation and oppressive, hopeless discipline (e.g., slavery or harsh imprisonment)",
+        "o": [
+          "Excessive regulation and oppressive, hopeless discipline (e.g., slavery or harsh imprisonment)",
+          "Lack of rules",
+          "High wealth",
+          "Loneliness"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Rationalization' according to Max Weber?",
+        "a": "The historical shift in modern society from traditional/emotional action to efficiency, calculation, and bureaucratic rules",
+        "o": [
+          "The historical shift in modern society from traditional/emotional action to efficiency, calculation, and bureaucratic rules",
+          "Making excuses",
+          "Studying math",
+          "Religious revival"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Sociological Imagination' (1959) and 'The Power Elite' (1956)?",
+        "a": "C. Wright Mills",
+        "o": [
+          "C. Wright Mills",
+          "Talcott Parsons",
+          "Robert K. Merton",
+          "Max Weber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the term 'Symbolic Interactionism' (building on George Herbert Mead's ideas)?",
+        "a": "Herbert Blumer",
+        "o": [
+          "Herbert Blumer",
+          "Erving Goffman",
+          "Charles Cooley",
+          "Harold Garfinkel"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Government arts budget"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Strain Theory of Deviance' (Robert K. Merton)?",
+        "a": "Deviance occurs when there is a gap between culturally approved goals (e.g., wealth) and legitimate institutional means to achieve them",
+        "o": [
+          "Deviance occurs when there is a gap between culturally approved goals (e.g., wealth) and legitimate institutional means to achieve them",
+          "Physical muscle strain",
+          "Genetic crime",
+          "Peer pressure only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Labeling Theory' of Deviance (Howard Becker)?",
+        "a": "Deviance is not inherent in an act itself, but results from society labeling certain people as 'deviant' or 'outsiders'",
+        "o": [
+          "Deviance is not inherent in an act itself, but results from society labeling certain people as 'deviant' or 'outsiders'",
+          "Putting price tags on goods",
+          "Genetic testing",
+          "Strict policing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Habitus' (coined by Pierre Bourdieu)?",
+        "a": "Deeply ingrained habits, skills, tastes, and dispositions shaped by one's social class and upbringing",
+        "o": [
+          "Deeply ingrained habits, skills, tastes, and dispositions shaped by one's social class and upbringing",
+          "A wildlife habitat",
+          "A house design",
+          "A daily timetable"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Structuration Theory' (Anthony Giddens)?",
+        "a": "Social structure and human agency are interdependent — structures shape action, and human actions reproduce or transform structures",
+        "o": [
+          "Social structure and human agency are interdependent — structures shape action, and human actions reproduce or transform structures",
+          "Building bridges",
+          "Pure determinism",
+          "Pure individualism"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Postmodernism' in Sociology (Jean-Francois Lyotard, Jean Baudrillard)?",
+        "a": "Skepticism toward 'grand narratives' (metanarratives), emphasizing media simulation, fragmentation, and multiple truths",
+        "o": [
+          "Skepticism toward 'grand narratives' (metanarratives), emphasizing media simulation, fragmentation, and multiple truths",
+          "Ancient history",
+          "Positivist science",
+          "Industrial factories"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Rule by heredity",
           "Rule by wealth alone",
           "Rule by lottery"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intragenerational Mobility'?",
+        "a": "Change in an individual's social class or career position within their own lifetime",
+        "o": [
+          "Change in an individual's social class or career position within their own lifetime",
+          "Change between parent and child",
+          "Moving to another country",
+          "Population growth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Absolute Poverty' vs 'Relative Poverty'?",
+        "a": "Absolute poverty is lacking basic survival needs (food, shelter); Relative poverty is having much less than the average standard of one's society",
+        "o": [
+          "Absolute poverty is lacking basic survival needs (food, shelter); Relative poverty is having much less than the average standard of one's society",
+          "Both mean being rich",
+          "Relative poverty is only in villages",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intersectionality' (coined by Kimberle Crenshaw)?",
+        "a": "How overlapping social identities (such as caste, class, gender, and race) combine to create unique forms of discrimination or privilege",
+        "o": [
+          "How overlapping social identities (such as caste, class, gender, and race) combine to create unique forms of discrimination or privilege",
+          "Traffic intersections",
+          "Two roads meeting",
+          "Mathematical sets only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Social Security'?",
+        "a": "Government welfare programs providing financial protection during old age, illness, disability, or unemployment (e.g., EPF, pensions)",
+        "o": [
+          "Government welfare programs providing financial protection during old age, illness, disability, or unemployment (e.g., EPF, pensions)",
+          "Home CCTV cameras",
+          "Police patrolling",
+          "Password protection"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Volunteerism'?",
+        "a": "Freely offering one's time and skills for community service or social causes without financial payment",
+        "o": [
+          "Freely offering one's time and skills for community service or social causes without financial payment",
+          "Forced labor",
+          "Paid corporate jobs",
+          "Mandatory military draft"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "DNA testing"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Purposive Sampling' (Judgmental Sampling)?",
+        "a": "A non-probability sampling method where the researcher intentionally selects participants with specific knowledge or traits relevant to the study",
+        "o": [
+          "A non-probability sampling method where the researcher intentionally selects participants with specific knowledge or traits relevant to the study",
+          "Drawing names from a hat",
+          "Every 10th person",
+          "Random phone calls"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Quota Sampling'?",
+        "a": "A non-probability method where researchers fill fixed quotas for subgroups (e.g., 50 men, 50 women) non-randomly",
+        "o": [
+          "A non-probability method where researchers fill fixed quotas for subgroups (e.g., 50 men, 50 women) non-randomly",
+          "Random stratified sampling",
+          "Census of everyone",
+          "Snowball referrals"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Longitudinal Study' in Social Research?",
+        "a": "Collecting data from the same subjects or population repeatedly over an extended period of time to track change",
+        "o": [
+          "Collecting data from the same subjects or population repeatedly over an extended period of time to track change",
+          "A one-time snapshot survey",
+          "A geographic map",
+          "A single interview"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cross-Sectional Study'?",
+        "a": "Collecting data from a sample at a single point in time (a snapshot)",
+        "o": [
+          "Collecting data from a sample at a single point in time (a snapshot)",
+          "Tracking people for 20 years",
+          "Historical archive study",
+          "Laboratory experiment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hawthorne Effect' in Social Research?",
+        "a": "When people alter or improve their behavior simply because they know they are being observed by researchers",
+        "o": [
+          "When people alter or improve their behavior simply because they know they are being observed by researchers",
+          "A weather pattern",
+          "A sampling error",
+          "A statistical formula"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Numbering pages"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Range' in Descriptive Statistics?",
+        "a": "The difference between the highest value and the lowest value in a dataset",
+        "o": [
+          "The difference between the highest value and the lowest value in a dataset",
+          "The average value",
+          "The middle value",
+          "The most common value"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Likert Scale' in survey questionnaires?",
+        "a": "A rating scale (typically 1 to 5, from Strongly Disagree to Strongly Agree) measuring respondents' attitudes",
+        "o": [
+          "A rating scale (typically 1 to 5, from Strongly Disagree to Strongly Agree) measuring respondents' attitudes",
+          "A weighing machine",
+          "A map scale",
+          "An IQ test"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Open-Ended' vs 'Closed-Ended' Questions in a questionnaire?",
+        "a": "Open-ended allow free-form written answers; Closed-ended provide fixed choices (Yes/No, MCQs)",
+        "o": [
+          "Open-ended allow free-form written answers; Closed-ended provide fixed choices (Yes/No, MCQs)",
+          "Closed-ended have no answers",
+          "Open-ended are always Yes/No",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anonymity' vs 'Confidentiality' in Research Ethics?",
+        "a": "Anonymity means even the researcher doesn't know the participant's identity; Confidentiality means the researcher knows but keeps it strictly private",
+        "o": [
+          "Anonymity means even the researcher doesn't know the participant's identity; Confidentiality means the researcher knows but keeps it strictly private",
+          "Both mean publishing names",
+          "There is no difference",
+          "Confidentiality means public data"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Literature Review' in a Research Proposal?",
+        "a": "Reviewing prior studies and theories to identify what is already known and what research gap remains",
+        "o": [
+          "Reviewing prior studies and theories to identify what is already known and what research gap remains",
+          "Writing a novel",
+          "Counting survey forms",
+          "Drawing charts"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Posting vacation selfies",
           "Online gaming",
           "E-commerce shopping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gig Economy' in modern Sociology of Work?",
+        "a": "A labor market characterized by short-term, freelance, or app-based platform work (e.g., delivery, micro-tasks) rather than permanent jobs",
+        "o": [
+          "A labor market characterized by short-term, freelance, or app-based platform work (e.g., delivery, micro-tasks) rather than permanent jobs",
+          "Music concerts only",
+          "Government civil services",
+          "Traditional farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Work-Life Balance'?",
+        "a": "Maintaining a healthy equilibrium between professional/academic demands and personal, family, and mental well-being",
+        "o": [
+          "Maintaining a healthy equilibrium between professional/academic demands and personal, family, and mental well-being",
+          "Working 24 hours a day",
+          "Never working",
+          "Skipping rest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Entrepreneurship'?",
+        "a": "Building sustainable ventures aimed primarily at solving social, educational, or environmental problems rather than just maximizing profit",
+        "o": [
+          "Building sustainable ventures aimed primarily at solving social, educational, or environmental problems rather than just maximizing profit",
+          "Traditional stock trading",
+          "Charity with no plan",
+          "Government taxation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Smart City Mission' in India aimed at?",
+        "a": "Promoting urban renewal, digital infrastructure, clean water, smart mobility, and sustainable city living",
+        "o": [
+          "Promoting urban renewal, digital infrastructure, clean water, smart mobility, and sustainable city living",
+          "Building only malls",
+          "Closing village schools",
+          "Banning bicycles"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Digital Inclusion'?",
+        "a": "Ensuring all individuals and communities, including rural and low-income groups, have affordable access and skills to use digital technology",
+        "o": [
+          "Ensuring all individuals and communities, including rural and low-income groups, have affordable access and skills to use digital technology",
+          "Only urban 5G",
+          "Banning smartphones",
+          "High-cost luxury gadgets"
         ],
         "diff": "easy"
       }

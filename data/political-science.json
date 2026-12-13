@@ -166,6 +166,61 @@
           "Mahatma Gandhi"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Spirit of the Laws' (1748), propounding the doctrine of Separation of Powers?",
+        "a": "Montesquieu",
+        "o": [
+          "Montesquieu",
+          "Jean-Jacques Rousseau",
+          "John Locke",
+          "Thomas Hobbes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is associated with 'Elite Theory' of democracy in 'The Ruling Class' (1896)?",
+        "a": "Gaetano Mosca",
+        "o": [
+          "Gaetano Mosca",
+          "Karl Marx",
+          "John Locke",
+          "Aristotle"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Iron Law of Oligarchy' in political parties and organizations?",
+        "a": "Robert Michels",
+        "o": [
+          "Robert Michels",
+          "Vilfredo Pareto",
+          "Max Weber",
+          "Robert Dahl"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Mind and Society' and introduced the concept of 'Circulation of Elites'?",
+        "a": "Vilfredo Pareto",
+        "o": [
+          "Vilfredo Pareto",
+          "Gaetano Mosca",
+          "C. Wright Mills",
+          "Harold Lasswell"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Deliberative Democracy' primarily based on?",
+        "a": "Public reasoning, open debate, and consensus-building among informed citizens before making decisions",
+        "o": [
+          "Public reasoning, open debate, and consensus-building among informed citizens before making decisions",
+          "Secret military orders",
+          "Instant voting without discussion",
+          "Rule by a single monarch"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Rights given by employers"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Legal Sovereignty' vs 'Political Sovereignty'?",
+        "a": "Legal sovereignty resides in the law-making body (e.g., Parliament); Political sovereignty resides in the electorate/people",
+        "o": [
+          "Legal sovereignty resides in the law-making body (e.g., Parliament); Political sovereignty resides in the electorate/people",
+          "Legal sovereignty is the army",
+          "Political sovereignty is the Supreme Court",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Substantive Equality' as opposed to merely 'Formal Equality'?",
+        "a": "Addressing historical and structural disadvantages (e.g., affirmative action) to achieve real equality of opportunity",
+        "o": [
+          "Addressing historical and structural disadvantages (e.g., affirmative action) to achieve real equality of opportunity",
+          "Treating everyone identically regardless of need",
+          "Abolishing all laws",
+          "Equal voting only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Distributive Justice'?",
+        "a": "Fair allocation of society's wealth, resources, opportunities, and burdens among its members",
+        "o": [
+          "Fair allocation of society's wealth, resources, opportunities, and burdens among its members",
+          "Punishing criminals in court",
+          "Drawing state borders",
+          "Conducting elections"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Reflections on the Revolution in France' (1790), founding modern Political Conservatism?",
+        "a": "Edmund Burke",
+        "o": [
+          "Edmund Burke",
+          "Thomas Paine",
+          "John Locke",
+          "Jeremy Bentham"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Multiculturalism' in Political Theory (Will Kymlicka, Bhikhu Parekh)?",
+        "a": "Recognizing, respecting, and protecting the cultural rights and identities of diverse minority groups within a state",
+        "o": [
+          "Recognizing, respecting, and protecting the cultural rights and identities of diverse minority groups within a state",
+          "Forcing cultural assimilation",
+          "Banning minority languages",
+          "Creating a single global culture"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Prime Minister",
           "Speaker of Lok Sabha",
           "Vice-President of India"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Cultural and Educational Rights' to minorities?",
+        "a": "Articles 29 and 30",
+        "o": [
+          "Articles 29 and 30",
+          "Articles 14 and 15",
+          "Articles 23 and 24",
+          "Articles 32 and 33"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Freedom of Speech, Assembly, Association, Movement, Residence, and Profession'?",
+        "a": "Article 19",
+        "o": [
+          "Article 19",
+          "Article 14",
+          "Article 21",
+          "Article 25"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who elects the Vice-President of India?",
+        "a": "An Electoral College consisting of members of both Houses of Parliament (Lok Sabha and Rajya Sabha)",
+        "o": [
+          "An Electoral College consisting of members of both Houses of Parliament (Lok Sabha and Rajya Sabha)",
+          "Direct vote by all citizens",
+          "Only Lok Sabha members",
+          "State Legislative Assemblies only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How long can a Money Bill be delayed by the Rajya Sabha in India?",
+        "a": "Maximum 14 days",
+        "o": [
+          "Maximum 14 days",
+          "30 days",
+          "6 months",
+          "1 year"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which state in India has the highest number of Lok Sabha seats (80 seats)?",
+        "a": "Uttar Pradesh",
+        "o": [
+          "Uttar Pradesh",
+          "Maharashtra",
+          "West Bengal",
+          "Bihar"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Article 50"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow the 'Procedure Established by Law'?",
+        "a": "Japan",
+        "o": [
+          "Japan",
+          "USA",
+          "UK",
+          "South Africa"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "From which country's constitution did India borrow the 'Procedure of Constitutional Amendment'?",
+        "a": "South Africa",
+        "o": [
+          "South Africa",
+          "Canada",
+          "Australia",
+          "Germany"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow the 'Suspension of Fundamental Rights during Emergency'?",
+        "a": "Weimar Constitution of Germany",
+        "o": [
+          "Weimar Constitution of Germany",
+          "USSR",
+          "France",
+          "Ireland"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution contains the list of 29 functional matters of Panchayats (73rd Amendment)?",
+        "a": "Eleventh Schedule",
+        "o": [
+          "Eleventh Schedule",
+          "Tenth Schedule",
+          "Twelfth Schedule",
+          "Ninth Schedule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution contains the 18 functional matters of Municipalities (74th Amendment)?",
+        "a": "Twelfth Schedule",
+        "o": [
+          "Twelfth Schedule",
+          "Eleventh Schedule",
+          "Tenth Schedule",
+          "Eighth Schedule"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "73rd Amendment Act"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with the 'Separation of Judiciary from Executive' under DPSP?",
+        "a": "Article 50",
+        "o": [
+          "Article 50",
+          "Article 40",
+          "Article 44",
+          "Article 51"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution promotes 'International Peace and Security' under DPSP?",
+        "a": "Article 51",
+        "o": [
+          "Article 51",
+          "Article 48A",
+          "Article 44",
+          "Article 39A"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which committee recommended the inclusion of 'Fundamental Duties' in the Indian Constitution (1976)?",
+        "a": "Swaran Singh Committee",
+        "o": [
+          "Swaran Singh Committee",
+          "Sarkaria Commission",
+          "Balwant Rai Mehta Committee",
+          "Mandal Commission"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which commission (1983) was appointed to review Centre-State Relations in India?",
+        "a": "Sarkaria Commission",
+        "o": [
+          "Sarkaria Commission",
+          "Kothari Commission",
+          "Shah Commission",
+          "Nanavati Commission"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Quorum' required to conduct a sitting of either House of the Indian Parliament (Article 100)?",
+        "a": "One-tenth (1/10th) of the total membership of the House",
+        "o": [
+          "One-tenth (1/10th) of the total membership of the House",
+          "One-third (1/3rd)",
+          "Half (50%)",
+          "One-fourth (1/4th)"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "2",
           "6",
           "20"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Lok Sabha constituencies are there in West Bengal?",
+        "a": "42",
+        "o": [
+          "42",
+          "40",
+          "48",
+          "35"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Rajya Sabha seats are allocated to West Bengal?",
+        "a": "16",
+        "o": [
+          "16",
+          "12",
+          "18",
+          "20"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which writ is issued by a higher court to quash an order already passed by a lower court or tribunal?",
+        "a": "Certiorari",
+        "o": [
+          "Certiorari",
+          "Habeas Corpus",
+          "Mandamus",
+          "Quo Warranto"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which writ is issued by a higher court to stop a lower court from exceeding its jurisdiction during a pending case?",
+        "a": "Prohibition",
+        "o": [
+          "Prohibition",
+          "Mandamus",
+          "Certiorari",
+          "Habeas Corpus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the head of the State Government (real executive) in an Indian State?",
+        "a": "Chief Minister",
+        "o": [
+          "Chief Minister",
+          "Governor",
+          "Speaker",
+          "Chief Secretary"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Bhagat Singh"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Life Divine' and was a leading voice of early Indian Extremist nationalism?",
+        "a": "Sri Aurobindo",
+        "o": [
+          "Sri Aurobindo",
+          "Rabindranath Tagore",
+          "Swami Vivekananda",
+          "Bipin Chandra Pal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Satyarth Prakash' (1875), inspiring Indian cultural nationalism and social reform?",
+        "a": "Swami Dayananda Saraswati",
+        "o": [
+          "Swami Dayananda Saraswati",
+          "Raja Ram Mohan Roy",
+          "Swami Vivekananda",
+          "Jyotirao Phule"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'India Wins Freedom' (1959)?",
+        "a": "Maulana Abul Kalam Azad",
+        "o": [
+          "Maulana Abul Kalam Azad",
+          "Jawaharlal Nehru",
+          "Dr. Rajendra Prasad",
+          "Sardar Vallabhbhai Patel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian thinker wrote 'Thoughts on Linguistic States' (1955) and 'The Problem of the Rupee'?",
+        "a": "Dr. B. R. Ambedkar",
+        "o": [
+          "Dr. B. R. Ambedkar",
+          "Dadabhai Naoroji",
+          "M. G. Ranade",
+          "G. K. Gokhale"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Social Contract' opening with 'Man is born free, and everywhere he is in chains'?",
+        "a": "Jean-Jacques Rousseau",
+        "o": [
+          "Jean-Jacques Rousseau",
+          "Thomas Hobbes",
+          "John Locke",
+          "Voltaire"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Jean-Jacques Rousseau"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Antyodaya' in Gandhian political philosophy?",
+        "a": "Upliftment of the very last, poorest, and most marginalized person in society",
+        "o": [
+          "Upliftment of the very last, poorest, and most marginalized person in society",
+          "Rule of elites",
+          "Rapid urbanization",
+          "Foreign trade policy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Bhoodan Movement' (Land Gift Movement) in 1951?",
+        "a": "Acharya Vinoba Bhave",
+        "o": [
+          "Acharya Vinoba Bhave",
+          "Jayaprakash Narayan",
+          "Ram Manohar Lohia",
+          "Mahatma Gandhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Prison Notebooks' and developed the concept of 'Organic Intellectuals' and 'Hegemony'?",
+        "a": "Antonio Gramsci",
+        "o": [
+          "Antonio Gramsci",
+          "Karl Marx",
+          "Vladimir Lenin",
+          "Louis Althusser"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Imperialism, the Highest Stage of Capitalism' (1917)?",
+        "a": "Vladimir Lenin",
+        "o": [
+          "Vladimir Lenin",
+          "Karl Marx",
+          "Joseph Stalin",
+          "Leon Trotsky"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Second Sex' (1949) stating 'One is not born, but rather becomes, a woman'?",
+        "a": "Simone de Beauvoir",
+        "o": [
+          "Simone de Beauvoir",
+          "Mary Wollstonecraft",
+          "Betty Friedan",
+          "Kate Millett"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Election Verification Method",
           "Executive Voting Model",
           "Electoral Value Monitor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which committee (1957) recommended the three-tier Panchayati Raj system in India?",
+        "a": "Balwant Rai Mehta Committee",
+        "o": [
+          "Balwant Rai Mehta Committee",
+          "Ashok Mehta Committee",
+          "Sarkaria Commission",
+          "Swaran Singh Committee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which committee (1977) recommended a two-tier Panchayati Raj system?",
+        "a": "Ashok Mehta Committee",
+        "o": [
+          "Ashok Mehta Committee",
+          "Balwant Rai Mehta Committee",
+          "L. M. Singhvi Committee",
+          "G. V. K. Rao Committee"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'VVPAT' used alongside EVMs in Indian elections?",
+        "a": "Voter Verifiable Paper Audit Trail",
+        "o": [
+          "Voter Verifiable Paper Audit Trail",
+          "Verified Voting Process Automated Tool",
+          "Voter Visual Print And Track",
+          "Virtual Voting Portal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lokpal' in India (Lokpal and Lokayuktas Act, 2013)?",
+        "a": "An independent national anti-corruption ombudsman investigating corruption allegations against public functionaries",
+        "o": [
+          "An independent national anti-corruption ombudsman investigating corruption allegations against public functionaries",
+          "A local village court",
+          "A parliamentary committee",
+          "A state police wing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Citizen's Charter' in Public Administration?",
+        "a": "A public document declaring an organization's service standards, timelines, and grievance redressal mechanisms for citizens",
+        "o": [
+          "A public document declaring an organization's service standards, timelines, and grievance redressal mechanisms for citizens",
+          "A passport",
+          "A voter ID card",
+          "A tax receipt"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Henry Kissinger"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Liberal Institutionalism' (Keohane & Nye) in International Relations?",
+        "a": "The view that international organizations, treaties, and economic interdependence promote cooperation among states",
+        "o": [
+          "The view that international organizations, treaties, and economic interdependence promote cooperation among states",
+          "States can never cooperate",
+          "Only military war matters",
+          "Abolishing all treaties"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Constructivism' in International Relations (Alexander Wendt: 'Anarchy is what states make of it')?",
+        "a": "International politics is shaped by shared ideas, identities, and social norms, not just material power",
+        "o": [
+          "International politics is shaped by shared ideas, identities, and social norms, not just material power",
+          "Building border walls",
+          "Only nuclear weapons matter",
+          "Economic determinism"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Deterrence' in Strategic Studies and International Relations?",
+        "a": "Preventing an adversary from attacking by maintaining credible capability to inflict unacceptable retaliation",
+        "o": [
+          "Preventing an adversary from attacking by maintaining credible capability to inflict unacceptable retaliation",
+          "Surrendering immediately",
+          "Signing free trade deals",
+          "Hosting sports events"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NPT' (1968) stand for in nuclear diplomacy?",
+        "a": "Treaty on the Non-Proliferation of Nuclear Weapons",
+        "o": [
+          "Treaty on the Non-Proliferation of Nuclear Weapons",
+          "National Peace Treaty",
+          "North Pacific Trade Pact",
+          "Nuclear Power Technology"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is India's official nuclear doctrine policy regarding use of nuclear weapons?",
+        "a": "No First Use (NFU) and Credible Minimum Deterrence",
+        "o": [
+          "No First Use (NFU) and Credible Minimum Deterrence",
+          "First Strike Policy",
+          "Complete unilateral disarmament",
+          "Sharing nuclear weapons"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Robert Dahl"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Constructive Vote of No-Confidence' (a unique feature of Germany's Bundestag)?",
+        "a": "Parliament can remove the Chancellor only if it simultaneously elects a successor by majority",
+        "o": [
+          "Parliament can remove the Chancellor only if it simultaneously elects a successor by majority",
+          "Removing a PM without any successor",
+          "Direct recall by voters",
+          "President dismissing Parliament"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Filibuster' in the United States Senate?",
+        "a": "A prolonged speech or procedural tactic used to delay or block a vote on a bill",
+        "o": [
+          "A prolonged speech or procedural tactic used to delay or block a vote on a bill",
+          "A quick unanimous vote",
+          "A presidential veto",
+          "A Supreme Court ruling"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Checks and Balances' in the US Constitutional system?",
+        "a": "Each branch of government (Legislature, Executive, Judiciary) has powers to limit and check the other two",
+        "o": [
+          "Each branch of government (Legislature, Executive, Judiciary) has powers to limit and check the other two",
+          "Auditing bank accounts",
+          "Balancing the trade deficit",
+          "Counting election ballots"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country has a 'Federal Council' of 7 members acting as a plural/collective executive?",
+        "a": "Switzerland",
+        "o": [
+          "Switzerland",
+          "France",
+          "United Kingdom",
+          "India"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Political Socialization'?",
+        "a": "The process by which individuals acquire their political beliefs, values, attitudes, and civic identity",
+        "o": [
+          "The process by which individuals acquire their political beliefs, values, attitudes, and civic identity",
+          "Joining a club",
+          "Voting once",
+          "Running for office"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Five nuclear treaties",
           "Five trade tariffs",
           "Five UN organs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'IMF' stand for?",
+        "a": "International Monetary Fund",
+        "o": [
+          "International Monetary Fund",
+          "Indian Market Federation",
+          "International Media Forum",
+          "Internal Money Facility"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the headquarters of the 'World Bank' and 'IMF' located?",
+        "a": "Washington, D.C., USA",
+        "o": [
+          "Washington, D.C., USA",
+          "Geneva, Switzerland",
+          "New York, USA",
+          "London, UK"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'UNICEF' stand for?",
+        "a": "United Nations International Children's Emergency Fund (United Nations Children's Fund)",
+        "o": [
+          "United Nations International Children's Emergency Fund (United Nations Children's Fund)",
+          "United Nations Industrial Council",
+          "Universal Education Fund",
+          "Union of International Colleges"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'UN Peacekeeping' (Blue Helmets)?",
+        "a": "Multinational UN forces deployed to help conflict-torn countries maintain peace and security",
+        "o": [
+          "Multinational UN forces deployed to help conflict-torn countries maintain peace and security",
+          "A global police force for traffic",
+          "An economic bank",
+          "A sports committee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Soft Diplomacy' (Cultural Diplomacy)?",
+        "a": "Promoting international goodwill through arts, yoga, cinema, scholarships, education, and cultural exchange",
+        "o": [
+          "Promoting international goodwill through arts, yoga, cinema, scholarships, education, and cultural exchange",
+          "Military exercises",
+          "Trade sanctions",
+          "Border blockades"
         ],
         "diff": "easy"
       }

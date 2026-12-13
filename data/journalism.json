@@ -166,6 +166,61 @@
           "Printing newspapers"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Westley and MacLean's Model' (1957) of Mass Communication notable for?",
+        "a": "Introducing the crucial role of 'Gatekeepers' (editors/media) and feedback in mass communication",
+        "o": [
+          "Introducing the crucial role of 'Gatekeepers' (editors/media) and feedback in mass communication",
+          "Being purely one-way",
+          "Ignoring mass media",
+          "Focusing only on radio"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Gerbner's General Model of Communication' (1956) focused on?",
+        "a": "How perception, selection, and context shape how events are turned into media messages",
+        "o": [
+          "How perception, selection, and context shape how events are turned into media messages",
+          "Binary computer code",
+          "Printing press mechanics",
+          "Only spoken speeches"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Newcomb's ABX Model' of communication (1953)?",
+        "a": "A triangular model showing how communication maintains social balance/symmetry between two people (A & B) regarding a topic (X)",
+        "o": [
+          "A triangular model showing how communication maintains social balance/symmetry between two people (A & B) regarding a topic (X)",
+          "A linear TV model",
+          "A newspaper layout",
+          "An ad formula"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Osgood-Schramm Circular Model' of communication?",
+        "a": "A dynamic two-way model where both participants continuously act as encoder, interpreter, and decoder",
+        "o": [
+          "A dynamic two-way model where both participants continuously act as encoder, interpreter, and decoder",
+          "A one-way megaphone model",
+          "No feedback loop",
+          "Print-only model"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Normative Media Theory'?",
+        "a": "Theories describing how media OUGHT to operate in a society (e.g., Libertarian, Social Responsibility, Development Media)",
+        "o": [
+          "Theories describing how media OUGHT to operate in a society (e.g., Libertarian, Social Responsibility, Development Media)",
+          "Describing camera lenses",
+          "Measuring TRP",
+          "Counting ads"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "There is no difference"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Haptics' in Non-Verbal Communication?",
+        "a": "Communication through touch (e.g., a firm handshake, a reassuring pat on the shoulder)",
+        "o": [
+          "Communication through touch (e.g., a firm handshake, a reassuring pat on the shoulder)",
+          "Eye contact",
+          "Voice tone",
+          "Distance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Oculesics' in Non-Verbal Communication?",
+        "a": "The study of eye contact, gaze, and eye movement in human communication",
+        "o": [
+          "The study of eye contact, gaze, and eye movement in human communication",
+          "Hand gestures",
+          "Personal space",
+          "Time management"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Selective Exposure' in Media Psychology?",
+        "a": "The tendency of audiences to seek out media that aligns with their existing beliefs and avoid opposing viewpoints",
+        "o": [
+          "The tendency of audiences to seek out media that aligns with their existing beliefs and avoid opposing viewpoints",
+          "Watching every channel equally",
+          "Turning off the TV",
+          "Reading randomly"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Selective Retention'?",
+        "a": "Remembering media messages that support our existing views while quickly forgetting contradictory ones",
+        "o": [
+          "Remembering media messages that support our existing views while quickly forgetting contradictory ones",
+          "Memorizing everything",
+          "Recording TV shows",
+          "Archiving newspapers"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Social Responsibility Theory of the Press' (Hutchins Commission, 1947)?",
+        "a": "Media enjoys freedom from government control, but has a moral obligation to be accurate, fair, balanced, and accountable to society",
+        "o": [
+          "Media enjoys freedom from government control, but has a moral obligation to be accurate, fair, balanced, and accountable to society",
+          "Government owns all papers",
+          "Media can print lies freely",
+          "No public accountability"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Slow internet",
           "No news available",
           "Printing too few copies"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which newspaper did Mahatma Gandhi edit in South Africa (1903) and later in India (Young India, Harijan)?",
+        "a": "Indian Opinion",
+        "o": [
+          "Indian Opinion",
+          "Bengal Gazette",
+          "The Statesman",
+          "Kesari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which revolutionary Bengali weekly was founded in 1906 by Barindra Kumar Ghosh and Bhupendranath Datta?",
+        "a": "Jugantar",
+        "o": [
+          "Jugantar",
+          "Samachar Darpan",
+          "Digdarshan",
+          "Anandabazar Patrika"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Communication Barrier: Cultural Barrier'?",
+        "a": "Misunderstandings arising from differences in cultural symbols, customs, gestures, or worldviews",
+        "o": [
+          "Misunderstandings arising from differences in cultural symbols, customs, gestures, or worldviews",
+          "Broken phone screen",
+          "Low battery",
+          "Loud traffic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Upward, Downward, and Horizontal Communication' in organizations?",
+        "a": "Upward (staff to boss), Downward (boss to staff), and Horizontal (between peers at the same level)",
+        "o": [
+          "Upward (staff to boss), Downward (boss to staff), and Horizontal (between peers at the same level)",
+          "Radio frequencies",
+          "Satellite angles",
+          "Newspaper columns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Grapevine Communication' in an organization?",
+        "a": "Informal, unofficial person-to-person communication network (office rumors and casual talk)",
+        "o": [
+          "Informal, unofficial person-to-person communication network (office rumors and casual talk)",
+          "Official written circulars",
+          "Board meeting minutes",
+          "Press releases"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Parliament bill text"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Summary Lead' vs 'Delayed (Feature) Lead'?",
+        "a": "Summary lead puts all core facts in paragraph 1; Delayed lead uses an anecdote or scene-setter to draw the reader in",
+        "o": [
+          "Summary lead puts all core facts in paragraph 1; Delayed lead uses an anecdote or scene-setter to draw the reader in",
+          "Both hide the facts",
+          "Summary lead is only for poems",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Embargo' vs 'Exclusive'?",
+        "a": "Embargo is a timed hold on publishing a press release; Exclusive is a story obtained and published by only one news outlet",
+        "o": [
+          "Embargo is a timed hold on publishing a press release; Exclusive is a story obtained and published by only one news outlet",
+          "Both mean banning news",
+          "Exclusive is shared with everyone",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Wire Service' (News Agency like PTI, Reuters, AP)?",
+        "a": "An organization that gathers news globally/nationally and distributes it to subscribing newspapers, TV channels, and websites",
+        "o": [
+          "An organization that gathers news globally/nationally and distributes it to subscribing newspapers, TV channels, and websites",
+          "An electrical cable company",
+          "A local printing shop",
+          "A social media app"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Morgue' (or Clipping Library) in traditional journalism?",
+        "a": "A newsroom's archive/reference library of past newspaper clippings, photos, and background files",
+        "o": [
+          "A newsroom's archive/reference library of past newspaper clippings, photos, and background files",
+          "A hospital room",
+          "A broken printing press",
+          "A sports desk"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Checkbook Journalism'?",
+        "a": "The controversial practice of paying news sources money for exclusive interviews or stories",
+        "o": [
+          "The controversial practice of paying news sources money for exclusive interviews or stories",
+          "Paying reporters' salaries",
+          "Accounting for ad revenue",
+          "Buying printing paper"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Banning letters to the editor"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Banner Headline' (or Streamer)?",
+        "a": "A very large headline stretching across the entire top width of the front page for a major news event",
+        "o": [
+          "A very large headline stretching across the entire top width of the front page for a major news event",
+          "A tiny photo credit",
+          "A classified ad",
+          "A page number"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Slug' in a newsroom?",
+        "a": "A short one- or two-word working name assigned to a story to identify and track it during editing and production",
+        "o": [
+          "A short one- or two-word working name assigned to a story to identify and track it during editing and production",
+          "A slow printer",
+          "A typo",
+          "An ad banner"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Kill' or 'Spike' a story in newsroom jargon?",
+        "a": "Canceling or rejecting a story so it is not published or broadcast",
+        "o": [
+          "Canceling or rejecting a story so it is not published or broadcast",
+          "Publishing on page 1",
+          "Printing in bold",
+          "Translating a story"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Copy Desk' in a newspaper?",
+        "a": "The editorial desk where sub-editors review, fact-check, tighten stories, and write headlines",
+        "o": [
+          "The editorial desk where sub-editors review, fact-check, tighten stories, and write headlines",
+          "The photocopy machine room",
+          "The delivery van",
+          "The ad sales team"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Boilerplate' in a Press Release?",
+        "a": "A standard short 'About Us' paragraph placed at the end of every press release describing the organization",
+        "o": [
+          "A standard short 'About Us' paragraph placed at the end of every press release describing the organization",
+          "A metal printing plate",
+          "The main headline",
+          "The contact phone number"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "The cover price of a newspaper",
           "Ad revenue per page",
           "Printing cost"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Photo Essay'?",
+        "a": "A series of curated photographs arranged to tell a cohesive visual story with minimal text",
+        "o": [
+          "A series of curated photographs arranged to tell a cohesive visual story with minimal text",
+          "A written essay about cameras",
+          "A single passport photo",
+          "A cartoon strip"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Infographic' in modern journalism?",
+        "a": "A visual graphic combining data, icons, charts, and brief text to explain complex information quickly",
+        "o": [
+          "A visual graphic combining data, icons, charts, and brief text to explain complex information quickly",
+          "A long text editorial",
+          "A radio jingle",
+          "A raw Excel file"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Book Review' / 'Film Review' journalism?",
+        "a": "Critical evaluation and informed analysis of a newly released book or movie for audiences",
+        "o": [
+          "Critical evaluation and informed analysis of a newly released book or movie for audiences",
+          "Copying the back cover",
+          "Paid advertisement",
+          "Hard breaking news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sports Journalism'?",
+        "a": "Specialized reporting covering athletic events, matches, player interviews, and sports analytics",
+        "o": [
+          "Specialized reporting covering athletic events, matches, player interviews, and sports analytics",
+          "Only Olympic history",
+          "Medical reporting",
+          "Weather reporting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Environmental / Climate Journalism'?",
+        "a": "Reporting focused on ecosystems, pollution, climate change, wildlife, and sustainability issues",
+        "o": [
+          "Reporting focused on ecosystems, pollution, climate change, wildlife, and sustainability issues",
+          "Real estate ads",
+          "Crime reporting",
+          "Fashion news"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Ending the broadcast"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Live-Cross' (Phono / Live Link) in TV news?",
+        "a": "A live two-way conversation between the studio anchor and a field reporter at the news site",
+        "o": [
+          "A live two-way conversation between the studio anchor and a field reporter at the news site",
+          "A recorded documentary",
+          "An ad break",
+          "A sports replay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SOT' in a TV news script?",
+        "a": "Sound On Tape (a recorded interview clip/sound bite played with audio)",
+        "o": [
+          "Sound On Tape (a recorded interview clip/sound bite played with audio)",
+          "Studio On Time",
+          "Script Of Television",
+          "Signal Over Tower"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'VO-SOT' in broadcast news scripting?",
+        "a": "A short news format combining anchor Voice-Over followed immediately by a Sound-On-Tape clip",
+        "o": [
+          "A short news format combining anchor Voice-Over followed immediately by a Sound-On-Tape clip",
+          "Audio-only radio show",
+          "Silent graphics",
+          "A 1-hour documentary"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'White Balance' in video camera operation?",
+        "a": "Calibrating the camera so white objects appear truly white under different lighting conditions (sunlight vs indoor bulbs)",
+        "o": [
+          "Calibrating the camera so white objects appear truly white under different lighting conditions (sunlight vs indoor bulbs)",
+          "Balancing the tripod",
+          "Adjusting audio volume",
+          "Cleaning the lens"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Three-Point Lighting' in TV studios and film?",
+        "a": "Standard lighting setup using Key Light, Fill Light, and Back (Rim) Light",
+        "o": [
+          "Standard lighting setup using Key Light, Fill Light, and Back (Rim) Light",
+          "Using three studio rooms",
+          "Natural sunlight only",
+          "Flashing disco lights"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Social media influencers"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Pan' vs 'Tilt' in camera movement?",
+        "a": "Pan moves the camera horizontally (left/right); Tilt moves the camera vertically (up/down) on a fixed tripod",
+        "o": [
+          "Pan moves the camera horizontally (left/right); Tilt moves the camera vertically (up/down) on a fixed tripod",
+          "Pan zooms in; Tilt zooms out",
+          "Both mean walking with the camera",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dolly Shot' (Tracking Shot)?",
+        "a": "Moving the entire camera smoothly forward, backward, or sideways on a wheeled platform/track",
+        "o": [
+          "Moving the entire camera smoothly forward, backward, or sideways on a wheeled platform/track",
+          "Shaking the camera",
+          "Zooming the lens only",
+          "Turning off the camera"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jump Cut' in video editing?",
+        "a": "An abrupt, jarring cut between two very similar shots of the same subject that creates a visible jump in time/position",
+        "o": [
+          "An abrupt, jarring cut between two very similar shots of the same subject that creates a visible jump in time/position",
+          "A smooth fade to black",
+          "A wide landscape shot",
+          "An audio fade"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Foley' in film and radio sound production?",
+        "a": "Creating and recording custom everyday sound effects (footsteps, rustling clothes, door creaks) in sync with video",
+        "o": [
+          "Creating and recording custom everyday sound effects (footsteps, rustling clothes, door creaks) in sync with video",
+          "Background orchestra music",
+          "News anchor voice",
+          "Microphone static"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'BARC India'?",
+        "a": "Broadcast Audience Research Council India (the official television viewership/TRP measurement body in India)",
+        "o": [
+          "Broadcast Audience Research Council India (the official television viewership/TRP measurement body in India)",
+          "Bhabha Atomic Research Centre",
+          "British Audio Radio Council",
+          "Bengal Arts Research Club"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Watching live news",
           "Listening to radio",
           "Reading newspapers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali filmmaker directed 'Bhuvan Shome' (1969), launching the Indian New Wave (Parallel Cinema)?",
+        "a": "Mrinal Sen",
+        "o": [
+          "Mrinal Sen",
+          "Satyajit Ray",
+          "Ritwik Ghatak",
+          "Uttam Kumar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Auteur Theory' in Film Studies?",
+        "a": "The theory that the film director is the primary creative 'author' whose personal vision shapes the entire film",
+        "o": [
+          "The theory that the film director is the primary creative 'author' whose personal vision shapes the entire film",
+          "Only the scriptwriter matters",
+          "Only the lead actor matters",
+          "Films are made by committees"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Montage' in film editing (pioneered by Sergei Eisenstein)?",
+        "a": "Editing a rapid sequence of short shots together to condense time, build emotion, or create new symbolic meaning",
+        "o": [
+          "Editing a rapid sequence of short shots together to condense time, build emotion, or create new symbolic meaning",
+          "One continuous 10-minute shot",
+          "Closing credits",
+          "Silent title cards"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Screenplay' (Script) in cinema?",
+        "a": "The written blueprint of a film containing dialogue, character actions, scene headings, and visual descriptions",
+        "o": [
+          "The written blueprint of a film containing dialogue, character actions, scene headings, and visual descriptions",
+          "The cinema projector screen",
+          "A movie review",
+          "A box-office report"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aspect Ratio' (e.g., 16:9 for HD TV/YouTube, 9:16 for Reels/Shorts)?",
+        "a": "The proportional relationship between the width and height of a video frame or image",
+        "o": [
+          "The proportional relationship between the width and height of a video frame or image",
+          "The file size in MB",
+          "The audio loudness",
+          "The camera price"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "There is no relation"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'IT Rules 2021' (Information Technology Intermediary Guidelines and Digital Media Ethics Code) in India related to?",
+        "a": "Regulating social media intermediaries, digital news publishers, and OTT platforms with grievance redressal mechanisms",
+        "o": [
+          "Regulating social media intermediaries, digital news publishers, and OTT platforms with grievance redressal mechanisms",
+          "Print newspaper pricing",
+          "FM radio frequencies",
+          "Cinema hall tickets"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Plagiarism' vs 'Copyright Infringement'?",
+        "a": "Plagiarism is an ethical violation of passing off others' work as your own; Copyright infringement is a legal violation of exclusive economic/reproduction rights",
+        "o": [
+          "Plagiarism is an ethical violation of passing off others' work as your own; Copyright infringement is a legal violation of exclusive economic/reproduction rights",
+          "Both are purely legal crimes",
+          "Neither applies to journalism",
+          "They are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sensationalism & Privacy Violation' guarded against by the 'Norms of Journalistic Conduct' issued by?",
+        "a": "Press Council of India (PCI)",
+        "o": [
+          "Press Council of India (PCI)",
+          "Election Commission",
+          "RBI",
+          "ISRO"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Media Ownership Concentration' (Cross-Media Ownership)?",
+        "a": "When a small number of large corporations own newspapers, TV channels, radio, and digital outlets together, risking reduced diversity of voices",
+        "o": [
+          "When a small number of large corporations own newspapers, TV channels, radio, and digital outlets together, risking reduced diversity of voices",
+          "Every town having independent papers",
+          "Public libraries",
+          "Student blogs"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Press Information Bureau (PIB)' in India?",
+        "a": "The nodal agency of the Government of India that disseminates official government policies, press releases, and fact-checks to media",
+        "o": [
+          "The nodal agency of the Government of India that disseminates official government policies, press releases, and fact-checks to media",
+          "A private news agency",
+          "A newspaper union",
+          "A film festival"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Hosting a radio show"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Surrogate Advertising'?",
+        "a": "Indirectly promoting banned products (like liquor or tobacco) by advertising a sister product (like soda, music CDs, or mouth freshener) under the same brand name",
+        "o": [
+          "Indirectly promoting banned products (like liquor or tobacco) by advertising a sister product (like soda, music CDs, or mouth freshener) under the same brand name",
+          "Advertising baby products",
+          "Online banner ads",
+          "Public service ads"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Media Planning' in Advertising?",
+        "a": "Selecting the best combination of media channels (TV, print, digital, outdoor), timing, and budget to reach the target audience effectively",
+        "o": [
+          "Selecting the best combination of media channels (TV, print, digital, outdoor), timing, and budget to reach the target audience effectively",
+          "Writing news scripts",
+          "Repairing cameras",
+          "Designing logos only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Press Kit' (Media Kit) in Public Relations?",
+        "a": "A ready-to-use package of press releases, fact sheets, high-res photos, and bios given to journalists",
+        "o": [
+          "A ready-to-use package of press releases, fact sheets, high-res photos, and bios given to journalists",
+          "A camera tripod bag",
+          "A printing machine",
+          "A newspaper subscription"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Internal PR' vs 'External PR'?",
+        "a": "Internal PR communicates with employees and management; External PR communicates with customers, media, investors, and the general public",
+        "o": [
+          "Internal PR communicates with employees and management; External PR communicates with customers, media, investors, and the general public",
+          "Both only target foreign countries",
+          "Internal PR is paid TV ads",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Event Management' in Public Relations?",
+        "a": "Planning, organizing, and executing public events (launches, conferences, exhibitions) to build brand visibility and goodwill",
+        "o": [
+          "Planning, organizing, and executing public events (launches, conferences, exhibitions) to build brand visibility and goodwill",
+          "Reporting daily accidents",
+          "Editing videos",
+          "Printing books"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "A children's comic strip only",
           "A technical diagram",
           "A weather map"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Astroturfing' in digital PR and politics?",
+        "a": "Creating fake grassroots support online (using bots or paid accounts) to make a sponsored campaign look like genuine public opinion",
+        "o": [
+          "Creating fake grassroots support online (using bots or paid accounts) to make a sponsored campaign look like genuine public opinion",
+          "Installing artificial sports grass",
+          "Space journalism",
+          "Organic community rallies"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Microblogging' (e.g., X/Twitter, Threads)?",
+        "a": "Publishing short, frequent, real-time text/media updates online",
+        "o": [
+          "Publishing short, frequent, real-time text/media updates online",
+          "Writing 500-page books",
+          "Printing pamphlets",
+          "Long academic papers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'User-Generated Content (UGC)'?",
+        "a": "Original text, videos, photos, and reviews created and shared by everyday users rather than professional media brands",
+        "o": [
+          "Original text, videos, photos, and reviews created and shared by everyday users rather than professional media brands",
+          "Official TV studio news",
+          "Government gazettes",
+          "Paid billboards"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Influencer Marketing'?",
+        "a": "Brands collaborating with popular social media creators who have loyal niche followings to promote products or messages",
+        "o": [
+          "Brands collaborating with popular social media creators who have loyal niche followings to promote products or messages",
+          "Traditional door-to-door sales",
+          "Newspaper classifieds",
+          "Radio weather alerts"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Digital Detox'?",
+        "a": "A deliberate period of stepping away from smartphones, social media, and screens to reduce stress and improve mental focus",
+        "o": [
+          "A deliberate period of stepping away from smartphones, social media, and screens to reduce stress and improve mental focus",
+          "Deleting computer viruses",
+          "Updating phone software",
+          "Charging a laptop"
         ],
         "diff": "easy"
       }

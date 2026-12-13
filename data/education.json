@@ -166,6 +166,61 @@
           "Primary, Secondary, College"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Project Method' of teaching (popularizing John Dewey's pragmatism)?",
+        "a": "William Heard Kilpatrick",
+        "o": [
+          "William Heard Kilpatrick",
+          "Friedrich Froebel",
+          "Maria Montessori",
+          "Plato"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as the 'Father of Modern Educational Psychology'?",
+        "a": "Edward L. Thorndike (and Johann Herbart earlier for pedagogy)",
+        "o": [
+          "Edward L. Thorndike (and Johann Herbart earlier for pedagogy)",
+          "Plato",
+          "Rousseau",
+          "Comenius"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who developed the 'Five Formal Steps of Teaching' (Preparation, Presentation, Association, Generalization, Application)?",
+        "a": "Johann Friedrich Herbart",
+        "o": [
+          "Johann Friedrich Herbart",
+          "John Dewey",
+          "Maria Montessori",
+          "Paulo Freire"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Banking Concept of Education' criticized by Paulo Freire?",
+        "a": "Treating students as empty containers into which teachers passively 'deposit' facts without critical dialogue",
+        "o": [
+          "Treating students as empty containers into which teachers passively 'deposit' facts without critical dialogue",
+          "Teaching financial literacy",
+          "Opening student bank accounts",
+          "Using scholarships"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eclectic Tendency' in Philosophy of Education?",
+        "a": "Selecting and harmoniously combining the best elements from multiple philosophies (Idealism, Naturalism, Pragmatism) to suit learners' needs",
+        "o": [
+          "Selecting and harmoniously combining the best elements from multiple philosophies (Idealism, Naturalism, Pragmatism) to suit learners' needs",
+          "Following only one rigid ideology",
+          "Rejecting all philosophy",
+          "Using electricity in schools"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Stock trading"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Core Curriculum'?",
+        "a": "A set of essential, common foundational subjects required for all students before specializing",
+        "o": [
+          "A set of essential, common foundational subjects required for all students before specializing",
+          "Optional hobby clubs",
+          "Only sports",
+          "Only final exams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Activity-Centered Curriculum'?",
+        "a": "A curriculum designed around hands-on projects, experiments, and purposeful student activities rather than passive textbook reading",
+        "o": [
+          "A curriculum designed around hands-on projects, experiments, and purposeful student activities rather than passive textbook reading",
+          "Only lecturing",
+          "Silent memorization",
+          "Written tests only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Democratic Education'?",
+        "a": "Education that promotes equality of opportunity, student voice, critical thinking, and active democratic citizenship",
+        "o": [
+          "Education that promotes equality of opportunity, student voice, critical thinking, and active democratic citizenship",
+          "Electing teachers by students",
+          "No curriculum",
+          "Private elite schooling"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peace Education'?",
+        "a": "Teaching conflict resolution, tolerance, non-violence, human rights, and global harmony",
+        "o": [
+          "Teaching conflict resolution, tolerance, non-violence, human rights, and global harmony",
+          "Military training",
+          "Silent study halls",
+          "Competitive ranking"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Environmental Education'?",
+        "a": "Educating learners about ecological interdependence, conservation, climate change, and sustainable living",
+        "o": [
+          "Educating learners about ecological interdependence, conservation, climate change, and sustainable living",
+          "Only planting one tree",
+          "Memorizing river names",
+          "Studying indoors only"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Council of Basic School Exams",
           "Central Bureau of Student Education",
           "College Board of Science Education"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NCF' in Indian school education (e.g., NCF 2005, NCF-SE 2023)?",
+        "a": "National Curriculum Framework",
+        "o": [
+          "National Curriculum Framework",
+          "National College Fund",
+          "New Classroom Facility",
+          "National Career Forum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the '3-Year vs 4-Year Undergraduate Programme' under NEP 2020 (FYUGP)?",
+        "a": "Students can complete a 3-year degree or continue to a 4-year Honours / Honours with Research degree",
+        "o": [
+          "Students can complete a 3-year degree or continue to a 4-year Honours / Honours with Research degree",
+          "Mandatory 5-year degree",
+          "Only 2-year degree",
+          "No exams in 4th year"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Multidisciplinary Education' under NEP 2020?",
+        "a": "Allowing students to combine subjects across Arts, Science, and Commerce (e.g., Major in History with Minor in Computer Science or MDC)",
+        "o": [
+          "Allowing students to combine subjects across Arts, Science, and Commerce (e.g., Major in History with Minor in Computer Science or MDC)",
+          "Studying only one subject",
+          "Banning electives",
+          "Separating streams rigidly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NPTEL' stand for (joint initiative of IITs and IISc for free online courses)?",
+        "a": "National Programme on Technology Enhanced Learning",
+        "o": [
+          "National Programme on Technology Enhanced Learning",
+          "National Public Teaching Exam Lab",
+          "New Polytechnic Training League",
+          "National Primary Teacher Education Link"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Mid-Day Meal' now officially renamed as in India (2021)?",
+        "a": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+        "o": [
+          "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+          "PM SHRI",
+          "PM VIDYA",
+          "PM GATI"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Alfred Binet"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Jean Piaget's theory, during which stage do children develop 'Object Permanence' (ages 0–2)?",
+        "a": "Sensorimotor Stage",
+        "o": [
+          "Sensorimotor Stage",
+          "Preoperational Stage",
+          "Concrete Operational Stage",
+          "Formal Operational Stage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Piaget's theory, during which stage do children master 'Conservation' (e.g., understanding water volume stays same in a taller glass, ages 7–11)?",
+        "a": "Concrete Operational Stage",
+        "o": [
+          "Concrete Operational Stage",
+          "Sensorimotor Stage",
+          "Preoperational Stage",
+          "Infancy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Piaget's theory, abstract and hypothetical-deductive reasoning develops in which stage (age 12+)?",
+        "a": "Formal Operational Stage",
+        "o": [
+          "Formal Operational Stage",
+          "Concrete Operational Stage",
+          "Preoperational Stage",
+          "Sensorimotor Stage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intrinsic Reinforcement' in Bandura's Social Learning Theory?",
+        "a": "Internal feelings of pride, satisfaction, and accomplishment from mastering a skill",
+        "o": [
+          "Internal feelings of pride, satisfaction, and accomplishment from mastering a skill",
+          "Cash prize",
+          "Exam marks",
+          "Teacher punishment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Structure of Intellect (SOI)' model with 120/150/180 mental abilities (Operations, Contents, Products)?",
+        "a": "J. P. Guilford",
+        "o": [
+          "J. P. Guilford",
+          "Charles Spearman",
+          "Howard Gardner",
+          "Alfred Binet"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Color blindness"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Positive Transfer' vs 'Negative Transfer' of Learning?",
+        "a": "Positive transfer: prior learning helps new learning; Negative transfer: prior learning interferes with new learning",
+        "o": [
+          "Positive transfer: prior learning helps new learning; Negative transfer: prior learning interferes with new learning",
+          "Both stop learning",
+          "Negative transfer means forgetting",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Spaced Repetition' in memory psychology?",
+        "a": "Reviewing material at gradually increasing intervals over time to strengthen long-term memory retention",
+        "o": [
+          "Reviewing material at gradually increasing intervals over time to strengthen long-term memory retention",
+          "Cramming everything the night before an exam",
+          "Reading once and never reviewing",
+          "Skipping sleep"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Individual Differences' in Educational Psychology?",
+        "a": "The unique variations among learners in intelligence, aptitude, interests, learning pace, and personality",
+        "o": [
+          "The unique variations among learners in intelligence, aptitude, interests, learning pace, and personality",
+          "Treating every student identically",
+          "Separating students by height",
+          "Using one fixed method for all"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Extinction' in Classical and Operant Conditioning?",
+        "a": "The gradual weakening and disappearance of a conditioned response when reinforcement or the unconditioned stimulus is repeatedly withheld",
+        "o": [
+          "The gradual weakening and disappearance of a conditioned response when reinforcement or the unconditioned stimulus is repeatedly withheld",
+          "Species dying out",
+          "Instant forgetting",
+          "Severe punishment"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Self-Efficacy' (coined by Albert Bandura)?",
+        "a": "A person's belief in their own capability to execute tasks and achieve specific goals",
+        "o": [
+          "A person's belief in their own capability to execute tasks and achieve specific goals",
+          "Selfishness",
+          "Physical fitness",
+          "IQ score"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Highlighting entire pages",
           "Reading notes silently once",
           "Listening to music"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pomodoro Technique' in student time management?",
+        "a": "Studying with focused concentration for 25 minutes followed by a short 5-minute break",
+        "o": [
+          "Studying with focused concentration for 25 minutes followed by a short 5-minute break",
+          "Studying 10 hours nonstop",
+          "Reading only summaries",
+          "Group study"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Exam Anxiety'?",
+        "a": "Excessive worry, nervousness, and physical tension before or during exams that can impair recall and performance",
+        "o": [
+          "Excessive worry, nervousness, and physical tension before or during exams that can impair recall and performance",
+          "Healthy preparation",
+          "Excitement for holidays",
+          "Lack of syllabus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mind Mapping' (popularized by Tony Buzan)?",
+        "a": "A visual note-taking technique organizing concepts radially around a central topic using branches and keywords",
+        "o": [
+          "A visual note-taking technique organizing concepts radially around a central topic using branches and keywords",
+          "Brain surgery",
+          "Memorizing phone numbers",
+          "Drawing world maps"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Experiential Learning' (David Kolb)?",
+        "a": "Learning through direct hands-on experience followed by reflection, conceptualization, and active experimentation",
+        "o": [
+          "Learning through direct hands-on experience followed by reflection, conceptualization, and active experimentation",
+          "Only reading slides",
+          "Listening to long lectures",
+          "Copying notes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Critical Pedagogy'?",
+        "a": "A teaching approach that encourages students to question assumptions, analyze social issues, and think independently",
+        "o": [
+          "A teaching approach that encourages students to question assumptions, analyze social issues, and think independently",
+          "Criticizing students harshly",
+          "Strict discipline",
+          "Rote drills"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Three foreign languages"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian university in present-day Pakistan taught subjects like medicine (Charaka), politics (Chanakya), and grammar (Panini)?",
+        "a": "Takshashila (Taxila)",
+        "o": [
+          "Takshashila (Taxila)",
+          "Nalanda",
+          "Vikramashila",
+          "Vallabhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Buddhist monastic university in Bengal/Bihar was a major center of Vajrayana Buddhism founded by King Dharmapala?",
+        "a": "Vikramashila",
+        "o": [
+          "Vikramashila",
+          "Taxila",
+          "Somapura",
+          "Pushpagiri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Wardha Scheme of Basic Education' (1937) committee chaired by?",
+        "a": "Dr. Zakir Husain",
+        "o": [
+          "Dr. Zakir Husain",
+          "Mahatma Gandhi",
+          "Jawaharlal Nehru",
+          "Dr. S. Radhakrishnan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which commission recommended the establishment of 'Rural Universities' and 'UGC' in 1948–49?",
+        "a": "Radhakrishnan Commission (University Education Commission)",
+        "o": [
+          "Radhakrishnan Commission (University Education Commission)",
+          "Mudaliar Commission",
+          "Hunter Commission",
+          "Sadler Commission"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What was the 'Programme of Action (POA) 1992' associated with?",
+        "a": "Revised implementation plan for the National Policy on Education (NPE) 1986",
+        "o": [
+          "Revised implementation plan for the National Policy on Education (NPE) 1986",
+          "NEP 2020",
+          "RTE Act 2009",
+          "Kothari Commission"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "National Math Science Association"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'DIET' in Indian teacher education (established following NPE 1986)?",
+        "a": "District Institute of Education and Training",
+        "o": [
+          "District Institute of Education and Training",
+          "Department of Indian Exam Testing",
+          "Digital Institute of Engineering Tech",
+          "Direct Indian Education Trust"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SCERT' at the state level in India?",
+        "a": "State Council of Educational Research and Training",
+        "o": [
+          "State Council of Educational Research and Training",
+          "State College Exam Review Team",
+          "Secondary Center for Education",
+          "State Curriculum Registry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment (1976) moved 'Education' from the State List to the 'Concurrent List'?",
+        "a": "42nd Constitutional Amendment Act",
+        "o": [
+          "42nd Constitutional Amendment Act",
+          "44th Amendment",
+          "86th Amendment",
+          "73rd Amendment"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'PM SHRI Schools' scheme launched in 2022?",
+        "a": "Upgrading over 14,500 existing schools into showcase model schools implementing NEP 2020",
+        "o": [
+          "Upgrading over 14,500 existing schools into showcase model schools implementing NEP 2020",
+          "Building private colleges",
+          "Online-only tuition",
+          "Sports stadiums"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'National Knowledge Commission (NKC)' (2005–09) chaired by?",
+        "a": "Sam Pitroda",
+        "o": [
+          "Sam Pitroda",
+          "Dr. K. Kasturirangan",
+          "Prof. Yashpal",
+          "Dr. D. S. Kothari"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "National Education Track",
           "New Exam Technology",
           "National Engineering Test"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WBSCHE' in West Bengal higher education?",
+        "a": "West Bengal State Council of Higher Education",
+        "o": [
+          "West Bengal State Council of Higher Education",
+          "West Bengal School Committee",
+          "West Bengal Student Health Council",
+          "West Bengal Science Hub"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Swami Vivekananda Merit-cum-Means (SVMCM)' Scholarship?",
+        "a": "A West Bengal government scholarship supporting meritorious students from economically weaker families in higher studies",
+        "o": [
+          "A West Bengal government scholarship supporting meritorious students from economically weaker families in higher studies",
+          "A sports award",
+          "A bank loan",
+          "A private tuition scheme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Oasis Scholarship' in West Bengal?",
+        "a": "West Bengal government's online scholarship portal for SC, ST, and OBC students",
+        "o": [
+          "West Bengal government's online scholarship portal for SC, ST, and OBC students",
+          "A desert research grant",
+          "A foreign travel grant",
+          "A school uniform scheme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kanyashree Prakalpa' (awarded UN Public Service Award 2017) in West Bengal aimed at?",
+        "a": "Improving the status and well-being of girls by incentivizing schooling and preventing child marriage",
+        "o": [
+          "Improving the status and well-being of girls by incentivizing schooling and preventing child marriage",
+          "Providing free laptops to boys",
+          "Building roads",
+          "Agricultural loans"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Student Credit Card Scheme' in West Bengal?",
+        "a": "A state government scheme providing low-interest education loans up to ₹10 lakh for West Bengal students' higher studies",
+        "o": [
+          "A state government scheme providing low-interest education loans up to ₹10 lakh for West Bengal students' higher studies",
+          "A shopping credit card",
+          "A free bus pass",
+          "A library card"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Checking attendance"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Table of Specifications' (Blueprint) in test construction?",
+        "a": "A two-way grid matching syllabus topics with Bloom's cognitive levels to ensure balanced question paper design",
+        "o": [
+          "A two-way grid matching syllabus topics with Bloom's cognitive levels to ensure balanced question paper design",
+          "A list of exam hall tables",
+          "A seating chart",
+          "A grade sheet"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Split-Half Reliability' in educational measurement?",
+        "a": "Dividing a single test into two equivalent halves (e.g., odd vs even items) and correlating scores to check internal consistency",
+        "o": [
+          "Dividing a single test into two equivalent halves (e.g., odd vs even items) and correlating scores to check internal consistency",
+          "Giving half marks",
+          "Conducting two exams in a year",
+          "Cutting paper in half"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Test-Retest Reliability'?",
+        "a": "Administering the exact same test to the same group on two different occasions to measure score stability over time",
+        "o": [
+          "Administering the exact same test to the same group on two different occasions to measure score stability over time",
+          "Retaking a failed exam",
+          "Changing all questions",
+          "Oral viva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Construct Validity'?",
+        "a": "The extent to which a test accurately measures an abstract psychological construct (like intelligence, anxiety, or creativity)",
+        "o": [
+          "The extent to which a test accurately measures an abstract psychological construct (like intelligence, anxiety, or creativity)",
+          "Building a school",
+          "Checking spelling",
+          "Counting pages"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Achievement Test' vs 'Aptitude Test'?",
+        "a": "Achievement test measures what a student has already learned; Aptitude test predicts future potential to learn a skill/field",
+        "o": [
+          "Achievement test measures what a student has already learned; Aptitude test predicts future potential to learn a skill/field",
+          "Both are identical",
+          "Aptitude tests past syllabus only",
+          "Achievement predicts future height"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "The range of scores"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Cumulative Record Card (CRC)' in school guidance?",
+        "a": "A continuous, comprehensive official record of a student's academic, health, attendance, and co-curricular progress over years",
+        "o": [
+          "A continuous, comprehensive official record of a student's academic, health, attendance, and co-curricular progress over years",
+          "A single exam mark sheet",
+          "A library card",
+          "A fee receipt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anecdotal Record' in classroom evaluation?",
+        "a": "A teacher's brief, objective written observation of a specific significant incident or behavior of a student",
+        "o": [
+          "A teacher's brief, objective written observation of a specific significant incident or behavior of a student",
+          "A funny joke book",
+          "Final board marks",
+          "Attendance register"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sociometry' (developed by J. L. Moreno) used for in classrooms?",
+        "a": "Measuring and mapping social relationships, friendships, and group dynamics among students (Sociogram)",
+        "o": [
+          "Measuring and mapping social relationships, friendships, and group dynamics among students (Sociogram)",
+          "Measuring height",
+          "Testing IQ",
+          "Grading essays"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Educational Statistics, what is a 'Histogram'?",
+        "a": "A bar graph with adjacent touching bars representing the frequency distribution of continuous grouped data",
+        "o": [
+          "A bar graph with adjacent touching bars representing the frequency distribution of continuous grouped data",
+          "A history timeline",
+          "A pie chart",
+          "A scatter plot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Quartile Deviation (Q)' in Educational Statistics?",
+        "a": "Half the difference between the third quartile ($Q_3$) and the first quartile ($Q_1$): $(Q_3 - Q_1) / 2$",
+        "o": [
+          "Half the difference between the third quartile ($Q_3$) and the first quartile ($Q_1$): $(Q_3 - Q_1) / 2$",
+          "The mean divided by 4",
+          "Highest minus lowest",
+          "Sum of all scores"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "A tiny paper certificate",
           "A 4-year degree",
           "A school ID card"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Adaptive Learning' in EdTech?",
+        "a": "Digital learning systems that dynamically adjust question difficulty and content based on each student's real-time performance",
+        "o": [
+          "Digital learning systems that dynamically adjust question difficulty and content based on each student's real-time performance",
+          "Static PDF reading",
+          "Fixed printed books",
+          "One-size-fits-all lectures"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Open Book Examination'?",
+        "a": "An exam allowing students to consult textbooks/notes, testing analytical thinking and application rather than rote memory",
+        "o": [
+          "An exam allowing students to consult textbooks/notes, testing analytical thinking and application rather than rote memory",
+          "Copying from a friend",
+          "No time limit",
+          "Oral interview"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Credit System' (CBCS / NEP Credit Framework) in Indian colleges?",
+        "a": "Quantifying academic workload and learning hours per course so credits can be accumulated and transferred across institutions",
+        "o": [
+          "Quantifying academic workload and learning hours per course so credits can be accumulated and transferred across institutions",
+          "College bank loan",
+          "Extra grace marks",
+          "Attendance fine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SGPA' and 'CGPA' on college mark sheets?",
+        "a": "Semester Grade Point Average and Cumulative Grade Point Average",
+        "o": [
+          "Semester Grade Point Average and Cumulative Grade Point Average",
+          "Student General Pass Assessment",
+          "State Grade Percentage Average",
+          "School Grading Point Allocation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Internship / Community Engagement' emphasized in NEP 2020 UG courses?",
+        "a": "Practical real-world workplace or community experience integrated into college degrees for employability and civic responsibility",
+        "o": [
+          "Practical real-world workplace or community experience integrated into college degrees for employability and civic responsibility",
+          "Vacation travel",
+          "Extra library hours",
+          "Memorizing definitions"
         ],
         "diff": "easy"
       }

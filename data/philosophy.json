@@ -166,6 +166,61 @@
           "Memorizing a book"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Indian Philosophy, what is 'Prama' vs 'Aprama'?",
+        "a": "Prama is valid/true knowledge; Aprama is invalid/erroneous knowledge (doubt, error, hypothetical argument)",
+        "o": [
+          "Prama is valid/true knowledge; Aprama is invalid/erroneous knowledge (doubt, error, hypothetical argument)",
+          "Prama is doubt; Aprama is truth",
+          "Both mean memory",
+          "Prama is emotion"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Indian Philosophy, what is 'Karma' literally and philosophically?",
+        "a": "Action and the moral law of cause and effect whereby intentional actions produce corresponding consequences",
+        "o": [
+          "Action and the moral law of cause and effect whereby intentional actions produce corresponding consequences",
+          "Blind fate with no effort",
+          "Luck only",
+          "Physical strength"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Nyaya-Vaisheshika, what is 'Abhava' (Non-existence) recognized as?",
+        "a": "The seventh Padartha (category of reality), representing absence (e.g., absence of a jar on the table)",
+        "o": [
+          "The seventh Padartha (category of reality), representing absence (e.g., absence of a jar on the table)",
+          "A logical fallacy",
+          "An illusion",
+          "A type of atom"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Jain Epistemology, what is 'Kevala Jnana'?",
+        "a": "Omniscience — absolute, pure, and infinite knowledge attained by a liberated soul",
+        "o": [
+          "Omniscience — absolute, pure, and infinite knowledge attained by a liberated soul",
+          "Sensory perception",
+          "Doubt",
+          "Inference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Buddhist Philosophy, what is 'Nirvana'?",
+        "a": "The ultimate extinction of craving, hatred, and ignorance, bringing release from suffering and rebirth",
+        "o": [
+          "The ultimate extinction of craving, hatred, and ignorance, bringing release from suffering and rebirth",
+          "Material wealth",
+          "Heavenly pleasure",
+          "Eternal rebirth"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Mind and body are separate"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who were the 'Sophists' in ancient Greece (e.g., Protagoras)?",
+        "a": "Itinerant teachers of rhetoric and persuasion who often held relativist views ('Man is the measure of all things')",
+        "o": [
+          "Itinerant teachers of rhetoric and persuasion who often held relativist views ('Man is the measure of all things')",
+          "Strict geometricians",
+          "Spartan soldiers",
+          "Religious priests"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who famously declared 'Man is the measure of all things'?",
+        "a": "Protagoras",
+        "o": [
+          "Protagoras",
+          "Socrates",
+          "Plato",
+          "Aristotle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pythagoreanism' famous for in pre-Socratic philosophy?",
+        "a": "The belief that numbers and mathematical harmony are the fundamental essence of reality",
+        "o": [
+          "The belief that numbers and mathematical harmony are the fundamental essence of reality",
+          "Everything is fire",
+          "Everything is water",
+          "Nothing can be known"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Phaedo', discussing Socrates' final arguments for the immortality of the soul?",
+        "a": "Plato",
+        "o": [
+          "Plato",
+          "Aristotle",
+          "Epicurus",
+          "Seneca"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Aristotle's philosophy, what is 'Eudaimonia'?",
+        "a": "Human flourishing, well-being, and living a life of active virtue (the highest human good)",
+        "o": [
+          "Human flourishing, well-being, and living a life of active virtue (the highest human good)",
+          "Momentary physical pleasure",
+          "Accumulating wealth",
+          "Political fame"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Certainty that God does not exist",
           "Certainty that God exists",
           "Worship of ancestors"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Theism'?",
+        "a": "The belief in the existence of at least one personal God who created and sustains the universe",
+        "o": [
+          "The belief in the existence of at least one personal God who created and sustains the universe",
+          "Denial of God",
+          "Doubting God's existence",
+          "Worship of money"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Atheism'?",
+        "a": "The absence of belief in or explicit rejection of the existence of deities/God",
+        "o": [
+          "The absence of belief in or explicit rejection of the existence of deities/God",
+          "Belief in one God",
+          "Belief in many gods",
+          "Belief that God is nature"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deism'?",
+        "a": "The belief that a rational God created the universe but does not intervene miraculously in its ongoing natural laws",
+        "o": [
+          "The belief that a rational God created the universe but does not intervene miraculously in its ongoing natural laws",
+          "God intervenes daily in miracles",
+          "Rejection of reason",
+          "Polytheism"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Polytheism'?",
+        "a": "The belief in or worship of multiple distinct deities",
+        "o": [
+          "The belief in or worship of multiple distinct deities",
+          "Belief in one God",
+          "Denial of all gods",
+          "Worship of oneself"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fatalism'?",
+        "a": "The belief that all events are predetermined and inevitable, so human effort cannot alter the outcome",
+        "o": [
+          "The belief that all events are predetermined and inevitable, so human effort cannot alter the outcome",
+          "Active free will",
+          "Scientific experimentation",
+          "Optimistic planning"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "The self is a monad"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Ontological Argument' for the existence of God (originally by St. Anselm, revived by Descartes)?",
+        "a": "Trying to prove God's existence purely a priori from the very definition/concept of God as a maximally perfect being",
+        "o": [
+          "Trying to prove God's existence purely a priori from the very definition/concept of God as a maximally perfect being",
+          "Proof from design in nature",
+          "Proof from personal mystical visions",
+          "Proof from scriptures"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Cosmological Argument' (First Cause Argument, St. Thomas Aquinas)?",
+        "a": "Everything has a cause; there cannot be an infinite regress of causes, so there must be an Uncaused First Cause (God)",
+        "o": [
+          "Everything has a cause; there cannot be an infinite regress of causes, so there must be an Uncaused First Cause (God)",
+          "Proof from moral conscience",
+          "Proof from definition only",
+          "Proof from miracles"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Teleological Argument' (Argument from Design, William Paley's Watchmaker analogy)?",
+        "a": "The intricate order and purposefulness in nature implies an intelligent Designer (God)",
+        "o": [
+          "The intricate order and purposefulness in nature implies an intelligent Designer (God)",
+          "Proof from logic alone",
+          "Proof from dreams",
+          "Proof from suffering"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Problem of Evil' in Philosophy of Religion?",
+        "a": "The philosophical challenge of reconciling the existence of an all-good, all-powerful God with the existence of evil and suffering",
+        "o": [
+          "The philosophical challenge of reconciling the existence of an all-good, all-powerful God with the existence of evil and suffering",
+          "How to punish criminals",
+          "Defining good manners",
+          "Political corruption"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Spinoza's Attribute and Mode'?",
+        "a": "Infinite substance (God/Nature) has infinite attributes (we know Thought and Extension), and individual things are its modes",
+        "o": [
+          "Infinite substance (God/Nature) has infinite attributes (we know Thought and Extension), and individual things are its modes",
+          "Two separate worlds",
+          "Atomic particles",
+          "Sensory illusions"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Karl Popper"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Coherence Theory of Truth'?",
+        "a": "A belief or statement is true if it fits consistently within a comprehensive, logically coherent system of beliefs",
+        "o": [
+          "A belief or statement is true if it fits consistently within a comprehensive, logically coherent system of beliefs",
+          "Truth matches physical facts",
+          "Truth is whatever works practically",
+          "Truth is popular opinion"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Correspondence Theory of Truth' (Aristotle, Russell)?",
+        "a": "A statement is true if and only if it corresponds to or accurately describes actual facts/reality",
+        "o": [
+          "A statement is true if and only if it corresponds to or accurately describes actual facts/reality",
+          "Truth is pure imagination",
+          "Truth is whatever feels good",
+          "Truth is social agreement only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pragmatic Theory of Truth' (William James, C. S. Peirce)?",
+        "a": "A belief is true if it proves useful, successful, and verifiable in practical experience",
+        "o": [
+          "A belief is true if it proves useful, successful, and verifiable in practical experience",
+          "Truth never needs testing",
+          "Truth is only pure math",
+          "Truth is impossible"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Being and Time' (1927), a landmark work of Existential Phenomenology?",
+        "a": "Martin Heidegger",
+        "o": [
+          "Martin Heidegger",
+          "Jean-Paul Sartre",
+          "Albert Camus",
+          "Edmund Husserl"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Myth of Sisyphus' (1942), exploring the philosophy of the 'Absurd'?",
+        "a": "Albert Camus",
+        "o": [
+          "Albert Camus",
+          "Jean-Paul Sartre",
+          "Friedrich Nietzsche",
+          "Soren Kierkegaard"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Always choose the most complex theory",
           "Reject all explanations",
           "A mathematical formula"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is considered the 'Father of Existentialism' (19th-century Danish philosopher)?",
+        "a": "Soren Kierkegaard",
+        "o": [
+          "Soren Kierkegaard",
+          "Jean-Paul Sartre",
+          "Immanuel Kant",
+          "David Hume"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Tabula Rasa' in everyday educational terms?",
+        "a": "The idea that humans learn everything from experience and environment rather than being born with fixed knowledge",
+        "o": [
+          "The idea that humans learn everything from experience and environment rather than being born with fixed knowledge",
+          "A type of chalkboard",
+          "Genetic destiny",
+          "Innate genius"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Philosophy of Science' concerned with?",
+        "a": "Examining the foundations, methods, assumptions, and reliability of scientific knowledge",
+        "o": [
+          "Examining the foundations, methods, assumptions, and reliability of scientific knowledge",
+          "Doing lab chemistry",
+          "Building rockets",
+          "Teaching arithmetic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the concept of 'Paradigm Shift' in 'The Structure of Scientific Revolutions' (1962)?",
+        "a": "Thomas Kuhn",
+        "o": [
+          "Thomas Kuhn",
+          "Karl Popper",
+          "Isaac Newton",
+          "Albert Einstein"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Thought Experiment' in Philosophy (e.g., Trolley Problem, Ship of Theseus)?",
+        "a": "Using an imaginary scenario to test philosophical concepts, moral intuitions, or logical consequences",
+        "o": [
+          "Using an imaginary scenario to test philosophical concepts, moral intuitions, or logical consequences",
+          "A lab test on rats",
+          "A written school exam",
+          "Daydreaming randomly"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "p • q; therefore q"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Symbolic Logic, what is 'Constructive Dilemma' (CD)?",
+        "a": "(p ⊃ q) • (r ⊃ s); p v r; therefore q v s",
+        "o": [
+          "(p ⊃ q) • (r ⊃ s); p v r; therefore q v s",
+          "p ⊃ q; p; therefore q",
+          "p v q; ~p; therefore q",
+          "p • q; therefore p"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Symbolic Logic, what is 'Double Negation' (DN)?",
+        "a": "p ≡ ~~p",
+        "o": [
+          "p ≡ ~~p",
+          "p ≡ ~p",
+          "p v ~p ≡ False",
+          "p • ~p ≡ True"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Symbolic Logic, what is the 'Law of Excluded Middle'?",
+        "a": "Every proposition is either True or False (p v ~p); there is no third middle truth value",
+        "o": [
+          "Every proposition is either True or False (p v ~p); there is no third middle truth value",
+          "Every proposition is both true and false",
+          "Middle term must be distributed",
+          "Conclusions must be short"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Symbolic Logic, what is the 'Law of Non-Contradiction'?",
+        "a": "A proposition cannot be both True and False at the same time in the same respect (~(p • ~p))",
+        "o": [
+          "A proposition cannot be both True and False at the same time in the same respect (~(p • ~p))",
+          "Everything contradicts itself",
+          "Two premises must be negative",
+          "All arguments are valid"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Contingent Statement' in Symbolic Logic?",
+        "a": "A statement that is True under some truth-value assignments and False under others (neither a tautology nor a contradiction)",
+        "o": [
+          "A statement that is True under some truth-value assignments and False under others (neither a tautology nor a contradiction)",
+          "Always True",
+          "Always False",
+          "Invalid inference"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Checking sources"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Aristotelian Logic, what is 'Obversion' in Immediate Inference?",
+        "a": "Changing the quality (affirmative/negative) of a proposition and replacing the predicate with its term-complement",
+        "o": [
+          "Changing the quality (affirmative/negative) of a proposition and replacing the predicate with its term-complement",
+          "Swapping subject and predicate",
+          "Dropping the quantifier",
+          "Reversing the conclusion"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Aristotelian Logic, what is the 'Fallacy of Four Terms' (Quaternio Terminorum)?",
+        "a": "A syllogism that illegitimately contains four terms instead of three (often due to an ambiguous word)",
+        "o": [
+          "A syllogism that illegitimately contains four terms instead of three (often due to an ambiguous word)",
+          "Having four premises",
+          "Having two conclusions",
+          "Using Venn diagrams"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Mill's Method of Agreement' in Inductive Logic?",
+        "a": "If two or more instances of a phenomenon share only ONE common circumstance, that circumstance is likely the cause",
+        "o": [
+          "If two or more instances of a phenomenon share only ONE common circumstance, that circumstance is likely the cause",
+          "Comparing differences only",
+          "Eliminating all factors",
+          "Deductive proof"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Mill's Method of Difference'?",
+        "a": "If an instance where a phenomenon occurs and one where it does not differ in only ONE circumstance, that circumstance is the cause",
+        "o": [
+          "If an instance where a phenomenon occurs and one where it does not differ in only ONE circumstance, that circumstance is the cause",
+          "Finding one similarity",
+          "Measuring variations",
+          "Guessing causes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Appeal to Emotion / Pity' (Ad Misericordiam) fallacy?",
+        "a": "Attempting to win an argument by evoking sympathy or pity rather than presenting relevant evidence",
+        "o": [
+          "Attempting to win an argument by evoking sympathy or pity rather than presenting relevant evidence",
+          "Showing genuine empathy",
+          "Giving charity",
+          "Presenting facts"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Drawing maps",
           "Measuring temperature",
           "Calculating interest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tu Quoque' ('You Too') fallacy?",
+        "a": "Dismissing someone's argument by accusing them of hypocrisy rather than addressing the actual truth of their claim",
+        "o": [
+          "Dismissing someone's argument by accusing them of hypocrisy rather than addressing the actual truth of their claim",
+          "Agreeing with a friend",
+          "Citing a law",
+          "Providing counter-data"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Non Sequitur' in logic?",
+        "a": "A conclusion that does not logically follow from the premises",
+        "o": [
+          "A conclusion that does not logically follow from the premises",
+          "A valid syllogism",
+          "A scientific law",
+          "A rhetorical question"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Burden of Proof' in debate and critical thinking?",
+        "a": "The obligation on the person making a claim to provide sufficient evidence to support it",
+        "o": [
+          "The obligation on the person making a claim to provide sufficient evidence to support it",
+          "Proving everything false",
+          "Winning by shouting",
+          "Ignoring questions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Analogical Reasoning'?",
+        "a": "Drawing a conclusion about one thing based on its relevant similarities to another known thing",
+        "o": [
+          "Drawing a conclusion about one thing based on its relevant similarities to another known thing",
+          "Pure mathematical proof",
+          "Random guessing",
+          "Circular logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cognitive Bias'?",
+        "a": "A systematic pattern of deviation from rationality in judgment and decision-making",
+        "o": [
+          "A systematic pattern of deviation from rationality in judgment and decision-making",
+          "High IQ",
+          "Good memory",
+          "Logical validity"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Political conquest"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Prima Facie Duties' (W. D. Ross: fidelity, reparation, gratitude, justice, beneficence, self-improvement, non-maleficence)?",
+        "a": "Moral duties that are binding unless overridden by a stronger conflicting moral duty in a specific situation",
+        "o": [
+          "Moral duties that are binding unless overridden by a stronger conflicting moral duty in a specific situation",
+          "Absolute duties with zero exceptions",
+          "Legal traffic rules",
+          "Optional hobbies"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Ethics of Care' (Carol Gilligan, Nel Noddings)?",
+        "a": "A feminist ethical framework emphasizing interpersonal relationships, empathy, responsiveness, and caring for vulnerable others",
+        "o": [
+          "A feminist ethical framework emphasizing interpersonal relationships, empathy, responsiveness, and caring for vulnerable others",
+          "Pure abstract justice rules",
+          "Utilitarian math",
+          "Egoism"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Divine Command Theory' in Ethics?",
+        "a": "The view that an action is morally right simply because God commands it",
+        "o": [
+          "The view that an action is morally right simply because God commands it",
+          "Morality is based on human reason alone",
+          "Morality is based on pleasure",
+          "Morality is relative to culture"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Euthyphro Dilemma' (Plato)?",
+        "a": "Is an action morally good because the gods command it, or do the gods command it because it is intrinsically good?",
+        "o": [
+          "Is an action morally good because the gods command it, or do the gods command it because it is intrinsically good?",
+          "Does God exist?",
+          "Is the soul immortal?",
+          "What is beauty?"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Hedonism' in Ethical Theory?",
+        "a": "The view that pleasure (or avoidance of pain) is the highest intrinsic good",
+        "o": [
+          "The view that pleasure (or avoidance of pain) is the highest intrinsic good",
+          "Duty is the highest good",
+          "Suffering is good",
+          "Wealth is the only good"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Strict legalism"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Medical Confidentiality' in Bioethics?",
+        "a": "The ethical and legal duty of healthcare professionals to keep a patient's medical information private",
+        "o": [
+          "The ethical and legal duty of healthcare professionals to keep a patient's medical information private",
+          "Sharing patient files online",
+          "Free treatment",
+          "Hospital advertising"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sustainable Ethics' (Intergenerational Justice)?",
+        "a": "The moral duty of the present generation to preserve natural resources and a healthy planet for future generations",
+        "o": [
+          "The moral duty of the present generation to preserve natural resources and a healthy planet for future generations",
+          "Using all oil today",
+          "Ignoring climate change",
+          "Short-term profit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gandhi's Seven Social Sins' (e.g., Wealth without Work, Knowledge without Character, Science without Humanity)?",
+        "a": "A moral warning against separating power, wealth, politics, or science from ethical character",
+        "o": [
+          "A moral warning against separating power, wealth, politics, or science from ethical character",
+          "Seven criminal laws",
+          "Seven religious rituals",
+          "Seven economic taxes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Surrogacy' and 'Cloning' debated under in modern Applied Ethics?",
+        "a": "Bioethics (Reproductive & Genetic Ethics)",
+        "o": [
+          "Bioethics (Reproductive & Genetic Ethics)",
+          "Media Ethics",
+          "Corporate Ethics",
+          "Sports Ethics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Restorative Justice'?",
+        "a": "An approach to justice focusing on repairing the harm caused by crime through dialogue, accountability, and healing between victim and offender",
+        "o": [
+          "An approach to justice focusing on repairing the harm caused by crime through dialogue, accountability, and healing between victim and offender",
+          "Harsh solitary confinement",
+          "Capital punishment",
+          "Ignoring victims"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Sharing passwords publicly",
           "Free Wi-Fi",
           "Posting daily photos"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Academic Integrity'?",
+        "a": "Upholding honesty, trust, fairness, original work, and proper citation in research and studies",
+        "o": [
+          "Upholding honesty, trust, fairness, original work, and proper citation in research and studies",
+          "Copying assignments",
+          "Memorizing answers",
+          "Skipping classes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tolerance' in pluralistic ethics?",
+        "a": "Respecting and allowing the peaceful coexistence of beliefs, practices, and opinions different from one's own",
+        "o": [
+          "Respecting and allowing the peaceful coexistence of beliefs, practices, and opinions different from one's own",
+          "Agreeing with everything blindly",
+          "Forcing uniformity",
+          "Ignoring injustice"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Civic Virtue'?",
+        "a": "Habits and attitudes of responsible citizenship, such as honesty, public service, lawfulness, and community care",
+        "o": [
+          "Habits and attitudes of responsible citizenship, such as honesty, public service, lawfulness, and community care",
+          "Personal wealth",
+          "Political power",
+          "Private luxury"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ethical Consumerism'?",
+        "a": "Buying products and services that are produced fairly, sustainably, and without exploiting workers or harming the environment",
+        "o": [
+          "Buying products and services that are produced fairly, sustainably, and without exploiting workers or harming the environment",
+          "Buying the cheapest item always",
+          "Shopping daily",
+          "Buying luxury brands only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Digital Footprint Ethics'?",
+        "a": "Being mindful and responsible about what we post, share, and leave behind online, respecting ourselves and others",
+        "o": [
+          "Being mindful and responsible about what we post, share, and leave behind online, respecting ourselves and others",
+          "Walking with a smartwatch",
+          "Buying new phones",
+          "Deleting browser history only"
         ],
         "diff": "easy"
       }
