@@ -166,6 +166,61 @@
           "Aldhelm"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which character in Chaucer's 'Canterbury Tales' is famous for having had five husbands?",
+        "a": "The Wife of Bath",
+        "o": [
+          "The Wife of Bath",
+          "The Prioress",
+          "The Second Nun",
+          "Griselda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the Middle English poem 'Confessio Amantis'?",
+        "a": "John Gower",
+        "o": [
+          "John Gower",
+          "Geoffrey Chaucer",
+          "William Langland",
+          "Thomas Hoccleve"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which 14th-century alliterative romance features a mysterious green knight challenging King Arthur's court?",
+        "a": "Sir Gawain and the Green Knight",
+        "o": [
+          "Sir Gawain and the Green Knight",
+          "Beowulf",
+          "Troilus and Criseyde",
+          "The Owl and the Nightingale"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Old English poetry, what is a 'Kenning' (e.g., 'whale-road' for the sea)?",
+        "a": "A metaphorical compound expression",
+        "o": [
+          "A metaphorical compound expression",
+          "A rhyming couplet",
+          "A heroic speech",
+          "A religious hymn"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Anglo-Saxon scholar wrote 'Ecclesiastical History of the English People' (731 CE)?",
+        "a": "The Venerable Bede",
+        "o": [
+          "The Venerable Bede",
+          "King Alfred the Great",
+          "Caedmon",
+          "Alcuin"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -331,6 +386,61 @@
           "The tragic flaw of the hero",
           "The sudden reversal of fortune",
           "The comic relief scene"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Synecdoche' in literary devices?",
+        "a": "Using a part to represent the whole (e.g., 'all hands on deck')",
+        "o": [
+          "Using a part to represent the whole (e.g., 'all hands on deck')",
+          "Comparing two things using 'like'",
+          "Exaggeration",
+          "Imitating sounds"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Metonymy'?",
+        "a": "Substituting the name of a closely associated thing (e.g., 'The Crown' for the monarchy)",
+        "o": [
+          "Substituting the name of a closely associated thing (e.g., 'The Crown' for the monarchy)",
+          "Contradictory terms together",
+          "Repetition of initial consonants",
+          "Addressing an absent person"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In tragedy, what is 'Hamartia'?",
+        "a": "A tragic flaw or error in judgment that leads to the hero's downfall",
+        "o": [
+          "A tragic flaw or error in judgment that leads to the hero's downfall",
+          "The final happy resolution",
+          "The comic subplot",
+          "The chorus song"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is an 'Elegy'?",
+        "a": "A mournful poem, especially a lament for the dead",
+        "o": [
+          "A mournful poem, especially a lament for the dead",
+          "A humorous 5-line poem",
+          "A long narrative about a hero",
+          "A love sonnet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anaphora' in rhetoric?",
+        "a": "Repetition of a word or phrase at the beginning of successive clauses or lines",
+        "o": [
+          "Repetition of a word or phrase at the beginning of successive clauses or lines",
+          "Omission of conjunctions",
+          "Reversal of word order",
+          "A sudden pause in verse"
         ],
         "diff": "hard"
       }
@@ -500,6 +610,61 @@
           "The title of a book"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous comedy 'A Midsummer Night's Dream'?",
+        "a": "William Shakespeare",
+        "o": [
+          "William Shakespeare",
+          "Ben Jonson",
+          "Christopher Marlowe",
+          "Oscar Wilde"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the synonym of 'Resilient'?",
+        "a": "Strong and able to recover quickly",
+        "o": [
+          "Strong and able to recover quickly",
+          "Fragile",
+          "Weak",
+          "Angry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which tense is used in 'By next year, I will have graduated'?",
+        "a": "Future Perfect Tense",
+        "o": [
+          "Future Perfect Tense",
+          "Simple Future",
+          "Future Continuous",
+          "Present Perfect"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does the idiom 'Break a leg' mean?",
+        "a": "Good luck (especially before a performance)",
+        "o": [
+          "Good luck (especially before a performance)",
+          "To get injured",
+          "To run fast",
+          "To cancel a plan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In formal communication, what is 'Conciseness'?",
+        "a": "Expressing ideas clearly using the fewest necessary words",
+        "o": [
+          "Expressing ideas clearly using the fewest necessary words",
+          "Using very long paragraphs",
+          "Repeating the same point",
+          "Using slang words"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -669,6 +834,61 @@
           "Gabriel"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Shakespearean tragedy features the Moor of Venice and the villain Iago?",
+        "a": "Othello",
+        "o": [
+          "Othello",
+          "King Lear",
+          "Hamlet",
+          "Macbeth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Renaissance critical treatise 'An Apology for Poetry' (1595)?",
+        "a": "Sir Philip Sidney",
+        "o": [
+          "Sir Philip Sidney",
+          "Ben Jonson",
+          "John Dryden",
+          "Samuel Johnson"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Metaphysical poet wrote 'The Pulley' and 'Easter Wings'?",
+        "a": "George Herbert",
+        "o": [
+          "George Herbert",
+          "John Donne",
+          "Andrew Marvell",
+          "Henry Vaughan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the name of the pastoral elegy written by John Milton on the death of Edward King?",
+        "a": "Lycidas",
+        "o": [
+          "Lycidas",
+          "Adonais",
+          "Thyrsis",
+          "In Memoriam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Restoration playwright wrote 'The Country Wife'?",
+        "a": "William Wycherley",
+        "o": [
+          "William Wycherley",
+          "William Congreve",
+          "George Farquhar",
+          "John Vanbrugh"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "The Life of Jonathan Swift"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous 18th-century poem 'The Deserted Village'?",
+        "a": "Oliver Goldsmith",
+        "o": [
+          "Oliver Goldsmith",
+          "Thomas Gray",
+          "Alexander Pope",
+          "William Cowper"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which 18th-century writer authored 'The Castle of Otranto' (1764), the first Gothic novel?",
+        "a": "Horace Walpole",
+        "o": [
+          "Horace Walpole",
+          "Ann Radcliffe",
+          "Mary Shelley",
+          "Matthew Lewis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous mock-heroic satire 'The Dunciad'?",
+        "a": "Alexander Pope",
+        "o": [
+          "Alexander Pope",
+          "John Dryden",
+          "Jonathan Swift",
+          "Samuel Butler"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Scottish poet wrote 'Auld Lang Syne' and 'Tam o' Shanter'?",
+        "a": "Robert Burns",
+        "o": [
+          "Robert Burns",
+          "Walter Scott",
+          "James Thomson",
+          "Allan Ramsay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Lives of the Most Eminent English Poets' (1779–81)?",
+        "a": "Dr. Samuel Johnson",
+        "o": [
+          "Dr. Samuel Johnson",
+          "James Boswell",
+          "Joseph Addison",
+          "Edmund Burke"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Back Carbon Copy",
           "Basic Client Copy",
           "Bulk Central Copy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the novel 'Sense and Sensibility'?",
+        "a": "Jane Austen",
+        "o": [
+          "Jane Austen",
+          "Charlotte Bronte",
+          "George Eliot",
+          "Elizabeth Gaskell"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the passive voice of 'They built this bridge in 1990'?",
+        "a": "This bridge was built by them in 1990.",
+        "o": [
+          "This bridge was built by them in 1990.",
+          "This bridge is built by them in 1990.",
+          "This bridge has been built in 1990.",
+          "This bridge were built in 1990."
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'One-word substitution' for 'One who knows many languages'?",
+        "a": "Polyglot",
+        "o": [
+          "Polyglot",
+          "Monolingual",
+          "Philatelist",
+          "Omniscient"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which punctuation mark is used to join two closely related independent clauses without a conjunction?",
+        "a": "Semicolon (;)",
+        "o": [
+          "Semicolon (;)",
+          "Comma (,)",
+          "Apostrophe (')",
+          "Question mark (?)"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does the idiom 'Hit the nail on the head' mean?",
+        "a": "To describe or identify something with complete accuracy",
+        "o": [
+          "To describe or identify something with complete accuracy",
+          "To do carpentry work",
+          "To make a mistake",
+          "To get angry"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Leigh Hunt"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Romantic poem 'To a Skylark'?",
+        "a": "P. B. Shelley",
+        "o": [
+          "P. B. Shelley",
+          "John Keats",
+          "William Wordsworth",
+          "Lord Byron"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Romantic poet wrote 'La Belle Dame sans Merci'?",
+        "a": "John Keats",
+        "o": [
+          "John Keats",
+          "S. T. Coleridge",
+          "William Blake",
+          "P. B. Shelley"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the Romantic satirical epic 'Don Juan'?",
+        "a": "Lord Byron",
+        "o": [
+          "Lord Byron",
+          "P. B. Shelley",
+          "William Wordsworth",
+          "Robert Southey"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Romantic essayist wrote 'Confessions of an English Opium-Eater'?",
+        "a": "Thomas De Quincey",
+        "o": [
+          "Thomas De Quincey",
+          "Charles Lamb",
+          "William Hazlitt",
+          "Leigh Hunt"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Vindication of the Rights of Woman' (1792)?",
+        "a": "Mary Wollstonecraft",
+        "o": [
+          "Mary Wollstonecraft",
+          "Mary Shelley",
+          "Jane Austen",
+          "Hannah More"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1337,6 +1722,61 @@
           "Thomas Carlyle",
           "John Ruskin",
           "Charles Darwin"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Victorian novel 'David Copperfield'?",
+        "a": "Charles Dickens",
+        "o": [
+          "Charles Dickens",
+          "Thomas Hardy",
+          "William Thackeray",
+          "Anthony Trollope"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian poet wrote 'Ulysses' and 'The Lady of Shalott'?",
+        "a": "Alfred, Lord Tennyson",
+        "o": [
+          "Alfred, Lord Tennyson",
+          "Robert Browning",
+          "Matthew Arnold",
+          "Christina Rossetti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Victorian poem 'Goblin Market'?",
+        "a": "Christina Rossetti",
+        "o": [
+          "Christina Rossetti",
+          "Elizabeth Barrett Browning",
+          "Emily Bronte",
+          "George Eliot"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who authored 'The Picture of Dorian Gray' (1890)?",
+        "a": "Oscar Wilde",
+        "o": [
+          "Oscar Wilde",
+          "Robert Louis Stevenson",
+          "Bram Stoker",
+          "H. G. Wells"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian critic wrote 'Modern Painters' and 'Unto This Last'?",
+        "a": "John Ruskin",
+        "o": [
+          "John Ruskin",
+          "Matthew Arnold",
+          "Thomas Carlyle",
+          "Walter Pater"
         ],
         "diff": "hard"
       }
@@ -1506,6 +1946,61 @@
           "IEEE Style"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Indian English novel 'Clear Light of Day'?",
+        "a": "Anita Desai",
+        "o": [
+          "Anita Desai",
+          "Kiran Desai",
+          "Arundhati Roy",
+          "Shashi Deshpande"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who authored the famous collection of short stories 'Interpreter of Maladies' (Pulitzer Prize)?",
+        "a": "Jhumpa Lahiri",
+        "o": [
+          "Jhumpa Lahiri",
+          "Chitra Banerjee Divakaruni",
+          "Arundhati Roy",
+          "Bharati Mukherjee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the plural form of 'Phenomenon'?",
+        "a": "Phenomena",
+        "o": [
+          "Phenomena",
+          "Phenomenons",
+          "Phenomenas",
+          "Phenomeni"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which word is an example of an 'Oxymoron'?",
+        "a": "Bittersweet",
+        "o": [
+          "Bittersweet",
+          "Sunlight",
+          "Quickly",
+          "Happiness"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In academic writing, what is a 'Bibliography'?",
+        "a": "A list of all sources consulted or cited in a research work",
+        "o": [
+          "A list of all sources consulted or cited in a research work",
+          "A short biography of the author",
+          "The table of contents",
+          "The preface"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1675,6 +2170,61 @@
           "Kate Millett"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote the Modernist novel 'To the Lighthouse'?",
+        "a": "Virginia Woolf",
+        "o": [
+          "Virginia Woolf",
+          "James Joyce",
+          "D. H. Lawrence",
+          "E. M. Forster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Modernist poet wrote 'The Love Song of J. Alfred Prufrock'?",
+        "a": "T. S. Eliot",
+        "o": [
+          "T. S. Eliot",
+          "W. B. Yeats",
+          "Ezra Pound",
+          "W. H. Auden"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Theatre of the Absurd play 'The Birthday Party'?",
+        "a": "Harold Pinter",
+        "o": [
+          "Harold Pinter",
+          "Samuel Beckett",
+          "John Osborne",
+          "Tom Stoppard"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which literary theorist wrote 'Discipline and Punish' and introduced 'Discourse' and 'Panopticon'?",
+        "a": "Michel Foucault",
+        "o": [
+          "Michel Foucault",
+          "Jacques Derrida",
+          "Roland Barthes",
+          "Louis Althusser"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Wretched of the Earth' (1961), a key text of decolonization?",
+        "a": "Frantz Fanon",
+        "o": [
+          "Frantz Fanon",
+          "Edward Said",
+          "Homi Bhabha",
+          "Ngugi wa Thiong'o"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Frantz Fanon"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the American classic 'The Grapes of Wrath'?",
+        "a": "John Steinbeck",
+        "o": [
+          "John Steinbeck",
+          "Ernest Hemingway",
+          "William Faulkner",
+          "F. Scott Fitzgerald"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which American poet wrote 'Leaves of Grass'?",
+        "a": "Walt Whitman",
+        "o": [
+          "Walt Whitman",
+          "Robert Frost",
+          "Emily Dickinson",
+          "Edgar Allan Poe"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Indian English play 'Tughlaq'?",
+        "a": "Girish Karnad",
+        "o": [
+          "Girish Karnad",
+          "Vijay Tendulkar",
+          "Mahesh Dattani",
+          "Badal Sircar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Indian English play 'Silence! The Court is in Session'?",
+        "a": "Vijay Tendulkar",
+        "o": [
+          "Vijay Tendulkar",
+          "Girish Karnad",
+          "Habib Tanvir",
+          "Mahesh Dattani"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the feminist critical work 'A Literature of Their Own' and coined 'Gynocriticism'?",
+        "a": "Elaine Showalter",
+        "o": [
+          "Elaine Showalter",
+          "Sandra Gilbert",
+          "Susan Gubar",
+          "Julia Kristeva"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "A letter of resignation",
           "A recommendation from a teacher",
           "A company invoice"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the novel 'Lord of the Flies'?",
+        "a": "William Golding",
+        "o": [
+          "William Golding",
+          "George Orwell",
+          "Aldous Huxley",
+          "J. R. R. Tolkien"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'N.B.' stand for at the end of a notice or note?",
+        "a": "Nota Bene (Note well)",
+        "o": [
+          "Nota Bene (Note well)",
+          "New Beginning",
+          "No Business",
+          "Next Book"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the antonym of 'Ambiguous'?",
+        "a": "Clear / Unambiguous",
+        "o": [
+          "Clear / Unambiguous",
+          "Vague",
+          "Confusing",
+          "Doubtful"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In workplace communication, what is 'Minutes of a Meeting'?",
+        "a": "An official written record of discussions and decisions made during a meeting",
+        "o": [
+          "An official written record of discussions and decisions made during a meeting",
+          "The duration of the meeting",
+          "The invitation email",
+          "The attendance sheet only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Skimming' in reading skills?",
+        "a": "Reading quickly to get the general overview or main idea of a text",
+        "o": [
+          "Reading quickly to get the general overview or main idea of a text",
+          "Reading every word slowly",
+          "Memorizing a poem",
+          "Checking spelling errors"
         ],
         "diff": "easy"
       }

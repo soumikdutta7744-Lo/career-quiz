@@ -166,6 +166,61 @@
           "Dholavira"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Indus Valley site is famous for the bronze statue of the 'Dancing Girl'?",
+        "a": "Mohenjo-daro",
+        "o": [
+          "Mohenjo-daro",
+          "Harappa",
+          "Lothal",
+          "Kalibangan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site had no citadel (fortified upper town)?",
+        "a": "Chanhudaro",
+        "o": [
+          "Chanhudaro",
+          "Harappa",
+          "Mohenjo-daro",
+          "Dholavira"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which Vedic assembly was a council of elders and elites?",
+        "a": "Sabha",
+        "o": [
+          "Sabha",
+          "Samiti",
+          "Vidatha",
+          "Gana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Nanda Dynasty of Magadha?",
+        "a": "Mahapadma Nanda",
+        "o": [
+          "Mahapadma Nanda",
+          "Dhana Nanda",
+          "Bimbisara",
+          "Shishunaga"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Where was the First Buddhist Council held shortly after Buddha's death?",
+        "a": "Rajagriha (Sattaparni Cave)",
+        "o": [
+          "Rajagriha (Sattaparni Cave)",
+          "Vaishali",
+          "Pataliputra",
+          "Kundalvana (Kashmir)"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Harshavardhana"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Where was the Third Buddhist Council held under the patronage of Emperor Ashoka?",
+        "a": "Pataliputra",
+        "o": [
+          "Pataliputra",
+          "Rajagriha",
+          "Vaishali",
+          "Kashmir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Greek ambassador was sent by Seleucus Nicator to Chandragupta Maurya's court?",
+        "a": "Megasthenes",
+        "o": [
+          "Megasthenes",
+          "Deimachus",
+          "Dionysius",
+          "Heliodorus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the author of the famous Tamil Sangam epic 'Silappadikaram'?",
+        "a": "Ilango Adigal",
+        "o": [
+          "Ilango Adigal",
+          "Sattanar",
+          "Tiruvalluvar",
+          "Tolkappiyar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Gupta ruler founded the Nalanda Mahavihara (University)?",
+        "a": "Kumaragupta I",
+        "o": [
+          "Kumaragupta I",
+          "Chandragupta I",
+          "Samudragupta",
+          "Skandagupta"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous rock-cut caves in Maharashtra were patronized largely by the Vakatakas and Guptas?",
+        "a": "Ajanta Caves",
+        "o": [
+          "Ajanta Caves",
+          "Elephanta Caves",
+          "Barabar Caves",
+          "Udayagiri Caves"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -500,6 +610,61 @@
           "Kirtivarman"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who was the 1st Tirthankara of Jainism?",
+        "a": "Rishabhanatha (Adinatha)",
+        "o": [
+          "Rishabhanatha (Adinatha)",
+          "Parshvanatha",
+          "Mahavira",
+          "Neminatha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian king is famous for the 'Hathigumpha Inscription' in Odisha?",
+        "a": "Kharavela (of Kalinga)",
+        "o": [
+          "Kharavela (of Kalinga)",
+          "Ashoka",
+          "Samudragupta",
+          "Rudradaman I"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Harshacharita' and was the court poet of Harshavardhana?",
+        "a": "Banabhatta",
+        "o": [
+          "Banabhatta",
+          "Kalidasa",
+          "Harisena",
+          "Ravikirti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Chola king led a famous naval expedition to Srivijaya (Southeast Asia) and earned the title 'Gangaikonda'?",
+        "a": "Rajendra Chola I",
+        "o": [
+          "Rajendra Chola I",
+          "Rajaraja Chola I",
+          "Karikala Chola",
+          "Kulottunga I"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Where is the famous Sun Temple of Konark located?",
+        "a": "Odisha",
+        "o": [
+          "Odisha",
+          "West Bengal",
+          "Tamil Nadu",
+          "Gujarat"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -669,6 +834,61 @@
           "Firoz Shah Tughlaq"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who was the author of 'Ramacharitam', describing the Kaivarta rebellion during the Pala period?",
+        "a": "Sandhyakar Nandi",
+        "o": [
+          "Sandhyakar Nandi",
+          "Jayadeva",
+          "Dhoyi",
+          "Jimutavahana"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Dayabhaga', the influential legal treatise on inheritance in Bengal?",
+        "a": "Jimutavahana",
+        "o": [
+          "Jimutavahana",
+          "Vijnaneshwara",
+          "Manu",
+          "Raghunandana"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who completed the construction of the Qutb Minar in Delhi?",
+        "a": "Iltutmish",
+        "o": [
+          "Iltutmish",
+          "Qutb-ud-din Aibak",
+          "Alauddin Khalji",
+          "Balban"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Delhi Sultan established the 'Diwan-i-Khairat' (charity department) and built many canals?",
+        "a": "Firoz Shah Tughlaq",
+        "o": [
+          "Firoz Shah Tughlaq",
+          "Muhammad bin Tughlaq",
+          "Alauddin Khalji",
+          "Sikandar Lodi"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the city of Agra in 1504?",
+        "a": "Sikandar Lodi",
+        "o": [
+          "Sikandar Lodi",
+          "Bahlul Lodi",
+          "Ibrahim Lodi",
+          "Babur"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Zeb-un-Nissa"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who built the 'Buland Darwaza' at Fatehpur Sikri to commemorate his Gujarat victory?",
+        "a": "Akbar",
+        "o": [
+          "Akbar",
+          "Shah Jahan",
+          "Jahangir",
+          "Humayun"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal emperor's reign is considered the Golden Age of Mughal Painting?",
+        "a": "Jahangir",
+        "o": [
+          "Jahangir",
+          "Akbar",
+          "Shah Jahan",
+          "Aurangzeb"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the last powerful Mughal emperor, known as 'Alamgir'?",
+        "a": "Aurangzeb",
+        "o": [
+          "Aurangzeb",
+          "Shah Jahan",
+          "Bahadur Shah I",
+          "Bahadur Shah Zafar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal prince translated the Upanishads into Persian ('Sirr-i-Akbar')?",
+        "a": "Dara Shikoh",
+        "o": [
+          "Dara Shikoh",
+          "Aurangzeb",
+          "Murad Bakhsh",
+          "Shah Shuja"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the famous musician in Akbar's court (one of the Navaratnas)?",
+        "a": "Mian Tansen",
+        "o": [
+          "Mian Tansen",
+          "Birbal",
+          "Faizi",
+          "Todar Mal"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1003,6 +1278,61 @@
           "1510"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Moroccan traveller visited India during the reign of Muhammad bin Tughlaq and wrote 'Rihla'?",
+        "a": "Ibn Battuta",
+        "o": [
+          "Ibn Battuta",
+          "Marco Polo",
+          "Al-Biruni",
+          "Nicolo Conti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Kitab-ul-Hind' (Tahqiq-i-Hind), a detailed account of 11th-century India?",
+        "a": "Al-Biruni",
+        "o": [
+          "Al-Biruni",
+          "Ibn Battuta",
+          "Firdausi",
+          "Amir Khusrau"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is called the 'Parrot of India' (Tuti-i-Hind) and pioneered Qawwali and Khari Boli poetry?",
+        "a": "Amir Khusrau",
+        "o": [
+          "Amir Khusrau",
+          "Kabir",
+          "Mirza Ghalib",
+          "Abul Fazl"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the Maratha Prime Minister (Peshwa) who expanded Maratha power across North India?",
+        "a": "Baji Rao I",
+        "o": [
+          "Baji Rao I",
+          "Balaji Vishwanath",
+          "Madhavrao I",
+          "Nana Saheb"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did the Portuguese capture Goa under Afonso de Albuquerque?",
+        "a": "1510",
+        "o": [
+          "1510",
+          "1498",
+          "1526",
+          "1600"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1172,6 +1502,61 @@
           "Kunwar Singh"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In which year was the East India Company granted the 'Diwani' (revenue collection rights) of Bengal, Bihar, and Orissa?",
+        "a": "1765",
+        "o": [
+          "1765",
+          "1757",
+          "1764",
+          "1773"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who abolished the Dual Government in Bengal in 1772?",
+        "a": "Warren Hastings",
+        "o": [
+          "Warren Hastings",
+          "Robert Clive",
+          "Lord Cornwallis",
+          "Lord Wellesley"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Act ended the East India Company's trade monopoly in India (except tea and China trade)?",
+        "a": "Charter Act of 1813",
+        "o": [
+          "Charter Act of 1813",
+          "Regulating Act 1773",
+          "Charter Act of 1833",
+          "Charter Act of 1853"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who led the Revolt of 1857 in Bihar (Jagdishpur)?",
+        "a": "Kunwar Singh",
+        "o": [
+          "Kunwar Singh",
+          "Tantia Tope",
+          "Nana Saheb",
+          "Khan Bahadur Khan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Act transferred the governance of India from the East India Company directly to the British Crown?",
+        "a": "Government of India Act, 1858",
+        "o": [
+          "Government of India Act, 1858",
+          "Indian Councils Act, 1861",
+          "Charter Act, 1853",
+          "Morley-Minto Reforms, 1909"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Aruna Asaf Ali"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Prarthana Samaj' in Bombay in 1867?",
+        "a": "Atmaram Pandurang",
+        "o": [
+          "Atmaram Pandurang",
+          "M. G. Ranade",
+          "R. G. Bhandarkar",
+          "Jyotirao Phule"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Theosophical Society' in New York (1875), later headquartered at Adyar, Madras?",
+        "a": "Madame Blavatsky and Colonel Olcott",
+        "o": [
+          "Madame Blavatsky and Colonel Olcott",
+          "Annie Besant",
+          "A. O. Hume",
+          "Swami Dayananda"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was known as the 'Grand Old Man of India'?",
+        "a": "Dadabhai Naoroji",
+        "o": [
+          "Dadabhai Naoroji",
+          "Gopal Krishna Gokhale",
+          "Surendranath Banerjee",
+          "Bal Gangadhar Tilak"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the political guru of Mahatma Gandhi?",
+        "a": "Gopal Krishna Gokhale",
+        "o": [
+          "Gopal Krishna Gokhale",
+          "Bal Gangadhar Tilak",
+          "Dadabhai Naoroji",
+          "Lala Lajpat Rai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Ilbert Bill' controversy raised during Lord Ripon's tenure?",
+        "a": "1883",
+        "o": [
+          "1883",
+          "1878",
+          "1885",
+          "1892"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1506,6 +1946,61 @@
           "Simon Commission Protest"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In which year did the 'Surat Split' divide the Indian National Congress into Moderates and Extremists?",
+        "a": "1907",
+        "o": [
+          "1907",
+          "1905",
+          "1911",
+          "1916"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Lucknow Pact' signed between the Congress and the Muslim League?",
+        "a": "1916",
+        "o": [
+          "1916",
+          "1909",
+          "1919",
+          "1920"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which British commission arrived in India in 1928 with no Indian members, sparking 'Go Back' protests?",
+        "a": "Simon Commission",
+        "o": [
+          "Simon Commission",
+          "Cripps Mission",
+          "Cabinet Mission",
+          "Hunter Commission"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "At which Congress session (1929) was 'Purna Swaraj' (Complete Independence) declared as the goal?",
+        "a": "Lahore Session (President: Jawaharlal Nehru)",
+        "o": [
+          "Lahore Session (President: Jawaharlal Nehru)",
+          "Calcutta Session",
+          "Karachi Session",
+          "Haripura Session"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman martyr of the Indian independence movement in Bengal (Pahartali European Club attack, 1932)?",
+        "a": "Pritilata Waddedar",
+        "o": [
+          "Pritilata Waddedar",
+          "Kalpana Datta",
+          "Bina Das",
+          "Matangini Hazra"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1675,6 +2170,61 @@
           "German blitzkrieg"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Social Contract' (1762), which inspired the French Revolution?",
+        "a": "Jean-Jacques Rousseau",
+        "o": [
+          "Jean-Jacques Rousseau",
+          "Voltaire",
+          "Montesquieu",
+          "John Locke"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which philosopher proposed the 'Separation of Powers' in 'The Spirit of the Laws'?",
+        "a": "Montesquieu",
+        "o": [
+          "Montesquieu",
+          "Rousseau",
+          "Voltaire",
+          "Thomas Hobbes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the Fascist dictator of Italy during World War II?",
+        "a": "Benito Mussolini",
+        "o": [
+          "Benito Mussolini",
+          "Adolf Hitler",
+          "Francisco Franco",
+          "Joseph Stalin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which military alliance was formed by the USA and Western European nations in 1949?",
+        "a": "NATO (North Atlantic Treaty Organization)",
+        "o": [
+          "NATO (North Atlantic Treaty Organization)",
+          "Warsaw Pact",
+          "SEATO",
+          "CENTO"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Cuban Missile Crisis' (1962)?",
+        "a": "A 13-day Cold War nuclear standoff between the USA and USSR over missiles in Cuba",
+        "o": [
+          "A 13-day Cold War nuclear standoff between the USA and USSR over missiles in Cuba",
+          "A trade war in Europe",
+          "The fall of the Berlin Wall",
+          "The Korean War"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "73rd Amendment"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the first Education Minister of independent India?",
+        "a": "Maulana Abul Kalam Azad",
+        "o": [
+          "Maulana Abul Kalam Azad",
+          "Dr. S. Radhakrishnan",
+          "C. Rajagopalachari",
+          "B. R. Ambedkar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Green Revolution' initiated in India under M. S. Swaminathan's scientific leadership?",
+        "a": "Mid-1960s (1965–68)",
+        "o": [
+          "Mid-1960s (1965–68)",
+          "1951",
+          "1975",
+          "1991"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year were 14 major commercial banks nationalized in India?",
+        "a": "1969",
+        "o": [
+          "1969",
+          "1955",
+          "1975",
+          "1991"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did India launch its Economic Liberalization (LPG) reforms?",
+        "a": "1991",
+        "o": [
+          "1991",
+          "1985",
+          "1995",
+          "2000"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which state was the first to be formed on a linguistic basis in independent India (1953)?",
+        "a": "Andhra State (Andhra Pradesh)",
+        "o": [
+          "Andhra State (Andhra Pradesh)",
+          "Maharashtra",
+          "Gujarat",
+          "Tamil Nadu"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2009,6 +2614,61 @@
           "1984"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who invented the Printing Press with movable metal type in Europe around 1440?",
+        "a": "Johannes Gutenberg",
+        "o": [
+          "Johannes Gutenberg",
+          "James Watt",
+          "Galileo Galilei",
+          "Isaac Newton"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did humans first land on the Moon (Apollo 11)?",
+        "a": "1969",
+        "o": [
+          "1969",
+          "1961",
+          "1972",
+          "1957"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman Prime Minister in the world (Sri Lanka, 1960)?",
+        "a": "Sirimavo Bandaranaike",
+        "o": [
+          "Sirimavo Bandaranaike",
+          "Indira Gandhi",
+          "Margaret Thatcher",
+          "Golda Meir"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the 'World Trade Organization' (WTO) established?",
+        "a": "1995",
+        "o": [
+          "1995",
+          "1945",
+          "1991",
+          "2000"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which treaty in 1992 formally created the European Union (EU)?",
+        "a": "Maastricht Treaty",
+        "o": [
+          "Maastricht Treaty",
+          "Treaty of Versailles",
+          "Treaty of Rome",
+          "Lisbon Treaty"
+        ],
+        "diff": "hard"
       }
     ]
   }

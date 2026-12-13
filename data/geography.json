@@ -166,6 +166,61 @@
           "Mass Wasting"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which type of volcano has a broad, gently sloping dome formed by fluid basaltic lava (e.g., Mauna Loa)?",
+        "a": "Shield Volcano",
+        "o": [
+          "Shield Volcano",
+          "Composite Volcano",
+          "Cinder Cone",
+          "Caldera"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Rift Valley' (Graben) formed by?",
+        "a": "Tensional forces causing normal faulting and sinking of a block of crust",
+        "o": [
+          "Tensional forces causing normal faulting and sinking of a block of crust",
+          "River erosion",
+          "Glacial deposition",
+          "Wind abrasion"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Shale transforms into which metamorphic rock under pressure?",
+        "a": "Slate",
+        "o": [
+          "Slate",
+          "Marble",
+          "Quartzite",
+          "Basalt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Stalactites' and 'Stalagmites'?",
+        "a": "Karst (limestone) cave depositional landforms",
+        "o": [
+          "Karst (limestone) cave depositional landforms",
+          "Glacial landforms",
+          "Coastal landforms",
+          "Aeolian landforms"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Cycle of Erosion' alternative emphasizing slope replacement (parallel retreat)?",
+        "a": "Walther Penck",
+        "o": [
+          "Walther Penck",
+          "W. M. Davis",
+          "Alfred Wegener",
+          "Arthur Holmes"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Ocean depth"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is the boundary between the Troposphere and the Stratosphere called?",
+        "a": "Tropopause",
+        "o": [
+          "Tropopause",
+          "Stratopause",
+          "Mesopause",
+          "Ionopause"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Relative Humidity' expressed as?",
+        "a": "Percentage (%)",
+        "o": [
+          "Percentage (%)",
+          "Millibars",
+          "Degrees Celsius",
+          "Knots"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which type of rainfall occurs when moist air is forced to rise over a mountain barrier?",
+        "a": "Orographic (Relief) Rainfall",
+        "o": [
+          "Orographic (Relief) Rainfall",
+          "Convectional Rainfall",
+          "Cyclonic Rainfall",
+          "Frontal Rainfall"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Beaufort Scale' used to measure?",
+        "a": "Wind force / speed",
+        "o": [
+          "Wind force / speed",
+          "Earthquake magnitude",
+          "Mineral hardness",
+          "Ocean salinity"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Insolation' in climatology?",
+        "a": "Incoming Solar Radiation received by the Earth's surface",
+        "o": [
+          "Incoming Solar Radiation received by the Earth's surface",
+          "Heat radiated back by the Earth",
+          "Atmospheric pressure",
+          "Ocean evaporation"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Bakkhali",
           "Gangasagar",
           "Fraserganj"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many districts are currently in West Bengal?",
+        "a": "23",
+        "o": [
+          "23",
+          "19",
+          "20",
+          "25"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the newest district of West Bengal (carved out of Bardhaman / Darjeeling in 2017)?",
+        "a": "Paschim Bardhaman (along with Kalimpong & Jhargram in 2017)",
+        "o": [
+          "Paschim Bardhaman (along with Kalimpong & Jhargram in 2017)",
+          "Alipurduar",
+          "Dakshin Dinajpur",
+          "Purba Medinipur"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which river is the main distributary of the Ganga flowing through Kolkata?",
+        "a": "Hooghly (Bhagirathi-Hooghly)",
+        "o": [
+          "Hooghly (Bhagirathi-Hooghly)",
+          "Damodar",
+          "Teesta",
+          "Subarnarekha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Buxa Tiger Reserve' located in West Bengal?",
+        "a": "Alipurduar district",
+        "o": [
+          "Alipurduar district",
+          "Darjeeling district",
+          "South 24 Parganas",
+          "Bankura district"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which island in South 24 Parganas hosts the famous Gangasagar Mela?",
+        "a": "Sagar Island",
+        "o": [
+          "Sagar Island",
+          "Gosaba Island",
+          "Nayachar Island",
+          "Majuli Island"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Palk Strait"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which cold ocean current flows southward along the east coast of Canada?",
+        "a": "Labrador Current",
+        "o": [
+          "Labrador Current",
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Brazil Current"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Neap Tide'?",
+        "a": "A weak tide with minimum tidal range occurring at First and Third Quarter Moon",
+        "o": [
+          "A weak tide with minimum tidal range occurring at First and Third Quarter Moon",
+          "The highest tide of the year",
+          "A storm surge",
+          "A tsunami"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Continental Shelf'?",
+        "a": "The gently sloping, shallow submerged margin of a continent",
+        "o": [
+          "The gently sloping, shallow submerged margin of a continent",
+          "The deepest ocean trench",
+          "An underwater volcanic ridge",
+          "The abyssal plain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Koppen's climate classification, what does 'Cs' represent?",
+        "a": "Mediterranean Climate (dry summer)",
+        "o": [
+          "Mediterranean Climate (dry summer)",
+          "Tropical Rainforest",
+          "Tundra Climate",
+          "Hot Desert"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which strait connects the Mediterranean Sea to the Atlantic Ocean?",
+        "a": "Strait of Gibraltar",
+        "o": [
+          "Strait of Gibraltar",
+          "Strait of Hormuz",
+          "Bering Strait",
+          "Strait of Malacca"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Sinusoidal Projection"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Lines joining places of equal ocean salinity on a map are called:",
+        "a": "Isohalines",
+        "o": [
+          "Isohalines",
+          "Isobaths",
+          "Isobars",
+          "Isotherms"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Dot Map' best used to represent?",
+        "a": "Spatial distribution of population or discrete items",
+        "o": [
+          "Spatial distribution of population or discrete items",
+          "Elevation contours",
+          "Air pressure",
+          "Wind direction"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Hythergraph' used to show in Geography?",
+        "a": "Relationship between mean monthly temperature and rainfall",
+        "o": [
+          "Relationship between mean monthly temperature and rainfall",
+          "Population pyramid",
+          "River discharge",
+          "Soil profile"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In surveying, what is a 'Dumpy Level' used to measure?",
+        "a": "Differences in elevation (levelling)",
+        "o": [
+          "Differences in elevation (levelling)",
+          "Magnetic bearing",
+          "Wind speed",
+          "Horizontal distance only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the longitudinal extent of one standard time zone (1 hour difference)?",
+        "a": "15 degrees of longitude",
+        "o": [
+          "15 degrees of longitude",
+          "10 degrees",
+          "30 degrees",
+          "1 degree"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1003,6 +1278,61 @@
           "Bering Strait"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which longitude is the Standard Meridian of India (IST = UTC+5:30)?",
+        "a": "82°30' E (passing near Mirzapur, UP)",
+        "o": [
+          "82°30' E (passing near Mirzapur, UP)",
+          "80°00' E",
+          "90°00' E",
+          "75°30' E"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the oldest fold mountain range in India?",
+        "a": "Aravalli Range",
+        "o": [
+          "Aravalli Range",
+          "Himalayas",
+          "Western Ghats",
+          "Satpura Range"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which two major peninsular rivers of India flow westward into the Arabian Sea?",
+        "a": "Narmada and Tapi (Tapti)",
+        "o": [
+          "Narmada and Tapi (Tapti)",
+          "Godavari and Krishna",
+          "Mahanadi and Kaveri",
+          "Ganga and Yamuna"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is the largest producer of wheat?",
+        "a": "Uttar Pradesh",
+        "o": [
+          "Uttar Pradesh",
+          "Punjab",
+          "Haryana",
+          "Madhya Pradesh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Silent Valley National Park' located?",
+        "a": "Kerala",
+        "o": [
+          "Kerala",
+          "Tamil Nadu",
+          "Karnataka",
+          "Assam"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1172,6 +1502,61 @@
           "Alexander von Humboldt"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Multiple Nuclei Model' of urban land use (1945)?",
+        "a": "Chauncy Harris and Edward Ullman",
+        "o": [
+          "Chauncy Harris and Edward Ullman",
+          "Ernest Burgess",
+          "Homer Hoyt",
+          "Walter Christaller"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Heartland Theory' in Political Geography (1904)?",
+        "a": "Halford Mackinder",
+        "o": [
+          "Halford Mackinder",
+          "Nicholas Spykman",
+          "Friedrich Ratzel",
+          "Alfred Mahan"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Infant Mortality Rate (IMR)'?",
+        "a": "Number of deaths of infants under age 1 per 1,000 live births in a year",
+        "o": [
+          "Number of deaths of infants under age 1 per 1,000 live births in a year",
+          "Total deaths in a city",
+          "Birth rate per 100 people",
+          "Average life expectancy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Christaller's Central Place Theory, what is the 'Threshold Population'?",
+        "a": "The minimum number of people required to support a particular service or business",
+        "o": [
+          "The minimum number of people required to support a particular service or business",
+          "The maximum distance people travel",
+          "The total population of a country",
+          "The rural population only"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What does the 'Rank-Size Rule' (G. K. Zipf) describe?",
+        "a": "The inverse relationship between the rank of a city and its population size",
+        "o": [
+          "The inverse relationship between the rank of a city and its population size",
+          "The distance between two factories",
+          "The slope of a river",
+          "The birth rate of a country"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1337,6 +1722,61 @@
           "High death rate in old age",
           "Declining literacy rate",
           "Rapid rural migration"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Push Factor' in migration?",
+        "a": "Negative conditions (e.g., unemployment, drought) that force people to leave their home area",
+        "o": [
+          "Negative conditions (e.g., unemployment, drought) that force people to leave their home area",
+          "Better jobs in a new city",
+          "Good schools abroad",
+          "Pleasant climate elsewhere"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which economic sector includes retail trade, banking, transport, and healthcare?",
+        "a": "Tertiary Sector",
+        "o": [
+          "Tertiary Sector",
+          "Primary Sector",
+          "Secondary Sector",
+          "Agricultural Sector"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Life Expectancy at Birth'?",
+        "a": "The average number of years a newborn is expected to live",
+        "o": [
+          "The average number of years a newborn is expected to live",
+          "The maximum age any human has lived",
+          "The retirement age",
+          "The birth rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state has the highest sex ratio according to Census 2011?",
+        "a": "Kerala (1,084 females per 1,000 males)",
+        "o": [
+          "Kerala (1,084 females per 1,000 males)",
+          "Tamil Nadu",
+          "West Bengal",
+          "Goa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Megacity' as defined by the United Nations?",
+        "a": "A metropolitan area with a population of over 10 million people",
+        "o": [
+          "A metropolitan area with a population of over 10 million people",
+          "A city with over 1 lakh people",
+          "Any state capital",
+          "A city with over 1 million people"
         ],
         "diff": "medium"
       }
@@ -1506,6 +1946,61 @@
           "Central Railway"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which city is known as the 'Detroit of India' for its automobile industry?",
+        "a": "Chennai",
+        "o": [
+          "Chennai",
+          "Mumbai",
+          "Kolkata",
+          "Jaipur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Haldia Petrochemical' and port complex located?",
+        "a": "Purba Medinipur, West Bengal",
+        "o": [
+          "Purba Medinipur, West Bengal",
+          "South 24 Parganas",
+          "Howrah",
+          "Hooghly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is the largest producer of rubber?",
+        "a": "Kerala",
+        "o": [
+          "Kerala",
+          "Tamil Nadu",
+          "Tripura",
+          "Karnataka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which National Highway connects Kolkata to Delhi (part of Golden Quadrilateral)?",
+        "a": "NH 19 (old NH 2)",
+        "o": [
+          "NH 19 (old NH 2)",
+          "NH 44",
+          "NH 16",
+          "NH 12"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which is the longest National Highway in India (Srinagar to Kanyakumari)?",
+        "a": "NH 44",
+        "o": [
+          "NH 44",
+          "NH 19",
+          "NH 27",
+          "NH 16"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1675,6 +2170,61 @@
           "MS Excel"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Temporal Resolution' in Remote Sensing?",
+        "a": "How frequently a satellite revisits and captures data of the exact same location",
+        "o": [
+          "How frequently a satellite revisits and captures data of the exact same location",
+          "The size of each pixel",
+          "The number of color bands",
+          "The height of the satellite"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'DEM' in GIS?",
+        "a": "Digital Elevation Model (representing terrain surface height)",
+        "o": [
+          "Digital Elevation Model (representing terrain surface height)",
+          "Data Entry Module",
+          "Dynamic Earth Map",
+          "Direct Energy Measurement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which US satellite series has provided continuous Earth observation imagery since 1972?",
+        "a": "Landsat",
+        "o": [
+          "Landsat",
+          "Hubble",
+          "Voyager",
+          "Galileo"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Buffering' in GIS spatial analysis?",
+        "a": "Creating a zone of specified distance around a point, line, or polygon feature",
+        "o": [
+          "Creating a zone of specified distance around a point, line, or polygon feature",
+          "Deleting duplicate points",
+          "Changing map color",
+          "Printing a map"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'LIDAR' used for in modern geospatial mapping?",
+        "a": "Measuring precise distances and 3D terrain using laser pulses",
+        "o": [
+          "Measuring precise distances and 3D terrain using laser pulses",
+          "Measuring ocean salinity",
+          "Tracking radio waves",
+          "Forecasting earthquakes"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "1986"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Ex-situ Conservation'?",
+        "a": "Conserving species outside their natural habitats (e.g., zoos, botanical gardens, seed banks)",
+        "o": [
+          "Conserving species outside their natural habitats (e.g., zoos, botanical gardens, seed banks)",
+          "Protecting species inside a National Park",
+          "Planting trees in a forest",
+          "Protecting coral reefs in the ocean"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which international agreement of 1997 set binding greenhouse gas emission reduction targets for developed nations?",
+        "a": "Kyoto Protocol",
+        "o": [
+          "Kyoto Protocol",
+          "Montreal Protocol",
+          "Ramsar Convention",
+          "Basel Convention"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Biomagnification'?",
+        "a": "Increasing concentration of toxic substances (like DDT) at higher trophic levels in a food chain",
+        "o": [
+          "Increasing concentration of toxic substances (like DDT) at higher trophic levels in a food chain",
+          "Growth of large trees",
+          "Recycling of plastic",
+          "Increase in biodiversity"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which organization publishes the 'Red Data Book' of threatened species?",
+        "a": "IUCN (International Union for Conservation of Nature)",
+        "o": [
+          "IUCN (International Union for Conservation of Nature)",
+          "WWF",
+          "UNESCO",
+          "WHO"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Forest Conservation Act' enacted in India?",
+        "a": "1980",
+        "o": [
+          "1980",
+          "1972",
+          "1986",
+          "2002"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Fossilized footprints in coal",
           "The weight of coal mined in a year",
           "Forest area per person"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'E-waste'?",
+        "a": "Discarded electrical and electronic devices like old phones, computers, and batteries",
+        "o": [
+          "Discarded electrical and electronic devices like old phones, computers, and batteries",
+          "Organic kitchen waste",
+          "Agricultural crop residue",
+          "Paper waste"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which renewable energy source uses heat from inside the Earth?",
+        "a": "Geothermal Energy",
+        "o": [
+          "Geothermal Energy",
+          "Biomass Energy",
+          "Tidal Energy",
+          "Wind Energy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Desertification'?",
+        "a": "The degradation of fertile dryland into desert due to climate change and human activities",
+        "o": [
+          "The degradation of fertile dryland into desert due to climate change and human activities",
+          "Building cities in deserts",
+          "Planting cacti",
+          "Natural sand dune movement only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gas is the primary component of Biogas (Gobar Gas)?",
+        "a": "Methane (CH4)",
+        "o": [
+          "Methane (CH4)",
+          "Oxygen",
+          "Nitrogen",
+          "Carbon Monoxide"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Carbon Neutrality' (Net Zero)?",
+        "a": "Balancing greenhouse gas emissions with an equal amount of carbon removal/offsetting",
+        "o": [
+          "Balancing greenhouse gas emissions with an equal amount of carbon removal/offsetting",
+          "Stopping all electricity use",
+          "Using only coal",
+          "Increasing CO2 levels"
         ],
         "diff": "easy"
       }
