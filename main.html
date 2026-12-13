@@ -218,6 +218,19 @@
           <p class="bq-fade-reveal bq-fade-delay">Tap any topic card below to read full details, or switch your department inside 👤 My Profile.</p>
         </div>
 
+
+        <!-- 20+ COLLEGE DEPARTMENTS DETAILED AUTO + MANUAL CAROUSEL -->
+        <div class="dept-carousel-wrap" id="deptCarousel" aria-label="20 College Departments Showcase">
+          <div class="dc-stage">
+            <button type="button" class="dc-arrow dc-prev" id="dcPrev" aria-label="Previous Department">‹</button>
+            <div class="dc-viewport" id="dcViewport">
+              <div class="dc-track" id="dcTrack"></div>
+            </div>
+            <button type="button" class="dc-arrow dc-next" id="dcNext" aria-label="Next Department">›</button>
+          </div>
+          <div class="dc-dots" id="dcDots" role="tablist" aria-label="Department slide indicators"></div>
+        </div>
+
         <div class="paths-grid">
           <a href="topic.html?id=arts" class="path-card glass-card topic-fade topic-link-card">
             <div class="topic-thumb">
@@ -1497,6 +1510,282 @@
           }
         });
       }
+    })();
+  </script>
+
+
+  <script>
+    (function () {
+      const DEPARTMENTS_20 = [
+        {
+          name: "Bengali",
+          icon: "📖",
+          stream: "Arts & Literature",
+          desc: "বাংলা সাহিত্য, রবীন্দ্রনাথ, নজরুল, শরৎচন্দ্র, বাংলা ব্যাকরণ, ছন্দ ও পশ্চিমবঙ্গের সাহিত্য-সংস্কৃতি।",
+          tags: ["Literature", "Grammar", "Bengal Authors"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Book_shelves_in_Library.jpg?width=640"
+        },
+        {
+          name: "English",
+          icon: "✒️",
+          stream: "Arts & Literature",
+          desc: "English Literature, Shakespeare, Romantic & Modern Poetry, Grammar, Idioms, and Vocabulary GK.",
+          tags: ["Poetry & Drama", "Grammar", "Classic Authors"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Old_book_bindings.jpg?width=640"
+        },
+        {
+          name: "Sanskrit",
+          icon: "🕉️",
+          stream: "Classical Language",
+          desc: "Vedas, Upanishads, Kalidasa, Sanskrit Epics (Ramayana & Mahabharata), and Classical Grammar.",
+          tags: ["Vedic GK", "Epics", "Classical Texts"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Sanskrit_manuscript.jpg?width=640"
+        },
+        {
+          name: "Political Science",
+          icon: "⚖️",
+          stream: "Social Science",
+          desc: "Indian Constitution, Fundamental Rights, Parliament, West Bengal Governance, and International Relations.",
+          tags: ["Constitution", "Polity", "Governance"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Sansad_Bhavan_New_Delhi.jpg?width=640"
+        },
+        {
+          name: "Philosophy",
+          icon: "🧠",
+          stream: "Humanities",
+          desc: "Indian & Western Philosophy, Nyaya, Vedanta, Ethics, Logic, and Great Thinkers of Bengal & India.",
+          tags: ["Indian Darshana", "Logic", "Ethics"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Thinker,_Auguste_Rodin.jpg?width=640"
+        },
+        {
+          name: "Economics",
+          icon: "📈",
+          stream: "Social Science",
+          desc: "Micro & Macro Economics, RBI, Indian Budget, Five-Year Plans, Inflation, Banking & WB Economy.",
+          tags: ["Indian Economy", "Banking & RBI", "Finance"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Reserve_Bank_of_India_Headquarters_Mumbai.jpg?width=640"
+        },
+        {
+          name: "Botany",
+          icon: "🌿",
+          stream: "Life Science",
+          desc: "Plant Physiology, Taxonomy, Ecology, Sundarbans Mangroves, Medicinal Plants & Genetics.",
+          tags: ["Plant Biology", "Ecology", "Sundarbans Flora"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Sundarban_Tiger.jpg?width=640"
+        },
+        {
+          name: "Physics",
+          icon: "⚛️",
+          stream: "Pure Science",
+          desc: "Mechanics, Optics, Electricity, Modern Physics, SI Units, Space Science & Nobel Discoveries.",
+          tags: ["Mechanics", "Optics", "Modern Physics"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Light_dispersion_conceptual_waves.gif"
+        },
+        {
+          name: "Chemistry",
+          icon: "🧪",
+          stream: "Pure Science",
+          desc: "Periodic Table, Organic & Inorganic Reactions, Acids-Bases, Everyday Chemistry & Chemical Formulas.",
+          tags: ["Periodic Table", "Organic", "Daily Chemistry"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry_lab_glassware.jpg?width=640"
+        },
+        {
+          name: "Journalism & Mass Communication",
+          icon: "📰",
+          stream: "Media Studies",
+          desc: "History of Indian Press, Hicky's Bengal Gazette, Broadcast Media, Cinema, PR & Digital Journalism.",
+          tags: ["Indian Press", "Media Law", "Cinema & TV"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Newspaper_stack.jpg?width=640"
+        },
+        {
+          name: "History",
+          icon: "🏛️",
+          stream: "Humanities",
+          desc: "Ancient, Medieval & Modern Indian History, Bengal Renaissance, Freedom Struggle & Heritage Sites.",
+          tags: ["Freedom Struggle", "Bengal History", "Ancient India"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Museum,_Kolkata,_India.jpg?width=640"
+        },
+        {
+          name: "Education",
+          icon: "🎓",
+          stream: "Humanities",
+          desc: "Educational Psychology, NEP 2020, Great Indian Educators (Vidyasagar, Tagore), Pedagogy & Commissions.",
+          tags: ["Pedagogy", "NEP 2020", "Educators"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_Calcutta_College_Street_Campus.jpg?width=640"
+        },
+        {
+          name: "Geography",
+          icon: "🗺️",
+          stream: "Earth Science",
+          desc: "Rivers of West Bengal & India, Himalayas, Climate, Soil, National Parks, Districts & World Geography.",
+          tags: ["WB Geography", "Rivers & Parks", "Climate"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Darjeeling_Himalayan_Railway_train.jpg?width=640"
+        },
+        {
+          name: "Zoology",
+          icon: "🦋",
+          stream: "Life Science",
+          desc: "Human Anatomy, Animal Kingdom, Wildlife Sanctuaries of Bengal, Evolution, Vitamins & Diseases.",
+          tags: ["Human Biology", "Wildlife", "Animal Kingdom"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Bengal_Tiger_at_Kanha_National_Park.jpg?width=640"
+        },
+        {
+          name: "Computer Science",
+          icon: "💻",
+          stream: "Technology",
+          desc: "Hardware, Software, Operating Systems, Networking, Cyber Security, AI Basics & Full Forms.",
+          tags: ["Computing", "Networking", "AI & Cyber"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Computer_science_and_engineering.jpg?width=640"
+        },
+        {
+          name: "Mathematics",
+          icon: "📐",
+          stream: "Pure Science",
+          desc: "Number System, Algebra, Geometry, Trigonometry, Mensuration, Famous Mathematicians & Quick Aptitude.",
+          tags: ["Aptitude", "Geometry", "Number System"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Mathematics_formulas.jpg?width=640"
+        },
+        {
+          name: "Accountancy",
+          icon: "🧾",
+          stream: "Commerce",
+          desc: "Accounting Principles, Balance Sheet, GST, Income Tax Basics, Auditing & Corporate Commerce GK.",
+          tags: ["Accounting", "GST & Tax", "Commerce"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Calculator_and_ledger.jpg?width=640"
+        },
+        {
+          name: "Sociology",
+          icon: "🤝",
+          stream: "Social Science",
+          desc: "Indian Society, Social Institutions, Culture, Social Reformers, Rural-Urban Studies & Demography.",
+          tags: ["Indian Society", "Reformers", "Culture"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Memorial_situated_in_Kolkata.jpg?width=640"
+        },
+        {
+          name: "Physical Education",
+          icon: "🏅",
+          stream: "Sports & Health",
+          desc: "Olympics, Asian Games, Cricket & Football Records, Yoga, Sports Awards (Khel Ratna) & Fitness Science.",
+          tags: ["Olympics", "Sports Awards", "Yoga & Health"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Eden_Gardens_under_floodlights_during_a_match.jpg?width=640"
+        },
+        {
+          name: "Food & Nutrition",
+          icon: "🥗",
+          stream: "Health Science",
+          desc: "Balanced Diet, Vitamins & Minerals, Deficiency Diseases, Food Safety (FSSAI) & Public Nutrition.",
+          tags: ["Vitamins", "Dietetics", "Public Health"],
+          img: "https://commons.wikimedia.org/wiki/Special:FilePath/Healthy_food_fruits_and_vegetables.jpg?width=640"
+        }
+      ];
+
+      const track = document.getElementById("dcTrack");
+      const viewport = document.getElementById("dcViewport");
+      const prevBtn = document.getElementById("dcPrev");
+      const nextBtn = document.getElementById("dcNext");
+      const dotsWrap = document.getElementById("dcDots");
+      if (!track || !viewport || !dotsWrap) return;
+
+      track.innerHTML = DEPARTMENTS_20.map(function (d, idx) {
+        const tagsHtml = d.tags.map(function (t) {
+          return '<span class="dc-tag">' + t + '</span>';
+        }).join("");
+        return `
+          <div class="dc-slide">
+            <div class="dc-thumb">
+              <img src="${d.img}" alt="${d.name} Department" loading="lazy" decoding="async" onerror="this.style.display='none'" />
+              <span class="dc-badge">${d.stream}</span>
+              <span class="dc-count-pill">${idx + 1} / ${DEPARTMENTS_20.length}</span>
+            </div>
+            <div class="dc-body">
+              <h3>${d.icon} ${d.name}</h3>
+              <p>${d.desc}</p>
+              <div class="dc-tags">${tagsHtml}</div>
+              <button type="button" class="btn btn-primary dc-practice-btn" data-dept-practice="${d.name}">
+                Practice ${d.name} Quiz →
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      dotsWrap.innerHTML = DEPARTMENTS_20.map(function (_, idx) {
+        return '<button type="button" class="dc-dot' + (idx === 0 ? ' active' : '') + '" data-dslide="' + idx + '" aria-label="Department ' + (idx + 1) + '"></button>';
+      }).join("");
+
+      const dots = Array.from(dotsWrap.querySelectorAll(".dc-dot"));
+      const total = DEPARTMENTS_20.length;
+      let current = 0;
+      let autoTimer = null;
+      let touchStartX = 0;
+
+      function goTo(idx) {
+        current = (idx + total) % total;
+        track.style.transform = "translateX(-" + (current * 100) + "%)";
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle("active", i === current);
+        });
+      }
+
+      function startAuto() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function () {
+          goTo(current + 1);
+        }, 3600);
+      }
+
+      if (prevBtn) prevBtn.addEventListener("click", function () { goTo(current - 1); startAuto(); });
+      if (nextBtn) nextBtn.addEventListener("click", function () { goTo(current + 1); startAuto(); });
+
+      dots.forEach(function (dot) {
+        dot.addEventListener("click", function () {
+          goTo(parseInt(dot.dataset.dslide || "0", 10));
+          startAuto();
+        });
+      });
+
+      viewport.addEventListener("touchstart", function (e) {
+        touchStartX = e.changedTouches[0].screenX;
+        clearInterval(autoTimer);
+      }, { passive: true });
+
+      viewport.addEventListener("touchend", function (e) {
+        const diff = touchStartX - e.changedTouches[0].screenX;
+        if (Math.abs(diff) > 36) {
+          if (diff > 0) goTo(current + 1);
+          else goTo(current - 1);
+        }
+        startAuto();
+      }, { passive: true });
+
+      viewport.addEventListener("mouseenter", function () { clearInterval(autoTimer); });
+      viewport.addEventListener("mouseleave", startAuto);
+
+      // Clicking "Practice <Dept> Quiz →" switches student department & opens Quiz Mode Modal
+      track.addEventListener("click", function (e) {
+        const btn = e.target.closest("[data-dept-practice]");
+        if (!btn) return;
+        const deptName = btn.dataset.deptPractice;
+        const switcher = document.getElementById("deptSwitcher");
+        if (switcher) {
+          switcher.value = deptName;
+          switcher.dispatchEvent(new Event("change"));
+        } else {
+          try {
+            const raw = localStorage.getItem("cp_student_session_v1");
+            if (raw) {
+              const s = JSON.parse(raw);
+              s.department = deptName;
+              localStorage.setItem("cp_student_session_v1", JSON.stringify(s));
+            }
+          } catch (err) {}
+        }
+        const heroStart = document.getElementById("heroStartBtn");
+        if (heroStart) heroStart.click();
+      });
+
+      goTo(0);
+      startAuto();
     })();
   </script>
 
