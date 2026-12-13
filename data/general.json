@@ -56,6 +56,61 @@
           "32"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which is the National Tree of India?",
+        "a": "Indian Banyan (Ficus benghalensis)",
+        "o": [
+          "Indian Banyan (Ficus benghalensis)",
+          "Neem",
+          "Peepal",
+          "Mango"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National Fruit of India?",
+        "a": "Mango",
+        "o": [
+          "Mango",
+          "Banana",
+          "Apple",
+          "Guava"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National Flower of India?",
+        "a": "Lotus (Nelumbo nucifera)",
+        "o": [
+          "Lotus (Nelumbo nucifera)",
+          "Rose",
+          "Marigold",
+          "Jasmine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National Aquatic Animal of India?",
+        "a": "Ganges River Dolphin",
+        "o": [
+          "Ganges River Dolphin",
+          "Blue Whale",
+          "Shark",
+          "Crocodile"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National River of India (declared in 2008)?",
+        "a": "Ganga",
+        "o": [
+          "Ganga",
+          "Yamuna",
+          "Brahmaputra",
+          "Godavari"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Hydrogen"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which is the smallest planet in our Solar System?",
+        "a": "Mercury",
+        "o": [
+          "Mercury",
+          "Mars",
+          "Venus",
+          "Pluto"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which planet is famous for its prominent system of icy rings?",
+        "a": "Saturn",
+        "o": [
+          "Saturn",
+          "Mars",
+          "Mercury",
+          "Venus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the chemical formula of Water?",
+        "a": "H2O",
+        "o": [
+          "H2O",
+          "CO2",
+          "O2",
+          "H2O2"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the normal human body temperature in Celsius?",
+        "a": "37°C (98.6°F)",
+        "o": [
+          "37°C (98.6°F)",
+          "35°C",
+          "40°C",
+          "32°C"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which organ pumps blood throughout the human body?",
+        "a": "Heart",
+        "o": [
+          "Heart",
+          "Liver",
+          "Kidney",
+          "Lungs"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Atlantic Ocean",
           "Indian Ocean",
           "Arctic Ocean"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest continent in the world by both area and population?",
+        "a": "Asia",
+        "o": [
+          "Asia",
+          "Africa",
+          "Europe",
+          "North America"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the highest mountain peak in the world?",
+        "a": "Mount Everest (8,848.86 m)",
+        "o": [
+          "Mount Everest (8,848.86 m)",
+          "K2",
+          "Kangchenjunga",
+          "Kilimanjaro"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest desert in the world (hot desert)?",
+        "a": "Sahara Desert",
+        "o": [
+          "Sahara Desert",
+          "Thar Desert",
+          "Gobi Desert",
+          "Kalahari Desert"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest desert in India?",
+        "a": "Thar Desert (Rajasthan)",
+        "o": [
+          "Thar Desert (Rajasthan)",
+          "Rann of Kutch",
+          "Ladakh",
+          "Deccan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which city is known as the 'Financial Capital of India'?",
+        "a": "Mumbai",
+        "o": [
+          "Mumbai",
+          "New Delhi",
+          "Kolkata",
+          "Bengaluru"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Pranab Mukherjee"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian citizen to travel to space (1984)?",
+        "a": "Rakesh Sharma",
+        "o": [
+          "Rakesh Sharma",
+          "Kalpana Chawla",
+          "Sunita Williams",
+          "Shubhanshu Shukla"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman of Indian origin to travel to space (1997)?",
+        "a": "Kalpana Chawla",
+        "o": [
+          "Kalpana Chawla",
+          "Sunita Williams",
+          "Tessy Thomas",
+          "Ritu Karidhal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman to climb Mount Everest from India (1984)?",
+        "a": "Bachendri Pal",
+        "o": [
+          "Bachendri Pal",
+          "Santosh Yadav",
+          "Arunima Sinha",
+          "Premlata Agarwal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who won the Nobel Peace Prize in 1979 for her humanitarian work in Kolkata?",
+        "a": "Mother Teresa",
+        "o": [
+          "Mother Teresa",
+          "Kailash Satyarthi",
+          "Mahatma Gandhi",
+          "Amartya Sen"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who won the Nobel Peace Prize in 2014 (shared with Malala Yousafzai) for child rights activism in India?",
+        "a": "Kailash Satyarthi",
+        "o": [
+          "Kailash Satyarthi",
+          "Mother Teresa",
+          "Medha Patkar",
+          "Anna Hazare"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Agra"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the currency of the United Kingdom?",
+        "a": "Pound Sterling (£)",
+        "o": [
+          "Pound Sterling (£)",
+          "Euro",
+          "Dollar",
+          "Franc"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the currency of the European Union (Eurozone)?",
+        "a": "Euro (€)",
+        "o": [
+          "Euro (€)",
+          "Pound",
+          "Dollar",
+          "Yen"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of France?",
+        "a": "Paris",
+        "o": [
+          "Paris",
+          "London",
+          "Berlin",
+          "Rome"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Japan?",
+        "a": "Tokyo",
+        "o": [
+          "Tokyo",
+          "Kyoto",
+          "Osaka",
+          "Seoul"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Bangladesh?",
+        "a": "Dhaka",
+        "o": [
+          "Dhaka",
+          "Chattogram",
+          "Sylhet",
+          "Rajshahi"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "International Space Rocket Office",
           "Indian Scientific Research Order",
           "Institute of Satellite Research"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian city is known as the 'City of Lakes'?",
+        "a": "Udaipur (and Bhopal)",
+        "o": [
+          "Udaipur (and Bhopal)",
+          "Jaipur",
+          "Jodhpur",
+          "Nagpur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Victoria Memorial' located?",
+        "a": "Kolkata, West Bengal",
+        "o": [
+          "Kolkata, West Bengal",
+          "Mumbai",
+          "New Delhi",
+          "Chennai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Gateway of India' located?",
+        "a": "Mumbai, Maharashtra",
+        "o": [
+          "Mumbai, Maharashtra",
+          "New Delhi",
+          "Kolkata",
+          "Goa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is 'India Gate' located?",
+        "a": "New Delhi",
+        "o": [
+          "New Delhi",
+          "Mumbai",
+          "Agra",
+          "Hyderabad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous bridge over the Hooghly River connects Kolkata and Howrah?",
+        "a": "Howrah Bridge (Rabindra Setu)",
+        "o": [
+          "Howrah Bridge (Rabindra Setu)",
+          "Vidyasagar Setu",
+          "Bandra-Worli Sea Link",
+          "Pamban Bridge"
         ],
         "diff": "easy"
       }
@@ -402,6 +732,61 @@
           "Meghnad Saha"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the name of India's upcoming human spaceflight mission by ISRO?",
+        "a": "Gaganyaan",
+        "o": [
+          "Gaganyaan",
+          "Chandrayaan",
+          "Aditya-L1",
+          "Mangalyaan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did India's Mars Orbiter Mission ('Mangalyaan') successfully enter Mars orbit on its very first attempt?",
+        "a": "2014 (24 September)",
+        "o": [
+          "2014 (24 September)",
+          "2012",
+          "2019",
+          "2023"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the Satish Dhawan Space Centre (ISRO's main rocket launchpad) located?",
+        "a": "Sriharikota, Andhra Pradesh",
+        "o": [
+          "Sriharikota, Andhra Pradesh",
+          "Bengaluru",
+          "Thiruvananthapuram",
+          "Balasore"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the full form of 'DRDO'?",
+        "a": "Defence Research and Development Organisation",
+        "o": [
+          "Defence Research and Development Organisation",
+          "Department of Rural Development Office",
+          "Digital Research Data Organization",
+          "Direct Railway Development Order"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Waterman of India' for reviving rivers in Rajasthan?",
+        "a": "Rajendra Singh",
+        "o": [
+          "Rajendra Singh",
+          "M. S. Swaminathan",
+          "Sunderlal Bahuguna",
+          "Verghese Kurien"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Printed Document File"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'RAM' stand for in a computer or smartphone?",
+        "a": "Random Access Memory",
+        "o": [
+          "Random Access Memory",
+          "Read Always Memory",
+          "Rapid Action Module",
+          "Remote Access Machine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'URL' stand for in web browsing?",
+        "a": "Uniform Resource Locator",
+        "o": [
+          "Uniform Resource Locator",
+          "Universal Radio Link",
+          "User Reference List",
+          "Unified Routing Line"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Wi-Fi' provide?",
+        "a": "Wireless local area networking using radio waves",
+        "o": [
+          "Wireless local area networking using radio waves",
+          "Wired fiber internet only",
+          "Satellite TV",
+          "Bluetooth printing only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'QR Code' stand for?",
+        "a": "Quick Response Code",
+        "o": [
+          "Quick Response Code",
+          "Quality Rating Code",
+          "Quantum Read Code",
+          "Query Result Code"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SIM' stand for in a mobile phone?",
+        "a": "Subscriber Identity Module",
+        "o": [
+          "Subscriber Identity Module",
+          "System Internet Memory",
+          "Signal Interface Machine",
+          "Smart India Mobile"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "Kathak",
           "Odissi",
           "Kathakali"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in North India (famous for footwork and spins)?",
+        "a": "Kathak",
+        "o": [
+          "Kathak",
+          "Bharatanatyam",
+          "Odissi",
+          "Manipuri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which folk dance of Purulia (West Bengal) is famous for its vibrant masks and acrobatic moves (UNESCO Intangible Heritage)?",
+        "a": "Chhau Dance",
+        "o": [
+          "Chhau Dance",
+          "Bhangra",
+          "Garba",
+          "Bihu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in Odisha?",
+        "a": "Odissi",
+        "o": [
+          "Odissi",
+          "Kuchipudi",
+          "Mohiniyattam",
+          "Sattriya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of the White Revolution' (Operation Flood / Amul) in India?",
+        "a": "Dr. Verghese Kurien",
+        "o": [
+          "Dr. Verghese Kurien",
+          "M. S. Swaminathan",
+          "Sam Pitroda",
+          "J. R. D. Tata"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date is 'International Women's Day' celebrated globally?",
+        "a": "8 March",
+        "o": [
+          "8 March",
+          "1 May",
+          "5 June",
+          "10 December"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Primary Account Network"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'RBI' stand for?",
+        "a": "Reserve Bank of India",
+        "o": [
+          "Reserve Bank of India",
+          "Royal Bank of India",
+          "Regional Banking Institute",
+          "Revenue Board of India"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Repo Rate' set by the Reserve Bank of India?",
+        "a": "The interest rate at which the RBI lends short-term funds to commercial banks",
+        "o": [
+          "The interest rate at which the RBI lends short-term funds to commercial banks",
+          "The savings account interest rate",
+          "Income tax rate",
+          "GST rate"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Compound Interest'?",
+        "a": "Interest calculated on both the initial principal AND the accumulated interest from previous periods",
+        "o": [
+          "Interest calculated on both the initial principal AND the accumulated interest from previous periods",
+          "Interest on principal only",
+          "Zero interest",
+          "Bank penalty"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SIP' stand for in Mutual Fund investing?",
+        "a": "Systematic Investment Plan",
+        "o": [
+          "Systematic Investment Plan",
+          "Standard Income Policy",
+          "Savings Interest Program",
+          "Stock Index Portfolio"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'IFSC' stand for on Indian bank cheques/passbooks (11-character code)?",
+        "a": "Indian Financial System Code",
+        "o": [
+          "Indian Financial System Code",
+          "International Fund Service Code",
+          "Indian Federal Savings Center",
+          "Instant Fast Settlement Code"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Tax forms"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'OTP' in digital banking and login security?",
+        "a": "One-Time Password (never share it with anyone!)",
+        "o": [
+          "One-Time Password (never share it with anyone!)",
+          "Online Transfer Portal",
+          "Official Tax Paper",
+          "Open Tech Protocol"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cybercrime Helpline Number' in India (National Cyber Crime Reporting Portal: cybercrime.gov.in)?",
+        "a": "1930",
+        "o": [
+          "1930",
+          "100",
+          "108",
+          "139"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Emergency Helpline Number' (All-in-One Police/Fire/Medical) in India?",
+        "a": "112",
+        "o": [
+          "112",
+          "1930",
+          "1800",
+          "139"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'DigiLocker'?",
+        "a": "A Government of India cloud platform to store and verify authentic digital documents (Aadhaar, mark sheets, driving licence)",
+        "o": [
+          "A Government of India cloud platform to store and verify authentic digital documents (Aadhaar, mark sheets, driving licence)",
+          "A private photo app",
+          "A bank locker",
+          "A gaming app"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Aadhaar' (issued by UIDAI) consist of?",
+        "a": "A 12-digit unique identity number for residents of India",
+        "o": [
+          "A 12-digit unique identity number for residents of India",
+          "A 10-character alphanumeric code",
+          "A 16-digit card",
+          "A 6-digit PIN"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "Memorizing coin history",
           "Spending all income",
           "Taking high-interest loans"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is '50/30/20 Budgeting Rule' in Personal Finance?",
+        "a": "Allocating roughly 50% of income to Needs, 30% to Wants/Personal, and 20% to Savings/Emergency (or customized like 50/20/30)",
+        "o": [
+          "Allocating roughly 50% of income to Needs, 30% to Wants/Personal, and 20% to Savings/Emergency (or customized like 50/20/30)",
+          "Spending 50% on snacks",
+          "Borrowing 30%",
+          "Saving 0%"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is an 'Emergency Fund' in Personal Finance?",
+        "a": "Liquid savings set aside strictly for unexpected medical, family, or job emergencies",
+        "o": [
+          "Liquid savings set aside strictly for unexpected medical, family, or job emergencies",
+          "Money for shopping sales",
+          "Stock market gambling",
+          "Credit card limit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Soft Skills' in career readiness?",
+        "a": "Interpersonal and life skills like communication, teamwork, adaptability, problem-solving, and emotional intelligence",
+        "o": [
+          "Interpersonal and life skills like communication, teamwork, adaptability, problem-solving, and emotional intelligence",
+          "Only coding in Python",
+          "Typing speed only",
+          "Physical lifting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Critical Thinking' in everyday life?",
+        "a": "Questioning unverified forwards, checking credible sources, and making logical, evidence-based decisions",
+        "o": [
+          "Questioning unverified forwards, checking credible sources, and making logical, evidence-based decisions",
+          "Believing every viral video",
+          "Arguing angrily",
+          "Memorizing slogans"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'International Yoga Day'?",
+        "a": "21 June",
+        "o": [
+          "21 June",
+          "29 August",
+          "15 August",
+          "1 May"
         ],
         "diff": "easy"
       }

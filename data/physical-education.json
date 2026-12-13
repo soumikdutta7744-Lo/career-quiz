@@ -56,6 +56,61 @@
           "BCCI Academy"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year were the Ancient Olympic Games traditionally first held in Olympia, Greece?",
+        "a": "776 BCE",
+        "o": [
+          "776 BCE",
+          "1896 CE",
+          "500 BCE",
+          "393 CE"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the headquarters of the 'International Olympic Committee (IOC)' located?",
+        "a": "Lausanne, Switzerland",
+        "o": [
+          "Lausanne, Switzerland",
+          "Athens, Greece",
+          "Paris, France",
+          "New York, USA"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did India first participate officially as a team in the Olympic Games (Antwerp, Belgium)?",
+        "a": "1920 (Norman Pritchard competed individually in 1900)",
+        "o": [
+          "1920 (Norman Pritchard competed individually in 1900)",
+          "1928",
+          "1948",
+          "1896"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did the Indian Men's Hockey Team win its FIRST Olympic Gold Medal (Amsterdam)?",
+        "a": "1928",
+        "o": [
+          "1928",
+          "1920",
+          "1936",
+          "1948"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Olympic Gold Medals has the Indian Men's Hockey Team won in total?",
+        "a": "8",
+        "o": [
+          "8",
+          "6",
+          "5",
+          "10"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "South Asian Sports Initiative"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian individual athlete to win an Olympic Gold Medal (10m Air Rifle, Beijing 2008)?",
+        "a": "Abhinav Bindra",
+        "o": [
+          "Abhinav Bindra",
+          "Neeraj Chopra",
+          "K. D. Jadhav",
+          "Leander Paes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman to win an Olympic Medal (Bronze in Weightlifting, Sydney 2000)?",
+        "a": "Karnam Malleswari",
+        "o": [
+          "Karnam Malleswari",
+          "Mary Kom",
+          "P. V. Sindhu",
+          "Saina Nehwal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian to win an individual Olympic Medal after independence (Bronze in Wrestling, Helsinki 1952)?",
+        "a": "K. D. Jadhav (Khashaba Dadasaheb Jadhav)",
+        "o": [
+          "K. D. Jadhav (Khashaba Dadasaheb Jadhav)",
+          "Milkha Singh",
+          "Dhyan Chand",
+          "P. T. Usha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year were the first 'Asian Games' held in New Delhi, India?",
+        "a": "1951",
+        "o": [
+          "1951",
+          "1947",
+          "1956",
+          "1982"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'IOA' stand for in Indian sports?",
+        "a": "Indian Olympic Association",
+        "o": [
+          "Indian Olympic Association",
+          "Indian Outdoor Athletics",
+          "International Olympic Academy",
+          "Indian Officials Association"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Lifting maximum weight immediately",
           "Sitting still",
           "Drinking cold water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the 6 Skill-Related Components of Physical Fitness?",
+        "a": "Agility, Balance, Coordination, Power, Reaction Time, and Speed",
+        "o": [
+          "Agility, Balance, Coordination, Power, Reaction Time, and Speed",
+          "Height, Weight, Age, Diet, Sleep, Water",
+          "Strength, Flexibility, BMI, Heart rate, Stamina, Yoga",
+          "None of these"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Agility' in sports fitness?",
+        "a": "The ability to rapidly change the body's direction and position with speed and control",
+        "o": [
+          "The ability to rapidly change the body's direction and position with speed and control",
+          "Lifting maximum weight",
+          "Touching toes",
+          "Running in a straight line slowly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Flexibility'?",
+        "a": "The range of motion available at a joint or group of joints",
+        "o": [
+          "The range of motion available at a joint or group of joints",
+          "Muscle size",
+          "Lung capacity",
+          "Running speed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Khelo India' programme launched by the Government of India aimed at?",
+        "a": "Reviving grassroots sports culture, identifying young talent, and building sports infrastructure across India",
+        "o": [
+          "Reviving grassroots sports culture, identifying young talent, and building sports infrastructure across India",
+          "Only cricket coaching",
+          "Building malls",
+          "Online video gaming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fit India Movement' (launched 29 August 2019) aimed at?",
+        "a": "Encouraging every Indian citizen to include physical activity and sports in their daily lifestyle",
+        "o": [
+          "Encouraging every Indian citizen to include physical activity and sports in their daily lifestyle",
+          "Mandatory gym membership",
+          "Only Olympic athletes",
+          "Diet supplements"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Cardiac muscle only"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Stroke Volume' of the heart?",
+        "a": "The amount of blood pumped out by the left ventricle in a single heartbeat (approx. 70 ml at rest)",
+        "o": [
+          "The amount of blood pumped out by the left ventricle in a single heartbeat (approx. 70 ml at rest)",
+          "Heartbeats per minute",
+          "Total blood in the body",
+          "Blood pressure"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Tidal Volume' in Respiratory Physiology?",
+        "a": "The volume of air inhaled or exhaled in a single normal, quiet breath (approx. 500 ml)",
+        "o": [
+          "The volume of air inhaled or exhaled in a single normal, quiet breath (approx. 500 ml)",
+          "Maximum lung capacity",
+          "Air left after forced exhale",
+          "Oxygen debt"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Athletic Heart' (Bradycardia in well-trained endurance athletes)?",
+        "a": "A lower resting heart rate (e.g., 45–55 bpm) due to a stronger, larger heart with higher stroke volume",
+        "o": [
+          "A lower resting heart rate (e.g., 45–55 bpm) due to a stronger, larger heart with higher stroke volume",
+          "A heart disease",
+          "High blood pressure",
+          "Weak heart muscles"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which energy system provides instant ATP for explosive 1–10 second bursts (like a 100m sprint or shot put)?",
+        "a": "ATP-PC (Phosphagen) System",
+        "o": [
+          "ATP-PC (Phosphagen) System",
+          "Aerobic System",
+          "Fat oxidation",
+          "Protein breakdown"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Second Wind' in endurance running?",
+        "a": "The sudden feeling of relief and renewed energy after initial breathlessness as the body's aerobic system fully adjusts to exercise",
+        "o": [
+          "The sudden feeling of relief and renewed energy after initial breathlessness as the body's aerobic system fully adjusts to exercise",
+          "Wind blowing from behind",
+          "Stopping to rest",
+          "Drinking water"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Bone fracture"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is a 'Hinge Joint' in the human body (allowing flexion and extension in one plane)?",
+        "a": "Elbow joint and Knee joint",
+        "o": [
+          "Elbow joint and Knee joint",
+          "Shoulder joint",
+          "Hip joint",
+          "Neck pivot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Tendons' vs 'Ligaments'?",
+        "a": "Tendons connect Muscle to Bone; Ligaments connect Bone to Bone",
+        "o": [
+          "Tendons connect Muscle to Bone; Ligaments connect Bone to Bone",
+          "Tendons connect bone to bone",
+          "Ligaments connect muscle to skin",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kyphosis' (Round Back) in postural deformities?",
+        "a": "Excessive outward curvature of the upper (thoracic) spine",
+        "o": [
+          "Excessive outward curvature of the upper (thoracic) spine",
+          "Sideways S-shaped curve",
+          "Flat feet",
+          "Knock knees"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Scoliosis'?",
+        "a": "An abnormal lateral (sideways, S- or C-shaped) curvature of the spine",
+        "o": [
+          "An abnormal lateral (sideways, S- or C-shaped) curvature of the spine",
+          "Excessive inward lower back curve",
+          "Bow legs",
+          "Flat feet"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Lordosis' (Hollow Back)?",
+        "a": "Excessive inward curvature of the lower (lumbar) spine",
+        "o": [
+          "Excessive inward curvature of the lower (lumbar) spine",
+          "Upper back hunch",
+          "Sideways curve",
+          "Flat feet"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "Drinking too much water",
           "Muscle growth",
           "Deep breathing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'DOMS' after an intense new workout?",
+        "a": "Delayed Onset Muscle Soreness (mild muscle stiffness/aches 24–48 hours after unfamiliar exercise)",
+        "o": [
+          "Delayed Onset Muscle Soreness (mild muscle stiffness/aches 24–48 hours after unfamiliar exercise)",
+          "A broken bone",
+          "Heart attack",
+          "Dehydration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dislocation' in sports injuries?",
+        "a": "When the ends of two bones at a joint are forced out of their normal anatomical alignment",
+        "o": [
+          "When the ends of two bones at a joint are forced out of their normal anatomical alignment",
+          "A skin scratch",
+          "A muscle cramp",
+          "A mild bruise"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Greenstick Fracture' (common in children)?",
+        "a": "An incomplete bone fracture where the bone bends and cracks on one side without breaking completely through",
+        "o": [
+          "An incomplete bone fracture where the bone bends and cracks on one side without breaking completely through",
+          "A fracture from a tree branch",
+          "A shattered bone",
+          "A joint sprain"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'CPR' in emergency first aid?",
+        "a": "Cardiopulmonary Resuscitation (chest compressions and rescue breaths for cardiac arrest)",
+        "o": [
+          "Cardiopulmonary Resuscitation (chest compressions and rescue breaths for cardiac arrest)",
+          "Cold Pressure Rest",
+          "Complete Physical Recovery",
+          "Cardiac Pulse Reading"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Heat Stroke' in outdoor sports?",
+        "a": "A life-threatening medical emergency where body temperature rises dangerously high (>40°C) due to failed thermoregulation",
+        "o": [
+          "A life-threatening medical emergency where body temperature rises dangerously high (>40°C) due to failed thermoregulation",
+          "Mild sweating",
+          "Muscle soreness",
+          "Sunburn only"
         ],
         "diff": "easy"
       }
@@ -402,6 +732,61 @@
           "Cycling"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Biomechanics, which Newton's Law is the 'Law of Acceleration' ($F = ma$)?",
+        "a": "Newton's Second Law",
+        "o": [
+          "Newton's Second Law",
+          "Newton's First Law",
+          "Newton's Third Law",
+          "Law of Gravity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Projectile Motion' in sports (e.g., Javelin, Shot Put, Basketball)?",
+        "a": "The curved parabolic path followed by an object thrown into the air under the influence of gravity",
+        "o": [
+          "The curved parabolic path followed by an object thrown into the air under the influence of gravity",
+          "Running on a flat track",
+          "Swimming underwater",
+          "Lifting weights vertically"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the theoretical optimal angle of release for maximum horizontal distance of a projectile (ignoring air resistance and release height)?",
+        "a": "45 degrees",
+        "o": [
+          "45 degrees",
+          "90 degrees",
+          "15 degrees",
+          "75 degrees"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Interval Training'?",
+        "a": "Alternating periods of high-intensity exercise with structured low-intensity recovery/rest intervals",
+        "o": [
+          "Alternating periods of high-intensity exercise with structured low-intensity recovery/rest intervals",
+          "Running at one slow pace for 2 hours",
+          "Lifting weights once a week",
+          "Stretching only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Plyometric Training'?",
+        "a": "Explosive jump/bounding exercises (stretch-shortening cycle) designed to build muscular power and speed",
+        "o": [
+          "Explosive jump/bounding exercises (stretch-shortening cycle) designed to build muscular power and speed",
+          "Slow yoga",
+          "Long distance walking",
+          "Isometric planks"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "The heart"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Isokinetic Exercise'?",
+        "a": "Exercise performed on specialized machines where the speed of movement is kept constant throughout the full range of motion",
+        "o": [
+          "Exercise performed on specialized machines where the speed of movement is kept constant throughout the full range of motion",
+          "Push-ups",
+          "Planks",
+          "Jogging"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Specificity Principle' (SAID Principle) in Sports Training?",
+        "a": "Training adaptations are specific to the exact muscles, energy systems, and skills being practiced",
+        "o": [
+          "Training adaptations are specific to the exact muscles, energy systems, and skills being practiced",
+          "Training randomly",
+          "Doing only yoga for sprinting",
+          "Resting all week"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Reversibility Principle' ('Use it or Lose it') in Fitness?",
+        "a": "Fitness gains are gradually lost when regular training is stopped or reduced for an extended period",
+        "o": [
+          "Fitness gains are gradually lost when regular training is stopped or reduced for an extended period",
+          "Running backward",
+          "Stretching after exercise",
+          "Switching sports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Biomechanics, what are the 3 Classes of Levers in the human body?",
+        "a": "First Class (Fulcrum in middle), Second Class (Load in middle), Third Class (Effort in middle — most common in human limbs)",
+        "o": [
+          "First Class (Fulcrum in middle), Second Class (Load in middle), Third Class (Effort in middle — most common in human limbs)",
+          "Upper, Middle, Lower",
+          "Fast, Medium, Slow",
+          "None of these"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Friction' in sports (e.g., spikes on running shoes, chalk on gymnasts' hands)?",
+        "a": "Resistance between two surfaces in contact, strategically increased for grip or reduced (like on ice skates) for glide",
+        "o": [
+          "Resistance between two surfaces in contact, strategically increased for grip or reduced (like on ice skates) for glide",
+          "Wind resistance only",
+          "Muscle fatigue",
+          "Gravity"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "9",
           "7",
           "15"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Visualization / Mental Imagery' in Sports Psychology?",
+        "a": "Mentally rehearsing successful execution of skills and game scenarios to build confidence and focus",
+        "o": [
+          "Mentally rehearsing successful execution of skills and game scenarios to build confidence and focus",
+          "Watching TV",
+          "Daydreaming randomly",
+          "Ignoring practice"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Basketball match?",
+        "a": "5",
+        "o": [
+          "5",
+          "6",
+          "7",
+          "11"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Volleyball match?",
+        "a": "6",
+        "o": [
+          "6",
+          "5",
+          "7",
+          "9"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Kabaddi match?",
+        "a": "7",
+        "o": [
+          "7",
+          "5",
+          "9",
+          "11"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the field for one team in a standard Cricket match?",
+        "a": "11",
+        "o": [
+          "11",
+          "9",
+          "10",
+          "12"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "$2N$"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Seeding' in a Knock-Out Tournament?",
+        "a": "Placing top-ranked teams strategically in separate halves/quarters of the fixture so they do not meet in the very first round",
+        "o": [
+          "Placing top-ranked teams strategically in separate halves/quarters of the fixture so they do not meet in the very first round",
+          "Planting grass on the field",
+          "Eliminating weak teams before play",
+          "Random lottery"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In a Knock-Out Tournament with 11 teams, how many 'Byes' are given in the first round (next power of 2 is 16)?",
+        "a": "5 byes (16 - 11 = 5)",
+        "o": [
+          "5 byes (16 - 11 = 5)",
+          "3 byes",
+          "4 byes",
+          "2 byes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Combination Tournament' (e.g., FIFA World Cup, Cricket World Cup)?",
+        "a": "Combining two formats — typically League/Group stage first followed by Knock-Out stage",
+        "o": [
+          "Combining two formats — typically League/Group stage first followed by Knock-Out stage",
+          "Playing two sports at once",
+          "Only knock-out",
+          "Only league"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'AAHPERD Youth Fitness Test' used for?",
+        "a": "A standardized battery of tests measuring physical fitness components (pull-ups, sit-ups, shuttle run, 50-yard dash, 600-yard run)",
+        "o": [
+          "A standardized battery of tests measuring physical fitness components (pull-ups, sit-ups, shuttle run, 50-yard dash, 600-yard run)",
+          "IQ testing",
+          "Blood testing",
+          "Vision testing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Harvard Step Test' (developed by Brouha, 1943) used to measure?",
+        "a": "Cardiovascular fitness / aerobic recovery index using a 20-inch bench for 5 minutes",
+        "o": [
+          "Cardiovascular fitness / aerobic recovery index using a 20-inch bench for 5 minutes",
+          "Jumping height",
+          "Arm strength",
+          "Flexibility"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "There is no difference"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the 'Shuttle Run' (4 × 10m) test used to measure?",
+        "a": "Agility and speed",
+        "o": [
+          "Agility and speed",
+          "Flexibility",
+          "Upper body strength",
+          "Endurance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Standing Broad Jump' test used to measure?",
+        "a": "Explosive leg power",
+        "o": [
+          "Explosive leg power",
+          "Flexibility",
+          "Aerobic endurance",
+          "Reaction time"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the standard width of each lane on an international 400m Athletics Track?",
+        "a": "1.22 meters",
+        "o": [
+          "1.22 meters",
+          "1.00 meter",
+          "2.00 meters",
+          "0.80 meters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sports Management'?",
+        "a": "Planning, organizing, staffing, budgeting, and directing sports events, facilities, and athletic programs",
+        "o": [
+          "Planning, organizing, staffing, budgeting, and directing sports events, facilities, and athletic programs",
+          "Only playing on the field",
+          "Medical surgery",
+          "Sports journalism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Test, Measurement, and Evaluation' in Physical Education?",
+        "a": "Test is the tool/activity; Measurement is the numerical score; Evaluation is interpreting the score to judge progress",
+        "o": [
+          "Test is the tool/activity; Measurement is the numerical score; Evaluation is interpreting the score to judge progress",
+          "All three mean the exact same thing",
+          "Only grading marks",
+          "Attendance counting"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "Abhinav Bindra",
           "Milkha Singh",
           "P. V. Sindhu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pranayama: Anulom Vilom' (Alternate Nostril Breathing) beneficial for?",
+        "a": "Calming the nervous system, reducing stress, and improving respiratory focus",
+        "o": [
+          "Calming the nervous system, reducing stress, and improving respiratory focus",
+          "Building biceps",
+          "Increasing blood pressure",
+          "Sprinting speed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic asana is known as 'Cobra Pose', beneficial for spinal flexibility and posture?",
+        "a": "Bhujangasana",
+        "o": [
+          "Bhujangasana",
+          "Shavasana",
+          "Tadasana",
+          "Vrikshasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic asana is known as 'Tree Pose', great for balance and concentration?",
+        "a": "Vrikshasana",
+        "o": [
+          "Vrikshasana",
+          "Padmasana",
+          "Halasana",
+          "Dhanurasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ergonomics'?",
+        "a": "Designing workplaces, chairs, desks, and equipment to fit human posture and prevent strain or injury",
+        "o": [
+          "Designing workplaces, chairs, desks, and equipment to fit human posture and prevent strain or injury",
+          "A type of aerobic dance",
+          "A diet plan",
+          "A track event"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Paralympic Games'?",
+        "a": "Major international multi-sport event for athletes with physical, visual, or intellectual disabilities, held right after the Olympic Games",
+        "o": [
+          "Major international multi-sport event for athletes with physical, visual, or intellectual disabilities, held right after the Olympic Games",
+          "Games for junior kids",
+          "Winter sports only",
+          "Exhibition matches"
         ],
         "diff": "easy"
       }

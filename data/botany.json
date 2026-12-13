@@ -56,6 +56,61 @@
           "Epiphyte"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which group of algae is characterized by chlorophyll a, chlorophyll b, and true starch as reserve food (e.g., Chlamydomonas, Volvox)?",
+        "a": "Chlorophyceae (Green Algae)",
+        "o": [
+          "Chlorophyceae (Green Algae)",
+          "Phaeophyceae",
+          "Rhodophyceae",
+          "Bacillariophyceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the reserve food material in Brown Algae (Phaeophyceae)?",
+        "a": "Laminarin and Mannitol",
+        "o": [
+          "Laminarin and Mannitol",
+          "Floridean starch",
+          "Glycogen",
+          "Cellulose"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungal group is known as 'Sac Fungi' because their sexual spores are produced inside an ascus (e.g., Yeast, Penicillium)?",
+        "a": "Ascomycetes",
+        "o": [
+          "Ascomycetes",
+          "Basidiomycetes",
+          "Zygomycetes",
+          "Deuteromycetes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungal group is known as 'Club Fungi' (e.g., Mushrooms, Puffballs, Rusts)?",
+        "a": "Basidiomycetes",
+        "o": [
+          "Basidiomycetes",
+          "Ascomycetes",
+          "Phycomycetes",
+          "Deuteromycetes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungal group is called 'Fungi Imperfecti' because their sexual stage is unknown or absent?",
+        "a": "Deuteromycetes",
+        "o": [
+          "Deuteromycetes",
+          "Ascomycetes",
+          "Basidiomycetes",
+          "Zygomycetes"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "A parasitic weed"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the specialized nitrogen-fixing cell found in filamentous cyanobacteria like Nostoc and Anabaena?",
+        "a": "Heterocyst",
+        "o": [
+          "Heterocyst",
+          "Akinete",
+          "Hormogonium",
+          "Pyrenoid"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant disease is caused by the fungus 'Puccinia graminis tritici'?",
+        "a": "Black Stem Rust of Wheat",
+        "o": [
+          "Black Stem Rust of Wheat",
+          "Late Blight of Potato",
+          "Loose Smut of Wheat",
+          "Citrus Canker"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which bacterium causes 'Citrus Canker' in lemon and lime plants?",
+        "a": "Xanthomonas citri",
+        "o": [
+          "Xanthomonas citri",
+          "Rhizobium leguminosarum",
+          "Agrobacterium tumefaciens",
+          "Bacillus subtilis"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who discovered 'Tobacco Mosaic Virus (TMV)', the first virus ever identified (1892)?",
+        "a": "Dmitri Ivanovsky (named 'virus' by M. W. Beijerinck)",
+        "o": [
+          "Dmitri Ivanovsky (named 'virus' by M. W. Beijerinck)",
+          "Louis Pasteur",
+          "Robert Koch",
+          "Alexander Fleming"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Algin' (Alginic acid), used as a thickener in ice cream and cosmetics, obtained from?",
+        "a": "Brown Algae (Laminaria, Macrocystis)",
+        "o": [
+          "Brown Algae (Laminaria, Macrocystis)",
+          "Green Algae",
+          "Fungi",
+          "Lichens"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -170,6 +280,61 @@
           "Ustilago"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which bacterium lives symbiotically in the root nodules of leguminous plants to fix atmospheric nitrogen?",
+        "a": "Rhizobium",
+        "o": [
+          "Rhizobium",
+          "Lactobacillus",
+          "E. coli",
+          "Streptococcus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Red Tide' in coastal ocean waters caused by?",
+        "a": "Rapid algal bloom of Dinoflagellates (e.g., Gonyaulax)",
+        "o": [
+          "Rapid algal bloom of Dinoflagellates (e.g., Gonyaulax)",
+          "Red algae",
+          "Coral reefs",
+          "Oil spills"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungus is used commercially to produce Citric Acid?",
+        "a": "Aspergillus niger",
+        "o": [
+          "Aspergillus niger",
+          "Saccharomyces cerevisiae",
+          "Penicillium",
+          "Agaricus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Biofertilizer'?",
+        "a": "Living microorganisms (like Rhizobium, Azotobacter, Blue-Green Algae) applied to soil to enrich plant nutrients naturally",
+        "o": [
+          "Living microorganisms (like Rhizobium, Azotobacter, Blue-Green Algae) applied to soil to enrich plant nutrients naturally",
+          "Synthetic urea",
+          "Chemical pesticides",
+          "Plastic mulch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mushroom is famously known as the 'Death Cap' due to its deadly toxins?",
+        "a": "Amanita phalloides",
+        "o": [
+          "Amanita phalloides",
+          "Agaricus bisporus",
+          "Pleurotus ostreatus",
+          "Volvariella"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -229,6 +394,61 @@
           "Zygote"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Bryophyte group is commonly known as 'Liverworts' (e.g., Riccia, Marchantia)?",
+        "a": "Hepaticopsida",
+        "o": [
+          "Hepaticopsida",
+          "Bryopsida (Mosses)",
+          "Anthocerotopsida (Hornworts)",
+          "Lycopsida"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Pteridophyte is commonly known as 'Horsetail'?",
+        "a": "Equisetum",
+        "o": [
+          "Equisetum",
+          "Selaginella",
+          "Lycopodium",
+          "Pteris"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Pteridophyte is known as 'Club Moss' or 'Spike Moss' and exhibits heterospory?",
+        "a": "Selaginella",
+        "o": [
+          "Selaginella",
+          "Dryopteris",
+          "Adiantum",
+          "Marsilea"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Gymnosperms, which genus has 'winged pollen grains' (sulphur shower)?",
+        "a": "Pinus",
+        "o": [
+          "Pinus",
+          "Cycas",
+          "Gnetum",
+          "Ephedra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm genus is considered a connecting link between Gymnosperms and Angiosperms because it has vessels in xylem?",
+        "a": "Gnetum (and Ephedra/Welwitschia)",
+        "o": [
+          "Gnetum (and Ephedra/Welwitschia)",
+          "Cycas",
+          "Pinus",
+          "Ginkgo"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -284,6 +504,61 @@
           "Xylem",
           "Sclerenchyma",
           "Epidermis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the root-like structures in Bryophytes that anchor the plant and absorb water called?",
+        "a": "Rhizoids",
+        "o": [
+          "Rhizoids",
+          "Tap roots",
+          "Fibrous roots",
+          "Haustoria"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Circinate Vernation' (coiled young leaves) a characteristic feature of?",
+        "a": "Ferns (Pteridophytes) and Cycas",
+        "o": [
+          "Ferns (Pteridophytes) and Cycas",
+          "Mosses",
+          "Grasses",
+          "Algae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which simple permanent plant tissue consists of dead, thick-walled lignified cells providing rigid mechanical strength?",
+        "a": "Sclerenchyma",
+        "o": [
+          "Sclerenchyma",
+          "Parenchyma",
+          "Collenchyma",
+          "Chlorenchyma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Secondary Growth' (increase in girth/thickness of stem and root) caused by?",
+        "a": "Vascular Cambium and Cork Cambium",
+        "o": [
+          "Vascular Cambium and Cork Cambium",
+          "Apical Meristem",
+          "Epidermis",
+          "Pith"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Annual Rings' in a tree trunk used to determine (Dendrochronology)?",
+        "a": "The age of the tree and past climate conditions",
+        "o": [
+          "The age of the tree and past climate conditions",
+          "The height of the tree",
+          "The species of the tree",
+          "Soil pH"
         ],
         "diff": "easy"
       }
@@ -343,6 +618,61 @@
           "Trichomes"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm wood is widely used for making pencils?",
+        "a": "Juniperus (Cedar wood)",
+        "o": [
+          "Juniperus (Cedar wood)",
+          "Cycas",
+          "Bamboo",
+          "Banyan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which Gymnosperm tree is 'Turpentine' and 'Rosin' obtained?",
+        "a": "Pinus (Pine tree)",
+        "o": [
+          "Pinus (Pine tree)",
+          "Cycas",
+          "Ginkgo",
+          "Sequoia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Chilgoza' (edible pine nuts) obtained from?",
+        "a": "Pinus gerardiana",
+        "o": [
+          "Pinus gerardiana",
+          "Cycas revoluta",
+          "Ephedra",
+          "Gnetum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which tissue in aquatic plants (like Water Hyacinth) has large air cavities for buoyancy?",
+        "a": "Aerenchyma",
+        "o": [
+          "Aerenchyma",
+          "Sclerenchyma",
+          "Xylem",
+          "Cork"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the tiny pores on the bark of woody stems that allow gas exchange called?",
+        "a": "Lenticels",
+        "o": [
+          "Lenticels",
+          "Stomata",
+          "Hydathodes",
+          "Trichomes"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -402,6 +732,61 @@
           "Asteraceae"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is the modern phylogenetic system of Angiosperm classification based on DNA/molecular data called?",
+        "a": "APG System (Angiosperm Phylogeny Group, e.g., APG IV)",
+        "o": [
+          "APG System (Angiosperm Phylogeny Group, e.g., APG IV)",
+          "Linnaeus System",
+          "Bentham & Hooker",
+          "Theophrastus System"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant family is characterized by a 'Capitulum' (head) inflorescence and cypsela fruit (e.g., Sunflower, Marigold)?",
+        "a": "Asteraceae (Compositae)",
+        "o": [
+          "Asteraceae (Compositae)",
+          "Poaceae",
+          "Fabaceae",
+          "Brassicaceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant family is characterized by cruciform corolla (4 petals in a cross) and tetradynamous stamens (e.g., Mustard)?",
+        "a": "Brassicaceae (Cruciferae)",
+        "o": [
+          "Brassicaceae (Cruciferae)",
+          "Solanaceae",
+          "Malvaceae",
+          "Liliaceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant family is characterized by monadelphous stamens and epicalyx (e.g., Hibiscus/China Rose, Cotton)?",
+        "a": "Malvaceae",
+        "o": [
+          "Malvaceae",
+          "Fabaceae",
+          "Poaceae",
+          "Apocynaceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Apomixis' in Angiosperms?",
+        "a": "Production of seeds without fertilization (asexual reproduction mimicking sexual reproduction)",
+        "o": [
+          "Production of seeds without fertilization (asexual reproduction mimicking sexual reproduction)",
+          "Cross-pollination by wind",
+          "Double fertilization",
+          "Seed dormancy"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "A seed bank"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Anemophily'?",
+        "a": "Pollination by wind (common in grasses, maize, rice)",
+        "o": [
+          "Pollination by wind (common in grasses, maize, rice)",
+          "Pollination by insects",
+          "Pollination by water",
+          "Pollination by birds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Entomophily'?",
+        "a": "Pollination by insects (e.g., bees, butterflies)",
+        "o": [
+          "Pollination by insects (e.g., bees, butterflies)",
+          "Pollination by wind",
+          "Pollination by bats",
+          "Pollination by water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'False Fruit' (Pseudocarp, e.g., Apple, Cashew)?",
+        "a": "A fruit where parts other than the ovary (like the thalamus/receptacle) contribute to the fleshy edible part",
+        "o": [
+          "A fruit where parts other than the ovary (like the thalamus/receptacle) contribute to the fleshy edible part",
+          "A plastic fruit",
+          "A seedless fruit",
+          "A poisonous fruit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Parthenocarpy' (e.g., Banana)?",
+        "a": "Development of fruit without fertilization, resulting in seedless fruits",
+        "o": [
+          "Development of fruit without fertilization, resulting in seedless fruits",
+          "Fruit with many seeds",
+          "Pollination by birds",
+          "Germination inside fruit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vivipary' (seen in Mangrove plants like Rhizophora in Sundarbans)?",
+        "a": "Germination of seeds while still attached to the parent plant",
+        "o": [
+          "Germination of seeds while still attached to the parent plant",
+          "Dormant seeds",
+          "Wind dispersal",
+          "Underground fruiting"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "Cotton",
           "Flax",
           "Hemp"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Mango' (King of Fruits, famous in Malda & Murshidabad)?",
+        "a": "Mangifera indica",
+        "o": [
+          "Mangifera indica",
+          "Musa paradisiaca",
+          "Psidium guajava",
+          "Citrus limon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Rice', the staple food of West Bengal?",
+        "a": "Oryza sativa",
+        "o": [
+          "Oryza sativa",
+          "Triticum aestivum",
+          "Zea mays",
+          "Hordeum vulgare"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which plant's bark is the anti-malarial drug 'Quinine' obtained?",
+        "a": "Cinchona officinalis",
+        "o": [
+          "Cinchona officinalis",
+          "Azadirachta indica",
+          "Rauvolfia serpentina",
+          "Papaver somniferum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which medicinal plant yields 'Reserpine', used to treat high blood pressure?",
+        "a": "Rauvolfia serpentina (Sarpagandha)",
+        "o": [
+          "Rauvolfia serpentina (Sarpagandha)",
+          "Ocimum tenuiflorum",
+          "Curcuma longa",
+          "Aloe vera"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Botanical Survey of India (BSI)' headquartered at?",
+        "a": "Kolkata, West Bengal",
+        "o": [
+          "Kolkata, West Bengal",
+          "New Delhi",
+          "Mumbai",
+          "Chennai"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Thomas Hunt Morgan"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the first stable product of the $C_3$ Cycle (Calvin Cycle) in photosynthesis?",
+        "a": "3-Phosphoglyceric acid (3-PGA, a 3-carbon compound)",
+        "o": [
+          "3-Phosphoglyceric acid (3-PGA, a 3-carbon compound)",
+          "Oxaloacetic acid (OAA)",
+          "Glucose",
+          "Pyruvic acid"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the first stable product of the $C_4$ Cycle (Hatch-Slack Pathway, e.g., Maize, Sugarcane)?",
+        "a": "Oxaloacetic acid (OAA, a 4-carbon compound)",
+        "o": [
+          "Oxaloacetic acid (OAA, a 4-carbon compound)",
+          "3-PGA",
+          "Malic acid",
+          "Sucrose"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Kranz Anatomy' (bundle sheath cells with chloroplasts) a characteristic feature of?",
+        "a": "$C_4$ Plants (e.g., Maize, Sugarcane)",
+        "o": [
+          "$C_4$ Plants (e.g., Maize, Sugarcane)",
+          "$C_3$ Plants",
+          "Bryophytes",
+          "Algae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which cell organelle does 'Glycolysis' occur?",
+        "a": "Cytoplasm (Cytosol)",
+        "o": [
+          "Cytoplasm (Cytosol)",
+          "Mitochondrial matrix",
+          "Chloroplast stroma",
+          "Nucleus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which part of the Mitochondria does the 'Krebs Cycle' (Citric Acid Cycle) take place?",
+        "a": "Mitochondrial Matrix",
+        "o": [
+          "Mitochondrial Matrix",
+          "Cytoplasm",
+          "Outer membrane",
+          "Thylakoid"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -630,6 +1180,61 @@
           "Absorption of water by roots",
           "Photosynthesis",
           "Seed germination"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Incomplete Dominance' (e.g., Mirabilis jalapa / Snapdragon flower color) $F_2$ phenotypic ratio?",
+        "a": "1 : 2 : 1 (Red : Pink : White)",
+        "o": [
+          "1 : 2 : 1 (Red : Pink : White)",
+          "3 : 1",
+          "9 : 3 : 3 : 1",
+          "1 : 1"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vernalization' in Plant Physiology?",
+        "a": "Promotion of flowering in certain plants by exposure to a period of low/cold temperature",
+        "o": [
+          "Promotion of flowering in certain plants by exposure to a period of low/cold temperature",
+          "Flowering by light duration",
+          "Seed drying",
+          "Leaf fall"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Photoperiodism'?",
+        "a": "The physiological response of plants (especially flowering) to the relative length of day and night",
+        "o": [
+          "The physiological response of plants (especially flowering) to the relative length of day and night",
+          "Bending toward light",
+          "Photosynthesis rate",
+          "Water absorption"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Guttation'?",
+        "a": "Exudation of liquid water droplets from the margins/tips of leaves through specialized pores called Hydathodes",
+        "o": [
+          "Exudation of liquid water droplets from the margins/tips of leaves through specialized pores called Hydathodes",
+          "Loss of water vapour via stomata",
+          "Root absorption",
+          "Dew from air"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant hormone is responsible for 'Bolting' (rapid internode elongation) and breaking seed dormancy?",
+        "a": "Gibberellin (GA)",
+        "o": [
+          "Gibberellin (GA)",
+          "Abscisic Acid",
+          "Ethylene",
+          "Auxin"
         ],
         "diff": "easy"
       }
@@ -689,6 +1294,61 @@
           "B. P. Pal"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Bt Cotton'?",
+        "a": "Genetically modified cotton containing a gene from bacterium 'Bacillus thuringiensis' that resists bollworm pests",
+        "o": [
+          "Genetically modified cotton containing a gene from bacterium 'Bacillus thuringiensis' that resists bollworm pests",
+          "Hybrid cotton from Britain",
+          "Organic cotton",
+          "Synthetic fiber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Golden Rice' genetically engineered to be rich in?",
+        "a": "Beta-carotene (Pro-vitamin A)",
+        "o": [
+          "Beta-carotene (Pro-vitamin A)",
+          "Iron only",
+          "Vitamin C",
+          "Protein only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bonsai'?",
+        "a": "The Japanese horticultural art of growing and shaping miniature trees in shallow containers",
+        "o": [
+          "The Japanese horticultural art of growing and shaping miniature trees in shallow containers",
+          "A type of fern",
+          "A soil fertilizer",
+          "A greenhouse"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Phytoremediation'?",
+        "a": "Using living plants to absorb, degrade, or remove toxic pollutants and heavy metals from contaminated soil or water",
+        "o": [
+          "Using living plants to absorb, degrade, or remove toxic pollutants and heavy metals from contaminated soil or water",
+          "Cutting down weeds",
+          "Planting crops in winter",
+          "Making herbal tea"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of the Green Revolution in India'?",
+        "a": "Dr. M. S. Swaminathan",
+        "o": [
+          "Dr. M. S. Swaminathan",
+          "Norman Borlaug",
+          "Verghese Kurien",
+          "J. C. Bose"
+        ],
+        "diff": "easy"
       }
     ]
   }

@@ -56,6 +56,61 @@
           "Vitamin D and E"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which simple sugar (monosaccharide) is the primary immediate energy source for the human brain and cells?",
+        "a": "Glucose",
+        "o": [
+          "Glucose",
+          "Cellulose",
+          "Starch",
+          "Chitin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Table Sugar' (cane sugar) chemically known as?",
+        "a": "Sucrose (Glucose + Fructose)",
+        "o": [
+          "Sucrose (Glucose + Fructose)",
+          "Lactose",
+          "Maltose",
+          "Glycogen"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the natural sugar found in milk?",
+        "a": "Lactose (Glucose + Galactose)",
+        "o": [
+          "Lactose (Glucose + Galactose)",
+          "Sucrose",
+          "Fructose",
+          "Maltose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the storage form of carbohydrate in the human liver and muscles?",
+        "a": "Glycogen",
+        "o": [
+          "Glycogen",
+          "Starch",
+          "Cellulose",
+          "Chitin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamin is also known as 'Sunshine Vitamin' because human skin synthesizes it upon UVB sunlight exposure?",
+        "a": "Vitamin D (Calciferol)",
+        "o": [
+          "Vitamin D (Calciferol)",
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin B12"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Kwashiorkor"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Deficiency of Vitamin B12 (Cobalamin) causes which type of anaemia?",
+        "a": "Megaloblastic / Pernicious Anaemia (and neurological symptoms)",
+        "o": [
+          "Megaloblastic / Pernicious Anaemia (and neurological symptoms)",
+          "Scurvy",
+          "Rickets",
+          "Goitre"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Deficiency of Vitamin B2 (Riboflavin) causes cracking at the corners of the mouth called:",
+        "a": "Angular Stomatitis / Cheilosis",
+        "o": [
+          "Angular Stomatitis / Cheilosis",
+          "Scurvy",
+          "Night Blindness",
+          "Pellagra"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which vitamin acts as a major fat-soluble antioxidant protecting cell membranes?",
+        "a": "Vitamin E (Tocopherol)",
+        "o": [
+          "Vitamin E (Tocopherol)",
+          "Vitamin K",
+          "Vitamin B1",
+          "Vitamin D"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which trace mineral is essential for immune function, wound healing, and taste perception?",
+        "a": "Zinc",
+        "o": [
+          "Zinc",
+          "Sodium",
+          "Chlorine",
+          "Fluoride"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Excessive fluoride intake in drinking water causes which condition affecting teeth and bones?",
+        "a": "Fluorosis",
+        "o": [
+          "Fluorosis",
+          "Goitre",
+          "Anaemia",
+          "Rickets"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Building muscle mass",
           "Providing 9 kcal/g",
           "Causing dehydration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which nutrient is the main building block for growth, tissue repair, enzymes, and antibodies?",
+        "a": "Protein",
+        "o": [
+          "Protein",
+          "Simple sugar",
+          "Saturated fat",
+          "Water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian staple combination (e.g., Dal + Rice or Khichdi) provides a 'Complete Protein' by complementing limiting amino acids?",
+        "a": "Cereals + Pulses (Legumes)",
+        "o": [
+          "Cereals + Pulses (Legumes)",
+          "Sugar + Oil",
+          "Rice + Potato",
+          "Tea + Biscuit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which rich vegetarian sources provide good amounts of Iron?",
+        "a": "Green leafy vegetables (spinach, amaranth), jaggery, dates, lentils, and ragi",
+        "o": [
+          "Green leafy vegetables (spinach, amaranth), jaggery, dates, lentils, and ragi",
+          "White sugar",
+          "Refined oil",
+          "Butter"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fruit is one of the richest natural sources of Vitamin C in India?",
+        "a": "Amla (Indian Gooseberry) and Guava / Citrus fruits",
+        "o": [
+          "Amla (Indian Gooseberry) and Guava / Citrus fruits",
+          "Apple",
+          "Banana",
+          "Potato"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'My Plate for the Day' recommended by ICMR-NIN?",
+        "a": "Half of the plate should consist of vegetables and fruits, with the rest divided among whole cereals, pulses/proteins, dairy, and healthy fats",
+        "o": [
+          "Half of the plate should consist of vegetables and fruits, with the rest divided among whole cereals, pulses/proteins, dairy, and healthy fats",
+          "100% rice",
+          "Half plate sweets",
+          "Only meat"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Scurvy and Rickets"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'SDA' (Specific Dynamic Action) or 'TEF' (Thermic Effect of Food)?",
+        "a": "The extra energy expended by the body to digest, absorb, transport, and metabolize food (highest for proteins)",
+        "o": [
+          "The extra energy expended by the body to digest, absorb, transport, and metabolize food (highest for proteins)",
+          "Energy lost during cooking",
+          "Calories in cold drinks",
+          "Fasting metabolism"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Biological Value (BV)' of a protein?",
+        "a": "A measure of the proportion of absorbed dietary protein that is retained and used by the body (Egg protein has highest BV ~94–100)",
+        "o": [
+          "A measure of the proportion of absorbed dietary protein that is retained and used by the body (Egg protein has highest BV ~94–100)",
+          "The price of protein",
+          "The weight of a food",
+          "The cooking time"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Saturated Fat' vs 'Unsaturated Fat'?",
+        "a": "Saturated fats (butter, ghee, palm oil) are solid at room temp; Unsaturated fats (mustard, olive, sunflower oil, nuts, fish) are liquid and generally heart-friendlier",
+        "o": [
+          "Saturated fats (butter, ghee, palm oil) are solid at room temp; Unsaturated fats (mustard, olive, sunflower oil, nuts, fish) are liquid and generally heart-friendlier",
+          "Both are identical",
+          "Unsaturated fats are always solid",
+          "Saturated fats come only from fish"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cholesterol'?",
+        "a": "A waxy lipid substance needed for cell membranes and hormones; high LDL ('bad') cholesterol increases heart disease risk",
+        "o": [
+          "A waxy lipid substance needed for cell membranes and hormones; high LDL ('bad') cholesterol increases heart disease risk",
+          "A type of vitamin",
+          "A carbohydrate",
+          "A mineral"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nitrogen Balance' in Protein Nutrition?",
+        "a": "Positive nitrogen balance occurs during growth/pregnancy; Negative nitrogen balance occurs during starvation, illness, or injury",
+        "o": [
+          "Positive nitrogen balance occurs during growth/pregnancy; Negative nitrogen balance occurs during starvation, illness, or injury",
+          "Breathing nitrogen gas",
+          "Soil fertility",
+          "Blood pressure"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Giving only water"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Why do adolescents (especially teenage girls) have increased Iron requirements?",
+        "a": "Rapid growth spurt and onset of menstruation",
+        "o": [
+          "Rapid growth spurt and onset of menstruation",
+          "Less physical activity",
+          "Lower appetite",
+          "Higher height only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why do elderly adults generally need fewer total calories but higher nutrient density?",
+        "a": "Lower BMR and reduced physical activity, while needs for calcium, vitamin D, B12, and protein remain high",
+        "o": [
+          "Lower BMR and reduced physical activity, while needs for calcium, vitamin D, B12, and protein remain high",
+          "They grow taller",
+          "They run marathons",
+          "They don't need vitamins"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Geriatric Nutrition'?",
+        "a": "Specialized nutritional care addressing the physiological and health needs of older adults (60+ years)",
+        "o": [
+          "Specialized nutritional care addressing the physiological and health needs of older adults (60+ years)",
+          "Infant nutrition",
+          "Sports nutrition",
+          "Pregnancy nutrition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lactation' energy requirement compared to non-pregnant women?",
+        "a": "Significantly higher (+500–600 kcal/day) to support breast milk production",
+        "o": [
+          "Significantly higher (+500–600 kcal/day) to support breast milk production",
+          "Lower than normal",
+          "Zero extra calories",
+          "Same as infants"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Weaning' in Infant Nutrition?",
+        "a": "The gradual process of transitioning an infant from exclusive breast milk to semi-solid and solid family foods",
+        "o": [
+          "The gradual process of transitioning an infant from exclusive breast milk to semi-solid and solid family foods",
+          "Stopping all food",
+          "Giving only formula from day 1",
+          "Skipping meals"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "Iron",
           "Iodine",
           "Sodium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Germination / Sprouting' of pulses (like Moong, Chana) nutritionally famous for?",
+        "a": "Increasing Vitamin C, B-vitamins, digestibility, and reducing anti-nutritional factors like phytates",
+        "o": [
+          "Increasing Vitamin C, B-vitamins, digestibility, and reducing anti-nutritional factors like phytates",
+          "Destroying all protein",
+          "Adding fat",
+          "Making food toxic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fermentation' (e.g., Idli, Dosa, Dhokla, Curd) nutritionally beneficial for?",
+        "a": "Improving digestibility, synthesizing B-vitamins, and enhancing gut-friendly probiotics",
+        "o": [
+          "Improving digestibility, synthesizing B-vitamins, and enhancing gut-friendly probiotics",
+          "Removing all nutrients",
+          "Adding trans fat",
+          "Increasing spoilage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why should cooking oil NOT be repeatedly reheated at high temperatures for deep frying?",
+        "a": "Repeated reheating forms harmful Total Polar Compounds (TPC), free radicals, and trans fats",
+        "o": [
+          "Repeated reheating forms harmful Total Polar Compounds (TPC), free radicals, and trans fats",
+          "It becomes too sweet",
+          "It turns into water",
+          "It loses color only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Empty Calories'?",
+        "a": "Foods/drinks high in added sugars or unhealthy fats that provide lots of calories with almost no vitamins, minerals, or fiber (e.g., sugary sodas)",
+        "o": [
+          "Foods/drinks high in added sugars or unhealthy fats that provide lots of calories with almost no vitamins, minerals, or fiber (e.g., sugary sodas)",
+          "Zero-calorie water",
+          "Fresh salad",
+          "Boiled dal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WHO's recommended daily limit for Salt (Sodium Chloride)' intake for adults?",
+        "a": "Less than 5 grams per day (about 1 teaspoon)",
+        "o": [
+          "Less than 5 grams per day (about 1 teaspoon)",
+          "20 grams per day",
+          "15 grams per day",
+          "Zero grams"
         ],
         "diff": "easy"
       }
@@ -402,6 +732,61 @@
           "Deep frying"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which chemical adulterant is illegally added to turmeric powder to give a bright yellow color (carcinogenic)?",
+        "a": "Metanil Yellow (and Lead Chromate)",
+        "o": [
+          "Metanil Yellow (and Lead Chromate)",
+          "Iodine",
+          "Baking soda",
+          "Citric acid"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which toxic oil is sometimes illegally mixed as an adulterant in Mustard Oil, causing 'Epidemic Dropsy'?",
+        "a": "Argemone Oil (from Argemone mexicana seeds)",
+        "o": [
+          "Argemone Oil (from Argemone mexicana seeds)",
+          "Coconut oil",
+          "Olive oil",
+          "Groundnut oil"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Aflatoxin', a dangerous food toxin?",
+        "a": "A carcinogenic mycotoxin produced by the mold 'Aspergillus flavus' on improperly stored damp peanuts, maize, and grains",
+        "o": [
+          "A carcinogenic mycotoxin produced by the mold 'Aspergillus flavus' on improperly stored damp peanuts, maize, and grains",
+          "A bacterial vitamin",
+          "A food additive",
+          "A natural fruit sugar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Canning' (Thermal Processing) in Food Preservation (pioneered by Nicolas Appert)?",
+        "a": "Sealing food in airtight containers and heating to destroy spoilage microbes and enzymes",
+        "o": [
+          "Sealing food in airtight containers and heating to destroy spoilage microbes and enzymes",
+          "Leaving food open in sun",
+          "Freezing only",
+          "Adding sugar only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Irradiation'?",
+        "a": "Exposing food to controlled ionizing radiation to kill pests, delay sprouting (potatoes/onions), and extend shelf life safely",
+        "o": [
+          "Exposing food to controlled ionizing radiation to kill pests, delay sprouting (potatoes/onions), and extend shelf life safely",
+          "Microwaving food",
+          "Boiling in water",
+          "Frying"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Clothing"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'UHT' (Ultra-High Temperature) Milk?",
+        "a": "Milk heated to ~135°C for 2–5 seconds and aseptically packed, allowing long shelf life at room temperature unopened",
+        "o": [
+          "Milk heated to ~135°C for 2–5 seconds and aseptically packed, allowing long shelf life at room temperature unopened",
+          "Raw unboiled milk",
+          "Frozen milk",
+          "Powdered milk"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Salmonellosis'?",
+        "a": "A common foodborne bacterial infection caused by 'Salmonella' (often from undercooked poultry, eggs, or contaminated water)",
+        "o": [
+          "A common foodborne bacterial infection caused by 'Salmonella' (often from undercooked poultry, eggs, or contaminated water)",
+          "A vitamin deficiency",
+          "A fungal allergy",
+          "A genetic disorder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lactometer' used for in testing milk adulteration?",
+        "a": "Measuring the specific gravity (density) of milk to detect water dilution",
+        "o": [
+          "Measuring the specific gravity (density) of milk to detect water dilution",
+          "Measuring milk temperature",
+          "Measuring vitamin C",
+          "Measuring bacteria"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Freeze-Drying' (Lyophilization) in Food Technology?",
+        "a": "Freezing food and removing ice directly by sublimation under vacuum to preserve shape, flavor, and nutrients",
+        "o": [
+          "Freezing food and removing ice directly by sublimation under vacuum to preserve shape, flavor, and nutrients",
+          "Sun drying",
+          "Deep frying",
+          "Canning"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What does 'Best Before' vs 'Use By / Expiry Date' on a food packet mean?",
+        "a": "'Best Before' relates to peak quality/taste; 'Use By / Expiry' relates to safety — perishable food should NOT be eaten after its Expiry date",
+        "o": [
+          "'Best Before' relates to peak quality/taste; 'Use By / Expiry' relates to safety — perishable food should NOT be eaten after its Expiry date",
+          "Both mean throw away immediately",
+          "Neither matters",
+          "Expiry is only for taste"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "Cooking two dishes together",
           "Mixing spices",
           "Washing hands"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'FSSAI License / Registration Number' on Indian packaged food?",
+        "a": "A 14-digit number printed on food packages indicating the food business is registered/licensed under Indian food safety laws",
+        "o": [
+          "A 14-digit number printed on food packages indicating the food business is registered/licensed under Indian food safety laws",
+          "A phone number",
+          "A barcode price",
+          "A GST number"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jaggery (Gur)' compared to refined white sugar?",
+        "a": "Unrefined cane/date-palm sugar that retains trace minerals like iron and potassium (though still high in calories)",
+        "o": [
+          "Unrefined cane/date-palm sugar that retains trace minerals like iron and potassium (though still high in calories)",
+          "Zero calories",
+          "A protein food",
+          "A synthetic sweetener"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cold Chain' in Food Supply?",
+        "a": "Maintaining uninterrupted low temperatures from farm/processing to retail to keep perishable foods (milk, fruits, vaccines) fresh and safe",
+        "o": [
+          "Maintaining uninterrupted low temperatures from farm/processing to retail to keep perishable foods (milk, fruits, vaccines) fresh and safe",
+          "Eating cold food",
+          "Winter farming",
+          "Ice cream shops only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Waste' vs 'Food Loss'?",
+        "a": "Food loss occurs earlier in the supply chain (harvest/storage/transport); Food waste occurs at retail and consumer level (plate waste)",
+        "o": [
+          "Food loss occurs earlier in the supply chain (harvest/storage/transport); Food waste occurs at retail and consumer level (plate waste)",
+          "Both are identical",
+          "Food waste is only in farms",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which common kitchen preservative is used in jams, jellies, and murabba (osmotic preservation)?",
+        "a": "High concentration of Sugar (>65%)",
+        "o": [
+          "High concentration of Sugar (>65%)",
+          "Baking powder",
+          "Turmeric only",
+          "Water"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Diet recall interview"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In 'Chronic Kidney Disease (CKD)' dietary management, which nutrients typically need careful restriction?",
+        "a": "Sodium, Potassium, Phosphorus, and controlled Protein intake",
+        "o": [
+          "Sodium, Potassium, Phosphorus, and controlled Protein intake",
+          "Only Vitamin C",
+          "Only water always",
+          "Only carbohydrates"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Clear Liquid Diet' vs 'Full Liquid Diet' in hospital nutrition?",
+        "a": "Clear liquid includes transparent fluids (water, clear broth, strained juice, ORS); Full liquid includes milk, creamy soups, and smoothies",
+        "o": [
+          "Clear liquid includes transparent fluids (water, clear broth, strained juice, ORS); Full liquid includes milk, creamy soups, and smoothies",
+          "Clear liquid includes dal and rice",
+          "Full liquid is solid food",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Enteral Nutrition' (Tube Feeding) vs 'Parenteral Nutrition' (IV Feeding)?",
+        "a": "Enteral delivers nutrients directly into the GI tract via a tube; Parenteral delivers nutrients intravenously bypassing the digestive tract",
+        "o": [
+          "Enteral delivers nutrients directly into the GI tract via a tube; Parenteral delivers nutrients intravenously bypassing the digestive tract",
+          "Both are oral eating",
+          "Parenteral uses a stomach tube",
+          "There is no difference"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is '24-Hour Dietary Recall' in Nutritional Assessment?",
+        "a": "An interview method asking an individual to recall all foods and beverages consumed over the past 24 hours",
+        "o": [
+          "An interview method asking an individual to recall all foods and beverages consumed over the past 24 hours",
+          "Weighing a person for 24 hours",
+          "A blood test",
+          "A 1-year food diary"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stunting' vs 'Wasting' in Child Malnutrition (WHO indicators)?",
+        "a": "Stunting is low Height-for-Age (chronic malnutrition); Wasting is low Weight-for-Height (acute malnutrition)",
+        "o": [
+          "Stunting is low Height-for-Age (chronic malnutrition); Wasting is low Weight-for-Height (acute malnutrition)",
+          "Both mean overweight",
+          "Stunting is acute; Wasting is chronic",
+          "There is no difference"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Rickets"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Anaemia Mukt Bharat (AMB)' programme in India?",
+        "a": "A national health strategy providing Iron and Folic Acid (IFA) supplementation, deworming, and testing to reduce anaemia across all age groups",
+        "o": [
+          "A national health strategy providing Iron and Folic Acid (IFA) supplementation, deworming, and testing to reduce anaemia across all age groups",
+          "A blood donation camp only",
+          "A malaria vaccine",
+          "A school exam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'National Vitamin A Prophylaxis Programme' in India?",
+        "a": "Administering periodic oral Vitamin A mega-doses to children (9 months to 5 years) to prevent nutritional blindness",
+        "o": [
+          "Administering periodic oral Vitamin A mega-doses to children (9 months to 5 years) to prevent nutritional blindness",
+          "Giving Vitamin A to adults only",
+          "Eye surgery",
+          "Free spectacles"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lactose Intolerance'?",
+        "a": "Difficulty digesting milk sugar (lactose) due to low levels of the enzyme 'Lactase' in the small intestine",
+        "o": [
+          "Difficulty digesting milk sugar (lactose) due to low levels of the enzyme 'Lactase' in the small intestine",
+          "Allergy to wheat",
+          "High blood sugar",
+          "Iron deficiency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'PCOS' (Polycystic Ovary Syndrome) dietary management focused on?",
+        "a": "Low-GI whole foods, high fiber, lean protein, healthy fats, regular exercise, and weight/insulin management",
+        "o": [
+          "Low-GI whole foods, high fiber, lean protein, healthy fats, regular exercise, and weight/insulin management",
+          "High refined sugar",
+          "Skipping breakfast",
+          "Zero protein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Frequency Questionnaire (FFQ)'?",
+        "a": "A dietary assessment tool recording how often (daily/weekly/monthly) a person consumes specific food items over a period",
+        "o": [
+          "A dietary assessment tool recording how often (daily/weekly/monthly) a person consumes specific food items over a period",
+          "Checking food prices",
+          "Measuring height",
+          "Testing milk purity"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "A restaurant chain",
           "A cooking reality show",
           "A food delivery app"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mindful Eating'?",
+        "a": "Paying full attention to hunger/fullness cues, chewing slowly, and enjoying food without screen distractions",
+        "o": [
+          "Paying full attention to hunger/fullness cues, chewing slowly, and enjoying food without screen distractions",
+          "Eating while scrolling phone quickly",
+          "Skipping meals",
+          "Counting every grain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Prebiotics' (e.g., garlic, onion, banana, oats)?",
+        "a": "Non-digestible dietary fibers that feed and stimulate the growth of beneficial probiotic bacteria in the gut",
+        "o": [
+          "Non-digestible dietary fibers that feed and stimulate the growth of beneficial probiotic bacteria in the gut",
+          "Live bacteria",
+          "Antibiotics",
+          "Vitamins"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WHO's recommendation for Free/Added Sugars' intake?",
+        "a": "Less than 10% of total daily energy intake (ideally below 5% for extra health benefits)",
+        "o": [
+          "Less than 10% of total daily energy intake (ideally below 5% for extra health benefits)",
+          "50% of daily calories",
+          "25% of daily calories",
+          "Unlimited"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nutrition Labelling' on packaged foods useful for?",
+        "a": "Checking serving size, calories, added sugars, sodium, trans fats, and ingredients to make healthier choices",
+        "o": [
+          "Checking serving size, calories, added sugars, sodium, trans fats, and ingredients to make healthier choices",
+          "Decoration only",
+          "Increasing package weight",
+          "Hiding ingredients"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which week is celebrated every year in India as 'National Nutrition Week'?",
+        "a": "1 to 7 September",
+        "o": [
+          "1 to 7 September",
+          "1 to 7 January",
+          "1 to 7 May",
+          "1 to 7 December"
         ],
         "diff": "easy"
       }

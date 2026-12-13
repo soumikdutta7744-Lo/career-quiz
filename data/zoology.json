@@ -56,6 +56,61 @@
           "Green glands"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Metamerism' (true segmentation of the body into repeating segments) a hallmark of?",
+        "a": "Annelida (e.g., Earthworm, Leech)",
+        "o": [
+          "Annelida (e.g., Earthworm, Leech)",
+          "Mollusca",
+          "Porifera",
+          "Echinodermata"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the excretory organ of Insects (Phylum Arthropoda)?",
+        "a": "Malpighian tubules",
+        "o": [
+          "Malpighian tubules",
+          "Nephridia",
+          "Flame cells",
+          "Kidneys"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which phylum consists of unsegmented, pseudocoelomate roundworms (e.g., Ascaris, Wuchereria)?",
+        "a": "Nematoda (Aschelminthes)",
+        "o": [
+          "Nematoda (Aschelminthes)",
+          "Platyhelminthes",
+          "Annelida",
+          "Cnidaria"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Polymorphism' (different body forms like polyp and medusa) famously exhibited by?",
+        "a": "Cnidaria (e.g., Obelia, Physalia)",
+        "o": [
+          "Cnidaria (e.g., Obelia, Physalia)",
+          "Porifera",
+          "Annelida",
+          "Mollusca"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Torsion' (180° twisting of the visceral mass during larval development) a unique feature of?",
+        "a": "Gastropoda (Phylum Mollusca, e.g., Pila/Snail)",
+        "o": [
+          "Gastropoda (Phylum Mollusca, e.g., Pila/Snail)",
+          "Bivalvia",
+          "Cephalopoda",
+          "Arthropoda"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Echinodermata"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which nematode parasite causes 'Elephantiasis' (Lymphatic Filariasis), transmitted by Culex mosquito?",
+        "a": "Wuchereria bancrofti",
+        "o": [
+          "Wuchereria bancrofti",
+          "Plasmodium vivax",
+          "Ascaris lumbricoides",
+          "Taenia solium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which respiratory pigment (copper-based, blue-colored) is found in the blood of Molluscs and Crustaceans?",
+        "a": "Haemocyanin",
+        "o": [
+          "Haemocyanin",
+          "Haemoglobin",
+          "Chlorocruorin",
+          "Myoglobin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which organism is considered a 'Living Fossil' in Phylum Arthropoda?",
+        "a": "Limulus (Horseshoe Crab)",
+        "o": [
+          "Limulus (Horseshoe Crab)",
+          "Periplaneta (Cockroach)",
+          "Apis (Honeybee)",
+          "Palaemon (Prawn)"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the larval stage of Echinoderms (like Starfish) called?",
+        "a": "Bipinnaria larva",
+        "o": [
+          "Bipinnaria larva",
+          "Trochophore larva",
+          "Nauplius larva",
+          "Tadpole larva"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which phylum has an 'Open Circulatory System' where blood (haemolymph) flows freely in a haemocoel?",
+        "a": "Arthropoda (and most Molluscs)",
+        "o": [
+          "Arthropoda (and most Molluscs)",
+          "Annelida",
+          "Chordata",
+          "Cephalopoda"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "King Crab",
           "Earthworm",
           "Starfish"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lac Culture'?",
+        "a": "Scientific cultivation of the lac insect (Kerria lacca) to harvest natural resin (lac/shellac)",
+        "o": [
+          "Scientific cultivation of the lac insect (Kerria lacca) to harvest natural resin (lac/shellac)",
+          "Pearl farming",
+          "Honeybee keeping",
+          "Silk production"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which natural pearl-producing bivalve mollusc is used in Pearl Culture?",
+        "a": "Pinctada (Pearl Oyster)",
+        "o": [
+          "Pinctada (Pearl Oyster)",
+          "Pila",
+          "Octopus",
+          "Sepia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biological Pest Control'?",
+        "a": "Using natural predators or parasites (e.g., Ladybug beetles eating aphids, Gambusia fish eating mosquito larvae) to control pests",
+        "o": [
+          "Using natural predators or parasites (e.g., Ladybug beetles eating aphids, Gambusia fish eating mosquito larvae) to control pests",
+          "Spraying DDT",
+          "Burning fields",
+          "Using chemical herbicides"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which small larvivorous fish is released into ponds to control mosquito larvae?",
+        "a": "Gambusia affinis (Mosquitofish)",
+        "o": [
+          "Gambusia affinis (Mosquitofish)",
+          "Rohu",
+          "Catla",
+          "Shark"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Waggle Dance' performed by honeybees used for?",
+        "a": "Communicating the direction and distance of food sources (nectar/pollen) to hive mates",
+        "o": [
+          "Communicating the direction and distance of food sources (nectar/pollen) to hive mates",
+          "Mating display",
+          "Frightening predators",
+          "Cooling the hive"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Dolphin"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which subphylum of Chordata retains the notochord only in the larval tail (exhibiting Retrogressive Metamorphosis, e.g., Herdmania)?",
+        "a": "Urochordata (Tunicata)",
+        "o": [
+          "Urochordata (Tunicata)",
+          "Cephalochordata",
+          "Vertebrata",
+          "Hemichordata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which subphylum of Chordata retains the notochord throughout life from head to tail (e.g., Branchiostoma / Amphioxus)?",
+        "a": "Cephalochordata",
+        "o": [
+          "Cephalochordata",
+          "Urochordata",
+          "Vertebrata",
+          "Cyclostomata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which jawless vertebrates (Class Cyclostomata) are ectoparasites on fishes (e.g., Petromyzon / Lamprey)?",
+        "a": "Agnatha (Cyclostomata)",
+        "o": [
+          "Agnatha (Cyclostomata)",
+          "Chondrichthyes",
+          "Osteichthyes",
+          "Amphibia"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fossil bird is the famous 'Missing Link' between Reptiles and Birds?",
+        "a": "Archaeopteryx",
+        "o": [
+          "Archaeopteryx",
+          "Dodo",
+          "Kiwi",
+          "Ostrich"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Poikilothermic' (Cold-blooded) vs 'Homeothermic' (Warm-blooded)?",
+        "a": "Fishes, Amphibians, Reptiles are Poikilothermic; Birds and Mammals are Homeothermic",
+        "o": [
+          "Fishes, Amphibians, Reptiles are Poikilothermic; Birds and Mammals are Homeothermic",
+          "Birds are cold-blooded",
+          "Reptiles are warm-blooded",
+          "All vertebrates are warm-blooded"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Red Panda"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which organ helps Bony Fishes (Osteichthyes) maintain buoyancy in water?",
+        "a": "Swim Bladder (Air Bladder)",
+        "o": [
+          "Swim Bladder (Air Bladder)",
+          "Lateral Line",
+          "Operculum",
+          "Gill rakers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jacobson's Organ' (Vomeronasal organ) in snakes and lizards used for?",
+        "a": "Detecting airborne chemical scents/odors collected by their forked tongue",
+        "o": [
+          "Detecting airborne chemical scents/odors collected by their forked tongue",
+          "Hearing low sounds",
+          "Seeing in the dark",
+          "Producing venom"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mammal is capable of true sustained powered flight?",
+        "a": "Bat (Order Chiroptera)",
+        "o": [
+          "Bat (Order Chiroptera)",
+          "Flying Squirrel",
+          "Ostrich",
+          "Penguin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Marsupial' (Pouched mammal, e.g., Kangaroo, Koala)?",
+        "a": "Mammals that give birth to tiny immature young which complete development inside the mother's pouch (marsupium)",
+        "o": [
+          "Mammals that give birth to tiny immature young which complete development inside the mother's pouch (marsupium)",
+          "Egg-laying mammals",
+          "Aquatic mammals",
+          "Flying mammals"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hibernation' vs 'Aestivation'?",
+        "a": "Hibernation is winter sleep to survive cold; Aestivation is summer sleep to survive extreme heat/drought",
+        "o": [
+          "Hibernation is winter sleep to survive cold; Aestivation is summer sleep to survive extreme heat/drought",
+          "Both happen in winter",
+          "Aestivation is bird migration",
+          "There is no difference"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "Hibernation in caves",
           "Building nests",
           "Molting feathers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Composite Fish Culture' (Polyculture) in India?",
+        "a": "Rearing 5–6 compatible fish species (surface, middle, bottom feeders like Catla, Rohu, Mrigal) together in one pond to maximize yield",
+        "o": [
+          "Rearing 5–6 compatible fish species (surface, middle, bottom feeders like Catla, Rohu, Mrigal) together in one pond to maximize yield",
+          "Growing only one fish species",
+          "Fishing in deep ocean",
+          "Freezing fish"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian wildlife sanctuary/park in Assam is famous for the One-Horned Indian Rhinoceros?",
+        "a": "Kaziranga National Park",
+        "o": [
+          "Kaziranga National Park",
+          "Gir National Park",
+          "Periyar National Park",
+          "Jim Corbett National Park"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the fastest land animal in the world (reintroduced to Kuno National Park, India in 2022)?",
+        "a": "Cheetah (Acinonyx jubatus)",
+        "o": [
+          "Cheetah (Acinonyx jubatus)",
+          "Tiger",
+          "Leopard",
+          "Lion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Project Elephant' launched in India in which year?",
+        "a": "1992",
+        "o": [
+          "1992",
+          "1973",
+          "1980",
+          "2002"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which venomous snake of India is known as the 'King Cobra' (Ophiophagus hannah), the longest venomous snake in the world?",
+        "a": "King Cobra",
+        "o": [
+          "King Cobra",
+          "Indian Python",
+          "Rat Snake",
+          "Green Vine Snake"
         ],
         "diff": "easy"
       }
@@ -402,6 +732,61 @@
           "Telophase I"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which enzyme synthesizes a new DNA strand during DNA Replication?",
+        "a": "DNA Polymerase",
+        "o": [
+          "DNA Polymerase",
+          "RNA Polymerase",
+          "Helicase",
+          "Ligase"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which enzyme unwinds the double-stranded DNA helix during replication?",
+        "a": "DNA Helicase",
+        "o": [
+          "DNA Helicase",
+          "DNA Ligase",
+          "DNA Polymerase",
+          "Amylase"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the short DNA fragments synthesized on the lagging strand during DNA replication called?",
+        "a": "Okazaki Fragments",
+        "o": [
+          "Okazaki Fragments",
+          "Introns",
+          "Exons",
+          "Codons"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Start Codon' on mRNA that initiates protein synthesis (coding for Methionine)?",
+        "a": "AUG",
+        "o": [
+          "AUG",
+          "UAA",
+          "UAG",
+          "UGA"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which three codons are 'Stop Codons' (Nonsense codons) that terminate translation?",
+        "a": "UAA, UAG, and UGA",
+        "o": [
+          "UAA, UAG, and UGA",
+          "AUG, GUG, UUG",
+          "AAA, UUU, CCC",
+          "GGG, CCC, UUU"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Vitamin deficiency"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In the Cell Cycle, during which phase does DNA Replication take place?",
+        "a": "S Phase (Synthesis Phase of Interphase)",
+        "o": [
+          "S Phase (Synthesis Phase of Interphase)",
+          "G1 Phase",
+          "G2 Phase",
+          "M Phase"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mitosis' vs 'Meiosis'?",
+        "a": "Mitosis produces 2 identical diploid daughter cells (growth/repair); Meiosis produces 4 haploid gametes (sexual reproduction)",
+        "o": [
+          "Mitosis produces 2 identical diploid daughter cells (growth/repair); Meiosis produces 4 haploid gametes (sexual reproduction)",
+          "Mitosis makes gametes",
+          "Meiosis produces identical diploid cells",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Haemophilia' and 'Red-Green Colour Blindness' an example of in Human Genetics?",
+        "a": "X-linked recessive genetic disorders",
+        "o": [
+          "X-linked recessive genetic disorders",
+          "Autosomal dominant disorders",
+          "Bacterial infections",
+          "Y-linked traits"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sickle Cell Anaemia' caused by?",
+        "a": "A single point mutation (Glutamic acid replaced by Valine) in the beta-globin gene of Haemoglobin",
+        "o": [
+          "A single point mutation (Glutamic acid replaced by Valine) in the beta-globin gene of Haemoglobin",
+          "Iron deficiency",
+          "Mosquito bite",
+          "Extra chromosome 21"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which cell organelle modifies, sorts, and packages proteins and lipids for secretion?",
+        "a": "Golgi Apparatus",
+        "o": [
+          "Golgi Apparatus",
+          "Mitochondria",
+          "Ribosome",
+          "Centriole"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "AB Positive",
           "A Positive",
           "B Negative"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ELISA' test (used for diagnosing HIV, Dengue, etc.) stand for?",
+        "a": "Enzyme-Linked Immunosorbent Assay",
+        "o": [
+          "Enzyme-Linked Immunosorbent Assay",
+          "Electronic Lab Infection Scan",
+          "Emergency Liver Serum Analysis",
+          "Enzyme Lipid System Assay"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cloning' (famous example: Dolly the Sheep, 1996)?",
+        "a": "Producing a genetically identical copy of an organism or cell",
+        "o": [
+          "Producing a genetically identical copy of an organism or cell",
+          "Cross-breeding two species",
+          "Vaccination",
+          "Blood transfusion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gene Therapy'?",
+        "a": "Introducing, removing, or correcting genetic material inside a patient's cells to treat or prevent genetic diseases",
+        "o": [
+          "Introducing, removing, or correcting genetic material inside a patient's cells to treat or prevent genetic diseases",
+          "Herbal medicine",
+          "Physical therapy",
+          "Surgery"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which blood group is known as the 'Universal Recipient' (RBCs)?",
+        "a": "AB Positive (AB+)",
+        "o": [
+          "AB Positive (AB+)",
+          "O Negative",
+          "O Positive",
+          "A Negative"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who discovered the ABO Blood Group system in 1900?",
+        "a": "Karl Landsteiner",
+        "o": [
+          "Karl Landsteiner",
+          "William Harvey",
+          "Louis Pasteur",
+          "Edward Jenner"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Hugo de Vries"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which part of the human brain is the center for balance, posture, and coordination of voluntary movements?",
+        "a": "Cerebellum",
+        "o": [
+          "Cerebellum",
+          "Cerebrum",
+          "Medulla Oblongata",
+          "Hypothalamus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which part of the human brain regulates body temperature, hunger, thirst, and controls the Pituitary gland?",
+        "a": "Hypothalamus",
+        "o": [
+          "Hypothalamus",
+          "Cerebellum",
+          "Pons",
+          "Spinal Cord"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hormone is known as the 'Fight or Flight' (Emergency) hormone secreted by the Adrenal Medulla?",
+        "a": "Adrenaline (Epinephrine)",
+        "o": [
+          "Adrenaline (Epinephrine)",
+          "Insulin",
+          "Melatonin",
+          "Prolactin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Pacemaker of the Heart' that initiates rhythmic electrical impulses?",
+        "a": "SA Node (Sinoatrial Node)",
+        "o": [
+          "SA Node (Sinoatrial Node)",
+          "AV Node",
+          "Purkinje fibers",
+          "Aorta"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Theory of Inheritance of Acquired Characters' (e.g., giraffe's long neck)?",
+        "a": "Jean-Baptiste Lamarck",
+        "o": [
+          "Jean-Baptiste Lamarck",
+          "Charles Darwin",
+          "Alfred Russel Wallace",
+          "Gregor Mendel"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Only plants use energy"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is the 'Hardy-Weinberg Equilibrium' in Population Genetics ($p^2 + 2pq + q^2 = 1$)?",
+        "a": "Allele and genotype frequencies in a large, randomly mating population remain constant from generation to generation in the absence of evolutionary forces",
+        "o": [
+          "Allele and genotype frequencies in a large, randomly mating population remain constant from generation to generation in the absence of evolutionary forces",
+          "Population doubles every year",
+          "Natural selection always eliminates recessives",
+          "Only mutations occur"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are 'Homologous Organs' (e.g., human arm, whale flipper, bat wing) evidence of?",
+        "a": "Divergent Evolution (shared common ancestry)",
+        "o": [
+          "Divergent Evolution (shared common ancestry)",
+          "Convergent Evolution",
+          "No evolutionary link",
+          "Artificial selection"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are 'Analogous Organs' (e.g., insect wing and bird wing) evidence of?",
+        "a": "Convergent Evolution (different origins, similar function)",
+        "o": [
+          "Convergent Evolution (different origins, similar function)",
+          "Divergent Evolution",
+          "Common ancestry",
+          "Vestigial organs"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which enzyme in the stomach digests proteins in an acidic medium (HCl)?",
+        "a": "Pepsin",
+        "o": [
+          "Pepsin",
+          "Amylase",
+          "Lipase",
+          "Bile"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the average lifespan of a human Red Blood Cell (RBC / Erythrocyte)?",
+        "a": "About 120 days",
+        "o": [
+          "About 120 days",
+          "10 days",
+          "30 days",
+          "1 year"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "A common domestic animal",
           "An extinct dinosaur",
           "A newly discovered insect"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'ECG' (Electrocardiogram) used to record?",
+        "a": "The electrical activity of the heart",
+        "o": [
+          "The electrical activity of the heart",
+          "Brain waves",
+          "Lung volume",
+          "Blood sugar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'EEG' (Electroencephalogram) used to record?",
+        "a": "The electrical activity of the brain",
+        "o": [
+          "The electrical activity of the brain",
+          "Heartbeats",
+          "Muscle strength",
+          "Kidney filtration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Antibiotic Resistance'?",
+        "a": "When bacteria evolve to survive exposure to antibiotics that previously killed them, often due to overuse/misuse of antibiotics",
+        "o": [
+          "When bacteria evolve to survive exposure to antibiotics that previously killed them, often due to overuse/misuse of antibiotics",
+          "Human allergy to medicine",
+          "Stronger immunity",
+          "Viral infection"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed the world's first vaccine (Smallpox vaccine, 1796)?",
+        "a": "Edward Jenner",
+        "o": [
+          "Edward Jenner",
+          "Louis Pasteur",
+          "Alexander Fleming",
+          "Robert Koch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Keystone Species' in Ecology (e.g., Tiger, Sea Otter, Honeybee)?",
+        "a": "A species whose presence has a disproportionately large effect on maintaining the structure and balance of its ecosystem",
+        "o": [
+          "A species whose presence has a disproportionately large effect on maintaining the structure and balance of its ecosystem",
+          "The most numerous insect",
+          "Any invasive weed",
+          "An extinct fossil"
         ],
         "diff": "easy"
       }
