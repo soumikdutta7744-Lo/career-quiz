@@ -1,0 +1,695 @@
+{
+  "subject": "History",
+  "sem1": {
+    "major": [
+      {
+        "q": "Which Indus Valley site is famous for its Great Bath?",
+        "a": "Mohenjo-daro",
+        "o": [
+          "Mohenjo-daro",
+          "Harappa",
+          "Lothal",
+          "Kalibangan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who discovered Harappa in 1921?",
+        "a": "Daya Ram Sahni",
+        "o": [
+          "Daya Ram Sahni",
+          "R. D. Banerji",
+          "John Marshall",
+          "Mortimer Wheeler"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site had a famous tidal dockyard?",
+        "a": "Lothal",
+        "o": [
+          "Lothal",
+          "Dholavira",
+          "Banawali",
+          "Rakhigarhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "The 'Battle of Ten Kings' (Dasharajna) is mentioned in which Mandala of the Rigveda?",
+        "a": "Seventh Mandala",
+        "o": [
+          "Seventh Mandala",
+          "First Mandala",
+          "Third Mandala",
+          "Tenth Mandala"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which Mahajanapada eventually emerged as the most powerful empire in ancient India?",
+        "a": "Magadha",
+        "o": [
+          "Magadha",
+          "Kosala",
+          "Vatsa",
+          "Avanti"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who was the founder of the Mauryan Empire?",
+        "a": "Chandragupta Maurya",
+        "o": [
+          "Chandragupta Maurya",
+          "Ashoka",
+          "Bindusara",
+          "Bimbisara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the Kalinga War take place?",
+        "a": "261 BCE",
+        "o": [
+          "261 BCE",
+          "326 BCE",
+          "273 BCE",
+          "232 BCE"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Indica', an account of Mauryan India?",
+        "a": "Megasthenes",
+        "o": [
+          "Megasthenes",
+          "Fa-Hien",
+          "Hiuen Tsang",
+          "Pliny"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which script was used in most of Ashoka's inscriptions in India?",
+        "a": "Brahmi",
+        "o": [
+          "Brahmi",
+          "Kharosthi",
+          "Aramaic",
+          "Greek"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who deciphered the Brahmi script of Ashokan edicts in 1837?",
+        "a": "James Prinsep",
+        "o": [
+          "James Prinsep",
+          "Alexander Cunningham",
+          "William Jones",
+          "Max Muller"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Where did Gautama Buddha deliver his first sermon (Dharmachakrapravartana)?",
+        "a": "Sarnath",
+        "o": [
+          "Sarnath",
+          "Bodh Gaya",
+          "Lumbini",
+          "Kushinagar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the 24th Tirthankara of Jainism?",
+        "a": "Vardhamana Mahavira",
+        "o": [
+          "Vardhamana Mahavira",
+          "Rishabhanatha",
+          "Parshvanatha",
+          "Neminatha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian dynasty is known as the 'Golden Age of India'?",
+        "a": "Gupta Dynasty",
+        "o": [
+          "Gupta Dynasty",
+          "Maurya Dynasty",
+          "Kushana Dynasty",
+          "Satavahana Dynasty"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the Chinese Buddhist pilgrim who visited India during Chandragupta II's reign?",
+        "a": "Fa-Hien",
+        "o": [
+          "Fa-Hien",
+          "Hiuen Tsang",
+          "I-Tsing",
+          "Sung Yun"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient ruler of Bengal established the independent Gauda kingdom in the 7th century?",
+        "a": "Shashanka",
+        "o": [
+          "Shashanka",
+          "Gopala",
+          "Dharmapala",
+          "Ballala Sena"
+        ],
+        "diff": "hard"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who was the founder of the Pala Dynasty of Bengal?",
+        "a": "Gopala",
+        "o": [
+          "Gopala",
+          "Dharmapala",
+          "Devapala",
+          "Mahipala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Pala ruler founded the Vikramashila University?",
+        "a": "Dharmapala",
+        "o": [
+          "Dharmapala",
+          "Gopala",
+          "Devapala",
+          "Ramapala"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Delhi Sultanate (Slave Dynasty) in 1206?",
+        "a": "Qutb-ud-din Aibak",
+        "o": [
+          "Qutb-ud-din Aibak",
+          "Iltutmish",
+          "Balban",
+          "Muhammad Ghori"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Delhi Sultan introduced the 'Market Control Policy' and 'Dagh & Chehra' system?",
+        "a": "Alauddin Khalji",
+        "o": [
+          "Alauddin Khalji",
+          "Muhammad bin Tughlaq",
+          "Firoz Shah Tughlaq",
+          "Iltutmish"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who introduced the 'Iqta' system formally in the Delhi Sultanate?",
+        "a": "Iltutmish",
+        "o": [
+          "Iltutmish",
+          "Qutb-ud-din Aibak",
+          "Balban",
+          "Alauddin Khalji"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "In which year was the First Battle of Panipat fought?",
+        "a": "1526",
+        "o": [
+          "1526",
+          "1556",
+          "1761",
+          "1527"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the Mughal Empire in India?",
+        "a": "Babur",
+        "o": [
+          "Babur",
+          "Humayun",
+          "Akbar",
+          "Sher Shah Suri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Mughal emperor introduced the 'Mansabdari' system?",
+        "a": "Akbar",
+        "o": [
+          "Akbar",
+          "Jahangir",
+          "Shah Jahan",
+          "Aurangzeb"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who built the Grand Trunk Road (Sadak-e-Azam) and introduced the silver 'Rupiya'?",
+        "a": "Sher Shah Suri",
+        "o": [
+          "Sher Shah Suri",
+          "Akbar",
+          "Babur",
+          "Alauddin Khalji"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the court historian of Akbar who wrote 'Akbarnama' and 'Ain-i-Akbari'?",
+        "a": "Abul Fazl",
+        "o": [
+          "Abul Fazl",
+          "Badauni",
+          "Faizi",
+          "Nizamuddin Ahmad"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who founded the Vijayanagara Empire in 1336?",
+        "a": "Harihara I and Bukka Raya I",
+        "o": [
+          "Harihara I and Bukka Raya I",
+          "Krishnadevaraya",
+          "Deva Raya II",
+          "Rama Raya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bhakti saint was the chief pioneer of the Vaishnava movement in Bengal?",
+        "a": "Sri Chaitanya Mahaprabhu",
+        "o": [
+          "Sri Chaitanya Mahaprabhu",
+          "Kabir",
+          "Guru Nanak",
+          "Mirabai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the Maratha Empire and was crowned Chhatrapati in 1674?",
+        "a": "Chhatrapati Shivaji Maharaj",
+        "o": [
+          "Chhatrapati Shivaji Maharaj",
+          "Baji Rao I",
+          "Sambhaji",
+          "Shahu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the Battle of Talikota take place?",
+        "a": "1565",
+        "o": [
+          "1565",
+          "1526",
+          "1576",
+          "1600"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who built the 'Adina Mosque' in Pandua, Malda (West Bengal)?",
+        "a": "Sikandar Shah",
+        "o": [
+          "Sikandar Shah",
+          "Ilyas Shah",
+          "Alauddin Husain Shah",
+          "Ghiyasuddin Azam Shah"
+        ],
+        "diff": "hard"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "In which year was the Battle of Plassey fought?",
+        "a": "1757",
+        "o": [
+          "1757",
+          "1764",
+          "1761",
+          "1756"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who introduced the 'Permanent Settlement' in Bengal in 1793?",
+        "a": "Lord Cornwallis",
+        "o": [
+          "Lord Cornwallis",
+          "Warren Hastings",
+          "Lord Wellesley",
+          "Lord Dalhousie"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which treaty was signed after the Battle of Buxar (1764)?",
+        "a": "Treaty of Allahabad (1765)",
+        "o": [
+          "Treaty of Allahabad (1765)",
+          "Treaty of Salbai",
+          "Treaty of Bassein",
+          "Treaty of Seringapatam"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who led the Santhal Rebellion (Hul) of 1855–56?",
+        "a": "Sidhu and Kanhu Murmu",
+        "o": [
+          "Sidhu and Kanhu Murmu",
+          "Birsa Munda",
+          "Titu Mir",
+          "Digambar Biswas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous book 'Poverty and Un-British Rule in India' proposing the Drain of Wealth theory?",
+        "a": "Dadabhai Naoroji",
+        "o": [
+          "Dadabhai Naoroji",
+          "R. C. Dutt",
+          "M. G. Ranade",
+          "G. K. Gokhale"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who founded the 'Brahmo Samaj' in 1828?",
+        "a": "Raja Ram Mohan Roy",
+        "o": [
+          "Raja Ram Mohan Roy",
+          "Debendranath Tagore",
+          "Keshab Chandra Sen",
+          "Ishwar Chandra Vidyasagar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the Widow Remarriage Act passed largely due to Vidyasagar's efforts?",
+        "a": "1856",
+        "o": [
+          "1856",
+          "1829",
+          "1857",
+          "1872"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the Governor-General of India during the Revolt of 1857?",
+        "a": "Lord Canning",
+        "o": [
+          "Lord Canning",
+          "Lord Dalhousie",
+          "Lord Ripon",
+          "Lord Curzon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Indian National Congress' in 1885?",
+        "a": "A. O. Hume",
+        "o": [
+          "A. O. Hume",
+          "W. C. Bonnerjee",
+          "Surendranath Banerjee",
+          "Dadabhai Naoroji"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the leader of the 'Young Bengal Movement' at Hindu College?",
+        "a": "Henry Louis Vivian Derozio",
+        "o": [
+          "Henry Louis Vivian Derozio",
+          "David Hare",
+          "Radhakanta Deb",
+          "Ramgopal Ghosh"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which year was the Partition of Bengal announced by Lord Curzon?",
+        "a": "1905",
+        "o": [
+          "1905",
+          "1906",
+          "1911",
+          "1909"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?",
+        "a": "Bal Gangadhar Tilak",
+        "o": [
+          "Bal Gangadhar Tilak",
+          "Bipin Chandra Pal",
+          "Lala Lajpat Rai",
+          "Aurobindo Ghosh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "When did the Jallianwala Bagh Massacre take place?",
+        "a": "13 April 1919",
+        "o": [
+          "13 April 1919",
+          "15 August 1919",
+          "13 April 1920",
+          "10 March 1919"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who led the 'Chittagong Armoury Raid' in 1930?",
+        "a": "Masterda Surya Sen",
+        "o": [
+          "Masterda Surya Sen",
+          "Bagha Jatin",
+          "Khudiram Bose",
+          "Rash Behari Bose"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did Netaji Subhas Chandra Bose form the 'Forward Bloc'?",
+        "a": "1939",
+        "o": [
+          "1939",
+          "1938",
+          "1941",
+          "1943"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "In which year did the French Revolution begin with the storming of the Bastille?",
+        "a": "1789",
+        "o": [
+          "1789",
+          "1776",
+          "1799",
+          "1815"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the chief architect of the Unification of Germany (1871)?",
+        "a": "Otto von Bismarck",
+        "o": [
+          "Otto von Bismarck",
+          "Kaiser Wilhelm II",
+          "Metternich",
+          "Garibaldi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which treaty officially ended World War I in 1919?",
+        "a": "Treaty of Versailles",
+        "o": [
+          "Treaty of Versailles",
+          "Treaty of Vienna",
+          "Treaty of Brest-Litovsk",
+          "Treaty of Tordesillas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who led the Bolshevik Revolution in Russia in October 1917?",
+        "a": "Vladimir Lenin",
+        "o": [
+          "Vladimir Lenin",
+          "Joseph Stalin",
+          "Leon Trotsky",
+          "Tsar Nicholas II"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the Congress of Vienna held to reorganize Europe after Napoleon?",
+        "a": "1815",
+        "o": [
+          "1815",
+          "1804",
+          "1830",
+          "1848"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "When did the Quit India Movement begin?",
+        "a": "8 August 1942",
+        "o": [
+          "8 August 1942",
+          "12 March 1930",
+          "1 August 1920",
+          "26 January 1930"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+        "a": "Dr. B. R. Ambedkar",
+        "o": [
+          "Dr. B. R. Ambedkar",
+          "Dr. Rajendra Prasad",
+          "Jawaharlal Nehru",
+          "B. N. Rau"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Cabinet Mission visited India in 1946 to discuss the transfer of power?",
+        "a": "Pethick-Lawrence, Stafford Cripps, A. V. Alexander",
+        "o": [
+          "Pethick-Lawrence, Stafford Cripps, A. V. Alexander",
+          "Simon, Attlee, Cripps",
+          "Mountbatten, Wavell, Linlithgow",
+          "Curzon, Morley, Minto"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the United Nations (UN) established?",
+        "a": "1945",
+        "o": [
+          "1945",
+          "1919",
+          "1947",
+          "1950"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Governor-General of independent India?",
+        "a": "Lord Mountbatten",
+        "o": [
+          "Lord Mountbatten",
+          "C. Rajagopalachari",
+          "Dr. Rajendra Prasad",
+          "Lord Wavell"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which country did the Industrial Revolution first begin in the 18th century?",
+        "a": "Great Britain",
+        "o": [
+          "Great Britain",
+          "France",
+          "Germany",
+          "United States"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Cold War' (1947–1991) primarily a rivalry between?",
+        "a": "USA and USSR",
+        "o": [
+          "USA and USSR",
+          "Britain and Germany",
+          "China and Japan",
+          "France and Spain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the founder of the Non-Aligned Movement (NAM) from India?",
+        "a": "Jawaharlal Nehru",
+        "o": [
+          "Jawaharlal Nehru",
+          "Mahatma Gandhi",
+          "Sardar Patel",
+          "Lal Bahadur Shastri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the Berlin Wall fall?",
+        "a": "1989",
+        "o": [
+          "1989",
+          "1991",
+          "1985",
+          "1979"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Renaissance artist painted the 'Mona Lisa'?",
+        "a": "Leonardo da Vinci",
+        "o": [
+          "Leonardo da Vinci",
+          "Michelangelo",
+          "Raphael",
+          "Donatello"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

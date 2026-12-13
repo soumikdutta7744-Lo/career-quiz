@@ -1,0 +1,695 @@
+{
+  "subject": "Geography",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who proposed the 'Continental Drift Theory' in 1912?",
+        "a": "Alfred Wegener",
+        "o": [
+          "Alfred Wegener",
+          "Harry Hess",
+          "W. M. Davis",
+          "Arthur Holmes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the name of the discontinuity between the Earth's crust and mantle?",
+        "a": "Mohorovicic Discontinuity (Moho)",
+        "o": [
+          "Mohorovicic Discontinuity (Moho)",
+          "Gutenberg Discontinuity",
+          "Lehmann Discontinuity",
+          "Conrad Discontinuity"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which type of rock is formed by the cooling and solidification of magma?",
+        "a": "Igneous Rock",
+        "o": [
+          "Igneous Rock",
+          "Sedimentary Rock",
+          "Metamorphic Rock",
+          "Limestone"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Geographical Cycle of Erosion' (Normal Cycle)?",
+        "a": "W. M. Davis",
+        "o": [
+          "W. M. Davis",
+          "Walther Penck",
+          "L. C. King",
+          "G. K. Gilbert"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which landform is created by river deposition at its mouth?",
+        "a": "Delta",
+        "o": [
+          "Delta",
+          "V-shaped Valley",
+          "Waterfall",
+          "Pot Hole"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which layer of the atmosphere contains the Ozone Layer?",
+        "a": "Stratosphere",
+        "o": [
+          "Stratosphere",
+          "Troposphere",
+          "Mesosphere",
+          "Thermosphere"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which atmospheric layer do almost all weather phenomena occur?",
+        "a": "Troposphere",
+        "o": [
+          "Troposphere",
+          "Stratosphere",
+          "Ionosphere",
+          "Exosphere"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What instrument is used to measure atmospheric pressure?",
+        "a": "Barometer",
+        "o": [
+          "Barometer",
+          "Anemometer",
+          "Hygrometer",
+          "Thermometer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the normal lapse rate of temperature in the Troposphere?",
+        "a": "6.5°C per 1,000 meters",
+        "o": [
+          "6.5°C per 1,000 meters",
+          "2.5°C per 1,000 meters",
+          "10°C per 1,000 meters",
+          "1°C per 1,000 meters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which scale is used to measure the intensity of earthquakes?",
+        "a": "Mercalli Scale",
+        "o": [
+          "Mercalli Scale",
+          "Richter Scale",
+          "Beaufort Scale",
+          "Saffir-Simpson Scale"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which is the highest peak in West Bengal?",
+        "a": "Sandakphu",
+        "o": [
+          "Sandakphu",
+          "Phalut",
+          "Tiger Hill",
+          "Sabargram"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which river is known as the 'Sorrow of Bengal'?",
+        "a": "Damodar",
+        "o": [
+          "Damodar",
+          "Teesta",
+          "Hooghly",
+          "Rupnarayan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest mangrove forest in the world, located in West Bengal and Bangladesh?",
+        "a": "Sundarbans",
+        "o": [
+          "Sundarbans",
+          "Bhitarkanika",
+          "Pichavaram",
+          "Godavari Mangroves"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which latitude passes through the middle of India and West Bengal?",
+        "a": "Tropic of Cancer (23.5°N)",
+        "o": [
+          "Tropic of Cancer (23.5°N)",
+          "Equator",
+          "Tropic of Capricorn",
+          "Arctic Circle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which soil is most suitable for cotton cultivation in India?",
+        "a": "Black Soil (Regur)",
+        "o": [
+          "Black Soil (Regur)",
+          "Alluvial Soil",
+          "Laterite Soil",
+          "Red Soil"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who developed the most widely used Climate Classification system using letters like Af, Aw, Cwa?",
+        "a": "Wladimir Koppen",
+        "o": [
+          "Wladimir Koppen",
+          "C. W. Thornthwaite",
+          "G. T. Trewartha",
+          "Austin Miller"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Coriolis Force' caused by?",
+        "a": "Rotation of the Earth",
+        "o": [
+          "Rotation of the Earth",
+          "Revolution of the Earth",
+          "Gravitational pull of the Moon",
+          "Ocean salinity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which warm ocean current flows along the east coast of North America?",
+        "a": "Gulf Stream",
+        "o": [
+          "Gulf Stream",
+          "Labrador Current",
+          "Canary Current",
+          "Benguela Current"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the average salinity of ocean water?",
+        "a": "35 parts per thousand (‰)",
+        "o": [
+          "35 parts per thousand (‰)",
+          "15‰",
+          "50‰",
+          "20‰"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which phenomenon refers to the abnormal warming of surface waters in the eastern Pacific Ocean?",
+        "a": "El Nino",
+        "o": [
+          "El Nino",
+          "La Nina",
+          "Indian Ocean Dipole",
+          "Jet Stream"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is a 'Representative Fraction (R.F.)' in Cartography?",
+        "a": "A ratio expressing map distance to ground distance",
+        "o": [
+          "A ratio expressing map distance to ground distance",
+          "A type of contour line",
+          "A compass bearing",
+          "A satellite image"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Lines joining places of equal elevation on a topographic map are called:",
+        "a": "Contours",
+        "o": [
+          "Contours",
+          "Isobars",
+          "Isotherms",
+          "Isohyets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What do 'Isohyets' connect on a weather map?",
+        "a": "Places of equal rainfall",
+        "o": [
+          "Places of equal rainfall",
+          "Places of equal temperature",
+          "Places of equal pressure",
+          "Places of equal wind speed"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which map projection preserves true direction and is widely used for marine navigation?",
+        "a": "Mercator Projection",
+        "o": [
+          "Mercator Projection",
+          "Mollweide Projection",
+          "Sinusoidal Projection",
+          "Conical Projection"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In India, Survey of India topographical maps on 1:50,000 scale cover how much latitude and longitude?",
+        "a": "15' × 15'",
+        "o": [
+          "15' × 15'",
+          "1° × 1°",
+          "30' × 30'",
+          "5' × 5'"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which is the longest river flowing entirely within India?",
+        "a": "Godavari",
+        "o": [
+          "Godavari",
+          "Ganga",
+          "Brahmaputra",
+          "Indus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian state has the longest coastline?",
+        "a": "Gujarat",
+        "o": [
+          "Gujarat",
+          "Tamil Nadu",
+          "Andhra Pradesh",
+          "Maharashtra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Chilika Lake', India's largest brackish water lagoon, located?",
+        "a": "Odisha",
+        "o": [
+          "Odisha",
+          "West Bengal",
+          "Andhra Pradesh",
+          "Kerala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mountain pass connects Srinagar to Leh?",
+        "a": "Zoji La",
+        "o": [
+          "Zoji La",
+          "Nathu La",
+          "Shipki La",
+          "Rohtang Pass"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which district of West Bengal is known as the 'Rice Bowl of Bengal'?",
+        "a": "Purba Bardhaman",
+        "o": [
+          "Purba Bardhaman",
+          "Hooghly",
+          "Nadia",
+          "Dakshin Dinajpur"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Who proposed the 'Agricultural Location Theory' (Concentric Rings) in 1826?",
+        "a": "J. H. von Thunen",
+        "o": [
+          "J. H. von Thunen",
+          "Alfred Weber",
+          "Walter Christaller",
+          "August Losch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who formulated the 'Central Place Theory' in 1933?",
+        "a": "Walter Christaller",
+        "o": [
+          "Walter Christaller",
+          "Alfred Weber",
+          "David Harvey",
+          "Richard Hartshorne"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Least Cost Theory of Industrial Location'?",
+        "a": "Alfred Weber",
+        "o": [
+          "Alfred Weber",
+          "Von Thunen",
+          "Rostow",
+          "Myrdal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In the Demographic Transition Model, Stage 1 is characterized by:",
+        "a": "High birth rate and high death rate",
+        "o": [
+          "High birth rate and high death rate",
+          "Low birth rate and low death rate",
+          "High birth rate and low death rate",
+          "Declining population"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is considered the father of Human Geography?",
+        "a": "Friedrich Ratzel",
+        "o": [
+          "Friedrich Ratzel",
+          "Carl Ritter",
+          "Alexander von Humboldt",
+          "Vidal de la Blache"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which school of thought in Geography emphasized 'Possibilism'?",
+        "a": "French School (Vidal de la Blache)",
+        "o": [
+          "French School (Vidal de la Blache)",
+          "German School",
+          "British School",
+          "American School"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Sex Ratio' as defined in the Census of India?",
+        "a": "Number of females per 1,000 males",
+        "o": [
+          "Number of females per 1,000 males",
+          "Number of males per 1,000 females",
+          "Percentage of female literacy",
+          "Ratio of urban to rural population"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which type of farming involves clearing forest land by burning and cultivating it temporarily?",
+        "a": "Shifting Cultivation (Jhum)",
+        "o": [
+          "Shifting Cultivation (Jhum)",
+          "Intensive Subsistence",
+          "Plantation Farming",
+          "Mixed Farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state had the highest literacy rate according to Census 2011?",
+        "a": "Kerala",
+        "o": [
+          "Kerala",
+          "Goa",
+          "Mizoram",
+          "Tripura"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'HDI' (Human Development Index) measure?",
+        "a": "Life expectancy, education, and per capita income",
+        "o": [
+          "Life expectancy, education, and per capita income",
+          "Only GDP growth",
+          "Only industrial output",
+          "Only population density"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which city is known as the 'Manchester of India'?",
+        "a": "Ahmedabad",
+        "o": [
+          "Ahmedabad",
+          "Mumbai",
+          "Surat",
+          "Coimbatore"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is India's first iron and steel plant (TISCO, 1907) located?",
+        "a": "Jamshedpur",
+        "o": [
+          "Jamshedpur",
+          "Durgapur",
+          "Bhilai",
+          "Rourkela"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which river flows through Balurghat in Dakshin Dinajpur district?",
+        "a": "Atreyee (Atrai)",
+        "o": [
+          "Atreyee (Atrai)",
+          "Teesta",
+          "Mahananda",
+          "Torsa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which National Park in West Bengal is famous for the Indian one-horned rhinoceros?",
+        "a": "Jaldapara National Park",
+        "o": [
+          "Jaldapara National Park",
+          "Sundarbans National Park",
+          "Singalila National Park",
+          "Neora Valley National Park"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the main source of irrigation in India?",
+        "a": "Wells and Tube-wells",
+        "o": [
+          "Wells and Tube-wells",
+          "Canals",
+          "Tanks",
+          "Sprinklers"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "What does 'GIS' stand for in modern Geography?",
+        "a": "Geographic Information System",
+        "o": [
+          "Geographic Information System",
+          "Global Internet Satellite",
+          "Geological Index Survey",
+          "Geo-Imaging Software"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian space agency operates the IRS (Indian Remote Sensing) satellites?",
+        "a": "ISRO",
+        "o": [
+          "ISRO",
+          "NASA",
+          "ESA",
+          "DRDO"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Remote Sensing, which spectral band is most sensitive to healthy green vegetation?",
+        "a": "Near-Infrared (NIR)",
+        "o": [
+          "Near-Infrared (NIR)",
+          "Blue Band",
+          "Thermal Infrared",
+          "Microwave"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are the two main data models used in GIS?",
+        "a": "Raster and Vector",
+        "o": [
+          "Raster and Vector",
+          "Linear and Circular",
+          "Static and Dynamic",
+          "Tabular and Graphic"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the full form of 'NDVI' used in satellite vegetation analysis?",
+        "a": "Normalized Difference Vegetation Index",
+        "o": [
+          "Normalized Difference Vegetation Index",
+          "National Digital Vegetation Indicator",
+          "Natural Density Visual Index",
+          "Near-Data Vegetation Image"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which term describes the variety of plant and animal life in a particular habitat?",
+        "a": "Biodiversity",
+        "o": [
+          "Biodiversity",
+          "Ecology",
+          "Biome",
+          "Succession"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Wildlife Protection Act' enacted in India?",
+        "a": "1972",
+        "o": [
+          "1972",
+          "1986",
+          "1980",
+          "1992"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Chipko Movement' associated with?",
+        "a": "Forest conservation",
+        "o": [
+          "Forest conservation",
+          "River dam construction",
+          "Organic farming",
+          "Solar energy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which international protocol was signed in 1987 to protect the Ozone Layer?",
+        "a": "Montreal Protocol",
+        "o": [
+          "Montreal Protocol",
+          "Kyoto Protocol",
+          "Paris Agreement",
+          "Ramsar Convention"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which convention is specifically dedicated to the conservation of Wetlands?",
+        "a": "Ramsar Convention",
+        "o": [
+          "Ramsar Convention",
+          "Basel Convention",
+          "Stockholm Convention",
+          "Bonn Convention"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is the main cause of Global Warming?",
+        "a": "Increase in Greenhouse Gases (like CO2)",
+        "o": [
+          "Increase in Greenhouse Gases (like CO2)",
+          "Decrease in ocean salinity",
+          "Volcanic cooling",
+          "Earth's axial tilt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which of the following is a renewable source of energy?",
+        "a": "Solar Energy",
+        "o": [
+          "Solar Energy",
+          "Coal",
+          "Petroleum",
+          "Natural Gas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rainwater Harvesting'?",
+        "a": "Collecting and storing rainwater for future use",
+        "o": [
+          "Collecting and storing rainwater for future use",
+          "Desalinating sea water",
+          "Building large dams",
+          "Extracting groundwater"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gas is primarily responsible for Acid Rain?",
+        "a": "Sulphur Dioxide (SO2) and Nitrogen Oxides (NOx)",
+        "o": [
+          "Sulphur Dioxide (SO2) and Nitrogen Oxides (NOx)",
+          "Oxygen",
+          "Argon",
+          "Hydrogen"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'Sustainable Development' mean?",
+        "a": "Meeting present needs without compromising future generations' ability to meet theirs",
+        "o": [
+          "Meeting present needs without compromising future generations' ability to meet theirs",
+          "Rapid industrialization at any cost",
+          "Stopping all economic growth",
+          "Using only fossil fuels"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

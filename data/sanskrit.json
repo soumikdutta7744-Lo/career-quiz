@@ -1,0 +1,695 @@
+{
+  "subject": "Sanskrit",
+  "sem1": {
+    "major": [
+      {
+        "q": "Which is the oldest of the four Vedas?",
+        "a": "Rigveda",
+        "o": [
+          "Rigveda",
+          "Yajurveda",
+          "Samaveda",
+          "Atharvaveda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Mandalas (books) are there in the Rigveda?",
+        "a": "10",
+        "o": [
+          "10",
+          "8",
+          "12",
+          "18"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Veda is primarily associated with musical chants and melodies?",
+        "a": "Samaveda",
+        "o": [
+          "Samaveda",
+          "Rigveda",
+          "Yajurveda",
+          "Atharvaveda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the great Sanskrit grammar 'Ashtadhyayi'?",
+        "a": "Panini",
+        "o": [
+          "Panini",
+          "Patanjali",
+          "Katyayana",
+          "Bhartrihari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Vedangas (limbs of the Vedas) are recognized in Sanskrit tradition?",
+        "a": "6",
+        "o": [
+          "6",
+          "4",
+          "8",
+          "10"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who is the author of the Sanskrit epic 'Ramayana'?",
+        "a": "Valmiki",
+        "o": [
+          "Valmiki",
+          "Vyasa",
+          "Kalidasa",
+          "Bhasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Kandas (books) are there in Valmiki's Ramayana?",
+        "a": "7",
+        "o": [
+          "7",
+          "5",
+          "10",
+          "18"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who composed the great epic 'Mahabharata'?",
+        "a": "Vedavyasa",
+        "o": [
+          "Vedavyasa",
+          "Valmiki",
+          "Bharavi",
+          "Magha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Parvas (books) are there in the Mahabharata?",
+        "a": "18",
+        "o": [
+          "18",
+          "12",
+          "10",
+          "7"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Upanishad contains the famous dialogue between Nachiketa and Yama?",
+        "a": "Kathopanishad",
+        "o": [
+          "Kathopanishad",
+          "Ishopanishad",
+          "Mundakopanishad",
+          "Chandogyopanishad"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "From which Upanishad is India's national motto 'Satyameva Jayate' taken?",
+        "a": "Mundaka Upanishad",
+        "o": [
+          "Mundaka Upanishad",
+          "Katha Upanishad",
+          "Kena Upanishad",
+          "Taittiriya Upanishad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous collection of animal fables 'Panchatantra'?",
+        "a": "Vishnu Sharma",
+        "o": [
+          "Vishnu Sharma",
+          "Narayana Pandit",
+          "Somadeva",
+          "Dandin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of the Sanskrit word 'Veda'?",
+        "a": "Knowledge",
+        "o": [
+          "Knowledge",
+          "Prayer",
+          "Ritual",
+          "Song"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which script is predominantly used to write Sanskrit today?",
+        "a": "Devanagari",
+        "o": [
+          "Devanagari",
+          "Brahmi",
+          "Sharada",
+          "Grantha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Hitopadesha'?",
+        "a": "Narayana Pandit",
+        "o": [
+          "Narayana Pandit",
+          "Vishnu Sharma",
+          "Banabhatta",
+          "Subandhu"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who is the author of the classical Sanskrit play 'Abhijnanashakuntalam'?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Bhasa",
+          "Shudraka",
+          "Bhavabhuti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many acts (Ankas) are there in Kalidasa's 'Abhijnanashakuntalam'?",
+        "a": "7",
+        "o": [
+          "7",
+          "5",
+          "10",
+          "4"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Sanskrit dramatist wrote 'Swapnavasavadattam'?",
+        "a": "Bhasa",
+        "o": [
+          "Bhasa",
+          "Kalidasa",
+          "Vishakhadatta",
+          "Harsha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous social drama 'Mrichchhakatika' (The Little Clay Cart)?",
+        "a": "Shudraka",
+        "o": [
+          "Shudraka",
+          "Bhasa",
+          "Bhavabhuti",
+          "Kalidasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Sanskrit play by Vishakhadatta deals with Chanakya's political strategy?",
+        "a": "Mudrarakshasa",
+        "o": [
+          "Mudrarakshasa",
+          "Malavikagnimitram",
+          "Ratnavali",
+          "Uttararamacharita"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which three epics are known as 'Brihattrayi' in Sanskrit literature?",
+        "a": "Kiratarjuniya, Shishupalavadha, Naishadhiyacharita",
+        "o": [
+          "Kiratarjuniya, Shishupalavadha, Naishadhiyacharita",
+          "Raghuvamsha, Kumarasambhava, Meghaduta",
+          "Ramayana, Mahabharata, Bhagavata",
+          "Buddhacharita, Saundarananda, Raghuvamsha"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who composed the Mahakavya 'Kiratarjuniya'?",
+        "a": "Bharavi",
+        "o": [
+          "Bharavi",
+          "Magha",
+          "Sriharsha",
+          "Kalidasa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which poet is famous for the lyrical poem 'Meghaduta'?",
+        "a": "Kalidasa",
+        "o": [
+          "Kalidasa",
+          "Jayadeva",
+          "Amaru",
+          "Bhartrihari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the Sanskrit prose romance 'Kadambari'?",
+        "a": "Banabhatta",
+        "o": [
+          "Banabhatta",
+          "Dandin",
+          "Subandhu",
+          "Ambikadatta Vyasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which metre is used throughout Kalidasa's 'Meghaduta'?",
+        "a": "Mandakranta",
+        "o": [
+          "Mandakranta",
+          "Anushtup",
+          "Shardulavikridita",
+          "Vasantatilaka"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who is the author of 'Arthashastra', the ancient treatise on statecraft?",
+        "a": "Kautilya (Chanakya)",
+        "o": [
+          "Kautilya (Chanakya)",
+          "Manu",
+          "Yajnavalkya",
+          "Kamandaka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who composed the famous devotional poem 'Gita Govinda'?",
+        "a": "Jayadeva",
+        "o": [
+          "Jayadeva",
+          "Kalidasa",
+          "Adi Shankaracharya",
+          "Bilhana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of 'Vasudhaiva Kutumbakam'?",
+        "a": "The whole world is one family",
+        "o": [
+          "The whole world is one family",
+          "Truth alone triumphs",
+          "Knowledge is power",
+          "Peace be with all"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the author of 'Natyashastra', the treatise on Indian drama and dance?",
+        "a": "Bharata Muni",
+        "o": [
+          "Bharata Muni",
+          "Abhinavagupta",
+          "Dhananjaya",
+          "Mammata"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Sanskrit grammar, how many Vibhaktis (case endings) are there?",
+        "a": "7 (plus Sambodhana)",
+        "o": [
+          "7 (plus Sambodhana)",
+          "5",
+          "6",
+          "9"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Who wrote the famous treatise on Sanskrit poetics 'Kavyaprakasha'?",
+        "a": "Mammata",
+        "o": [
+          "Mammata",
+          "Anandavardhana",
+          "Vishwanatha",
+          "Bhamaha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who propounded the 'Dhvani' (Suggestion) theory in Sanskrit poetics?",
+        "a": "Anandavardhana",
+        "o": [
+          "Anandavardhana",
+          "Kuntaka",
+          "Vamana",
+          "Dandin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Sahityadarpana'?",
+        "a": "Vishwanatha Kaviraja",
+        "o": [
+          "Vishwanatha Kaviraja",
+          "Mammata",
+          "Jagannatha",
+          "Rajashekhara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Rasas were originally enumerated by Bharata Muni in Natyashastra?",
+        "a": "8",
+        "o": [
+          "8",
+          "9",
+          "10",
+          "6"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who propounded the 'Vakrokti' theory of poetry?",
+        "a": "Kuntaka",
+        "o": [
+          "Kuntaka",
+          "Kshemendra",
+          "Vamana",
+          "Bhamaha"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who is the author of the 'Mahabhashya', the great commentary on Panini's Ashtadhyayi?",
+        "a": "Patanjali",
+        "o": [
+          "Patanjali",
+          "Katyayana",
+          "Bhattoji Dikshita",
+          "Varadaraja"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Vidyā + Ālayaḥ'?",
+        "a": "Vidyalayaḥ",
+        "o": [
+          "Vidyalayaḥ",
+          "Vidyalyaḥ",
+          "Vidyolayaḥ",
+          "Vidyālaya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Samasa (compound) has the first member as an indeclinable (Avyaya)?",
+        "a": "Avyayibhava",
+        "o": [
+          "Avyayibhava",
+          "Tatpurusha",
+          "Dvandva",
+          "Bahuvrihi"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Siddhantakaumudi'?",
+        "a": "Bhattoji Dikshita",
+        "o": [
+          "Bhattoji Dikshita",
+          "Panini",
+          "Patanjali",
+          "Hemachandra"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Sanskrit Karaka system, which Vibhakti is used for 'Karta' (subject) in active voice?",
+        "a": "Prathama (Nominative)",
+        "o": [
+          "Prathama (Nominative)",
+          "Dvitiya",
+          "Tritiya",
+          "Chaturthi"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who is the author of 'Charaka Samhita', a foundational text of Ayurveda?",
+        "a": "Charaka",
+        "o": [
+          "Charaka",
+          "Sushruta",
+          "Vagbhata",
+          "Dhanvantari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Sanskrit text is famous for surgical procedures?",
+        "a": "Sushruta Samhita",
+        "o": [
+          "Sushruta Samhita",
+          "Charaka Samhita",
+          "Ashtanga Hridaya",
+          "Madhava Nidana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the astronomical and mathematical treatise 'Aryabhatiya'?",
+        "a": "Aryabhata",
+        "o": [
+          "Aryabhata",
+          "Varahamihira",
+          "Bhaskaracharya",
+          "Brahmagupta"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who composed 'Lilavati', the famous Sanskrit treatise on mathematics?",
+        "a": "Bhaskaracharya II",
+        "o": [
+          "Bhaskaracharya II",
+          "Aryabhata",
+          "Brahmagupta",
+          "Mahavira"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Yoga philosophy, how many limbs (Angas) are in Patanjali's Ashtanga Yoga?",
+        "a": "8",
+        "o": [
+          "8",
+          "6",
+          "7",
+          "10"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "How many orthodox (Astika) schools of Indian philosophy are there?",
+        "a": "6 (Shad-Darshana)",
+        "o": [
+          "6 (Shad-Darshana)",
+          "3",
+          "4",
+          "9"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the founder of the 'Nyaya' school of Indian philosophy?",
+        "a": "Gautama (Akshapada)",
+        "o": [
+          "Gautama (Akshapada)",
+          "Kanada",
+          "Kapila",
+          "Jaimini"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Samkhya' philosophy?",
+        "a": "Kapila Muni",
+        "o": [
+          "Kapila Muni",
+          "Patanjali",
+          "Badarayana",
+          "Gautama"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the main exponent of 'Advaita Vedanta'?",
+        "a": "Adi Shankaracharya",
+        "o": [
+          "Adi Shankaracharya",
+          "Ramanujacharya",
+          "Madhvacharya",
+          "Nimbarka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which text is the foundational primer of Nyaya-Vaisheshika written by Annambhatta?",
+        "a": "Tarkasamgraha",
+        "o": [
+          "Tarkasamgraha",
+          "Vedantasara",
+          "Samkhyakarika",
+          "Arthasamgraha"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who wrote 'Vedantasara', an introductory manual of Advaita Vedanta?",
+        "a": "Sadananda Yogindra",
+        "o": [
+          "Sadananda Yogindra",
+          "Adi Shankara",
+          "Vachaspati Mishra",
+          "Vidyaranya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which school of Indian philosophy is associated with 'Atomism' (Paramanuvada)?",
+        "a": "Vaisheshika",
+        "o": [
+          "Vaisheshika",
+          "Mimamsa",
+          "Samkhya",
+          "Yoga"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of 'Samkhyakarika'?",
+        "a": "Ishvarakrishna",
+        "o": [
+          "Ishvarakrishna",
+          "Kapila",
+          "Vijnanabhikshu",
+          "Gaudapada"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which of the following is a Nastika (heterodox) school of Indian philosophy?",
+        "a": "Charvaka",
+        "o": [
+          "Charvaka",
+          "Nyaya",
+          "Mimamsa",
+          "Vaisheshika"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Mimamsa philosophy, who wrote the 'Mimamsa Sutra'?",
+        "a": "Jaimini",
+        "o": [
+          "Jaimini",
+          "Badarayana",
+          "Kumarila Bhatta",
+          "Prabhakara"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which year was the 'Asiatic Society' founded in Calcutta by Sir William Jones?",
+        "a": "1784",
+        "o": [
+          "1784",
+          "1774",
+          "1800",
+          "1817"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who first translated Kalidasa's 'Abhijnanashakuntalam' into English (1789)?",
+        "a": "Sir William Jones",
+        "o": [
+          "Sir William Jones",
+          "Charles Wilkins",
+          "Max Muller",
+          "H. H. Wilson"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who translated the 'Bhagavad Gita' into English for the first time in 1785?",
+        "a": "Charles Wilkins",
+        "o": [
+          "Charles Wilkins",
+          "Sir William Jones",
+          "Warren Hastings",
+          "A. L. Basham"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient Indian university was a major center of Sanskrit and Buddhist learning in Bihar?",
+        "a": "Nalanda",
+        "o": [
+          "Nalanda",
+          "Taxila",
+          "Vallabhi",
+          "Pushpagiri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of the Sanskrit term 'Dharma' in classical ethics?",
+        "a": "Righteousness, duty, and moral order",
+        "o": [
+          "Righteousness, duty, and moral order",
+          "Wealth",
+          "Pleasure",
+          "Renunciation"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

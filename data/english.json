@@ -1,0 +1,695 @@
+{
+  "subject": "English",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who is known as the 'Father of English Poetry'?",
+        "a": "Geoffrey Chaucer",
+        "o": [
+          "Geoffrey Chaucer",
+          "Edmund Spenser",
+          "William Langland",
+          "John Gower"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which language were the original 'Canterbury Tales' written?",
+        "a": "Middle English",
+        "o": [
+          "Middle English",
+          "Old English",
+          "Early Modern English",
+          "Anglo-Norman"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Old English epic poem features the hero fighting the monster Grendel?",
+        "a": "Beowulf",
+        "o": [
+          "Beowulf",
+          "The Seafarer",
+          "Sir Gawain and the Green Knight",
+          "Piers Plowman"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many lines does a traditional Shakespearean sonnet have?",
+        "a": "14",
+        "o": [
+          "14",
+          "12",
+          "16",
+          "10"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the rhyme scheme of a Shakespearean sonnet?",
+        "a": "ABAB CDCD EFEF GG",
+        "o": [
+          "ABAB CDCD EFEF GG",
+          "ABBA ABBA CDE CDE",
+          "AABB CCDD EEFF GG",
+          "ABAB BCBC CDCD EE"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What figure of speech is used in 'The classroom was a zoo'?",
+        "a": "Metaphor",
+        "o": [
+          "Metaphor",
+          "Simile",
+          "Personification",
+          "Oxymoron"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which literary device is present in 'Deafening silence'?",
+        "a": "Oxymoron",
+        "o": [
+          "Oxymoron",
+          "Hyperbole",
+          "Alliteration",
+          "Metonymy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In English grammar, what is a 'Gerund'?",
+        "a": "A verb form ending in -ing used as a noun",
+        "o": [
+          "A verb form ending in -ing used as a noun",
+          "A past participle used as an adjective",
+          "An auxiliary verb",
+          "A coordinating conjunction"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which meter consists of five iambic feet per line?",
+        "a": "Iambic Pentameter",
+        "o": [
+          "Iambic Pentameter",
+          "Trochaic Tetrameter",
+          "Anapestic Trimeter",
+          "Dactylic Hexameter"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Enjambment' in poetry?",
+        "a": "Continuation of a sentence without a pause beyond the end of a line",
+        "o": [
+          "Continuation of a sentence without a pause beyond the end of a line",
+          "A sudden pause in the middle of a line",
+          "Repetition of vowel sounds",
+          "Direct address to an absent person"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who wrote the famous play 'Romeo and Juliet'?",
+        "a": "William Shakespeare",
+        "o": [
+          "William Shakespeare",
+          "Christopher Marlowe",
+          "Ben Jonson",
+          "John Webster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian author wrote 'Malgudi Days'?",
+        "a": "R. K. Narayan",
+        "o": [
+          "R. K. Narayan",
+          "Mulk Raj Anand",
+          "Raja Rao",
+          "Ruskin Bond"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the synonym of the word 'Benevolent'?",
+        "a": "Kind",
+        "o": [
+          "Kind",
+          "Cruel",
+          "Greedy",
+          "Lazy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In formal email writing, what does 'CC' stand for?",
+        "a": "Carbon Copy",
+        "o": [
+          "Carbon Copy",
+          "Central Copy",
+          "Client Contact",
+          "Closed Copy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which punctuation mark is used to introduce a list or an explanation?",
+        "a": "Colon (:)",
+        "o": [
+          "Colon (:)",
+          "Semicolon (;)",
+          "Apostrophe (')",
+          "Hyphen (-)"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who wrote the Elizabethan tragedy 'Doctor Faustus'?",
+        "a": "Christopher Marlowe",
+        "o": [
+          "Christopher Marlowe",
+          "William Shakespeare",
+          "Thomas Kyd",
+          "Robert Greene"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which poet is famous for the allegorical epic 'The Faerie Queene'?",
+        "a": "Edmund Spenser",
+        "o": [
+          "Edmund Spenser",
+          "Philip Sidney",
+          "John Milton",
+          "John Donne"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the chief representative of the 'Metaphysical Poets'?",
+        "a": "John Donne",
+        "o": [
+          "John Donne",
+          "Andrew Marvell",
+          "George Herbert",
+          "Henry Vaughan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was John Milton's 'Paradise Lost' first published?",
+        "a": "1667",
+        "o": [
+          "1667",
+          "1649",
+          "1660",
+          "1671"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Restoration dramatist wrote 'The Way of the World'?",
+        "a": "William Congreve",
+        "o": [
+          "William Congreve",
+          "John Dryden",
+          "William Wycherley",
+          "Oliver Goldsmith"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who wrote the famous mock-epic poem 'The Rape of the Lock'?",
+        "a": "Alexander Pope",
+        "o": [
+          "Alexander Pope",
+          "Jonathan Swift",
+          "John Dryden",
+          "Samuel Johnson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which 18th-century writer authored 'Gulliver's Travels'?",
+        "a": "Jonathan Swift",
+        "o": [
+          "Jonathan Swift",
+          "Daniel Defoe",
+          "Henry Fielding",
+          "Samuel Richardson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is often credited with writing the first modern English novel 'Robinson Crusoe'?",
+        "a": "Daniel Defoe",
+        "o": [
+          "Daniel Defoe",
+          "Jane Austen",
+          "Charles Dickens",
+          "Laurence Sterne"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which famous dictionary was compiled by Dr. Samuel Johnson in 1755?",
+        "a": "A Dictionary of the English Language",
+        "o": [
+          "A Dictionary of the English Language",
+          "Oxford English Dictionary",
+          "Webster's Dictionary",
+          "The New English Lexicon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the central literary feature of 'Neoclassicism'?",
+        "a": "Reason, order, and imitation of classical Greek/Roman models",
+        "o": [
+          "Reason, order, and imitation of classical Greek/Roman models",
+          "Intense emotion and nature worship",
+          "Stream of consciousness",
+          "Absurdism"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who wrote 'Pride and Prejudice'?",
+        "a": "Jane Austen",
+        "o": [
+          "Jane Austen",
+          "Charlotte Bronte",
+          "Emily Bronte",
+          "Mary Shelley"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian English poet is known as the 'Nightingale of India'?",
+        "a": "Sarojini Naidu",
+        "o": [
+          "Sarojini Naidu",
+          "Toru Dutt",
+          "Kamala Das",
+          "Nissim Ezekiel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the passive voice of 'She writes a letter'?",
+        "a": "A letter is written by her.",
+        "o": [
+          "A letter is written by her.",
+          "A letter was written by her.",
+          "A letter is being written by her.",
+          "A letter has been written by her."
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which of the following is an example of a 'Complex Sentence'?",
+        "a": "Although it rained, we went out.",
+        "o": [
+          "Although it rained, we went out.",
+          "It rained and we went out.",
+          "It rained heavily.",
+          "We went out in the rain."
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does the idiom 'To burn the midnight oil' mean?",
+        "a": "To work or study late into the night",
+        "o": [
+          "To work or study late into the night",
+          "To waste money",
+          "To start a fire",
+          "To wake up early"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Which 1798 publication marked the formal beginning of the English Romantic Movement?",
+        "a": "Lyrical Ballads",
+        "o": [
+          "Lyrical Ballads",
+          "Songs of Innocence",
+          "The Prelude",
+          "Kubla Khan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Ode to the West Wind'?",
+        "a": "P. B. Shelley",
+        "o": [
+          "P. B. Shelley",
+          "John Keats",
+          "William Wordsworth",
+          "Lord Byron"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Romantic poet coined the term 'Negative Capability'?",
+        "a": "John Keats",
+        "o": [
+          "John Keats",
+          "S. T. Coleridge",
+          "William Blake",
+          "William Wordsworth"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of the Gothic novel 'Frankenstein'?",
+        "a": "Mary Shelley",
+        "o": [
+          "Mary Shelley",
+          "Horace Walpole",
+          "Ann Radcliffe",
+          "Bram Stoker"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In 'Biographia Literaria', who distinguished between 'Fancy' and 'Imagination'?",
+        "a": "S. T. Coleridge",
+        "o": [
+          "S. T. Coleridge",
+          "William Wordsworth",
+          "Matthew Arnold",
+          "T. S. Eliot"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who wrote the Victorian novel 'Great Expectations'?",
+        "a": "Charles Dickens",
+        "o": [
+          "Charles Dickens",
+          "Thomas Hardy",
+          "George Eliot",
+          "William Makepeace Thackeray"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian poet wrote the elegy 'In Memoriam A.H.H.'?",
+        "a": "Alfred, Lord Tennyson",
+        "o": [
+          "Alfred, Lord Tennyson",
+          "Robert Browning",
+          "Matthew Arnold",
+          "G. M. Hopkins"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who perfected the poetic form known as the 'Dramatic Monologue'?",
+        "a": "Robert Browning",
+        "o": [
+          "Robert Browning",
+          "Alfred Tennyson",
+          "Christina Rossetti",
+          "W. B. Yeats"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which novel by Emily Bronte is set on the Yorkshire moors?",
+        "a": "Wuthering Heights",
+        "o": [
+          "Wuthering Heights",
+          "Jane Eyre",
+          "Tess of the d'Urbervilles",
+          "Middlemarch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the critical essay 'The Function of Criticism at the Present Time'?",
+        "a": "Matthew Arnold",
+        "o": [
+          "Matthew Arnold",
+          "Walter Pater",
+          "John Ruskin",
+          "Thomas Carlyle"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who wrote the Indian English novel 'Untouchable' (1935)?",
+        "a": "Mulk Raj Anand",
+        "o": [
+          "Mulk Raj Anand",
+          "Raja Rao",
+          "R. K. Narayan",
+          "Bhabani Bhattacharya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which novel by Raja Rao depicts the Gandhian movement in a South Indian village?",
+        "a": "Kanthapura",
+        "o": [
+          "Kanthapura",
+          "The Serpent and the Rope",
+          "Coolie",
+          "The Guide"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the correct spelling?",
+        "a": "Accommodation",
+        "o": [
+          "Accommodation",
+          "Acommodation",
+          "Accomodation",
+          "Acomodation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In academic writing, what is 'Plagiarism'?",
+        "a": "Using someone else's work or ideas without proper credit",
+        "o": [
+          "Using someone else's work or ideas without proper credit",
+          "Writing a summary",
+          "Using footnotes",
+          "Editing a draft"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which citation style is most commonly used in Literature and Humanities?",
+        "a": "MLA Style",
+        "o": [
+          "MLA Style",
+          "IEEE Style",
+          "Vancouver Style",
+          "Bluebook Style"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Who wrote the landmark Modernist poem 'The Waste Land' (1922)?",
+        "a": "T. S. Eliot",
+        "o": [
+          "T. S. Eliot",
+          "W. B. Yeats",
+          "Ezra Pound",
+          "W. H. Auden"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Irish novelist pioneered the 'Stream of Consciousness' technique in 'Ulysses'?",
+        "a": "James Joyce",
+        "o": [
+          "James Joyce",
+          "Virginia Woolf",
+          "D. H. Lawrence",
+          "E. M. Forster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the Absurdist play 'Waiting for Godot'?",
+        "a": "Samuel Beckett",
+        "o": [
+          "Samuel Beckett",
+          "Harold Pinter",
+          "John Osborne",
+          "Tom Stoppard"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What concept did T. S. Eliot introduce in his essay 'Hamlet and His Problems'?",
+        "a": "Objective Correlative",
+        "o": [
+          "Objective Correlative",
+          "Dissociation of Sensibility",
+          "Negative Capability",
+          "Willing Suspension of Disbelief"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the influential Postcolonial text 'Orientalism' (1978)?",
+        "a": "Edward Said",
+        "o": [
+          "Edward Said",
+          "Homi K. Bhabha",
+          "Gayatri Chakravorty Spivak",
+          "Frantz Fanon"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who wrote the American classic 'The Great Gatsby'?",
+        "a": "F. Scott Fitzgerald",
+        "o": [
+          "F. Scott Fitzgerald",
+          "Ernest Hemingway",
+          "William Faulkner",
+          "John Steinbeck"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian English writer won the Booker Prize for 'The God of Small Things'?",
+        "a": "Arundhati Roy",
+        "o": [
+          "Arundhati Roy",
+          "Salman Rushdie",
+          "Kiran Desai",
+          "Aravind Adiga"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous poem 'Enterprise' in Indian English poetry?",
+        "a": "Nissim Ezekiel",
+        "o": [
+          "Nissim Ezekiel",
+          "A. K. Ramanujan",
+          "Jayanta Mahapatra",
+          "Keki N. Daruwalla"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which African writer authored 'Things Fall Apart'?",
+        "a": "Chinua Achebe",
+        "o": [
+          "Chinua Achebe",
+          "Wole Soyinka",
+          "Ngugi wa Thiong'o",
+          "Nadine Gordimer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the term 'Subaltern' in postcolonial feminist criticism ('Can the Subaltern Speak?')?",
+        "a": "Gayatri Chakravorty Spivak",
+        "o": [
+          "Gayatri Chakravorty Spivak",
+          "Edward Said",
+          "Homi Bhabha",
+          "Chandra Talpade Mohanty"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is the antonym of 'Ephemeral'?",
+        "a": "Permanent",
+        "o": [
+          "Permanent",
+          "Brief",
+          "Temporary",
+          "Fragile"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which of the following is a 'Portmanteau' word?",
+        "a": "Brunch (Breakfast + Lunch)",
+        "o": [
+          "Brunch (Breakfast + Lunch)",
+          "Unhappy",
+          "Kindness",
+          "Quickly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In business communication, what is a 'Memo'?",
+        "a": "A short internal written message within an organization",
+        "o": [
+          "A short internal written message within an organization",
+          "A legal contract",
+          "A job application",
+          "A public advertisement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the dystopian novel '1984'?",
+        "a": "George Orwell",
+        "o": [
+          "George Orwell",
+          "Aldous Huxley",
+          "Ray Bradbury",
+          "H. G. Wells"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Et al.' mean in academic citations?",
+        "a": "And others",
+        "o": [
+          "And others",
+          "For example",
+          "That is",
+          "In the same place"
+        ],
+        "diff": "medium"
+      }
+    ]
+  }
+}

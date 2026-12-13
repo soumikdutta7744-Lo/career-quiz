@@ -1,0 +1,695 @@
+{
+  "subject": "Bengali",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who discovered the 'Charyapada' manuscript in the Royal Library of Nepal in 1907?",
+        "a": "Haraprasad Shastri",
+        "o": [
+          "Haraprasad Shastri",
+          "Suniti Kumar Chatterji",
+          "Sukumar Sen",
+          "Muhammad Shahidullah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which poet composed the highest number of padas (verses) in Charyapada?",
+        "a": "Kanhapa",
+        "o": [
+          "Kanhapa",
+          "Luipa",
+          "Bhusukupa",
+          "Sabarpa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was 'Srikrishna Kirtan' discovered by Basantaranjan Ray Bidwadballabh?",
+        "a": "1909",
+        "o": [
+          "1909",
+          "1907",
+          "1916",
+          "1901"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the author of the famous Vaishnava text 'Srikrishna Kirtan'?",
+        "a": "Baru Chandidas",
+        "o": [
+          "Baru Chandidas",
+          "Vidyapati",
+          "Jnandas",
+          "Govindadas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which language is considered the direct ancestor of the Bengali language?",
+        "a": "Magadhi Prakrit",
+        "o": [
+          "Magadhi Prakrit",
+          "Sauraseni Prakrit",
+          "Maharashtri Prakrit",
+          "Paisachi"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Who wrote the first Bengali grammar in Bengali ('Gaudiya Vyakaran')?",
+        "a": "Raja Ram Mohan Roy",
+        "o": [
+          "Raja Ram Mohan Roy",
+          "Ishwar Chandra Vidyasagar",
+          "William Carey",
+          "Nathaniel Halhed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is regarded as the father of modern Bengali prose?",
+        "a": "Ishwar Chandra Vidyasagar",
+        "o": [
+          "Ishwar Chandra Vidyasagar",
+          "Bankim Chandra Chattopadhyay",
+          "Rabindranath Tagore",
+          "Peary Chand Mitra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which script is the ancient parent script of the modern Bengali alphabet?",
+        "a": "Brahmi Script",
+        "o": [
+          "Brahmi Script",
+          "Kharosthi Script",
+          "Grantha Script",
+          "Sharada Script"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the name of the first printed Bengali book on grammar by N. B. Halhed (1778)?",
+        "a": "A Grammar of the Bengal Language",
+        "o": [
+          "A Grammar of the Bengal Language",
+          "Bengali Vyakaran",
+          "Bhasha Prakash",
+          "Gaudiya Vyakaran"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which scholar wrote 'The Origin and Development of the Bengali Language' (ODBL)?",
+        "a": "Suniti Kumar Chatterji",
+        "o": [
+          "Suniti Kumar Chatterji",
+          "Sukumar Sen",
+          "Pabitra Sarkar",
+          "Rameshwar Shaw"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which year was Rabindranath Tagore awarded the Nobel Prize in Literature?",
+        "a": "1913",
+        "o": [
+          "1913",
+          "1911",
+          "1915",
+          "1921"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Bengali children's classic 'Thakurmar Jhuli'?",
+        "a": "Dakshinaranjan Mitra Majumder",
+        "o": [
+          "Dakshinaranjan Mitra Majumder",
+          "Upendrakishore Ray Chowdhury",
+          "Abanindranath Tagore",
+          "Sukumar Ray"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali novel by Bankim Chandra Chattopadhyay contains the song 'Vande Mataram'?",
+        "a": "Anandamath",
+        "o": [
+          "Anandamath",
+          "Durgeshnandini",
+          "Kapalkundala",
+          "Devi Chaudhurani"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of the famous Bengali play 'Nil Darpan'?",
+        "a": "Dinabandhu Mitra",
+        "o": [
+          "Dinabandhu Mitra",
+          "Michael Madhusudan Dutt",
+          "Girish Chandra Ghosh",
+          "Dwijendralal Ray"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which literary magazine was edited by Bankim Chandra Chattopadhyay from 1872?",
+        "a": "Bangadarshan",
+        "o": [
+          "Bangadarshan",
+          "Tattvabodhini Patrika",
+          "Sabuj Patra",
+          "Kallol"
+        ],
+        "diff": "hard"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Who is the foremost poet of 'Chandimangal Kavya' in medieval Bengali literature?",
+        "a": "Mukundaram Chakrabarti",
+        "o": [
+          "Mukundaram Chakrabarti",
+          "Bharatchandra Ray",
+          "Vijay Gupta",
+          "Ketakadas Kshemananda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What title was given to Bharatchandra Ray by Maharaja Krishnachandra of Nadia?",
+        "a": "Raygunakar",
+        "o": [
+          "Raygunakar",
+          "Kabikankan",
+          "Kavisekhar",
+          "Gunaraj Khan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Chaitanya Bhagavata', the first biography of Sri Chaitanya in Bengali?",
+        "a": "Vrindavana Dasa",
+        "o": [
+          "Vrindavana Dasa",
+          "Krishnadasa Kaviraja",
+          "Lochanadasa",
+          "Jayananda"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which medieval poet wrote 'Padmavati' in Bengali under the Arakan royal court?",
+        "a": "Alaol",
+        "o": [
+          "Alaol",
+          "Daulat Qazi",
+          "Syed Sultan",
+          "Shah Muhammad Sagir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who authored 'Chaitanya Charitamrita', the philosophical biography of Sri Chaitanya?",
+        "a": "Krishnadasa Kaviraja",
+        "o": [
+          "Krishnadasa Kaviraja",
+          "Vrindavana Dasa",
+          "Murari Gupta",
+          "Kavikarnapura"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which poet introduced 'Amitrakshar Chhanda' (blank verse) in Bengali poetry?",
+        "a": "Michael Madhusudan Dutt",
+        "o": [
+          "Michael Madhusudan Dutt",
+          "Rabindranath Tagore",
+          "Hemchandra Bandyopadhyay",
+          "Nabinchandra Sen"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the name of the epic poem written by Michael Madhusudan Dutt in 1861?",
+        "a": "Meghnad Badh Kavya",
+        "o": [
+          "Meghnad Badh Kavya",
+          "Tilottamasambhab",
+          "Brajangana",
+          "Birangana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the first Bengali novel 'Durgeshnandini' (1865)?",
+        "a": "Bankim Chandra Chattopadhyay",
+        "o": [
+          "Bankim Chandra Chattopadhyay",
+          "Peary Chand Mitra",
+          "Ramesh Chandra Dutt",
+          "Sarat Chandra Chattopadhyay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali social satire was written by Kaliprasanna Singha under the pen name 'Hutom'?",
+        "a": "Hutom Pyanchar Naksha",
+        "o": [
+          "Hutom Pyanchar Naksha",
+          "Alaler Gharer Dulal",
+          "Nabababubilas",
+          "Buro Shaliker Ghare Ron"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was Fort William College established in Calcutta?",
+        "a": "1800",
+        "o": [
+          "1800",
+          "1784",
+          "1817",
+          "1835"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who wrote the famous Bengali poem 'Bidrohi'?",
+        "a": "Kazi Nazrul Islam",
+        "o": [
+          "Kazi Nazrul Islam",
+          "Sukanta Bhattacharya",
+          "Jibanananda Das",
+          "Subhash Mukhopadhyay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali author is known as 'Katha Shilpi'?",
+        "a": "Sarat Chandra Chattopadhyay",
+        "o": [
+          "Sarat Chandra Chattopadhyay",
+          "Bibhutibhushan Bandyopadhyay",
+          "Tarashankar Bandyopadhyay",
+          "Manik Bandyopadhyay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Chander Pahar'?",
+        "a": "Bibhutibhushan Bandyopadhyay",
+        "o": [
+          "Bibhutibhushan Bandyopadhyay",
+          "Satyajit Ray",
+          "Premendra Mitra",
+          "Hemendra Kumar Roy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which poet is famous for the collection 'Chharpatra'?",
+        "a": "Sukanta Bhattacharya",
+        "o": [
+          "Sukanta Bhattacharya",
+          "Bishnu Dey",
+          "Samar Sen",
+          "Amiya Chakravarty"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous Bengali short story 'Mahesh'?",
+        "a": "Sarat Chandra Chattopadhyay",
+        "o": [
+          "Sarat Chandra Chattopadhyay",
+          "Rabindranath Tagore",
+          "Prabhat Kumar Mukhopadhyay",
+          "Banaphool"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Which literary movement in 1920s Bengal was centered around the magazine 'Kallol'?",
+        "a": "Post-Tagorean Modernism",
+        "o": [
+          "Post-Tagorean Modernism",
+          "Bengal Renaissance",
+          "Vaishnava Revival",
+          "Young Bengal Movement"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous modernist Bengali novel 'Padma Nadir Majhi'?",
+        "a": "Manik Bandyopadhyay",
+        "o": [
+          "Manik Bandyopadhyay",
+          "Tarashankar Bandyopadhyay",
+          "Advaita Mallabarman",
+          "Satinath Bhaduri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which novel by Tarashankar Bandyopadhyay won the Jnanpith Award in 1966?",
+        "a": "Ganadevata",
+        "o": [
+          "Ganadevata",
+          "Arogya Niketan",
+          "Hansuli Banker Upakatha",
+          "Kavi"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who is the author of the iconic Bengali novel 'Titas Ekti Nadir Naam'?",
+        "a": "Advaita Mallabarman",
+        "o": [
+          "Advaita Mallabarman",
+          "Manik Bandyopadhyay",
+          "Syed Waliullah",
+          "Akhtaruzzaman Elias"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which poet wrote the celebrated poetry collection 'Dhusar Pandulipi'?",
+        "a": "Jibanananda Das",
+        "o": [
+          "Jibanananda Das",
+          "Sudhindranath Dutta",
+          "Buddhadeb Bosu",
+          "Bishnu Dey"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "In Bengali prosody (Chhanda), how many main types of metres are recognized?",
+        "a": "Three (Dalabritta, Kalabritta, Mishrakalabritta)",
+        "o": [
+          "Three (Dalabritta, Kalabritta, Mishrakalabritta)",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali metre is primarily used in folk rhymes (Chhara)?",
+        "a": "Dalabritta (Swarabritta)",
+        "o": [
+          "Dalabritta (Swarabritta)",
+          "Mishrakalabritta",
+          "Kalabritta",
+          "Payar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Bengali rhetoric (Alankar), what is 'Anupras'?",
+        "a": "Alliteration (repetition of consonant sounds)",
+        "o": [
+          "Alliteration (repetition of consonant sounds)",
+          "Metaphor",
+          "Simile",
+          "Hyperbole"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Bengali term for 'Simile' in Alankar Shastra?",
+        "a": "Upama",
+        "o": [
+          "Upama",
+          "Rupak",
+          "Utpreksha",
+          "Shlesh"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the foundational Bengali book on prosody titled 'Chhanda'?",
+        "a": "Prabodh Chandra Sen",
+        "o": [
+          "Prabodh Chandra Sen",
+          "Suniti Kumar Chatterji",
+          "Mohitlal Majumdar",
+          "Pramatha Chaudhuri"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Who was the first woman to win the Jnanpith Award for Bengali literature?",
+        "a": "Ashapurna Devi",
+        "o": [
+          "Ashapurna Devi",
+          "Mahasweta Devi",
+          "Nabaneeta Dev Sen",
+          "Bani Basu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous trilogy was written by Ashapurna Devi?",
+        "a": "Pratham Pratisruti, Subarnalata, Bakul Katha",
+        "o": [
+          "Pratham Pratisruti, Subarnalata, Bakul Katha",
+          "Apu Trilogy",
+          "Sei Samay Trilogy",
+          "Panchagram Trilogy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the novel 'Hajar Churashir Maa'?",
+        "a": "Mahasweta Devi",
+        "o": [
+          "Mahasweta Devi",
+          "Ashapurna Devi",
+          "Kabita Sinha",
+          "Suchitra Bhattacharya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali writer created the sci-fi character 'Ghanada'?",
+        "a": "Premendra Mitra",
+        "o": [
+          "Premendra Mitra",
+          "Satyajit Ray",
+          "Narayan Gangopadhyay",
+          "Shirshendu Mukhopadhyay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the historical novel 'Sei Samay'?",
+        "a": "Sunil Gangopadhyay",
+        "o": [
+          "Sunil Gangopadhyay",
+          "Samaresh Majumdar",
+          "Shankar",
+          "Bimal Mitra"
+        ],
+        "diff": "medium"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "Who edited the influential Bengali literary magazine 'Sabuj Patra' (1914)?",
+        "a": "Pramatha Chaudhuri",
+        "o": [
+          "Pramatha Chaudhuri",
+          "Rabindranath Tagore",
+          "Buddhadeb Bosu",
+          "Ramananda Chatterjee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali novel by Rabindranath Tagore deals with the Swadeshi movement?",
+        "a": "Ghare Baire",
+        "o": [
+          "Ghare Baire",
+          "Chokher Bali",
+          "Noukadubi",
+          "Shesher Kabita"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which play did Rabindranath Tagore use the character 'Nandini' as a symbol of life and freedom?",
+        "a": "Raktakarabi",
+        "o": [
+          "Raktakarabi",
+          "Dakghar",
+          "Muktadhara",
+          "Tasher Desh"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous Bengali play 'Nabanna' (1944) based on the Bengal Famine?",
+        "a": "Bijon Bhattacharya",
+        "o": [
+          "Bijon Bhattacharya",
+          "Utpal Dutt",
+          "Badal Sircar",
+          "Shombhu Mitra"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which playwright pioneered the 'Third Theatre' movement in Bengal?",
+        "a": "Badal Sircar",
+        "o": [
+          "Badal Sircar",
+          "Utpal Dutt",
+          "Manoj Mitra",
+          "Mohit Chattopadhyay"
+        ],
+        "diff": "hard"
+      }
+    ],
+    "minor": [
+      {
+        "q": "In Bengali linguistics, what is 'Abhishruti' (Umlaut)?",
+        "a": "Sound change due to assimilation of a following vowel",
+        "o": [
+          "Sound change due to assimilation of a following vowel",
+          "Loss of initial consonant",
+          "Addition of a vowel at the end",
+          "Reversal of two sounds"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which dialect of Bengali is spoken primarily in Kolkata and Nadia?",
+        "a": "Rarhi",
+        "o": [
+          "Rarhi",
+          "Bangiya",
+          "Varendri",
+          "Kamrupi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which dialect of Bengali is spoken in North Bengal (Malda, Dinajpur)?",
+        "a": "Varendri",
+        "o": [
+          "Varendri",
+          "Rarhi",
+          "Jharkhandi",
+          "Bangiya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Tatsama' word in Bengali vocabulary?",
+        "a": "A Sanskrit word used in Bengali without change",
+        "o": [
+          "A Sanskrit word used in Bengali without change",
+          "A word borrowed from Persian",
+          "A native tribal word",
+          "A distorted Sanskrit word"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which category of Bengali words includes 'Hath' (from Sanskrit 'Hasta')?",
+        "a": "Tadbhava",
+        "o": [
+          "Tadbhava",
+          "Tatsama",
+          "Deshi",
+          "Videshi"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "In which year was the 'Bangiya Sahitya Parishad' founded?",
+        "a": "1894",
+        "o": [
+          "1894",
+          "1872",
+          "1905",
+          "1911"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the first President of the Bangiya Sahitya Parishad?",
+        "a": "Romesh Chunder Dutt",
+        "o": [
+          "Romesh Chunder Dutt",
+          "Rabindranath Tagore",
+          "Bankim Chandra Chattopadhyay",
+          "Haraprasad Shastri"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which Bengali film by Satyajit Ray is based on Bibhutibhushan's novel?",
+        "a": "Pather Panchali",
+        "o": [
+          "Pather Panchali",
+          "Charulata",
+          "Nayak",
+          "Sonar Kella"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who composed the famous patriotic song 'Dhana Dhanya Pushpa Bhara'?",
+        "a": "Dwijendralal Ray",
+        "o": [
+          "Dwijendralal Ray",
+          "Atulprasad Sen",
+          "Rajani Kanta Sen",
+          "Kazi Nazrul Islam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali poet is known as 'Rupasi Banglar Kabi'?",
+        "a": "Jibanananda Das",
+        "o": [
+          "Jibanananda Das",
+          "Jasimuddin",
+          "Rabindranath Tagore",
+          "Satyendranath Dutta"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}
