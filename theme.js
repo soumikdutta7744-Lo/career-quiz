@@ -34,9 +34,7 @@
     const order = ["auto", "light", "dark"];
     const cur = getSavedMode();
     const next = order[(order.indexOf(cur) + 1) % order.length];
-    try {
-      localStorage.setItem(THEME_KEY, next);
-    } catch (e) {}
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
     applyTheme(next);
   }
 
@@ -50,7 +48,6 @@
       const el = navContainer.querySelector(sel);
       if (el) return el;
     }
-    // Fallback: any direct or nested button inside navContainer that is not our theme button
     const btns = Array.from(navContainer.querySelectorAll("button")).filter(
       (b) => b.id !== "bqNavThemeBtn" && !b.closest(".nav-links")
     );
@@ -86,7 +83,6 @@
 
     const menuBtn = findHamburgerButton(navContainer);
     if (menuBtn && menuBtn.parentNode) {
-      // Ensure Theme Toggle sits LEFT of the 3-bar button, and 3-bar sits on the far RIGHT
       menuBtn.style.position = menuBtn.style.position || "relative";
       menuBtn.style.marginLeft = "0";
       menuBtn.parentNode.insertBefore(btn, menuBtn);
@@ -118,6 +114,79 @@
     } catch (e) {}
   }
 
+  // ---------- TOP-ONLY PULL-TO-REFRESH (STOPS ACCIDENTAL MID-PAGE REFRESH) ----------
+  function setupTopOnlyPullToRefresh() {
+    const st = document.createElement("style");
+    st.id = "bqOverscrollGuard";
+    st.textContent = "html, body { overscroll-behavior-y: contain !important; }";
+    document.head.appendChild(st);
+
+    let startY = 0;
+    let eligible = false;
+    let pullDist = 0;
+    let indicator = null;
+
+    function getIndicator() {
+      if (!indicator) {
+        indicator = document.createElement("div");
+        indicator.id = "bqPullRefreshPill";
+        indicator.style.cssText = [
+          "position:fixed", "top:10px", "left:50%", "transform:translate(-50%, -60px)",
+          "z-index:99998", "background:#0F5132", "color:#ECFDF5",
+          "border:1.5px solid #10B981", "border-radius:999px",
+          "padding:6px 14px", "font-size:0.78rem", "font-weight:700",
+          "pointer-events:none", "transition:transform 0.16s ease, opacity 0.16s ease",
+          "opacity:0", "box-shadow:0 6px 18px rgba(0,0,0,0.25)",
+          "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+        ].join(";");
+        indicator.textContent = "↓ Pull to Refresh";
+        document.body.appendChild(indicator);
+      }
+      return indicator;
+    }
+
+    window.addEventListener("touchstart", (e) => {
+      if (!e.touches || e.touches.length !== 1) { eligible = false; return; }
+      const y = e.touches[0].clientY;
+      // Only allow pull-to-refresh if touch starts in the top 140px zone & page is at top
+      eligible = (window.scrollY <= 2 && y <= 140);
+      startY = y;
+      pullDist = 0;
+    }, { passive: true });
+
+    window.addEventListener("touchmove", (e) => {
+      if (!eligible || !e.touches || e.touches.length !== 1) return;
+      const dy = e.touches[0].clientY - startY;
+      if (dy > 18 && window.scrollY <= 2) {
+        pullDist = dy;
+        const ind = getIndicator();
+        const clamped = Math.min(dy * 0.55, 58);
+        ind.style.opacity = "1";
+        ind.style.transform = `translate(-50%, ${clamped - 20}px)`;
+        ind.textContent = dy > 82 ? "↻ Release to Refresh" : "↓ Pull to Refresh";
+      } else {
+        pullDist = 0;
+        if (indicator) {
+          indicator.style.opacity = "0";
+          indicator.style.transform = "translate(-50%, -60px)";
+        }
+      }
+    }, { passive: true });
+
+    window.addEventListener("touchend", () => {
+      if (!eligible) return;
+      eligible = false;
+      if (pullDist > 82) {
+        if (indicator) indicator.textContent = "↻ Refreshing...";
+        setTimeout(() => window.location.reload(), 120);
+      } else if (indicator) {
+        indicator.style.opacity = "0";
+        indicator.style.transform = "translate(-50%, -60px)";
+      }
+      pullDist = 0;
+    }, { passive: true });
+  }
+
   applyTheme(getSavedMode());
   applyPerLoginHeroAnimationRule();
 
@@ -130,18 +199,26 @@
   document.addEventListener("DOMContentLoaded", () => {
     ensureNavbarThemeToggle();
     applyTheme(getSavedMode());
+    setupTopOnlyPullToRefresh();
     document.querySelectorAll("#themeToggleBtn, [data-theme-toggle]").forEach((btn) => {
       btn.addEventListener("click", cycleTheme);
     });
   });
 })();
 
-/* ==================== V62: WATER-DROP NOTICE, SIDE BUBBLE, 3-BAR RED DOT & NOTICE BOARD ==================== */
+/* ==================== V63: SMOOTH GLIDE WATER-DROP NOTICE, 60FPS BUBBLE, NOTICE BOARD & TEACHER NOTICES ==================== */
 (function () {
-  const isAdminPage = window.location.pathname.toLowerCase().includes("admin.html");
+  const path = window.location.pathname.toLowerCase();
+  const isAdminPage = path.includes("admin.html");
+  const isTeacherPage = path.includes("teacher.html");
+  const isEntryOrLoginPage = (
+    path === "/" || path.endsWith("/") ||
+    path.includes("index.html") || path.includes("login.html")
+  );
+
   const CONFIG_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/site_config.json";
   const BYPASS_KEY = "bq_admin_bypass_v1";
-  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v2";
+  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v3";
   const SEEN_NOTICE_KEY = "bq_seen_notice_board_id_v1";
   let lastConfig = null;
   let lastConfigStr = "";
@@ -174,20 +251,20 @@
     return "";
   }
 
-  function injectWaterDropKeyframes() {
+  function injectWaterDropStyles() {
     if (document.getElementById("bqWaterDropStyles")) return;
     const st = document.createElement("style");
     st.id = "bqWaterDropStyles";
     st.textContent = `
       @keyframes bqDropFall {
-        0% { transform: translate(-50%, -44px) scale(0.55); opacity: 0; }
-        55% { transform: translate(-50%, 6px) scale(1.06, 0.92); opacity: 1; }
-        100% { transform: translate(-50%, 0) scale(1, 1); opacity: 1; }
+        0% { transform: translate3d(-50%, -46px, 0) scale(0.5); opacity: 0; }
+        60% { transform: translate3d(-50%, 6px, 0) scale(1.06, 0.92); opacity: 1; }
+        100% { transform: translate3d(-50%, 0, 0) scale(1, 1); opacity: 1; }
       }
       @keyframes bqDropExpand {
-        0% { width: 44px; height: 44px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; padding: 0; }
-        45% { width: 52px; height: 42px; border-radius: 26px; padding: 0; }
-        100% { width: 224px; height: 50px; border-radius: 14px; padding: 0 16px; }
+        0% { width: 46px; height: 46px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; padding: 0; }
+        45% { width: 54px; height: 42px; border-radius: 26px; padding: 0; }
+        100% { width: 220px; height: 50px; border-radius: 14px; padding: 0 16px; }
       }
       @keyframes bqLabelFadeIn {
         0%, 55% { opacity: 0; transform: translateX(-6px); }
@@ -197,7 +274,7 @@
         position: fixed;
         top: 76px;
         left: 50%;
-        transform: translateX(-50%);
+        transform: translate3d(-50%, 0, 0);
         z-index: 99995;
         display: flex;
         align-items: center;
@@ -210,15 +287,32 @@
         cursor: pointer;
         overflow: hidden;
         white-space: nowrap;
+        will-change: transform, width, height, left, top, border-radius;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         animation: bqDropFall 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards,
                    bqDropExpand 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
+      }
+      #bqWaterDropNotice.bq-gliding {
+        animation: none !important;
+        transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                    top 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                    width 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+                    height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+                    border-radius 0.48s ease,
+                    padding 0.4s ease,
+                    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
       }
       #bqWaterDropNotice .bq-wd-text {
         font-size: 0.92rem;
         font-weight: 800;
         letter-spacing: 0.01em;
         animation: bqLabelFadeIn 0.75s ease forwards;
+        transition: opacity 0.22s ease;
+      }
+      #bqWaterDropNotice.bq-gliding .bq-wd-text {
+        opacity: 0;
+        width: 0;
+        overflow: hidden;
       }
       #bqWaterDropNotice .bq-wd-icon {
         font-size: 1.2rem;
@@ -231,12 +325,11 @@
 
   // ---------- 1. RED DOT ON THREE-BAR (☰) MENU BUTTON ----------
   function updateMenuRedDot(cfg) {
+    if (isEntryOrLoginPage) return;
     const latestId = getLatestNoticeId(cfg);
     let hasUnread = false;
     if (latestId && cfg && cfg.bannerOn && cfg.bannerText) {
-      try {
-        hasUnread = localStorage.getItem(SEEN_NOTICE_KEY) !== latestId;
-      } catch (e) { hasUnread = true; }
+      try { hasUnread = localStorage.getItem(SEEN_NOTICE_KEY) !== latestId; } catch (e) { hasUnread = true; }
     }
 
     const navContainer = document.querySelector(".nav-container, .navbar .container, header .container");
@@ -272,9 +365,7 @@
     }
 
     const menuItemDot = document.getElementById("bqNoticeMenuItemDot");
-    if (menuItemDot) {
-      menuItemDot.style.display = hasUnread ? "inline-block" : "none";
-    }
+    if (menuItemDot) menuItemDot.style.display = hasUnread ? "inline-block" : "none";
   }
 
   function markNoticesAsRead() {
@@ -309,7 +400,7 @@
     document.body.style.paddingTop = bar.offsetHeight + "px";
   }
 
-  // ---------- 3. WATER-DROP "NEW NOTICE" -> AUTO-MINIMIZE TO LEFT SIDE BUBBLE ----------
+  // ---------- 3. SMOOTH GLIDE WATER-DROP NOTICE -> 60FPS GPU-ACCELERATED SIDE BUBBLE ----------
   function removeNoticeUI() {
     if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
     ["bqWaterDropNotice", "bqNoticeBubble", "bqBubbleDismissZone"].forEach((id) => {
@@ -319,7 +410,8 @@
   }
 
   function showWaterDropNotice(noticeId, autoMinimize) {
-    injectWaterDropKeyframes();
+    if (isEntryOrLoginPage) return;
+    injectWaterDropStyles();
     const existing = document.getElementById("bqWaterDropNotice");
     if (existing) existing.remove();
     const bubble = document.getElementById("bqNoticeBubble");
@@ -331,42 +423,65 @@
     drop.innerHTML = `<span class="bq-wd-icon">📢</span><span class="bq-wd-text">New Notice</span>`;
     document.body.appendChild(drop);
 
-    const minimizeToSide = () => {
+    let glided = false;
+    const glideToSide = () => {
+      if (glided) return;
+      glided = true;
       if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
-      if (drop.parentNode) drop.remove();
-      showFloatingBubble(noticeId);
+      const targetTop = Math.round(window.innerHeight * 0.42);
+      drop.classList.add("bq-gliding");
+      // Force layout before applying target coordinates for smooth glide
+      void drop.offsetWidth;
+      drop.style.left = "12px";
+      drop.style.top = targetTop + "px";
+      drop.style.transform = "translate3d(0, 0, 0)";
+      drop.style.width = "48px";
+      drop.style.height = "48px";
+      drop.style.borderRadius = "50%";
+      drop.style.padding = "0";
+      drop.style.gap = "0";
+
+      setTimeout(() => {
+        if (drop.parentNode) drop.remove();
+        showFloatingBubble(noticeId, targetTop);
+      }, 540);
     };
 
     drop.addEventListener("click", () => {
-      minimizeToSide();
+      if (glided) return;
+      glideToSide();
       openNoticeBoardModal();
     });
 
     if (autoMinimize) {
       if (autoMinTimer) clearTimeout(autoMinTimer);
-      autoMinTimer = setTimeout(minimizeToSide, 4200);
+      autoMinTimer = setTimeout(glideToSide, 3600);
     }
   }
 
-  function showFloatingBubble(noticeId) {
+  function showFloatingBubble(noticeId, initialTop) {
+    if (isEntryOrLoginPage) return;
     let bubble = document.getElementById("bqNoticeBubble");
     if (bubble) {
       bubble.style.display = "flex";
       return;
     }
 
+    const startYPos = typeof initialTop === "number" ? initialTop : Math.round(window.innerHeight * 0.42);
+
     let dismissZone = document.getElementById("bqBubbleDismissZone");
     if (!dismissZone) {
       dismissZone = document.createElement("div");
       dismissZone.id = "bqBubbleDismissZone";
       dismissZone.style.cssText = [
-        "position:fixed", "bottom:26px", "left:50%", "transform:translateX(-50%) scale(0.8)",
+        "position:fixed", "bottom:26px", "left:50%", "transform:translate3d(-50%, 20px, 0) scale(0.8)",
         "width:56px", "height:56px", "border-radius:50%",
         "background:rgba(24,24,27,0.92)", "color:#FAFAFA",
         "border:2px solid #EF4444", "z-index:99993",
         "display:flex", "align-items:center", "justify-content:center",
         "font-size:1.35rem", "font-weight:800", "opacity:0", "pointer-events:none",
-        "transition:opacity 0.18s ease, transform 0.18s ease, background 0.18s ease",
+        "will-change:transform, opacity",
+        "transition:opacity 0.16s ease, transform 0.16s ease, background 0.16s ease",
         "box-shadow:0 8px 24px rgba(0,0,0,0.4)"
       ].join(";");
       dismissZone.textContent = "✕";
@@ -377,11 +492,12 @@
     bubble.id = "bqNoticeBubble";
     bubble.title = "Tap for New Notice • Drag to bottom ✕ to close";
     bubble.style.cssText = [
-      "position:fixed", "left:12px", "top:42%", "z-index:99994",
+      "position:fixed", "left:0", "top:0", "z-index:99994",
       "width:48px", "height:48px", "border-radius:50%",
       "background:#0F5132", "color:#ECFDF5", "border:2px solid #10B981",
       "display:flex", "align-items:center", "justify-content:center",
       "cursor:grab", "user-select:none", "touch-action:none",
+      "will-change:transform",
       "box-shadow:0 6px 18px rgba(0,0,0,0.32)"
     ].join(";");
     bubble.innerHTML = `
@@ -390,26 +506,34 @@
     `;
     document.body.appendChild(bubble);
 
+    let posX = 12;
+    let posY = startYPos;
     let dragging = false;
     let moved = false;
-    let startX = 0, startY = 0, origX = 0, origY = 0;
+    let startTouchX = 0, startTouchY = 0, baseX = 12, baseY = startYPos;
+    let rafId = null;
+
+    function applyTransform(withTransition) {
+      bubble.style.transition = withTransition ? "transform 0.24s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
+      bubble.style.transform = `translate3d(${posX}px, ${posY}px, 0)`;
+    }
+    applyTransform(false);
 
     function getPoint(e) { return e.touches ? e.touches[0] : e; }
 
     function isOverDismissZone(cx, cy) {
       const r = dismissZone.getBoundingClientRect();
-      return Math.hypot(cx - (r.left + r.width / 2), cy - (r.top + r.height / 2)) < 58;
+      return Math.hypot(cx - (r.left + r.width / 2), cy - (r.top + r.height / 2)) < 62;
     }
 
     function onStart(e) {
       const pt = getPoint(e);
       dragging = true;
       moved = false;
-      startX = pt.clientX;
-      startY = pt.clientY;
-      const rect = bubble.getBoundingClientRect();
-      origX = rect.left;
-      origY = rect.top;
+      startTouchX = pt.clientX;
+      startTouchY = pt.clientY;
+      baseX = posX;
+      baseY = posY;
       bubble.style.transition = "none";
       bubble.style.cursor = "grabbing";
     }
@@ -417,26 +541,31 @@
     function onMove(e) {
       if (!dragging) return;
       const pt = getPoint(e);
-      const dx = pt.clientX - startX;
-      const dy = pt.clientY - startY;
+      const dx = pt.clientX - startTouchX;
+      const dy = pt.clientY - startTouchY;
       if (!moved && Math.hypot(dx, dy) > 6) {
         moved = true;
         dismissZone.style.opacity = "1";
-        dismissZone.style.transform = "translateX(-50%) scale(1)";
+        dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1)";
       }
       if (!moved) return;
       if (e.cancelable) e.preventDefault();
-      const nx = Math.max(6, Math.min(window.innerWidth - 54, origX + dx));
-      const ny = Math.max(6, Math.min(window.innerHeight - 54, origY + dy));
-      bubble.style.left = nx + "px";
-      bubble.style.top = ny + "px";
 
-      if (isOverDismissZone(nx + 24, ny + 24)) {
-        dismissZone.style.background = "#DC2626";
-        dismissZone.style.transform = "translateX(-50%) scale(1.18)";
-      } else {
-        dismissZone.style.background = "rgba(24,24,27,0.92)";
-        dismissZone.style.transform = "translateX(-50%) scale(1)";
+      posX = Math.max(6, Math.min(window.innerWidth - 54, baseX + dx));
+      posY = Math.max(6, Math.min(window.innerHeight - 54, baseY + dy));
+
+      if (!rafId) {
+        rafId = requestAnimationFrame(() => {
+          rafId = null;
+          bubble.style.transform = `translate3d(${posX}px, ${posY}px, 0)`;
+          if (isOverDismissZone(posX + 24, posY + 24)) {
+            dismissZone.style.background = "#DC2626";
+            dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1.18)";
+          } else {
+            dismissZone.style.background = "rgba(24,24,27,0.92)";
+            dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1)";
+          }
+        });
       }
     }
 
@@ -445,25 +574,23 @@
       dragging = false;
       bubble.style.cursor = "grab";
       dismissZone.style.opacity = "0";
-      dismissZone.style.transform = "translateX(-50%) scale(0.8)";
+      dismissZone.style.transform = "translate3d(-50%, 20px, 0) scale(0.8)";
       dismissZone.style.background = "rgba(24,24,27,0.92)";
 
       if (!moved) {
-        // Tapping side bubble re-shows the top water-drop New Notice
         showWaterDropNotice(noticeId, true);
         return;
       }
 
-      const rect = bubble.getBoundingClientRect();
-      if (isOverDismissZone(rect.left + 24, rect.top + 24)) {
+      if (isOverDismissZone(posX + 24, posY + 24)) {
         try { sessionStorage.setItem(DISMISSED_NOTICE_KEY, noticeId); } catch (e) {}
         removeNoticeUI();
         return;
       }
 
-      // Snap back neatly to the left side
-      bubble.style.transition = "left 0.22s ease";
-      bubble.style.left = "12px";
+      // Snap smoothly back to left side
+      posX = 12;
+      applyTransform(true);
     }
 
     bubble.addEventListener("mousedown", onStart);
@@ -475,6 +602,10 @@
   }
 
   function handleNoticeDisplay(cfg) {
+    if (isEntryOrLoginPage) {
+      removeNoticeUI();
+      return;
+    }
     updateMenuRedDot(cfg);
     if (!cfg || !cfg.bannerOn || !cfg.bannerText) {
       removeNoticeUI();
@@ -500,7 +631,7 @@
     }
   }
 
-  // ---------- 4. NOTICE BOARD INSIDE ☰ THREE-BAR MENU ----------
+  // ---------- 4. FULL-HEIGHT NOTICE BOARD MODAL (ALL OLD + NEW NOTICES) ----------
   function openNoticeBoardModal() {
     markNoticesAsRead();
     const old = document.getElementById("bqNoticeBoardModal");
@@ -509,37 +640,46 @@
     const cfg = lastConfig || {};
     let list = Array.isArray(cfg.notices) ? [...cfg.notices] : [];
     if (!list.length && cfg.bannerText) {
-      list.push({ id: "latest", text: cfg.bannerText, createdAt: cfg.updatedAt || Date.now() });
+      list.push({ id: "latest", text: cfg.bannerText, author: "Admin", createdAt: cfg.updatedAt || Date.now() });
     }
 
     const modal = document.createElement("div");
     modal.id = "bqNoticeBoardModal";
     modal.style.cssText = [
       "position:fixed", "inset:0", "z-index:99997",
-      "background:rgba(9,9,11,0.62)", "backdrop-filter:blur(3px)",
+      "background:rgba(9,9,11,0.65)", "backdrop-filter:blur(4px)",
       "display:flex", "align-items:center", "justify-content:center",
-      "padding:18px", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      "padding:16px", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
     ].join(";");
 
     const itemsHtml = list.length
-      ? list.map((n, idx) => `
-          <div style="padding:12px 14px;border-radius:12px;background:#18181B;border:1px solid #27272A;margin-bottom:10px;text-align:left;">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
-              <span style="font-size:0.72rem;font-weight:700;color:#10B981;">${idx === 0 ? "LATEST NOTICE" : "NOTICE"}</span>
-              <span style="font-size:0.72rem;color:#94A3B8;">${escHtml(formatTime(n.createdAt))}</span>
+      ? list.map((n, idx) => {
+          const isTeacher = String(n.author || "").toLowerCase() === "teacher";
+          const badgeBg = isTeacher ? "#1E3A8A" : "#064E3B";
+          const badgeColor = isTeacher ? "#BFDBFE" : "#A7F3D0";
+          const badgeText = isTeacher ? "TEACHER" : (idx === 0 ? "ADMIN • LATEST" : "ADMIN");
+          return `
+            <div style="padding:13px 14px;border-radius:12px;background:#18181B;border:1px solid #27272A;margin-bottom:10px;text-align:left;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+                <span style="font-size:0.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:${badgeBg};color:${badgeColor};">${badgeText}</span>
+                <span style="font-size:0.72rem;color:#94A3B8;">${escHtml(formatTime(n.createdAt))}</span>
+              </div>
+              <p style="font-size:0.9rem;line-height:1.55;color:#F1F5F9;margin:0;word-break:break-word;">${escHtml(n.text)}</p>
             </div>
-            <p style="font-size:0.88rem;line-height:1.5;color:#F1F5F9;margin:0;word-break:break-word;">${escHtml(n.text)}</p>
-          </div>
-        `).join("")
-      : `<p style="color:#94A3B8;font-size:0.9rem;padding:20px 0;">No notices published yet.</p>`;
+          `;
+        }).join("")
+      : `<p style="color:#94A3B8;font-size:0.9rem;padding:40px 0;text-align:center;">No notices published yet.</p>`;
 
     modal.innerHTML = `
-      <div style="max-width:440px;width:100%;max-height:80vh;display:flex;flex-direction:column;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-radius:16px;padding:18px;box-shadow:0 20px 45px rgba(0,0,0,0.45);">
+      <div style="max-width:440px;width:100%;min-height:56vh;max-height:78vh;display:flex;flex-direction:column;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-top:4px solid #10B981;border-radius:16px;padding:18px;box-shadow:0 22px 48px rgba(0,0,0,0.48);">
         <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #1F2937;">
-          <strong style="font-size:1.02rem;">📢 Notice Board</strong>
-          <button type="button" id="bqCloseNoticeBoard" style="background:#1F2937;color:#F8FAFC;border:1px solid #374151;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer;">✕</button>
+          <div>
+            <strong style="font-size:1.05rem;display:block;">📢 Notice Board</strong>
+            <small style="color:#94A3B8;font-size:0.76rem;">All New &amp; Previous Notices (${list.length})</small>
+          </div>
+          <button type="button" id="bqCloseNoticeBoard" style="background:#1F2937;color:#F8FAFC;border:1px solid #374151;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer;">✕</button>
         </div>
-        <div style="overflow-y:auto;padding-right:2px;">${itemsHtml}</div>
+        <div style="overflow-y:auto;flex:1;padding-right:2px;">${itemsHtml}</div>
       </div>
     `;
     document.body.appendChild(modal);
@@ -548,6 +688,7 @@
   }
 
   function injectNoticeBoardIntoMenu() {
+    if (isEntryOrLoginPage) return;
     const navLinks = document.querySelector(".nav-links");
     if (!navLinks || document.getElementById("bqMenuNoticeBoardLi")) return;
     const li = document.createElement("li");
@@ -561,7 +702,99 @@
     });
   }
 
-  // ---------- 5. MAINTENANCE OVERLAY ----------
+  // ---------- 5. TEACHER PORTAL NOTICE PUBLISHER (CONTROLLED BY ADMIN OVERRIDE) ----------
+  function injectTeacherNoticeBox() {
+    if (!isTeacherPage || document.getElementById("bqTeacherNoticeCard")) return;
+    const main = document.querySelector(".teacher-main, main, .container");
+    if (!main) return;
+
+    const card = document.createElement("section");
+    card.id = "bqTeacherNoticeCard";
+    card.style.cssText = [
+      "max-width:760px", "margin:18px auto", "padding:18px",
+      "border-radius:14px", "border:1px solid var(--border, #27272A)",
+      "background:var(--surface, #121215)", "color:var(--text, #FAFAFA)",
+      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+    ].join(";");
+    card.innerHTML = `
+      <h3 style="font-size:1.02rem;margin-bottom:4px;">📢 Publish Student Notice (Teacher)</h3>
+      <p id="bqTeacherNoticeStatus" style="font-size:0.82rem;color:var(--muted, #A1A1AA);margin-bottom:12px;">
+        Post exam or class notices to the student Notice Board.
+      </p>
+      <div id="bqTeacherNoticeFormWrap">
+        <input type="text" id="bqTeacherNoticeInput" placeholder="Write a short notice for students..." style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border, #27272A);background:var(--bg, #09090B);color:var(--text, #FAFAFA);font-size:0.88rem;margin-bottom:10px;" />
+        <button type="button" id="bqTeacherNoticeBtn" style="padding:9px 16px;border-radius:10px;border:none;background:#0F766E;color:#FFFFFF;font-weight:700;font-size:0.85rem;cursor:pointer;">Publish Notice</button>
+      </div>
+      <p id="bqTeacherNoticeMsg" style="font-size:0.82rem;margin-top:8px;"></p>
+    `;
+    main.appendChild(card);
+
+    document.getElementById("bqTeacherNoticeBtn").addEventListener("click", async () => {
+      const cfg = lastConfig || {};
+      const msgEl = document.getElementById("bqTeacherNoticeMsg");
+      if (cfg.allowTeacherNotices === false) {
+        msgEl.style.color = "#EF4444";
+        msgEl.textContent = "Notice posting is currently paused by Admin.";
+        return;
+      }
+      const input = document.getElementById("bqTeacherNoticeInput");
+      const txt = (input.value || "").trim();
+      if (!txt) return;
+      msgEl.style.color = "#94A3B8";
+      msgEl.textContent = "Publishing...";
+      try {
+        const curRes = await fetch(CONFIG_URL + "?t=" + Date.now());
+        const cur = (curRes.ok ? await curRes.json() : {}) || {};
+        if (cur.allowTeacherNotices === false) {
+          msgEl.style.color = "#EF4444";
+          msgEl.textContent = "Notice posting is currently paused by Admin.";
+          return;
+        }
+        const list = Array.isArray(cur.notices) ? [...cur.notices] : [];
+        list.unshift({ id: "t_" + Date.now(), text: txt, author: "Teacher", createdAt: Date.now() });
+        const payload = Object.assign({}, cur, {
+          bannerOn: true,
+          bannerText: txt,
+          notices: list.slice(0, 30),
+          updatedAt: Date.now()
+        });
+        const putRes = await fetch(CONFIG_URL, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        if (putRes.ok) {
+          input.value = "";
+          msgEl.style.color = "#10B981";
+          msgEl.textContent = "Notice published to students!";
+        } else {
+          msgEl.style.color = "#EF4444";
+          msgEl.textContent = "Failed to publish notice.";
+        }
+      } catch (e) {
+        msgEl.style.color = "#EF4444";
+        msgEl.textContent = "Network error.";
+      }
+    });
+  }
+
+  function syncTeacherNoticePermission(cfg) {
+    if (!isTeacherPage) return;
+    const wrap = document.getElementById("bqTeacherNoticeFormWrap");
+    const status = document.getElementById("bqTeacherNoticeStatus");
+    if (!wrap || !status) return;
+    if (cfg && cfg.allowTeacherNotices === false) {
+      wrap.style.display = "none";
+      status.style.color = "#F59E0B";
+      status.textContent = "Notice posting for Teachers is currently paused by Admin.";
+    } else {
+      wrap.style.display = "block";
+      status.style.color = "var(--muted, #A1A1AA)";
+      status.textContent = "Post exam or class notices to the student Notice Board.";
+    }
+  }
+
+  // ---------- 6. MAINTENANCE OVERLAY ----------
   function showMaintenanceScreen(msg) {
     let ov = document.getElementById("bqMaintenanceOverlay");
     const safeMsg = escHtml(msg || "BongoQuiz-Gk is currently being upgraded. Please check back in a few minutes.");
@@ -656,6 +889,7 @@
     if (serialized === lastConfigStr) {
       applyDynamicFeatureStyles();
       updateMenuRedDot(cfg);
+      syncTeacherNoticePermission(cfg);
       return;
     }
     lastConfigStr = serialized;
@@ -674,6 +908,7 @@
     }
 
     handleNoticeDisplay(cfg);
+    syncTeacherNoticePermission(cfg);
     applyDynamicFeatureStyles();
   }
 
@@ -704,7 +939,7 @@
     } catch (e) {}
   }
 
-  // ---------- 6. TOPIC IMAGE AUTO-HEALER (100% OFFLINE SVG ARTWORK) ----------
+  // ---------- 7. TOPIC IMAGE AUTO-HEALER (100% OFFLINE SVG ARTWORK) ----------
   function makeTopicSvgDataUri(title, subtitle, c1, c2, accent, iconPath) {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
@@ -782,6 +1017,7 @@
     if (isAdminPage) return;
 
     injectNoticeBoardIntoMenu();
+    injectTeacherNoticeBox();
     applyDynamicFeatureStyles();
     fetchConfigNow();
     connectSSE();

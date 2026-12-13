@@ -228,11 +228,22 @@
 
         <div class="control-row">
           <div class="control-info">
-            <strong>Global Announcement Banner</strong>
-            <small>Show a top notice bar across all pages for students.</small>
+            <strong>Global Announcement Notice</strong>
+            <small>Show water-drop New Notice &amp; Notice Board across Home, Quiz &amp; Exam pages.</small>
           </div>
           <label class="switch">
             <input type="checkbox" id="toggleBanner" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="control-row">
+          <div class="control-info">
+            <strong>Allow Teachers to Post Notices</strong>
+            <small>Turn OFF to pause Teacher notices whenever Admin is posting an important notice.</small>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="toggleTeacherNotices" />
             <span class="slider"></span>
           </label>
         </div>
@@ -281,6 +292,7 @@
     const toggleDisableBattle = document.getElementById("toggleDisableBattle");
     const toggleDisableAI = document.getElementById("toggleDisableAI");
     const toggleBanner = document.getElementById("toggleBanner");
+    const toggleTeacherNotices = document.getElementById("toggleTeacherNotices");
     const maintMsgInput = document.getElementById("maintMsgInput");
     const bannerTextInput = document.getElementById("bannerTextInput");
     const siteStatusVal = document.getElementById("siteStatusVal");
@@ -310,6 +322,7 @@
         toggleDisableBattle.checked = !!cfg.disableBattle;
         toggleDisableAI.checked = !!cfg.disableAI;
         toggleBanner.checked = !!cfg.bannerOn;
+        toggleTeacherNotices.checked = cfg.allowTeacherNotices !== false;
         maintMsgInput.value = cfg.maintenanceMsg || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!";
         bannerTextInput.value = cfg.bannerText || "";
         existingNotices = Array.isArray(cfg.notices) ? cfg.notices : [];
@@ -328,6 +341,7 @@
           noticesList.unshift({
             id: "n_" + Date.now(),
             text: newText,
+            author: "Admin",
             createdAt: Date.now()
           });
           if (noticesList.length > 30) noticesList = noticesList.slice(0, 30);
@@ -340,6 +354,7 @@
         disableBattle: toggleDisableBattle.checked,
         disableAI: toggleDisableAI.checked,
         bannerOn: toggleBanner.checked,
+        allowTeacherNotices: toggleTeacherNotices.checked,
         bannerText: newText,
         notices: noticesList,
         updatedAt: Date.now()
@@ -371,7 +386,7 @@
     });
 
     document.getElementById("saveConfigBtn").addEventListener("click", saveLiveConfig);
-    [toggleMaintenance, toggleDisableBattle, toggleDisableAI, toggleBanner].forEach((el) => {
+    [toggleMaintenance, toggleDisableBattle, toggleDisableAI, toggleBanner, toggleTeacherNotices].forEach((el) => {
       el.addEventListener("change", saveLiveConfig);
     });
 
