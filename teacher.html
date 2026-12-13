@@ -570,7 +570,16 @@
         a.click();
       }
 
+      let activeTeacherName = "";
+      let activeTeacherKey = "";
+
+      function normalizeTeacherKey(name) {
+        return String(name || "").trim().toLowerCase().replace(/\s+/g, " ");
+      }
+
       function unlockPortal(session) {
+        activeTeacherName = String(session.name || "").trim();
+        activeTeacherKey = normalizeTeacherKey(activeTeacherName);
         loginCard.classList.add("hidden");
         dashboard.classList.remove("hidden");
         const profileLi = document.getElementById("teacherProfileLi");
@@ -759,6 +768,8 @@
           const records = [];
           Object.values(examsData).forEach((ex) => {
             if (!ex || !ex.submissions) return;
+            const ownerKey = ex.createdByKey || normalizeTeacherKey(ex.createdBy);
+            if (!activeTeacherKey || ownerKey !== activeTeacherKey) return;
             const subj = ex.title || ex.dept || "Online Exam";
             Object.values(ex.submissions).forEach((sub) => {
               records.push({
@@ -972,6 +983,8 @@
         try {
           await fbPut(`exams/${code}`, {
             code, title, dept, timeLimitMin,
+            createdBy: activeTeacherName || "Teacher",
+            createdByKey: activeTeacherKey,
             createdAt: Date.now(),
             questions: draftQuestions
           });
@@ -995,7 +1008,15 @@
 
       async function loadExams() {
         try {
-          allExams = (await fbGet("exams")) || {};
+          const rawExams = (await fbGet("exams")) || {};
+          allExams = {};
+          Object.entries(rawExams).forEach(([k, ex]) => {
+            if (!ex) return;
+            const ownerKey = ex.createdByKey || normalizeTeacherKey(ex.createdBy);
+            if (activeTeacherKey && ownerKey === activeTeacherKey) {
+              allExams[k] = ex;
+            }
+          });
           const list = Object.values(allExams).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
 
           // Populate Results Dropdown
