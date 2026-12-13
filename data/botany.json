@@ -221,6 +221,61 @@
           "Asexual budding"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which red pigment is dominant in Red Algae (Rhodophyceae) allowing them to photosynthesize in deep marine waters?",
+        "a": "r-Phycoerythrin",
+        "o": [
+          "r-Phycoerythrin",
+          "Fucoxanthin",
+          "Chlorophyll b",
+          "Xanthophyll"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which green alga is known as 'Pond Silk' due to its slimy, filamentous mucilage sheath?",
+        "a": "Spirogyra",
+        "o": [
+          "Spirogyra",
+          "Volvox",
+          "Chlamydomonas",
+          "Ulothrix"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coenocytic' mycelium in lower fungi (like Rhizopus / Mucor)?",
+        "a": "Aseptate, multinucleated tubular hyphae without cross-walls",
+        "o": [
+          "Aseptate, multinucleated tubular hyphae without cross-walls",
+          "Unicellular yeast",
+          "Septate uninucleate hyphae",
+          "Fruiting body"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant disease is caused by the fungus 'Bipolaris oryzae' (Helminthosporium oryzae), responsible for the 1943 Bengal Famine?",
+        "a": "Brown Spot of Rice",
+        "o": [
+          "Brown Spot of Rice",
+          "Late Blight of Potato",
+          "Black Rust of Wheat",
+          "Red Rot of Sugarcane"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Prion' in Microbiology?",
+        "a": "An infectious, misfolded protein agent completely lacking nucleic acid (DNA or RNA)",
+        "o": [
+          "An infectious, misfolded protein agent completely lacking nucleic acid (DNA or RNA)",
+          "A plant virus",
+          "A soil bacterium",
+          "A fungal spore"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Types of bacteria"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Viroid' (discovered by T. O. Diener, 1971)?",
+        "a": "A tiny infectious naked single-stranded circular RNA molecule without a protein coat, causing plant diseases (e.g., Potato Spindle Tuber)",
+        "o": [
+          "A tiny infectious naked single-stranded circular RNA molecule without a protein coat, causing plant diseases (e.g., Potato Spindle Tuber)",
+          "A DNA virus",
+          "A bacterium",
+          "A fungal toxin"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Plasmid' in bacteria?",
+        "a": "Small, circular, extra-chromosomal double-stranded DNA molecule capable of independent replication (widely used as cloning vectors)",
+        "o": [
+          "Small, circular, extra-chromosomal double-stranded DNA molecule capable of independent replication (widely used as cloning vectors)",
+          "The main bacterial chromosome",
+          "The cell wall",
+          "A ribosome"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungus is called 'Pink Bread Mould' and was famously used by Beadle and Tatum to prove the 'One Gene-One Enzyme' hypothesis?",
+        "a": "Neurospora crassa",
+        "o": [
+          "Neurospora crassa",
+          "Rhizopus stolonifer",
+          "Aspergillus niger",
+          "Agaricus bisporus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Soredia' in Lichens?",
+        "a": "Microscopic powdery propagules (a few algal cells wrapped in fungal hyphae) used for vegetative reproduction",
+        "o": [
+          "Microscopic powdery propagules (a few algal cells wrapped in fungal hyphae) used for vegetative reproduction",
+          "Sexual fruiting cups",
+          "Root hairs",
+          "Pollen grains"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Conjugation' in Spirogyra (Scalariform and Lateral)?",
+        "a": "A mode of sexual reproduction where protoplasts of two filaments fuse through a conjugation tube to form a zygospore",
+        "o": [
+          "A mode of sexual reproduction where protoplasts of two filaments fuse through a conjugation tube to form a zygospore",
+          "Asexual fragmentation",
+          "Spore dispersal by wind",
+          "Binary fission"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -665,6 +775,61 @@
           "A legume pod"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Carrageenan' (widely used as a food stabilizer and thickener) extracted from?",
+        "a": "Red Algae (Chondrus crispus / Irish Moss)",
+        "o": [
+          "Red Algae (Chondrus crispus / Irish Moss)",
+          "Brown Algae",
+          "Mosses",
+          "Mushrooms"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which bacterium is used to produce 'Vinegar' (Acetic Acid) from ethanol?",
+        "a": "Acetobacter aceti",
+        "o": [
+          "Acetobacter aceti",
+          "Lactobacillus",
+          "Rhizobium",
+          "Azotobacter"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Single Cell Protein (SCP)'?",
+        "a": "Protein-rich edible biomass derived from unicellular microorganisms like Spirulina, Chlorella, or Yeast",
+        "o": [
+          "Protein-rich edible biomass derived from unicellular microorganisms like Spirulina, Chlorella, or Yeast",
+          "Protein from one egg",
+          "A synthetic pill",
+          "Milk powder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungal genus produces 'Aflatoxins' on damp stored groundnuts and grains?",
+        "a": "Aspergillus (Aspergillus flavus)",
+        "o": [
+          "Aspergillus (Aspergillus flavus)",
+          "Penicillium",
+          "Saccharomyces",
+          "Agaricus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bioremediation' using microbes?",
+        "a": "Using bacteria or fungi to clean up oil spills, sewage, and toxic industrial pollutants from the environment",
+        "o": [
+          "Using bacteria or fungi to clean up oil spills, sewage, and toxic industrial pollutants from the environment",
+          "Burning garbage",
+          "Dumping chemicals",
+          "Cutting forests"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -889,6 +1054,61 @@
           "Gnetum"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Elater' found inside the capsule of Liverworts (like Marchantia)?",
+        "a": "Hygroscopic, elongated sterile cells with spiral thickenings that help disperse spores",
+        "o": [
+          "Hygroscopic, elongated sterile cells with spiral thickenings that help disperse spores",
+          "Photosynthetic cells",
+          "Root-like anchor",
+          "Male gametes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Peristome Teeth' found in the capsule of Mosses (like Funaria)?",
+        "a": "Hygroscopic tooth-like structures around the capsule mouth that regulate gradual spore dispersal",
+        "o": [
+          "Hygroscopic tooth-like structures around the capsule mouth that regulate gradual spore dispersal",
+          "Leaf margins",
+          "Root tips",
+          "Stem hairs"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ramenta' in Ferns (Pteridophytes)?",
+        "a": "Brown, protective scaly hairs covering the young rhizome and petiole (rachis)",
+        "o": [
+          "Brown, protective scaly hairs covering the young rhizome and petiole (rachis)",
+          "Spore clusters",
+          "Water pores",
+          "Pollen sacs"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Mycorrhizal Roots' characteristic of in Gymnosperms?",
+        "a": "Pinus (Ectomycorrhiza with fungi)",
+        "o": [
+          "Pinus (Ectomycorrhiza with fungi)",
+          "Cycas",
+          "Gnetum",
+          "Ferns"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Polyembryony' (formation of more than one embryo in a single ovule/seed) commonly observed in?",
+        "a": "Gymnosperms (like Pinus, Cycas) and Citrus",
+        "o": [
+          "Gymnosperms (like Pinus, Cycas) and Citrus",
+          "Algae",
+          "Mosses",
+          "Fungi"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Only in the pith"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Protostele' (simplest and most primitive stele type without pith)?",
+        "a": "Solid central core of xylem surrounded by phloem (seen in Lycopodium, Selaginella)",
+        "o": [
+          "Solid central core of xylem surrounded by phloem (seen in Lycopodium, Selaginella)",
+          "Vascular bundles in a ring with pith",
+          "Scattered bundles",
+          "No xylem"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Tyloses' in woody dicot stems?",
+        "a": "Balloon-like ingrowths of parenchyma cells into adjacent xylem vessels that block them during heartwood formation",
+        "o": [
+          "Balloon-like ingrowths of parenchyma cells into adjacent xylem vessels that block them during heartwood formation",
+          "Leaf pores",
+          "Root nodules",
+          "Pollen tubes"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Bulliform Cells' (Motor Cells) in the upper epidermis of monocot/grass leaves used for?",
+        "a": "Rolling and unrolling of leaves to minimize water loss during drought/water stress",
+        "o": [
+          "Rolling and unrolling of leaves to minimize water loss during drought/water stress",
+          "Nitrogen fixation",
+          "Food storage",
+          "Root growth"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Trichome' on plant stems and leaves?",
+        "a": "Epidermal hair-like outgrowths that help reduce transpiration, reflect excess light, or deter herbivores",
+        "o": [
+          "Epidermal hair-like outgrowths that help reduce transpiration, reflect excess light, or deter herbivores",
+          "Root hairs",
+          "Xylem vessels",
+          "Guard cells"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Companion Cell' absent in?",
+        "a": "Gymnosperms and Pteridophytes (they have Albuminous cells instead)",
+        "o": [
+          "Gymnosperms and Pteridophytes (they have Albuminous cells instead)",
+          "Angiosperms",
+          "Dicots",
+          "Monocots"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Sclerenchyma fibers",
           "Vessel elements",
           "Cuticle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm is widely grown as an ornamental garden plant in India ('Sago Palm')?",
+        "a": "Cycas revoluta",
+        "o": [
+          "Cycas revoluta",
+          "Equisetum",
+          "Riccia",
+          "Sphagnum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Amber' (fossilized tree resin used in jewelry and paleobotany) primarily derived from?",
+        "a": "Ancient Conifers (Gymnosperms)",
+        "o": [
+          "Ancient Conifers (Gymnosperms)",
+          "Mosses",
+          "Algae",
+          "Grasses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant tissue is responsible for healing wounds and forming callus in plants?",
+        "a": "Parenchyma (dedifferentiating into meristematic cells)",
+        "o": [
+          "Parenchyma (dedifferentiating into meristematic cells)",
+          "Dead sclerenchyma",
+          "Xylem vessels",
+          "Cuticle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bamboo' botanically classified as?",
+        "a": "A giant woody Grass (Family Poaceae — Angiosperm, NOT a Gymnosperm)",
+        "o": [
+          "A giant woody Grass (Family Poaceae — Angiosperm, NOT a Gymnosperm)",
+          "A Gymnosperm",
+          "A Fern",
+          "A Palm"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which part of the plant is 'Cinnamon' (Dalchini) spice obtained from?",
+        "a": "Dried inner bark of Cinnamomum verum",
+        "o": [
+          "Dried inner bark of Cinnamomum verum",
+          "Dried flower bud",
+          "Root",
+          "Seed"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "The sepal"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Tautonym' (e.g., Malus malus) in Botanical Nomenclature (ICN)?",
+        "a": "A scientific name where the genus and species epithets are identical — NOT permitted in Botany (though allowed in Zoology, e.g., Naja naja)",
+        "o": [
+          "A scientific name where the genus and species epithets are identical — NOT permitted in Botany (though allowed in Zoology, e.g., Naja naja)",
+          "A valid plant name",
+          "A family name",
+          "A fossil name"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which plant family is characterized by 'Gynobasic Style' and 'Carcerulus' (4 nutlets) fruit (e.g., Tulsi / Ocimum)?",
+        "a": "Lamiaceae",
+        "o": [
+          "Lamiaceae",
+          "Asteraceae",
+          "Poaceae",
+          "Fabaceae"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which plant family is characterized by 'Pollinia' (mass of pollen grains) and 'Gynostegium' (e.g., Calotropis / Akanda)?",
+        "a": "Apocynaceae (formerly Asclepiadaceae)",
+        "o": [
+          "Apocynaceae (formerly Asclepiadaceae)",
+          "Solanaceae",
+          "Malvaceae",
+          "Brassicaceae"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Microsporogenesis' in Angiosperms?",
+        "a": "Formation of haploid microspores (pollen grains) from diploid microspore mother cells via meiosis inside the anther",
+        "o": [
+          "Formation of haploid microspores (pollen grains) from diploid microspore mother cells via meiosis inside the anther",
+          "Formation of ovules",
+          "Fruit ripening",
+          "Seed germination"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Megasporogenesis'?",
+        "a": "Formation of haploid megaspores from a diploid megaspore mother cell (MMC) via meiosis inside the ovule",
+        "o": [
+          "Formation of haploid megaspores from a diploid megaspore mother cell (MMC) via meiosis inside the ovule",
+          "Pollen formation",
+          "Root branching",
+          "Leaf fall"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Stem branching"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Dichogamy' (Protandry and Protogyny) in flowers?",
+        "a": "Maturation of anthers and stigma at different times to prevent self-pollination and promote cross-pollination",
+        "o": [
+          "Maturation of anthers and stigma at different times to prevent self-pollination and promote cross-pollination",
+          "Two colors on one petal",
+          "Self-fertilization",
+          "Seed dispersal"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Hesperidium' fruit type exemplified by?",
+        "a": "Citrus fruits (Orange, Lemon, Sweet Lime)",
+        "o": [
+          "Citrus fruits (Orange, Lemon, Sweet Lime)",
+          "Mango",
+          "Apple",
+          "Pea"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Pepo' fruit type (characteristic of Family Cucurbitaceae) exemplified by?",
+        "a": "Cucumber, Pumpkin, Watermelon, Bottle Gourd",
+        "o": [
+          "Cucumber, Pumpkin, Watermelon, Bottle Gourd",
+          "Mango",
+          "Wheat",
+          "Tomato"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Venation: Reticulate vs Parallel'?",
+        "a": "Dicot leaves typically show Reticulate (net-like) venation; Monocot leaves typically show Parallel venation",
+        "o": [
+          "Dicot leaves typically show Reticulate (net-like) venation; Monocot leaves typically show Parallel venation",
+          "Monocots have net-like veins",
+          "Dicots have parallel veins",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tap Root System' vs 'Fibrous Root System'?",
+        "a": "Dicots typically have a primary Tap Root system; Monocots (like rice, grass) have a Fibrous Root system",
+        "o": [
+          "Dicots typically have a primary Tap Root system; Monocots (like rice, grass) have a Fibrous Root system",
+          "Monocots have tap roots",
+          "Dicots have only fibrous roots",
+          "There is no difference"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "Coffea arabica",
           "Camellia sinensis",
           "Mentha piperita"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which spice is obtained from the dried unopened flower buds of 'Syzygium aromaticum'?",
+        "a": "Clove (Labanga)",
+        "o": [
+          "Clove (Labanga)",
+          "Cardamom",
+          "Cinnamon",
+          "Black Pepper"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which spice is known as the 'King of Spices' (botanical name: Piper nigrum)?",
+        "a": "Black Pepper (Golmorich)",
+        "o": [
+          "Black Pepper (Golmorich)",
+          "Turmeric",
+          "Cardamom",
+          "Cumin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which spice is known as the 'Queen of Spices' (botanical name: Elettaria cardamomum)?",
+        "a": "Cardamom (Elach)",
+        "o": [
+          "Cardamom (Elach)",
+          "Clove",
+          "Ginger",
+          "Saffron"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which part of the flower 'Crocus sativus' is 'Saffron' (Kesar) obtained?",
+        "a": "Dried Stigmas (and styles)",
+        "o": [
+          "Dried Stigmas (and styles)",
+          "Petals",
+          "Roots",
+          "Seeds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ethnobotany'?",
+        "a": "The study of traditional knowledge and uses of local plants by indigenous and rural communities for food, medicine, and shelter",
+        "o": [
+          "The study of traditional knowledge and uses of local plants by indigenous and rural communities for food, medicine, and shelter",
+          "Growing plants in space",
+          "Industrial logging",
+          "Fossil botany"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Linkage"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Cyclic Photophosphorylation' in Photosynthesis?",
+        "a": "Electron flow involving ONLY Photosystem I (PS I), producing ATP without generating NADPH or releasing $O_2$",
+        "o": [
+          "Electron flow involving ONLY Photosystem I (PS I), producing ATP without generating NADPH or releasing $O_2$",
+          "Involves PS I and PS II",
+          "Splits water",
+          "Occurs in mitochondria"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Respiratory Quotient (RQ)' for Carbohydrates ($C_6H_{12}O_6$)?",
+        "a": "1.0 ($CO_2$ released / $O_2$ consumed = 6/6 = 1)",
+        "o": [
+          "1.0 ($CO_2$ released / $O_2$ consumed = 6/6 = 1)",
+          "0.7",
+          "0.9",
+          "1.5"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Respiratory Quotient (RQ)' for Fats (Lipids)?",
+        "a": "Less than 1 (approx. 0.7)",
+        "o": [
+          "Less than 1 (approx. 0.7)",
+          "1.0",
+          "1.5",
+          "2.0"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Test Cross' in Mendelian Genetics?",
+        "a": "Crossing an organism with a dominant phenotype (unknown genotype) to a homozygous recessive individual (e.g., Tt × tt gives 1:1 ratio)",
+        "o": [
+          "Crossing an organism with a dominant phenotype (unknown genotype) to a homozygous recessive individual (e.g., Tt × tt gives 1:1 ratio)",
+          "Crossing two dominant parents",
+          "Selfing $F_2$",
+          "Crossing two species"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Back Cross'?",
+        "a": "Crossing an $F_1$ hybrid back with either of its parental genotypes",
+        "o": [
+          "Crossing an $F_1$ hybrid back with either of its parental genotypes",
+          "Crossing two unrelated plants",
+          "Mutation",
+          "Polyploidy"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Zinc"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Chlorosis' in plants?",
+        "a": "Yellowing of leaves due to loss or insufficient synthesis of chlorophyll (often caused by Nitrogen, Magnesium, or Iron deficiency)",
+        "o": [
+          "Yellowing of leaves due to loss or insufficient synthesis of chlorophyll (often caused by Nitrogen, Magnesium, or Iron deficiency)",
+          "Purple spots on bark",
+          "Root swelling",
+          "Rapid flowering"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Necrosis' in plant mineral deficiency?",
+        "a": "Death of localized leaf/plant tissue (brown/dead patches, e.g., due to Calcium, Magnesium, Copper, or Potassium deficiency)",
+        "o": [
+          "Death of localized leaf/plant tissue (brown/dead patches, e.g., due to Calcium, Magnesium, Copper, or Potassium deficiency)",
+          "Greening of leaves",
+          "Seed germination",
+          "Pollen release"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Phototropism' in plants?",
+        "a": "Directional growth of a plant organ in response to light (shoots are positively phototropic, mediated by Auxin)",
+        "o": [
+          "Directional growth of a plant organ in response to light (shoots are positively phototropic, mediated by Auxin)",
+          "Opening of flowers at night",
+          "Root growth toward gravity",
+          "Water loss"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Geotropism' (Gravitropism)?",
+        "a": "Directional growth of plant parts in response to gravity (roots are positively geotropic, shoots negatively geotropic)",
+        "o": [
+          "Directional growth of plant parts in response to gravity (roots are positively geotropic, shoots negatively geotropic)",
+          "Growth toward touch",
+          "Growth toward chemicals",
+          "Leaf fall"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Thigmonasty' famously shown by 'Mimosa pudica' (Touch-me-not / Lajjabati)?",
+        "a": "Rapid folding of leaflets in response to touch/vibration due to sudden turgor pressure loss in pulvinus cells",
+        "o": [
+          "Rapid folding of leaflets in response to touch/vibration due to sudden turgor pressure loss in pulvinus cells",
+          "Bending toward sunlight",
+          "Catching insects",
+          "Seed bursting"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "A commercial timber farm",
           "A golf course",
           "A theme park"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Grafting' in Horticulture?",
+        "a": "Joining a shoot/bud (Scion) of a desired high-yielding variety onto the rooted stem (Stock) of another compatible plant (common in Mango, Rose)",
+        "o": [
+          "Joining a shoot/bud (Scion) of a desired high-yielding variety onto the rooted stem (Stock) of another compatible plant (common in Mango, Rose)",
+          "Sowing seeds",
+          "Spraying hormones",
+          "Pruning dead leaves"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Callus' in Plant Tissue Culture?",
+        "a": "An unorganized mass of actively dividing undifferentiated parenchyma cells grown on nutrient agar medium",
+        "o": [
+          "An unorganized mass of actively dividing undifferentiated parenchyma cells grown on nutrient agar medium",
+          "A mature fruit",
+          "A woody root",
+          "A pollen grain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Somatic Hybridization' (Protoplast Fusion, e.g., Pomato)?",
+        "a": "Fusing naked protoplasts (plant cells without cell walls) of two different species/varieties in vitro to create a hybrid plant",
+        "o": [
+          "Fusing naked protoplasts (plant cells without cell walls) of two different species/varieties in vitro to create a hybrid plant",
+          "Normal cross-pollination",
+          "Grafting",
+          "Seed soaking"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Urban Forestry'?",
+        "a": "Planting, caring for, and managing trees and green parks in cities to reduce urban heat, filter air pollution, and improve well-being",
+        "o": [
+          "Planting, caring for, and managing trees and green parks in cities to reduce urban heat, filter air pollution, and improve well-being",
+          "Cutting city trees",
+          "Farming wheat in villages",
+          "Indoor bonsai only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'International Day of Forests'?",
+        "a": "21 March",
+        "o": [
+          "21 March",
+          "5 June",
+          "22 April",
+          "16 September"
         ],
         "diff": "easy"
       }

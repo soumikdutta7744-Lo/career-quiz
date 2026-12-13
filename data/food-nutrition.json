@@ -221,6 +221,61 @@
           "Zinc"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which complex carbohydrate is indigestible by humans yet serves as a major soluble fiber in oats, apples, and citrus peels (helps lower cholesterol)?",
+        "a": "Pectin and Beta-Glucan",
+        "o": [
+          "Pectin and Beta-Glucan",
+          "Glucose",
+          "Sucrose",
+          "Maltose"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Denaturation' of a protein (e.g., boiling an egg white or curdling milk with lemon)?",
+        "a": "Unfolding/alteration of a protein's 3D structure by heat, acid, or agitation without breaking peptide bonds",
+        "o": [
+          "Unfolding/alteration of a protein's 3D structure by heat, acid, or agitation without breaking peptide bonds",
+          "Turning protein into sugar",
+          "Destroying all amino acids",
+          "Freezing water"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which vitamin is known as 'Pantothenic Acid' (Vitamin B5, component of Coenzyme A)?",
+        "a": "Vitamin B5",
+        "o": [
+          "Vitamin B5",
+          "Vitamin B1",
+          "Vitamin B6",
+          "Vitamin B12"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mineral is a key component of Vitamin B12 (Cobalamin)?",
+        "a": "Cobalt (Co)",
+        "o": [
+          "Cobalt (Co)",
+          "Iron",
+          "Zinc",
+          "Copper"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which trace mineral acts as an antioxidant cofactor (Glutathione Peroxidase) and supports thyroid metabolism?",
+        "a": "Selenium (Se)",
+        "o": [
+          "Selenium (Se)",
+          "Sodium",
+          "Chloride",
+          "Lead"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Low blood pressure"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Rickets' hallmark physical sign in young children?",
+        "a": "Soft, weakened leg bones leading to bowed legs or knock knees, delayed closure of fontanelles, and rachitic rosary",
+        "o": [
+          "Soft, weakened leg bones leading to bowed legs or knock knees, delayed closure of fontanelles, and rachitic rosary",
+          "Bleeding gums",
+          "Goitre",
+          "Night blindness"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Beriberi: Wet vs Dry'?",
+        "a": "Wet Beriberi affects the cardiovascular system (oedema, heart failure); Dry Beriberi affects the nervous system (neuropathy, muscle weakness)",
+        "o": [
+          "Wet Beriberi affects the cardiovascular system (oedema, heart failure); Dry Beriberi affects the nervous system (neuropathy, muscle weakness)",
+          "Both affect only skin",
+          "Dry beriberi is dehydration",
+          "There is no difference"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Hypervitaminosis'?",
+        "a": "Toxicity caused by excessive intake of vitamins — most commonly Fat-Soluble Vitamins (A and D) which accumulate in body tissues",
+        "o": [
+          "Toxicity caused by excessive intake of vitamins — most commonly Fat-Soluble Vitamins (A and D) which accumulate in body tissues",
+          "Vitamin deficiency",
+          "Normal daily intake",
+          "Water-soluble excretion"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mineral is essential for maintaining acid-base balance and nerve impulse transmission (found in table salt)?",
+        "a": "Sodium (Na) and Chloride (Cl)",
+        "o": [
+          "Sodium (Na) and Chloride (Cl)",
+          "Iodine",
+          "Iron",
+          "Fluoride"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Xerophthalmia'?",
+        "a": "Progressive severe dryness and damage of the conjunctiva and cornea of the eye due to Vitamin A deficiency",
+        "o": [
+          "Progressive severe dryness and damage of the conjunctiva and cornea of the eye due to Vitamin A deficiency",
+          "Gum bleeding",
+          "Bone fracture",
+          "Skin rash"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Provides 9 kcal/g",
           "Is a fat-soluble vitamin",
           "Is a protein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which nut/seed is an excellent plant source of Omega-3 fatty acids and Vitamin E?",
+        "a": "Walnuts, Flaxseeds (Tisi), Chia seeds, and Almonds",
+        "o": [
+          "Walnuts, Flaxseeds (Tisi), Chia seeds, and Almonds",
+          "White bread",
+          "Potato chips",
+          "Candy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Seasonal & Local Food' (like local leafy greens, fruits, fish, pulses) recommended by nutritionists?",
+        "a": "Fresher, higher nutrient retention, more affordable, culturally suitable, and lower environmental footprint",
+        "o": [
+          "Fresher, higher nutrient retention, more affordable, culturally suitable, and lower environmental footprint",
+          "More expensive",
+          "Less nutritious",
+          "Harder to digest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Iron-rich' combination in traditional Bengali/Indian meals?",
+        "a": "Palak/Lal Shak or Dal with a squeeze of fresh Lemon (Vitamin C boosts iron absorption)",
+        "o": [
+          "Palak/Lal Shak or Dal with a squeeze of fresh Lemon (Vitamin C boosts iron absorption)",
+          "Spinach with strong black tea immediately",
+          "White sugar with water",
+          "Oil with salt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why should strong Tea or Coffee be avoided immediately with iron-rich meals?",
+        "a": "Tannins and polyphenols in tea/coffee bind non-heme iron and reduce its absorption",
+        "o": [
+          "Tannins and polyphenols in tea/coffee bind non-heme iron and reduce its absorption",
+          "They destroy water",
+          "They add 500 calories",
+          "They cause rickets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Egg' nutritionally known as?",
+        "a": "Reference Protein (complete high-biological-value protein containing all 9 essential amino acids plus choline, B12, and Vitamin D)",
+        "o": [
+          "Reference Protein (complete high-biological-value protein containing all 9 essential amino acids plus choline, B12, and Vitamin D)",
+          "Pure carbohydrate",
+          "Zero protein",
+          "Trans fat"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "To skip meals"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Energy Balance'?",
+        "a": "Energy Intake (food/drink) = Energy Expenditure (BMR + TEF + Physical Activity) -> stable body weight",
+        "o": [
+          "Energy Intake (food/drink) = Energy Expenditure (BMR + TEF + Physical Activity) -> stable body weight",
+          "Eating zero calories",
+          "Drinking only water",
+          "Sleeping 12 hours"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NPU' (Net Protein Utilization) in Protein Quality Assessment?",
+        "a": "Percentage of ingested dietary nitrogen/protein that is actually digested, absorbed, and retained by the body (NPU = Biological Value × Digestibility)",
+        "o": [
+          "Percentage of ingested dietary nitrogen/protein that is actually digested, absorbed, and retained by the body (NPU = Biological Value × Digestibility)",
+          "Total weight of meat",
+          "Price per kg",
+          "Cooking loss"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'MUFA' vs 'PUFA' in Dietary Fats?",
+        "a": "MUFA = Monounsaturated Fatty Acids (olive oil, mustard oil, groundnut oil, avocado); PUFA = Polyunsaturated Fatty Acids (sunflower, soybean, walnuts, fish)",
+        "o": [
+          "MUFA = Monounsaturated Fatty Acids (olive oil, mustard oil, groundnut oil, avocado); PUFA = Polyunsaturated Fatty Acids (sunflower, soybean, walnuts, fish)",
+          "Both are trans fats",
+          "Both are solid saturated fats",
+          "Both are sugars"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Basal Metabolic Rate (BMR)' influenced by?",
+        "a": "Lean muscle mass, age, sex, body size, thyroid hormones, and fever/climate (higher muscle mass = higher BMR)",
+        "o": [
+          "Lean muscle mass, age, sex, body size, thyroid hormones, and fever/climate (higher muscle mass = higher BMR)",
+          "Hair length",
+          "Shoe size",
+          "Eye color"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Resting Metabolic Rate (RMR)' compared to BMR?",
+        "a": "Very similar to BMR (slightly ~10% higher) measured under less strict resting conditions than clinical BMR",
+        "o": [
+          "Very similar to BMR (slightly ~10% higher) measured under less strict resting conditions than clinical BMR",
+          "Half of BMR",
+          "Double BMR",
+          "Unrelated to energy"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Cool dry skin only"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Pica' sometimes seen during pregnancy or severe iron/zinc deficiency?",
+        "a": "Craving and eating non-food substances (like clay, chalk, mud, or ice)",
+        "o": [
+          "Craving and eating non-food substances (like clay, chalk, mud, or ice)",
+          "Healthy appetite",
+          "Morning sickness only",
+          "High blood pressure"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Low Birth Weight (LBW)' baby defined by WHO as?",
+        "a": "Birth weight less than 2.5 kg (2,500 grams)",
+        "o": [
+          "Birth weight less than 2.5 kg (2,500 grams)",
+          "Less than 4 kg",
+          "Less than 3.5 kg",
+          "More than 4 kg"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kangaroo Mother Care (KMC)' for preterm/low-birth-weight babies?",
+        "a": "Continuous skin-to-skin contact on the mother's chest combined with exclusive breastfeeding to keep the baby warm and promote growth",
+        "o": [
+          "Continuous skin-to-skin contact on the mother's chest combined with exclusive breastfeeding to keep the baby warm and promote growth",
+          "Using formula only",
+          "Keeping baby in cold room",
+          "Delayed feeding"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nutritional Anaemia' in adolescent girls in India addressed by which weekly school programme?",
+        "a": "WIFS (Weekly Iron and Folic Acid Supplementation)",
+        "o": [
+          "WIFS (Weekly Iron and Folic Acid Supplementation)",
+          "Mid-day meal only",
+          "Pulse Polio",
+          "BCG vaccine"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Electrolyte' (Sodium, Potassium, Magnesium) role in Sports Nutrition?",
+        "a": "Maintaining fluid balance, nerve signaling, and preventing muscle cramps during heavy sweating",
+        "o": [
+          "Maintaining fluid balance, nerve signaling, and preventing muscle cramps during heavy sweating",
+          "Providing 9 kcal/g",
+          "Building bone only",
+          "Coloring drinks"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Eating until uncomfortably full",
           "Never eating carbs",
           "Skipping dinner every day"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pressure Cooking' nutritionally advantageous for?",
+        "a": "Cooks food faster at higher pressure/temperature with minimal water, preserving more nutrients and saving fuel",
+        "o": [
+          "Cooks food faster at higher pressure/temperature with minimal water, preserving more nutrients and saving fuel",
+          "Destroys all protein",
+          "Uses 10x more fuel",
+          "Adds fat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Steaming' (e.g., Idli, Momos, Bhapa Pithe, Steamed Fish) ideal for?",
+        "a": "Retains water-soluble vitamins, natural flavors, and requires little or no added oil",
+        "o": [
+          "Retains water-soluble vitamins, natural flavors, and requires little or no added oil",
+          "Adding trans fat",
+          "Charring food",
+          "Deep frying"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anti-Nutritional Factor' (e.g., Phytates in raw grains/legumes, Oxalates in raw spinach)?",
+        "a": "Natural plant compounds that can bind minerals (like iron, calcium, zinc) and reduce their absorption — largely reduced by soaking, sprouting, fermenting, and cooking",
+        "o": [
+          "Natural plant compounds that can bind minerals (like iron, calcium, zinc) and reduce their absorption — largely reduced by soaking, sprouting, fermenting, and cooking",
+          "Toxic pesticides",
+          "Food colors",
+          "Vitamins"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Satiety'?",
+        "a": "The feeling of comfortable fullness and satisfaction after a meal (enhanced by protein, fiber, and water-rich foods)",
+        "o": [
+          "The feeling of comfortable fullness and satisfaction after a meal (enhanced by protein, fiber, and water-rich foods)",
+          "Extreme hunger",
+          "Dehydration",
+          "Indigestion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hidden Sugar' in packaged foods?",
+        "a": "Added sugars disguised under names like high-fructose corn syrup, dextrose, maltose, sucrose, or invert sugar syrup on labels",
+        "o": [
+          "Added sugars disguised under names like high-fructose corn syrup, dextrose, maltose, sucrose, or invert sugar syrup on labels",
+          "Natural fiber",
+          "Plain salt",
+          "Water"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Pure water"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Hurdle Technology' in Food Preservation?",
+        "a": "Combining multiple mild preservation factors (e.g., slight refrigeration + mild acidity + low water activity + vacuum packing) to keep food safe while preserving fresh taste",
+        "o": [
+          "Combining multiple mild preservation factors (e.g., slight refrigeration + mild acidity + low water activity + vacuum packing) to keep food safe while preserving fresh taste",
+          "Jumping over food",
+          "Boiling for 5 hours",
+          "Using heavy chemicals"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Enzymatic Browning' (e.g., cut apples, bananas, or potatoes turning brown in air)?",
+        "a": "Oxidation of phenolic compounds by the enzyme Polyphenol Oxidase (PPO) — slowed by lemon juice (acid/Vitamin C) or blanching",
+        "o": [
+          "Oxidation of phenolic compounds by the enzyme Polyphenol Oxidase (PPO) — slowed by lemon juice (acid/Vitamin C) or blanching",
+          "Maillard reaction",
+          "Caramelization",
+          "Fermentation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Foodborne Infection' vs 'Foodborne Intoxication'?",
+        "a": "Infection is caused by ingesting live pathogens that multiply in the gut (e.g., Salmonella); Intoxication is caused by ingesting pre-formed microbial toxins (e.g., Staphylococcus, Botulinum)",
+        "o": [
+          "Infection is caused by ingesting live pathogens that multiply in the gut (e.g., Salmonella); Intoxication is caused by ingesting pre-formed microbial toxins (e.g., Staphylococcus, Botulinum)",
+          "Both are identical",
+          "Intoxication is always viral",
+          "There is no difference"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'FSSAI's RUCO' initiative?",
+        "a": "Repurpose Used Cooking Oil — collecting used commercial frying oil for conversion into biodiesel so it isn't reused dangerously in food",
+        "o": [
+          "Repurpose Used Cooking Oil — collecting used commercial frying oil for conversion into biodiesel so it isn't reused dangerously in food",
+          "Recycling plastic bottles",
+          "Raw uncooked organic",
+          "Rural urban cooking"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Adulteration Test for Water in Milk'?",
+        "a": "Slanted polished surface drop test (pure milk flows slowly leaving a white trail; watered milk runs fast without a trail) or Lactometer",
+        "o": [
+          "Slanted polished surface drop test (pure milk flows slowly leaving a white trail; watered milk runs fast without a trail) or Lactometer",
+          "Adding salt",
+          "Freezing",
+          "Smelling only"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1777,6 +2162,61 @@
           "Advertising a new snack",
           "Printing a menu",
           "Harvesting crops"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Smoking' in traditional food preservation (e.g., smoked fish/meat)?",
+        "a": "Preserving food by drying and exposing it to antimicrobial/antioxidant compounds in wood smoke",
+        "o": [
+          "Preserving food by drying and exposing it to antimicrobial/antioxidant compounds in wood smoke",
+          "Tobacco smoking",
+          "Boiling in oil",
+          "Freezing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pickling' preservative mechanism?",
+        "a": "Combining salt, acid (vinegar/citric acid/lactic fermentation), and oil layer to block oxygen and inhibit spoilage microbes",
+        "o": [
+          "Combining salt, acid (vinegar/citric acid/lactic fermentation), and oil layer to block oxygen and inhibit spoilage microbes",
+          "High heat only",
+          "Irradiation",
+          "Freeze drying"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Shelf Life' of a food product?",
+        "a": "The length of time a food remains safe to eat and retains acceptable taste, texture, and nutritional quality under specified storage conditions",
+        "o": [
+          "The length of time a food remains safe to eat and retains acceptable taste, texture, and nutritional quality under specified storage conditions",
+          "Width of a kitchen shelf",
+          "Cooking time",
+          "Price of food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'GMP' in Food Manufacturing?",
+        "a": "Good Manufacturing Practices (hygiene, clean equipment, pest control, trained staff, and quality standards)",
+        "o": [
+          "Good Manufacturing Practices (hygiene, clean equipment, pest control, trained staff, and quality standards)",
+          "General Market Price",
+          "Gross Meal Plan",
+          "Green Menu Program"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Poisoning' most common early symptoms?",
+        "a": "Nausea, vomiting, abdominal cramps, diarrhoea, and sometimes fever",
+        "o": [
+          "Nausea, vomiting, abdominal cramps, diarrhoea, and sometimes fever",
+          "Improved appetite",
+          "Hair growth",
+          "High eyesight"
         ],
         "diff": "easy"
       }
@@ -2001,6 +2441,61 @@
           "A farm loan"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Safe Thawing' of frozen food?",
+        "a": "Thawing safely inside the refrigerator (or microwave/cold water), NOT leaving it out on the kitchen counter all day in the Danger Zone",
+        "o": [
+          "Thawing safely inside the refrigerator (or microwave/cold water), NOT leaving it out on the kitchen counter all day in the Danger Zone",
+          "Leaving on hot stove",
+          "Putting in sunlight",
+          "Refreezing repeatedly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Color Coding of Chopping Boards' in professional kitchens used for?",
+        "a": "Preventing cross-contamination (e.g., separate boards for raw meat/fish, cooked food, and raw vegetables/fruits)",
+        "o": [
+          "Preventing cross-contamination (e.g., separate boards for raw meat/fish, cooked food, and raw vegetables/fruits)",
+          "Decoration only",
+          "Matching kitchen paint",
+          "Faster chopping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WHO Five Keys to Safer Food'?",
+        "a": "Keep clean, Separate raw and cooked, Cook thoroughly, Keep food at safe temperatures, and Use safe water and raw materials",
+        "o": [
+          "Keep clean, Separate raw and cooked, Cook thoroughly, Keep food at safe temperatures, and Use safe water and raw materials",
+          "Eat 5 meals a day",
+          "Buy 5 spices",
+          "Use 5 knives"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'BPA-Free' on food-grade plastic water bottles/containers?",
+        "a": "Free of Bisphenol A, a chemical that can leach from certain plastics into food/water, especially when heated",
+        "o": [
+          "Free of Bisphenol A, a chemical that can leach from certain plastics into food/water, especially when heated",
+          "Best Plastic Award",
+          "Blue Plastic Approved",
+          "Basic Pack Area"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jaggery vs Honey'?",
+        "a": "Both are natural sweeteners with trace antioxidants/minerals, but both are still concentrated sugars and should be consumed in moderation",
+        "o": [
+          "Both are natural sweeteners with trace antioxidants/minerals, but both are still concentrated sugars and should be consumed in moderation",
+          "Zero-calorie foods",
+          "Pure proteins",
+          "Fat-free vitamins only"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -2225,6 +2720,61 @@
           "Selling diet plans"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Medical Nutrition Therapy (MNT)' for 'Peptic Ulcer'?",
+        "a": "Small frequent meals, avoiding excessive spicy/acidic/caffeinated/alcoholic triggers, stopping smoking, and adequate protein/zinc for mucosal healing",
+        "o": [
+          "Small frequent meals, avoiding excessive spicy/acidic/caffeinated/alcoholic triggers, stopping smoking, and adequate protein/zinc for mucosal healing",
+          "Fasting 24 hours",
+          "Extra chili and black coffee",
+          "Raw alcohol"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Low-Residue / Low-Fiber Diet' prescribed temporarily for?",
+        "a": "Acute diarrhoea, inflammatory bowel disease (IBD) flare-ups, or before/after certain intestinal surgeries to rest the bowel",
+        "o": [
+          "Acute diarrhoea, inflammatory bowel disease (IBD) flare-ups, or before/after certain intestinal surgeries to rest the bowel",
+          "Constipation",
+          "Weightlifting",
+          "Normal healthy adults"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'High-Fiber Diet' prescribed for?",
+        "a": "Chronic constipation, diverticulosis, Type 2 diabetes blood sugar control, and lowering blood cholesterol",
+        "o": [
+          "Chronic constipation, diverticulosis, Type 2 diabetes blood sugar control, and lowering blood cholesterol",
+          "Acute severe diarrhoea",
+          "Pre-colonoscopy prep",
+          "Infants under 3 months"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Metabolic Syndrome'?",
+        "a": "A cluster of conditions — abdominal obesity, high blood pressure, high fasting blood sugar, high triglycerides, and low HDL — raising heart disease and diabetes risk",
+        "o": [
+          "A cluster of conditions — abdominal obesity, high blood pressure, high fasting blood sugar, high triglycerides, and low HDL — raising heart disease and diabetes risk",
+          "High athletic fitness",
+          "Vitamin C deficiency",
+          "A single cold"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Nutritional Epidemiology'?",
+        "a": "Studying the relationship between diet, nutrients, and disease patterns across large human populations",
+        "o": [
+          "Studying the relationship between diet, nutrients, and disease patterns across large human populations",
+          "Cooking for one person",
+          "Selling supplements",
+          "Lab rat genetics only"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Exporting all food"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'NFSA 2013' (National Food Security Act) in India?",
+        "a": "Legally entitles up to 75% of rural and 50% of urban population to receive subsidized foodgrains under TPDS, plus nutritional support for pregnant women and children",
+        "o": [
+          "Legally entitles up to 75% of rural and 50% of urban population to receive subsidized foodgrains under TPDS, plus nutritional support for pregnant women and children",
+          "Banning street food",
+          "Exporting rice",
+          "Taxing restaurants"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mid-Day Meal / PM POSHAN' secondary social benefit?",
+        "a": "Promotes social equity by having children of all castes and backgrounds sit and eat nutritious meals together",
+        "o": [
+          "Promotes social equity by having children of all castes and backgrounds sit and eat nutritious meals together",
+          "Separates students",
+          "Replaces textbooks",
+          "Increases homework"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Growth Monitoring Chart' (WHO Child Growth Standards) used at Anganwadi centers for?",
+        "a": "Plotting a child's weight-for-age and height-for-age regularly to detect growth faltering early",
+        "o": [
+          "Plotting a child's weight-for-age and height-for-age regularly to detect growth faltering early",
+          "Checking IQ",
+          "Grading school exams",
+          "Tracking attendance only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Zinc Supplementation' recommended alongside ORS by WHO/UNICEF for?",
+        "a": "Acute childhood diarrhoea (10–14 days of zinc reduces duration, severity, and recurrence)",
+        "o": [
+          "Acute childhood diarrhoea (10–14 days of zinc reduces duration, severity, and recurrence)",
+          "Rickets",
+          "Goitre",
+          "Night blindness"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Community Nutrition Education'?",
+        "a": "Empowering families and communities with practical, culturally relevant knowledge to make healthier food choices within their budget",
+        "o": [
+          "Empowering families and communities with practical, culturally relevant knowledge to make healthier food choices within their budget",
+          "Selling luxury superfoods",
+          "Complex medical jargon",
+          "Hospital surgery"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Skipping all meals",
           "Extreme crash diets",
           "Ignoring health"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mediterranean Diet' widely praised in nutrition science for?",
+        "a": "Heart health and longevity — emphasizing vegetables, fruits, whole grains, legumes, nuts, olive oil, and moderate fish",
+        "o": [
+          "Heart health and longevity — emphasizing vegetables, fruits, whole grains, legumes, nuts, olive oil, and moderate fish",
+          "High red meat and soda",
+          "Zero vegetables",
+          "Only butter"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gut Microbiome'?",
+        "a": "The trillions of beneficial microorganisms living in the human intestines that aid digestion, synthesize vitamins (K, B12), and support immunity",
+        "o": [
+          "The trillions of beneficial microorganisms living in the human intestines that aid digestion, synthesize vitamins (K, B12), and support immunity",
+          "Stomach acid only",
+          "Food poisoning",
+          "Digestive enzymes only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Emotional Eating'?",
+        "a": "Eating in response to stress, boredom, sadness, or anxiety rather than genuine physical hunger",
+        "o": [
+          "Eating in response to stress, boredom, sadness, or anxiety rather than genuine physical hunger",
+          "Eating when hungry",
+          "Balanced meal planning",
+          "Mindful eating"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sustainable Diet' (FAO)?",
+        "a": "A diet with low environmental impact that supports food security, biodiversity, and healthy life for present and future generations",
+        "o": [
+          "A diet with low environmental impact that supports food security, biodiversity, and healthy life for present and future generations",
+          "Wasting half the plate",
+          "Only imported exotic foods",
+          "High-plastic fast food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eat a Rainbow' in everyday nutrition advice?",
+        "a": "Eating a variety of naturally colorful fruits and vegetables (green, red, orange, purple, white) to get diverse vitamins, minerals, and phytonutrients",
+        "o": [
+          "Eating a variety of naturally colorful fruits and vegetables (green, red, orange, purple, white) to get diverse vitamins, minerals, and phytonutrients",
+          "Eating colorful candy",
+          "Using artificial food dyes",
+          "Eating only one color"
         ],
         "diff": "easy"
       }

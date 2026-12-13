@@ -221,6 +221,61 @@
           "Diplopoda"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Bioluminescence' (emitting light) notably exhibited by which marine phylum?",
+        "a": "Ctenophora (Comb Jellies, e.g., Pleurobrachia)",
+        "o": [
+          "Ctenophora (Comb Jellies, e.g., Pleurobrachia)",
+          "Porifera",
+          "Platyhelminthes",
+          "Nematoda"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Regeneration' famously demonstrated by which free-living flatworm (Platyhelminthes)?",
+        "a": "Planaria (Dugesia)",
+        "o": [
+          "Planaria (Dugesia)",
+          "Taenia",
+          "Ascaris",
+          "Leech"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Clitellum' in Earthworm (Pheretima / Metaphire)?",
+        "a": "A prominent glandular band around segments 14–16 that secretes mucus and forms the cocoon for eggs",
+        "o": [
+          "A prominent glandular band around segments 14–16 that secretes mucus and forms the cocoon for eggs",
+          "The mouth",
+          "The excretory pore",
+          "The tail"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Book Lungs' the respiratory organ of?",
+        "a": "Arachnids (Spiders and Scorpions)",
+        "o": [
+          "Arachnids (Spiders and Scorpions)",
+          "Insects",
+          "Fishes",
+          "Earthworms"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Aristotle's Lantern' found in Sea Urchins (Echinodermata)?",
+        "a": "A complex five-toothed chewing/masticatory apparatus around the mouth",
+        "o": [
+          "A complex five-toothed chewing/masticatory apparatus around the mouth",
+          "A light-emitting organ",
+          "A respiratory gill",
+          "A defensive spine"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Respiration"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Contractile Vacuole' in freshwater Protozoa (like Amoeba and Paramecium) used for?",
+        "a": "Osmoregulation (expelling excess water entering by osmosis)",
+        "o": [
+          "Osmoregulation (expelling excess water entering by osmosis)",
+          "Digestion",
+          "Locomotion",
+          "Photosynthesis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Parapodia' in marine polychaete annelids (like Nereis) used for?",
+        "a": "Swimming/locomotion and respiration",
+        "o": [
+          "Swimming/locomotion and respiration",
+          "Excretion",
+          "Digestion",
+          "Reproduction only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Hemocoel' in Arthropods?",
+        "a": "A blood-filled body cavity where organs are directly bathed in haemolymph (open circulation)",
+        "o": [
+          "A blood-filled body cavity where organs are directly bathed in haemolymph (open circulation)",
+          "A closed blood vessel",
+          "A lung cavity",
+          "A bone marrow cavity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pearl' chemically composed of (secreted by the mantle of Pearl Oyster)?",
+        "a": "Calcium Carbonate ($CaCO_3$, aragonite/nacre) and organic conchiolin",
+        "o": [
+          "Calcium Carbonate ($CaCO_3$, aragonite/nacre) and organic conchiolin",
+          "Silica",
+          "Calcium Phosphate",
+          "Chitin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Schistosoma' (Blood Fluke) a member of?",
+        "a": "Phylum Platyhelminthes (Class Trematoda)",
+        "o": [
+          "Phylum Platyhelminthes (Class Trematoda)",
+          "Nematoda",
+          "Annelida",
+          "Protozoa"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Flying at night",
           "Building nests",
           "Migrating"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Royal Jelly' in Apiculture?",
+        "a": "A protein-rich secretion produced by worker honeybees fed exclusively to larvae destined to become Queen Bees",
+        "o": [
+          "A protein-rich secretion produced by worker honeybees fed exclusively to larvae destined to become Queen Bees",
+          "Ordinary flower nectar",
+          "Beeswax",
+          "Tree resin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Drone' in a honeybee colony?",
+        "a": "A fertile haploid male bee (developed by parthenogenesis from an unfertilized egg) whose main role is mating with the Queen",
+        "o": [
+          "A fertile haploid male bee (developed by parthenogenesis from an unfertilized egg) whose main role is mating with the Queen",
+          "A sterile female worker",
+          "The Queen bee",
+          "A predator"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which disease is transmitted by the 'Culex' mosquito?",
+        "a": "Filariasis (Elephantiasis) and Japanese Encephalitis",
+        "o": [
+          "Filariasis (Elephantiasis) and Japanese Encephalitis",
+          "Malaria",
+          "Kala-azar",
+          "Sleeping sickness"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Earthworm' popularly called in agriculture?",
+        "a": "Friend of the Farmer (aerates soil and enriches humus through castings)",
+        "o": [
+          "Friend of the Farmer (aerates soil and enriches humus through castings)",
+          "Crop pest",
+          "Parasite",
+          "Predator"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Arachnophobia'?",
+        "a": "An intense irrational fear of spiders (Arachnids)",
+        "o": [
+          "An intense irrational fear of spiders (Arachnids)",
+          "Fear of water",
+          "Fear of heights",
+          "Fear of birds"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Squirrel"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Retrogressive Metamorphosis' (seen in Urochordate Herdmania)?",
+        "a": "The free-swimming larva with chordate features (notochord, nerve cord, tail) degenerates into a sedentary, sac-like adult",
+        "o": [
+          "The free-swimming larva with chordate features (notochord, nerve cord, tail) degenerates into a sedentary, sac-like adult",
+          "Growing wings",
+          "Becoming larger",
+          "Hibernation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dipnoi' (Lungfishes, e.g., Protopterus, Lepidosiren, Neoceratodus) famous for?",
+        "a": "Having both gills and functional lungs, representing a connecting link between Fishes and Amphibians",
+        "o": [
+          "Having both gills and functional lungs, representing a connecting link between Fishes and Amphibians",
+          "Flying over water",
+          "Living in boiling springs",
+          "Being mammals"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Tympanum' in Frogs and Reptiles?",
+        "a": "The external eardrum membrane that receives sound vibrations (no external pinna)",
+        "o": [
+          "The external eardrum membrane that receives sound vibrations (no external pinna)",
+          "The tongue",
+          "The eyelid",
+          "The vocal sac"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Air Sacs' connected to the lungs of Birds (Aves) used for?",
+        "a": "Providing continuous one-way airflow (double respiration) for high oxygen efficiency and reducing body weight during flight",
+        "o": [
+          "Providing continuous one-way airflow (double respiration) for high oxygen efficiency and reducing body weight during flight",
+          "Storing food",
+          "Digesting seeds",
+          "Producing feathers"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Echidna' (Spiny Anteater) and 'Platypus' classified under?",
+        "a": "Prototheria (Monotremes — egg-laying mammals)",
+        "o": [
+          "Prototheria (Monotremes — egg-laying mammals)",
+          "Metatheria (Marsupials)",
+          "Eutheria (Placental mammals)",
+          "Reptilia"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Bandipur"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Amplexus' in Frogs (Amphibia)?",
+        "a": "The mating embrace where the male grips the female to release sperm simultaneously as she lays eggs in water (external fertilization)",
+        "o": [
+          "The mating embrace where the male grips the female to release sperm simultaneously as she lays eggs in water (external fertilization)",
+          "Hibernation",
+          "Respiration through skin",
+          "Jumping"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cutaneous Respiration' in Frogs?",
+        "a": "Breathing through their moist, vascularized skin (especially during hibernation and underwater)",
+        "o": [
+          "Breathing through their moist, vascularized skin (especially during hibernation and underwater)",
+          "Breathing through lungs only",
+          "Breathing through gills only",
+          "No respiration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rattlesnake' / 'Cobra' / 'Krait' / 'Russell's Viper' — the 'Big Four' venomous snakes of India?",
+        "a": "Indian Cobra, Common Krait, Russell's Viper, and Saw-scaled Viper",
+        "o": [
+          "Indian Cobra, Common Krait, Russell's Viper, and Saw-scaled Viper",
+          "Python, Rat snake, Boa, Anaconda",
+          "King Cobra, Green Vine, Blind snake, Water snake",
+          "None of these"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Antivenom' (Anti-Snake Venom / ASV) used for?",
+        "a": "Life-saving medical treatment containing neutralizing antibodies to treat venomous snakebites",
+        "o": [
+          "Life-saving medical treatment containing neutralizing antibodies to treat venomous snakebites",
+          "Preventing mosquito bites",
+          "Curing rabies",
+          "Treating allergies"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Baleen' in Blue Whales?",
+        "a": "Comb-like keratin plates in the upper jaw used to filter tiny krill and plankton from seawater",
+        "o": [
+          "Comb-like keratin plates in the upper jaw used to filter tiny krill and plankton from seawater",
+          "Sharp teeth",
+          "Tail fins",
+          "Blowholes"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1333,6 +1608,61 @@
           "Operation Flood"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Induced Breeding' (Hypophysation) in Indian Pisciculture (pioneered by Hiralal Chaudhuri and K. H. Alikunhi)?",
+        "a": "Injecting pituitary extract/hormones (like Ovaprim) into Indian Major Carps to induce spawning in confined ponds",
+        "o": [
+          "Injecting pituitary extract/hormones (like Ovaprim) into Indian Major Carps to induce spawning in confined ponds",
+          "Catching wild river fish",
+          "Freezing fish eggs",
+          "Feeding algae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Red Panda' (Ailurus fulgens) famous for in West Bengal?",
+        "a": "Found in the high-altitude temperate forests of Singalila & Neora Valley National Parks (Darjeeling/Kalimpong)",
+        "o": [
+          "Found in the high-altitude temperate forests of Singalila & Neora Valley National Parks (Darjeeling/Kalimpong)",
+          "Found in Sundarbans",
+          "Found in Thar Desert",
+          "Found in Digha sea"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gharial' (Gavialis gangeticus)?",
+        "a": "A critically endangered, fish-eating Indian crocodilian with a long, slender snout",
+        "o": [
+          "A critically endangered, fish-eating Indian crocodilian with a long, slender snout",
+          "A sea turtle",
+          "A river dolphin",
+          "A lizard"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Project Cheetah' (2022) in India?",
+        "a": "Translocating African cheetahs to Kuno National Park (Madhya Pradesh) to re-establish the species in India",
+        "o": [
+          "Translocating African cheetahs to Kuno National Park (Madhya Pradesh) to re-establish the species in India",
+          "Saving snow leopards",
+          "Protecting lions",
+          "Saving dolphins"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mammalogy'?",
+        "a": "The branch of Zoology dealing with the study of mammals",
+        "o": [
+          "The branch of Zoology dealing with the study of mammals",
+          "Study of birds",
+          "Study of insects",
+          "Study of fishes"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1557,6 +1887,61 @@
           "Golgi"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Reverse Transcription' (catalyzed by Reverse Transcriptase in retroviruses like HIV)?",
+        "a": "Synthesizing complementary DNA (cDNA) from an RNA template",
+        "o": [
+          "Synthesizing complementary DNA (cDNA) from an RNA template",
+          "DNA to RNA",
+          "RNA to Protein",
+          "DNA to DNA"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Genetic Code' famously characterized as (degenerate, universal, non-overlapping, triplet)?",
+        "a": "Each amino acid is coded by a 3-base sequence (codon), and multiple codons can code for the same amino acid (degeneracy)",
+        "o": [
+          "Each amino acid is coded by a 3-base sequence (codon), and multiple codons can code for the same amino acid (degeneracy)",
+          "1 base per amino acid",
+          "Different in every human",
+          "Overlapping letters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Epigenetics'?",
+        "a": "Heritable changes in gene expression (e.g., via DNA methylation or histone modification) that do NOT alter the underlying DNA base sequence",
+        "o": [
+          "Heritable changes in gene expression (e.g., via DNA methylation or histone modification) that do NOT alter the underlying DNA base sequence",
+          "Changing DNA bases directly",
+          "Cloning animals",
+          "Blood typing"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Telomere' at the ends of eukaryotic chromosomes?",
+        "a": "Protective repetitive DNA sequences that prevent chromosome ends from fraying or fusing during cell division",
+        "o": [
+          "Protective repetitive DNA sequences that prevent chromosome ends from fraying or fusing during cell division",
+          "The center of the chromosome",
+          "A gene for height",
+          "A ribosome"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Gel Electrophoresis' used for in Molecular Biology?",
+        "a": "Separating DNA, RNA, or protein fragments according to their size and electrical charge",
+        "o": [
+          "Separating DNA, RNA, or protein fragments according to their size and electrical charge",
+          "Magnifying cells",
+          "Measuring blood pressure",
+          "Counting RBCs"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Protein digestion"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Barr Body' in mammalian female somatic cells?",
+        "a": "A condensed, inactivated X chromosome visible near the nuclear envelope (Lyon Hypothesis)",
+        "o": [
+          "A condensed, inactivated X chromosome visible near the nuclear envelope (Lyon Hypothesis)",
+          "A Y chromosome",
+          "A mitochondrion",
+          "A ribosome"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Pedigree Analysis' in Human Genetics?",
+        "a": "Tracing the inheritance pattern of a genetic trait or disorder across multiple generations of a family tree",
+        "o": [
+          "Tracing the inheritance pattern of a genetic trait or disorder across multiple generations of a family tree",
+          "Dog food testing",
+          "Blood sugar check",
+          "DNA sequencing only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Thalassemia'?",
+        "a": "An inherited autosomal recessive blood disorder characterized by reduced or absent synthesis of alpha- or beta-globin chains of haemoglobin",
+        "o": [
+          "An inherited autosomal recessive blood disorder characterized by reduced or absent synthesis of alpha- or beta-globin chains of haemoglobin",
+          "Iron deficiency from diet",
+          "Viral fever",
+          "Vitamin K lack"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Metastasis' in Cancer Biology?",
+        "a": "The spread of malignant cancer cells from the primary tumor site to distant organs via blood or lymph",
+        "o": [
+          "The spread of malignant cancer cells from the primary tumor site to distant organs via blood or lymph",
+          "Benign mole",
+          "Normal healing",
+          "Cell aging"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Autophagy' (Nobel Prize 2016 to Yoshinori Ohsumi)?",
+        "a": "The cell's natural recycling process of degrading and reusing its own damaged organelles and proteins via lysosomes",
+        "o": [
+          "The cell's natural recycling process of degrading and reusing its own damaged organelles and proteins via lysosomes",
+          "Cell division",
+          "Eating bacteria only",
+          "Blood clotting"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "Legal divorce advice",
           "Financial loans",
           "Career coaching"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Human Genome Project (HGP)' (completed 2003) famous for?",
+        "a": "Mapping and sequencing the entire ~3 billion base pairs of human DNA (~20,000–25,000 protein-coding genes)",
+        "o": [
+          "Mapping and sequencing the entire ~3 billion base pairs of human DNA (~20,000–25,000 protein-coding genes)",
+          "Cloning humans",
+          "Building a space station",
+          "Inventing antibiotics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Organ Donation'?",
+        "a": "Voluntarily donating healthy organs (kidneys, liver, corneas, heart) to save or improve the lives of patients with organ failure",
+        "o": [
+          "Voluntarily donating healthy organs (kidneys, liver, corneas, heart) to save or improve the lives of patients with organ failure",
+          "Selling blood",
+          "Cloning cells",
+          "Vaccination"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biopsy'?",
+        "a": "Removing a small sample of tissue from the body for microscopic examination to diagnose disease (like cancer)",
+        "o": [
+          "Removing a small sample of tissue from the body for microscopic examination to diagnose disease (like cancer)",
+          "An X-ray",
+          "A blood pressure check",
+          "A vaccine shot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Antigen' vs 'Antibody'?",
+        "a": "Antigen is a foreign substance (e.g., on a pathogen) that triggers an immune response; Antibody (Immunoglobulin) is the protective protein produced by B-cells to neutralize it",
+        "o": [
+          "Antigen is a foreign substance (e.g., on a pathogen) that triggers an immune response; Antibody (Immunoglobulin) is the protective protein produced by B-cells to neutralize it",
+          "Both are identical",
+          "Antigens are made by our B-cells",
+          "Antibodies are viruses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bioinformatics'?",
+        "a": "Using computer science, statistics, and algorithms to store, analyze, and interpret large biological datasets (like DNA and protein sequences)",
+        "o": [
+          "Using computer science, statistics, and algorithms to store, analyze, and interpret large biological datasets (like DNA and protein sequences)",
+          "Biology textbooks online",
+          "Hospital billing",
+          "Farm accounting"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Hibernation"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Reflex Arc' in the Nervous System?",
+        "a": "The rapid, automatic neural pathway (Receptor -> Sensory neuron -> Spinal cord interneuron -> Motor neuron -> Effector) bypassing conscious brain delay",
+        "o": [
+          "The rapid, automatic neural pathway (Receptor -> Sensory neuron -> Spinal cord interneuron -> Motor neuron -> Effector) bypassing conscious brain delay",
+          "Conscious math solving",
+          "Memory recall",
+          "Dreaming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Action Potential' in a neuron?",
+        "a": "A rapid, temporary reversal of electrical membrane potential (depolarization via $Na^+$ influx, repolarization via $K^+$ efflux) that conducts a nerve impulse",
+        "o": [
+          "A rapid, temporary reversal of electrical membrane potential (depolarization via $Na^+$ influx, repolarization via $K^+$ efflux) that conducts a nerve impulse",
+          "Muscle tear",
+          "Hormone secretion",
+          "Blood flow"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which hormone is known as 'ADH' (Antidiuretic Hormone / Vasopressin) that promotes water reabsorption in kidney collecting ducts?",
+        "a": "Vasopressin (released by Posterior Pituitary)",
+        "o": [
+          "Vasopressin (released by Posterior Pituitary)",
+          "Insulin",
+          "Adrenaline",
+          "Thyroxine"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Symbiosis: Mutualism vs Commensalism vs Parasitism'?",
+        "a": "Mutualism (+/+): both benefit; Commensalism (+/0): one benefits, other unaffected; Parasitism (+/-): parasite benefits, host harmed",
+        "o": [
+          "Mutualism (+/+): both benefit; Commensalism (+/0): one benefits, other unaffected; Parasitism (+/-): parasite benefits, host harmed",
+          "All three harm the host",
+          "Mutualism harms both",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ecological Succession' (Primary vs Secondary)?",
+        "a": "The gradual, predictable sequence of species replacement in a community over time toward a stable climax community",
+        "o": [
+          "The gradual, predictable sequence of species replacement in a community over time toward a stable climax community",
+          "Sudden flood",
+          "Animal migration",
+          "Hibernation"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Food chain has no animals"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Systole' vs 'Diastole' in the Cardiac Cycle?",
+        "a": "Systole is contraction of heart chambers pumping blood out; Diastole is relaxation of chambers filling with blood",
+        "o": [
+          "Systole is contraction of heart chambers pumping blood out; Diastole is relaxation of chambers filling with blood",
+          "Systole is relaxation",
+          "Diastole is contraction",
+          "Both mean resting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tidal Volume' vs 'Residual Volume' in human lungs?",
+        "a": "Tidal volume (~500 ml) is normal quiet breath; Residual volume (~1,100–1,200 ml) is air remaining in lungs even after maximum forced exhalation",
+        "o": [
+          "Tidal volume (~500 ml) is normal quiet breath; Residual volume (~1,100–1,200 ml) is air remaining in lungs even after maximum forced exhalation",
+          "Residual volume is zero",
+          "Tidal volume is 5 liters",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Natural Selection' (Darwin) vs 'Artificial Selection'?",
+        "a": "Natural selection is driven by environmental survival/reproduction; Artificial selection is selective breeding by humans (e.g., dog breeds, dairy cattle)",
+        "o": [
+          "Natural selection is driven by environmental survival/reproduction; Artificial selection is selective breeding by humans (e.g., dog breeds, dairy cattle)",
+          "Both are random",
+          "Artificial selection happens only in wild jungles",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Carrying Capacity ($K$)' of an ecosystem?",
+        "a": "The maximum population size of a species that an environment can sustainably support with available food, water, and habitat",
+        "o": [
+          "The maximum population size of a species that an environment can sustainably support with available food, water, and habitat",
+          "Weight of an animal",
+          "Number of predators only",
+          "Annual rainfall"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ecological Pyramid of Energy' always shaped like?",
+        "a": "Always upright (broad base of producers, narrowing at each higher trophic level due to the 10% energy law)",
+        "o": [
+          "Always upright (broad base of producers, narrowing at each higher trophic level due to the 10% energy law)",
+          "Always inverted",
+          "Spindle-shaped",
+          "Flat"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "A military base",
           "A nuclear plant",
           "A private resort"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ultrasound (Sonography)' in medical diagnostics?",
+        "a": "Using high-frequency sound waves (safe, no ionizing radiation) to create real-time images of internal organs and monitor fetal development",
+        "o": [
+          "Using high-frequency sound waves (safe, no ionizing radiation) to create real-time images of internal organs and monitor fetal development",
+          "Using X-rays",
+          "Using radio waves",
+          "A blood test"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rabies' transmitted by and prevented by?",
+        "a": "Transmitted via saliva/bite of infected mammals (mostly dogs); 100% preventable by prompt wound washing with soap and timely Post-Exposure Prophylaxis (anti-rabies vaccine)",
+        "o": [
+          "Transmitted via saliva/bite of infected mammals (mostly dogs); 100% preventable by prompt wound washing with soap and timely Post-Exposure Prophylaxis (anti-rabies vaccine)",
+          "Transmitted by mosquitoes",
+          "Cured by herbal tea",
+          "A genetic disorder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pulse Oximeter' used to measure?",
+        "a": "Blood oxygen saturation ($SpO_2$%, normal 95–100%) and pulse rate non-invasively from a fingertip",
+        "o": [
+          "Blood oxygen saturation ($SpO_2$%, normal 95–100%) and pulse rate non-invasively from a fingertip",
+          "Blood sugar",
+          "Blood pressure",
+          "Body temperature"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Conservation Biology'?",
+        "a": "An interdisciplinary science dedicated to protecting Earth's biodiversity, endangered species, and natural ecosystems",
+        "o": [
+          "An interdisciplinary science dedicated to protecting Earth's biodiversity, endangered species, and natural ecosystems",
+          "Hunting management",
+          "Urban construction",
+          "Mining"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eco-Tourism'?",
+        "a": "Responsible travel to natural areas that conserves the environment, respects wildlife, and sustains the well-being of local communities",
+        "o": [
+          "Responsible travel to natural areas that conserves the environment, respects wildlife, and sustains the well-being of local communities",
+          "Littering in forests",
+          "Loud parties in wildlife sanctuaries",
+          "Hunting safaris"
         ],
         "diff": "easy"
       }

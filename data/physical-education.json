@@ -221,6 +221,61 @@
           "Glasgow, Scotland"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Where are the 2032 Summer Olympic Games scheduled to be held?",
+        "a": "Brisbane, Australia",
+        "o": [
+          "Brisbane, Australia",
+          "Los Angeles, USA",
+          "Paris, France",
+          "Tokyo, Japan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Olympic Flame' lit from before every Olympic Games?",
+        "a": "Sunlight focused by a parabolic mirror at the Temple of Hera in Olympia, Greece",
+        "o": [
+          "Sunlight focused by a parabolic mirror at the Temple of Hera in Olympia, Greece",
+          "An electric spark in Paris",
+          "A matchstick in Lausanne",
+          "A volcano"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Olympic Truce' (Ekecheiria) from Ancient Greece?",
+        "a": "A sacred agreement halting wars and conflicts so athletes and spectators could travel safely to and from the Games",
+        "o": [
+          "A sacred agreement halting wars and conflicts so athletes and spectators could travel safely to and from the Games",
+          "A wrestling move",
+          "A running shoe",
+          "A medal ceremony"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did India host the 'Asian Games' for the second time (New Delhi, introducing Colour TV in India)?",
+        "a": "1982 (first was 1951)",
+        "o": [
+          "1982 (first was 1951)",
+          "1974",
+          "1990",
+          "2010"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did India host the 'Commonwealth Games' in New Delhi?",
+        "a": "2010",
+        "o": [
+          "2010",
+          "2006",
+          "2014",
+          "2018"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Homework checking"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Indian wrestler won two consecutive individual Olympic medals (Bronze 2008, Silver 2012)?",
+        "a": "Sushil Kumar",
+        "o": [
+          "Sushil Kumar",
+          "Bajrang Punia",
+          "Yogeshwar Dutt",
+          "Ravi Dahiya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian javelin thrower won Gold at Tokyo 2020 and Silver at Paris 2024 Olympics?",
+        "a": "Neeraj Chopra",
+        "o": [
+          "Neeraj Chopra",
+          "Milkha Singh",
+          "Abhinav Bindra",
+          "Anju Bobby George"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman to become President of the Indian Olympic Association (IOA, 2022)?",
+        "a": "P. T. Usha",
+        "o": [
+          "P. T. Usha",
+          "Mary Kom",
+          "P. V. Sindhu",
+          "Sania Mirza"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tenzing Norgay National Adventure Award' in India given for?",
+        "a": "Outstanding achievements in Land, Water, and Air adventure sports (highest adventure sports honor in India)",
+        "o": [
+          "Outstanding achievements in Land, Water, and Air adventure sports (highest adventure sports honor in India)",
+          "Cricket",
+          "Chess",
+          "Badminton"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Rashtriya Khel Protsahan Puruskar' given to?",
+        "a": "Corporate entities, sports academies, and organizations contributing significantly to sports promotion and development in India",
+        "o": [
+          "Corporate entities, sports academies, and organizations contributing significantly to sports promotion and development in India",
+          "Individual referees",
+          "Best school student",
+          "TV anchors"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Wastes energy",
           "Increases lactic acid",
           "Reduces immunity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cardiorespiratory Endurance'?",
+        "a": "The ability of the heart, lungs, and blood vessels to deliver oxygen efficiently to working muscles during sustained aerobic activity",
+        "o": [
+          "The ability of the heart, lungs, and blood vessels to deliver oxygen efficiently to working muscles during sustained aerobic activity",
+          "Lifting a heavy box once",
+          "Touching toes",
+          "Sprinting 10 meters"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Core Strength'?",
+        "a": "Strength and stability of the muscles around the abdomen, lower back, pelvis, and hips that support posture and all athletic movements",
+        "o": [
+          "Strength and stability of the muscles around the abdomen, lower back, pelvis, and hips that support posture and all athletic movements",
+          "Only hand grip",
+          "Only calf muscles",
+          "Neck size"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Active Recovery'?",
+        "a": "Low-intensity movement (light walking, gentle cycling, stretching) after intense exercise to aid blood flow and reduce stiffness",
+        "o": [
+          "Low-intensity movement (light walking, gentle cycling, stretching) after intense exercise to aid blood flow and reduce stiffness",
+          "Running another marathon",
+          "Lifting heavier weights",
+          "Skipping sleep"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Posture' in Physical Education?",
+        "a": "The alignment and positioning of the body segments while standing, sitting, or moving with minimal strain on muscles and joints",
+        "o": [
+          "The alignment and positioning of the body segments while standing, sitting, or moving with minimal strain on muscles and joints",
+          "Wearing sports shoes",
+          "Running speed",
+          "Body weight"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Cross-Training' (mixing running, swimming, cycling, strength) beneficial?",
+        "a": "Builds balanced all-round fitness, prevents boredom, and reduces repetitive overuse injuries",
+        "o": [
+          "Builds balanced all-round fitness, prevents boredom, and reduces repetitive overuse injuries",
+          "Causes more injuries",
+          "Only for swimmers",
+          "Slows down fitness"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Body weight"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "How many pairs of Ribs are present in the human rib cage?",
+        "a": "12 pairs (24 ribs: 7 true, 3 false, 2 floating)",
+        "o": [
+          "12 pairs (24 ribs: 7 true, 3 false, 2 floating)",
+          "10 pairs",
+          "14 pairs",
+          "8 pairs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Myoglobin' inside skeletal muscle cells?",
+        "a": "An oxygen-binding iron-containing pigment that stores oxygen inside muscles for aerobic energy production",
+        "o": [
+          "An oxygen-binding iron-containing pigment that stores oxygen inside muscles for aerobic energy production",
+          "A bone mineral",
+          "A joint fluid",
+          "A digestive enzyme"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Blood Pressure: Systolic vs Diastolic'?",
+        "a": "Systolic (top number, ~120) is arterial pressure when the heart contracts; Diastolic (bottom number, ~80) is pressure when the heart relaxes between beats",
+        "o": [
+          "Systolic (top number, ~120) is arterial pressure when the heart contracts; Diastolic (bottom number, ~80) is pressure when the heart relaxes between beats",
+          "Both are measured in lungs",
+          "Diastolic is higher than systolic",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'ATP' (Adenosine Triphosphate) in Exercise Physiology?",
+        "a": "The immediate universal energy currency of cells powering every muscle contraction",
+        "o": [
+          "The immediate universal energy currency of cells powering every muscle contraction",
+          "A vitamin",
+          "A sports drink",
+          "A bone"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hemoglobin' increase at high-altitude training camps used by endurance athletes for?",
+        "a": "Lower oxygen pressure at high altitude stimulates Erythropoietin (EPO) naturally, increasing RBC count and oxygen-carrying capacity",
+        "o": [
+          "Lower oxygen pressure at high altitude stimulates Erythropoietin (EPO) naturally, increasing RBC count and oxygen-carrying capacity",
+          "Gaining fat",
+          "Reducing lung size",
+          "Slowing heart rate to zero"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "There is no difference"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Saddle Joint' in the human body (allowing thumb opposition)?",
+        "a": "Carpometacarpal joint at the base of the thumb",
+        "o": [
+          "Carpometacarpal joint at the base of the thumb",
+          "Knee joint",
+          "Shoulder joint",
+          "Elbow joint"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Pronation' vs 'Supination' of the forearm?",
+        "a": "Supination turns the palm upward/forward; Pronation turns the palm downward/backward",
+        "o": [
+          "Supination turns the palm upward/forward; Pronation turns the palm downward/backward",
+          "Bending the knee",
+          "Raising the arm",
+          "Tilting the head"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dorsiflexion' vs 'Plantarflexion' at the ankle?",
+        "a": "Dorsiflexion pulls toes upward toward the shin; Plantarflexion points toes downward (like standing on tiptoes)",
+        "o": [
+          "Dorsiflexion pulls toes upward toward the shin; Plantarflexion points toes downward (like standing on tiptoes)",
+          "Twisting the wrist",
+          "Shrugging shoulders",
+          "Bending the waist"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Round Shoulders' postural deformity?",
+        "a": "Forward drooping and curving of the shoulders (often worsened by prolonged desk/phone slouching)",
+        "o": [
+          "Forward drooping and curving of the shoulders (often worsened by prolonged desk/phone slouching)",
+          "Flat feet",
+          "Bow legs",
+          "Knock knees"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which corrective yoga pose helps improve 'Round Shoulders' and 'Kyphosis'?",
+        "a": "Bhujangasana (Cobra Pose) and Dhanurasana (Bow Pose)",
+        "o": [
+          "Bhujangasana (Cobra Pose) and Dhanurasana (Bow Pose)",
+          "Slouching forward",
+          "Sitting all day",
+          "Hunching over a phone"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Low body temperature",
           "Frostbite",
           "Broken rib"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Shin Splints' (Medial Tibial Stress Syndrome)?",
+        "a": "Pain along the inner edge of the shinbone (tibia), common in runners who suddenly increase training mileage on hard surfaces",
+        "o": [
+          "Pain along the inner edge of the shinbone (tibia), common in runners who suddenly increase training mileage on hard surfaces",
+          "A broken thigh bone",
+          "Shoulder dislocation",
+          "Wrist sprain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tennis Elbow' (Lateral Epicondylitis)?",
+        "a": "Overuse inflammation of the tendons on the outer side of the elbow from repetitive gripping/wrist extension",
+        "o": [
+          "Overuse inflammation of the tendons on the outer side of the elbow from repetitive gripping/wrist extension",
+          "Knee sprain",
+          "Ankle twist",
+          "Back pain"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'First Aid for Nosebleed (Epistaxis)' during sports?",
+        "a": "Sit upright, lean slightly FORWARD (not backward), and pinch the soft part of the nose gently for 10 minutes",
+        "o": [
+          "Sit upright, lean slightly FORWARD (not backward), and pinch the soft part of the nose gently for 10 minutes",
+          "Tilt head far backward",
+          "Lie flat on back",
+          "Blow nose forcefully"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ankle Taping / Bracing' used for in sports?",
+        "a": "Providing external mechanical stability to support a recovering or vulnerable ankle joint during play",
+        "o": [
+          "Providing external mechanical stability to support a recovering or vulnerable ankle joint during play",
+          "Decoration only",
+          "Making shoes heavier",
+          "Stopping blood flow"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Overuse Injury'?",
+        "a": "Injury developing gradually from repetitive micro-trauma without adequate recovery (e.g., stress fracture, tendinitis)",
+        "o": [
+          "Injury developing gradually from repetitive micro-trauma without adequate recovery (e.g., stress fracture, tendinitis)",
+          "Sudden collision",
+          "A single fall",
+          "A sharp cut"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Team uniform"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Angular Velocity' in Sports Biomechanics (e.g., gymnast spinning, cricket bowler's arm)?",
+        "a": "The rate of change of angular position (rotation) per unit time (radians or degrees per second)",
+        "o": [
+          "The rate of change of angular position (rotation) per unit time (radians or degrees per second)",
+          "Straight-line speed",
+          "Body weight",
+          "Jump height"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Conservation of Angular Momentum' demonstrated by a figure skater or diver?",
+        "a": "Pulling arms and legs tightly inward decreases Moment of Inertia and dramatically INCREASES spinning speed",
+        "o": [
+          "Pulling arms and legs tightly inward decreases Moment of Inertia and dramatically INCREASES spinning speed",
+          "Opening arms spins faster",
+          "Jumping higher",
+          "Stopping mid-air"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Impulse' ($J = F \\times t$) in Biomechanics (e.g., following through in cricket/tennis or bending knees when landing)?",
+        "a": "Force multiplied by the time it acts — extending landing time by bending knees reduces peak impact force on joints",
+        "o": [
+          "Force multiplied by the time it acts — extending landing time by bending knees reduces peak impact force on joints",
+          "Heart rate",
+          "Air drag",
+          "Friction"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Weight Training / Resistance Training'?",
+        "a": "Using free weights, machines, bands, or body weight against resistance to build muscular strength, power, and bone density",
+        "o": [
+          "Using free weights, machines, bands, or body weight against resistance to build muscular strength, power, and bone density",
+          "Only running",
+          "Only meditation",
+          "Only swimming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Detraining'?",
+        "a": "Partial or complete loss of training-induced physiological adaptations when an athlete stops training",
+        "o": [
+          "Partial or complete loss of training-induced physiological adaptations when an athlete stops training",
+          "Warming up",
+          "Cooling down",
+          "Cross-training"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Blood pressure"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Isometric' example in everyday fitness?",
+        "a": "Plank hold or Wall sit",
+        "o": [
+          "Plank hold or Wall sit",
+          "Running 400m",
+          "Skipping rope",
+          "Squats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ballistic Stretching' (generally discouraged for beginners)?",
+        "a": "Bouncing, jerky momentum-driven stretches that can trigger the stretch reflex and risk muscle strain",
+        "o": [
+          "Bouncing, jerky momentum-driven stretches that can trigger the stretch reflex and risk muscle strain",
+          "Gentle static holds",
+          "Slow yoga",
+          "Walking"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Macrocycle, Mesocycle, Microcycle' in Periodization?",
+        "a": "Macrocycle = full year/season; Mesocycle = 4–6 week block; Microcycle = 1 week training plan",
+        "o": [
+          "Macrocycle = full year/season; Mesocycle = 4–6 week block; Microcycle = 1 week training plan",
+          "Three types of bicycles",
+          "Three heart chambers",
+          "Three track lanes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Kinesthetics / Proprioception'?",
+        "a": "The body's internal sense of joint position, limb movement, and spatial balance without needing to look",
+        "o": [
+          "The body's internal sense of joint position, limb movement, and spatial balance without needing to look",
+          "Visual acuity",
+          "Hearing",
+          "Taste"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Base of Support (BOS)' in Stability?",
+        "a": "The area beneath an object/person bounded by all points of contact with the ground (wider BOS = greater stability)",
+        "o": [
+          "The area beneath an object/person bounded by all points of contact with the ground (wider BOS = greater stability)",
+          "Height of a player",
+          "Weight of shoes",
+          "Track length"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "Cheating secretly",
           "Arguing with umpires",
           "Time-wasting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intrinsic Motivation' in Sports?",
+        "a": "Playing and training for the internal joy, mastery, and love of the sport itself",
+        "o": [
+          "Playing and training for the internal joy, mastery, and love of the sport itself",
+          "Playing only for prize money",
+          "Playing out of fear",
+          "Playing for social media likes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Choking under Pressure' in Sports Psychology?",
+        "a": "A sudden decline in athletic performance during a high-stakes moment due to excessive anxiety and overthinking automatic skills",
+        "o": [
+          "A sudden decline in athletic performance during a high-stakes moment due to excessive anxiety and overthinking automatic skills",
+          "Physical throat injury",
+          "Dehydration",
+          "Muscle cramp"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many points is a standard 'Three-Pointer' worth in Basketball?",
+        "a": "3 points",
+        "o": [
+          "3 points",
+          "2 points",
+          "1 point",
+          "4 points"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deuce' in Tennis and Badminton?",
+        "a": "A tied score near the end of a game (e.g., 40–40 in Tennis, 20–20 in Badminton) requiring a 2-point lead to win",
+        "o": [
+          "A tied score near the end of a game (e.g., 40–40 in Tennis, 20–20 in Badminton) requiring a 2-point lead to win",
+          "A foul",
+          "Match over",
+          "First serve"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Offside' a famous rule in which sport?",
+        "a": "Football (Soccer)",
+        "o": [
+          "Football (Soccer)",
+          "Cricket",
+          "Volleyball",
+          "Basketball"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Vision"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Cyclic Method' or 'Staircase Method' used for in Physical Education?",
+        "a": "Drawing fixtures (match schedules) systematically for a League (Round-Robin) Tournament",
+        "o": [
+          "Drawing fixtures (match schedules) systematically for a League (Round-Robin) Tournament",
+          "Measuring heart rate",
+          "Testing flexibility",
+          "Calculating BMI"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Special Seeding' in Knock-Out Tournaments?",
+        "a": "Directly placing top-seeded teams into the Quarter-finals or Semi-finals (skipping early rounds)",
+        "o": [
+          "Directly placing top-seeded teams into the Quarter-finals or Semi-finals (skipping early rounds)",
+          "Eliminating them early",
+          "Playing extra matches",
+          "Random draw"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Barrow Motor Ability Test' (3-item battery) composed of?",
+        "a": "Standing Broad Jump, Zig-Zag Run, and Medicine Ball Put",
+        "o": [
+          "Standing Broad Jump, Zig-Zag Run, and Medicine Ball Put",
+          "Marathon, Swim, Cycle",
+          "Push-ups, Yoga, Chess",
+          "IQ test"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Johnson-Metheny Motor Educability Test' used to assess?",
+        "a": "Neuromuscular coordination and ability to learn new motor skills (mat stunts: front roll, back roll, jumping half/full turns)",
+        "o": [
+          "Neuromuscular coordination and ability to learn new motor skills (mat stunts: front roll, back roll, jumping half/full turns)",
+          "Running 5 km",
+          "Weightlifting",
+          "Vision"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Validity, Reliability, and Objectivity' in Sports Testing?",
+        "a": "Criteria of a good fitness test ensuring it measures accurately, consistently, and without scorer bias",
+        "o": [
+          "Criteria of a good fitness test ensuring it measures accurately, consistently, and without scorer bias",
+          "Rules of football",
+          "Olympic motto",
+          "Diet rules"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Counting balls"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is '400m Standard Track' straightaway and curve layout?",
+        "a": "Two parallel straights and two semicircular curves totaling 400m (measured 30 cm outward from the inner curb in lane 1)",
+        "o": [
+          "Two parallel straights and two semicircular curves totaling 400m (measured 30 cm outward from the inner curb in lane 1)",
+          "A perfect circle",
+          "A square",
+          "A straight 400m line"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Stagger' in 200m and 400m track races?",
+        "a": "Forward starting offsets given to runners in outer lanes so every runner covers the exact same total distance around the curves",
+        "o": [
+          "Forward starting offsets given to runners in outer lanes so every runner covers the exact same total distance around the curves",
+          "Tripping during a race",
+          "A relay baton",
+          "A hurdle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Baton Exchange Zone' length in a 4 × 100m Relay race?",
+        "a": "30 meters (updated by World Athletics from 20m + 10m acceleration zone)",
+        "o": [
+          "30 meters (updated by World Athletics from 20m + 10m acceleration zone)",
+          "5 meters",
+          "100 meters",
+          "2 meters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sports Journalism & Commentary' role in sports ecosystem?",
+        "a": "Promoting sports awareness, analyzing tactics, inspiring youth, and connecting fans with athletes",
+        "o": [
+          "Promoting sports awareness, analyzing tactics, inspiring youth, and connecting fans with athletes",
+          "Coaching teams",
+          "Refereeing matches",
+          "Building tracks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Adapted Physical Education (APE)'?",
+        "a": "Individualized physical education programs modified to enable students with disabilities to participate safely and meaningfully",
+        "o": [
+          "Individualized physical education programs modified to enable students with disabilities to participate safely and meaningfully",
+          "Advanced Olympic training",
+          "Online-only PE",
+          "Banning sports"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "P. V. Sindhu",
           "Jwala Gutta",
           "Ashwini Ponnappa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Meditation (Dhyana)' scientifically shown to help with?",
+        "a": "Reducing cortisol/stress, improving attention, emotional regulation, and sleep quality",
+        "o": [
+          "Reducing cortisol/stress, improving attention, emotional regulation, and sleep quality",
+          "Increasing blood pressure",
+          "Causing fatigue",
+          "Replacing physical exercise completely"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic posture is known as 'Downward-Facing Dog' (Adho Mukha Svanasana)?",
+        "a": "An inverted V-shape posture stretching hamstrings, calves, shoulders, and spine",
+        "o": [
+          "An inverted V-shape posture stretching hamstrings, calves, shoulders, and spine",
+          "Lying flat on back",
+          "Sitting cross-legged",
+          "Standing straight"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Walking 8,000–10,000 steps a day' a simple, accessible target for?",
+        "a": "Maintaining daily baseline cardiovascular health, calorie balance, and combating sedentary habits",
+        "o": [
+          "Maintaining daily baseline cardiovascular health, calorie balance, and combating sedentary habits",
+          "Olympic sprinting",
+          "Bodybuilding",
+          "Powerlifting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian chess grandmaster became the youngest World Chess Champion in history in December 2024?",
+        "a": "D. Gukesh (Dommaraju Gukesh, age 18)",
+        "o": [
+          "D. Gukesh (Dommaraju Gukesh, age 18)",
+          "Viswanathan Anand",
+          "R. Praggnanandhaa",
+          "Arjun Erigaisi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was India's first Chess Grandmaster (1988) and 5-time World Chess Champion?",
+        "a": "Viswanathan Anand",
+        "o": [
+          "Viswanathan Anand",
+          "D. Gukesh",
+          "Koneru Humpy",
+          "Pentala Harikrishna"
         ],
         "diff": "easy"
       }
