@@ -2841,3 +2841,48 @@ h1, .hero h1, .welcome-card h1 {
 .tp-eye-btn svg.hidden {
   display: none !important;
 }
+
+
+/* ==================== V39: NEP 2020 COURSE TYPE, SUBJECT & SEMESTER SELECTOR ==================== */
+.bq-nep-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border, #27272A);
+}
+.bq-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.bq-course-btn {
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #27272A);
+  background: var(--bg-soft, #121215);
+  color: var(--text, #FAFAFA);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.bq-course-btn.active {
+  background: var(--primary, #FAFAFA);
+  color: var(--bg, #09090B);
+  border-color: var(--primary, #FAFAFA);
+}
+.bq-nep-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 10px;
+}
+.bq-nep-select {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #27272A);
+  background: var(--bg-soft, #121215);
+  color: var(--text, #FAFAFA);
+  font-size: 0.85rem;
+  font-weight: 600;
+}

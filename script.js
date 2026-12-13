@@ -2579,6 +2579,111 @@ function formatTime(sec) {
 const URL_PARAMS = new URLSearchParams(window.location.search);
 const QUIZ_MODE = URL_PARAMS.get("mode") || "solo";
 const QUIZ_LEVEL = URL_PARAMS.get("level") || "mix";
+const QUIZ_COURSE = (URL_PARAMS.get("course") || "major").toLowerCase();
+const QUIZ_SUBJECT = URL_PARAMS.get("subject") || "";
+const QUIZ_SEM = (URL_PARAMS.get("sem") || "sem1").toLowerCase();
+
+// V39: Lazy-Loading Subject JSON Map (Loads ONLY the requested subject file!)
+const SUBJECT_FILE_MAP = {
+  "Bengali": "data/bengali.json",
+  "English": "data/english.json",
+  "Sanskrit": "data/sanskrit.json",
+  "History": "data/history.json",
+  "Geography": "data/geography.json",
+  "Political Science": "data/political-science.json",
+  "Philosophy": "data/philosophy.json",
+  "Sociology": "data/sociology.json",
+  "Education": "data/education.json",
+  "Journalism & Mass Communication": "data/journalism.json",
+  "Botany": "data/botany.json",
+  "Zoology": "data/zoology.json",
+  "Physical Education": "data/physical-education.json",
+  "Food & Nutrition": "data/food-nutrition.json",
+  "General / Other": "data/general.json"
+};
+
+async function loadLazySubjectQuestions(subject, sem, course, level) {
+  const fileUrl = SUBJECT_FILE_MAP[subject];
+  if (!fileUrl) return null;
+  try {
+    const res = await fetch(fileUrl);
+    if (!res.ok) return null;
+    const data = await res.json();
+    const semObj = data[sem] || data["sem1"];
+    if (!semObj) return null;
+
+    const courseList = Array.isArray(semObj[course]) ? semObj[course] : [];
+    // Also gather other courses in same semester as secondary pool if needed to reach 10 questions
+    const otherList = ["major", "minor", "mdc"]
+      .filter(c => c !== course)
+      .flatMap(c => (Array.isArray(semObj[c]) ? semObj[c].map(x => ({ ...x, _ct: c })) : []));
+
+    const semLabel = sem.toUpperCase().replace("SEM", "Sem ");
+    const courseLabel = course.toUpperCase();
+    const counts = getRepeatCounts();
+
+    let primary = shuffle(courseList).map(item => ({
+      cat: `${subject} (${semLabel} • ${courseLabel})`,
+      diff: item.diff || "easy",
+      q: item.q,
+      a: item.a,
+      o: shuffle([...item.o])
+    }));
+
+    const lv = String(level || "mix").toLowerCase();
+    if (lv !== "mix") {
+      const targetDiff = lv === "normal" ? "easy" : lv;
+      const filtered = primary.filter(x => x.diff === targetDiff);
+      if (filtered.length >= 3) primary = filtered;
+    }
+
+    primary.sort((a, b) => (counts[a.q] || 0) - (counts[b.q] || 0));
+    const picked = [];
+    const usedQ = new Set();
+
+    for (const item of primary) {
+      if (picked.length >= QUESTIONS_PER_ROUND) break;
+      if (!usedQ.has(item.q)) {
+        usedQ.add(item.q);
+        picked.push(item);
+      }
+    }
+
+    // Fill up to 10 from other course types in the SAME semester first
+    for (const item of shuffle(otherList)) {
+      if (picked.length >= QUESTIONS_PER_ROUND) break;
+      if (!usedQ.has(item.q)) {
+        usedQ.add(item.q);
+        picked.push({
+          cat: `${subject} (${semLabel} • ${item._ct.toUpperCase()})`,
+          diff: item.diff || "medium",
+          q: item.q,
+          a: item.a,
+          o: shuffle([...item.o])
+        });
+      }
+    }
+
+    if (picked.length > 0) {
+      // If still under 10, pad from deptBanks/global fallback
+      if (picked.length < QUESTIONS_PER_ROUND) {
+        const extra = buildFreshRound(subject, level);
+        for (const item of extra) {
+          if (picked.length >= QUESTIONS_PER_ROUND) break;
+          if (!usedQ.has(item.q)) {
+            usedQ.add(item.q);
+            picked.push(item);
+          }
+        }
+      }
+      recordShownQuestions(picked);
+      return shuffle(picked);
+    }
+    return null;
+  } catch (e) {
+    return null;
+  }
+}
 const FIREBASE_DB_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app";
 
 let battleState = {
@@ -2908,13 +3013,18 @@ async function initExamMode() {
   }
 }
 
-function startQuiz() {
+async function startQuiz() {
+  const effectiveDept = QUIZ_SUBJECT || studentProfile.department || "General / Other";
+  if (QUIZ_SUBJECT) {
+    studentProfile.department = QUIZ_SUBJECT;
+  }
   if (QUIZ_MODE === "battle") {
     initBattleMode();
   } else if (QUIZ_MODE === "exam") {
     initExamMode();
   } else {
-    startQuizWithQuestions(null);
+    const lazyQs = await loadLazySubjectQuestions(effectiveDept, QUIZ_SEM, QUIZ_COURSE, QUIZ_LEVEL);
+    startQuizWithQuestions(lazyQs);
   }
 }
 

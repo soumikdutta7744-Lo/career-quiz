@@ -920,7 +920,53 @@
             <span class="lv-dot">🎲</span>
             <strong>Mix</strong>
             <small>All Levels</small>
-          </button>
+          </button>        </div>
+
+        <!-- V39: NEP 2020 Course Type (Major / Minor / MDC) + Subject + Semester Selector -->
+        <div class="bq-nep-section" id="bqNepSection">
+          <label class="bq-section-label">Course Type (NEP 2020)</label>
+          <div class="bq-course-grid" id="bqCourseGrid">
+            <button type="button" class="bq-course-btn active" data-course="major">Major</button>
+            <button type="button" class="bq-course-btn" data-course="minor">Minor</button>
+            <button type="button" class="bq-course-btn" data-course="mdc">MDC</button>
+          </div>
+          <div class="bq-nep-row">
+            <div class="bq-nep-col">
+              <label class="bq-section-label" for="bqSubjectSelect">Practice Subject</label>
+              <select id="bqSubjectSelect" class="bq-nep-select">
+                <option value="Bengali">Bengali</option>
+                <option value="English">English</option>
+                <option value="Sanskrit">Sanskrit</option>
+                <option value="History">History</option>
+                <option value="Geography">Geography</option>
+                <option value="Political Science">Political Science</option>
+                <option value="Philosophy">Philosophy</option>
+                <option value="Sociology">Sociology</option>
+                <option value="Education">Education</option>
+                <option value="Journalism &amp; Mass Communication">Journalism &amp; Mass Communication</option>
+                <option value="Botany">Botany</option>
+                <option value="Zoology">Zoology</option>
+                <option value="Physical Education">Physical Education</option>
+                <option value="Food &amp; Nutrition">Food &amp; Nutrition</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Physics">Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Economics">Economics</option>
+                <option value="Accountancy">Accountancy</option>
+                <option value="General / Other">General / Other</option>
+              </select>
+            </div>
+            <div class="bq-nep-col">
+              <label class="bq-section-label" for="bqSemSelect">Semester</label>
+              <select id="bqSemSelect" class="bq-nep-select">
+                <option value="sem1">Semester 1</option>
+                <option value="sem2">Semester 2</option>
+                <option value="sem3">Semester 3</option>
+                <option value="sem4">Semester 4</option>
+              </select>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -1036,15 +1082,47 @@
         setTimeout(function () { window.location.href = url; }, 85);
       }
 
+      const courseBtns = document.querySelectorAll(".bq-course-btn");
+      const subjectSelect = document.getElementById("bqSubjectSelect");
+      const semSelect = document.getElementById("bqSemSelect");
+      let selectedCourse = "major";
+
+      // Default subject & semester from logged-in student profile
+      try {
+        const sp = JSON.parse(localStorage.getItem("cp_student_session_v1") || "{}");
+        if (sp.department && subjectSelect) {
+          const matchOpt = Array.from(subjectSelect.options).find(o => o.value === sp.department);
+          if (matchOpt) subjectSelect.value = sp.department;
+        }
+        if (sp.semester && semSelect) {
+          const semNum = String(sp.semester).replace(/[^0-9]/g, "");
+          if (["1", "2", "3", "4"].includes(semNum)) semSelect.value = "sem" + semNum;
+        }
+      } catch (e) {}
+
+      courseBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          courseBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          selectedCourse = btn.dataset.course || "major";
+        });
+      });
+
+      function buildQuizQuery(base) {
+        const subj = subjectSelect ? subjectSelect.value : "";
+        const sem = semSelect ? semSelect.value : "sem1";
+        return base + "&course=" + encodeURIComponent(selectedCourse) + "&subject=" + encodeURIComponent(subj) + "&sem=" + encodeURIComponent(sem);
+      }
+
       if (launchSoloBtn) {
         launchSoloBtn.addEventListener("click", function () {
-          go("quiz.html?mode=solo&level=" + encodeURIComponent(selectedLevel));
+          go(buildQuizQuery("quiz.html?mode=solo&level=" + encodeURIComponent(selectedLevel)));
         });
       }
 
       if (createRoomBtn) {
         createRoomBtn.addEventListener("click", function () {
-          go("quiz.html?mode=battle&action=create&level=" + encodeURIComponent(selectedLevel));
+          go(buildQuizQuery("quiz.html?mode=battle&action=create&level=" + encodeURIComponent(selectedLevel)));
         });
       }
 
