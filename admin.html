@@ -298,6 +298,8 @@
       siteStatusVal.style.color = isMaint ? "var(--warn)" : "var(--accent)";
     }
 
+    let existingNotices = [];
+
     async function loadLiveConfig() {
       syncBypassUI();
       try {
@@ -310,6 +312,7 @@
         toggleBanner.checked = !!cfg.bannerOn;
         maintMsgInput.value = cfg.maintenanceMsg || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!";
         bannerTextInput.value = cfg.bannerText || "";
+        existingNotices = Array.isArray(cfg.notices) ? cfg.notices : [];
         syncSiteStatusUI(!!cfg.maintenance);
       } catch (e) {}
     }
@@ -317,13 +320,28 @@
     async function saveLiveConfig() {
       configMsg.className = "msg";
       configMsg.textContent = "Saving to server...";
+      const newText = bannerTextInput.value.trim();
+      let noticesList = Array.isArray(existingNotices) ? [...existingNotices] : [];
+      if (toggleBanner.checked && newText) {
+        const alreadyTop = noticesList.length > 0 && noticesList[0].text === newText;
+        if (!alreadyTop) {
+          noticesList.unshift({
+            id: "n_" + Date.now(),
+            text: newText,
+            createdAt: Date.now()
+          });
+          if (noticesList.length > 30) noticesList = noticesList.slice(0, 30);
+        }
+      }
+      existingNotices = noticesList;
       const payload = {
         maintenance: toggleMaintenance.checked,
         maintenanceMsg: maintMsgInput.value.trim() || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
         disableBattle: toggleDisableBattle.checked,
         disableAI: toggleDisableAI.checked,
         bannerOn: toggleBanner.checked,
-        bannerText: bannerTextInput.value.trim(),
+        bannerText: newText,
+        notices: noticesList,
         updatedAt: Date.now()
       };
       try {
