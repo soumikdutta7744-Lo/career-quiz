@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin Panel — BongoQuiz-Gk</title>
+  <style>
+    :root {
+      --bg: #09090B;
+      --surface: #121215;
+      --border: #27272A;
+      --text: #FAFAFA;
+      --muted: #A1A1AA;
+      --accent: #10B981;
+      --danger: #EF4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.05rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .btn-danger {
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    .panel h2 { font-size: 1.1rem; margin-bottom: 6px; }
+    .sub { color: var(--muted); font-size: 0.88rem; margin-bottom: 16px; }
+    .input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+    .msg { font-size: 0.86rem; margin-top: 10px; }
+    .msg.err { color: var(--danger); }
+    .msg.ok { color: var(--accent); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .stat small { color: var(--muted); font-size: 0.78rem; display: block; }
+    .stat strong { font-size: 1.35rem; margin-top: 4px; display: block; }
+    .list { list-style: none; }
+    .list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    .list li:last-child { border-bottom: none; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+        </svg>
+        <span>BongoQuiz-Gk Admin</span>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <a href="index.html" class="btn">Home</a>
+        <button type="button" id="logoutBtn" class="btn btn-danger hidden">Logout</button>
+      </div>
+    </div>
+
+    <!-- Login View -->
+    <div class="panel" id="loginPanel">
+      <h2>Admin Authentication</h2>
+      <p class="sub">Protected by server-side Token Bucket rate limiting (max 5 attempts).</p>
+      <form id="adminLoginForm">
+        <input type="password" id="adminPassInput" class="input" placeholder="Enter Admin Password" required autocomplete="current-password" />
+        <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width:100%;">Sign In</button>
+      </form>
+      <p id="loginMsg" class="msg"></p>
+    </div>
+
+    <!-- Dashboard View -->
+    <div id="dashView" class="hidden">
+      <div class="stats">
+        <div class="stat"><small>NEP 2020 Subjects</small><strong>15</strong></div>
+        <div class="stat"><small>Sem 1–4 Questions</small><strong>4,500</strong></div>
+        <div class="stat"><small>Total Static Bank</small><strong>4,710</strong></div>
+        <div class="stat"><small>Translate API</small><strong id="apiStatus">Ready</strong></div>
+      </div>
+
+      <div class="panel">
+        <h2>Quick Actions</h2>
+        <p class="sub">Manage portals and test live server endpoints.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="teacher.html" class="btn">Open Teacher Portal</a>
+          <a href="main.html" class="btn">Open Student Dashboard</a>
+          <button type="button" id="testTranslateBtn" class="btn btn-primary">Test Bengali Translate API</button>
+        </div>
+        <p id="actionMsg" class="msg"></p>
+      </div>
+
+      <div class="panel">
+        <h2>Security Checklist Active</h2>
+        <ul class="list">
+          <li><span>Server-side Password Verification (Env Var)</span><span style="color:var(--accent);">Active</span></li>
+          <li><span>Token Bucket Rate Limiter (5 tries / 30m)</span><span style="color:var(--accent);">Active</span></li>
+          <li><span>Mass Assignment Protection</span><span style="color:var(--accent);">Active</span></li>
+          <li><span>Noindex / Hidden from Search Bots</span><span style="color:var(--accent);">Active</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const loginPanel = document.getElementById("loginPanel");
+    const dashView = document.getElementById("dashView");
+    const logoutBtn = document.getElementById("logoutBtn");
+    const loginForm = document.getElementById("adminLoginForm");
+    const passInput = document.getElementById("adminPassInput");
+    const loginMsg = document.getElementById("loginMsg");
+    const actionMsg = document.getElementById("actionMsg");
+    const apiStatus = document.getElementById("apiStatus");
+
+    function showDash() {
+      loginPanel.classList.add("hidden");
+      dashView.classList.remove("hidden");
+      logoutBtn.classList.remove("hidden");
+    }
+    function showLogin() {
+      dashView.classList.add("hidden");
+      logoutBtn.classList.add("hidden");
+      loginPanel.classList.remove("hidden");
+    }
+
+    (async function checkSession() {
+      const token = sessionStorage.getItem("bq_admin_token");
+      if (!token) return;
+      try {
+        const r = await fetch("/api/admin-auth", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "verify", token })
+        });
+        if (r.ok) showDash();
+        else sessionStorage.removeItem("bq_admin_token");
+      } catch (e) {}
+    })();
+
+    loginForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      loginMsg.className = "msg";
+      loginMsg.textContent = "Verifying...";
+      try {
+        const r = await fetch("/api/admin-auth", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "login", password: passInput.value })
+        });
+        const d = await r.json();
+        if (r.ok && d.token) {
+          sessionStorage.setItem("bq_admin_token", d.token);
+          passInput.value = "";
+          loginMsg.textContent = "";
+          showDash();
+        } else {
+          loginMsg.className = "msg err";
+          loginMsg.textContent = d.error || "Authentication failed.";
+        }
+      } catch (err) {
+        loginMsg.className = "msg err";
+        loginMsg.textContent = "Network error.";
+      }
+    });
+
+    logoutBtn.addEventListener("click", () => {
+      sessionStorage.removeItem("bq_admin_token");
+      showLogin();
+    });
+
+    document.getElementById("testTranslateBtn").addEventListener("click", async () => {
+      actionMsg.className = "msg";
+      actionMsg.textContent = "Testing /api/translate...";
+      try {
+        const r = await fetch("/api/translate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ texts: ["Education is the key to success."] })
+        });
+        const d = await r.json();
+        if (r.ok && d.translated && d.translated[0]) {
+          apiStatus.textContent = "Online";
+          actionMsg.className = "msg ok";
+          actionMsg.textContent = "Translated: " + d.translated[0];
+        } else {
+          actionMsg.className = "msg err";
+          actionMsg.textContent = "Translate API returned an error.";
+        }
+      } catch (e) {
+        actionMsg.className = "msg err";
+        actionMsg.textContent = "Could not reach /api/translate.";
+      }
+    });
+  </script>
+</body>
+</html>

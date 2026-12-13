@@ -3086,6 +3086,45 @@ function updateTranslateBtnUI(isLoading = false) {
   }
 }
 
+async function batchTranslateEnToBn(list) {
+  const results = list.map((t) => bnTranslateCache.get(String(t).trim()) || null);
+  const missingIdx = [];
+  const missingTexts = [];
+  list.forEach((t, i) => {
+    if (!results[i]) {
+      missingIdx.push(i);
+      missingTexts.push(String(t || "").trim());
+    }
+  });
+  if (!missingTexts.length) return results;
+
+  try {
+    const res = await fetch("/api/translate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ texts: missingTexts })
+    });
+    if (res.ok) {
+      const data = await res.json();
+      if (data && Array.isArray(data.translated)) {
+        missingIdx.forEach((origIdx, j) => {
+          const val = data.translated[j] || list[origIdx];
+          bnTranslateCache.set(String(list[origIdx]).trim(), val);
+          results[origIdx] = val;
+        });
+        return results;
+      }
+    }
+  } catch (e) {}
+
+  // Client fallback if /api/translate is unreachable
+  for (let j = 0; j < missingIdx.length; j++) {
+    const origIdx = missingIdx[j];
+    results[origIdx] = await translateTextEnToBn(list[origIdx]);
+  }
+  return results;
+}
+
 async function applyQuizLanguageToCurrent(item, renderToken) {
   if (!item) return;
   const optSpans = optionsGrid.querySelectorAll(".option-text");
@@ -3099,15 +3138,12 @@ async function applyQuizLanguageToCurrent(item, renderToken) {
   }
 
   updateTranslateBtnUI(true);
-  const [qBn, ...optsBn] = await Promise.all([
-    translateTextEnToBn(item.q),
-    ...item.o.map((o) => translateTextEnToBn(o))
-  ]);
+  const [qBn, ...optsBn] = await batchTranslateEnToBn([item.q, ...item.o]);
   if (renderToken !== currentIdx || quizLang !== "bn") {
     updateTranslateBtnUI(false);
     return;
   }
-  questionText.textContent = qBn;
+  questionText.textContent = qBn || item.q;
   optSpans.forEach((sp, i) => {
     if (optsBn[i]) sp.textContent = optsBn[i];
   });
