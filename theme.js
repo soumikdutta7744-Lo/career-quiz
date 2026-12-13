@@ -180,7 +180,7 @@
 
     let css = "";
     if (cfg.disableAI || isOffline) {
-      css += "#bqAiFab, .bq-ai-fab, .bq-ai-tooltip, #bqAiDrawer, .bq-ai-drawer { display: none !important; }\n";
+      css += ".ai-fab-wrapper, .ai-fab, .ai-orb-fab, .ai-beckon-bubble, .ai-drawer, .ai-panel, #bqAiFab, .bq-ai-fab, .bq-ai-tooltip, #bqAiDrawer, .bq-ai-drawer { display: none !important; }\n";
     }
     if (cfg.disableBattle || isOffline) {
       css += '.bq-tab[data-mode="battle"], #battleModePanel { display: none !important; }\n';
