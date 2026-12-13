@@ -56,6 +56,61 @@
           "Westley and MacLean"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who is known as the 'Father of Indian Journalism' for his pioneering role in early Indian press (Sambad Kaumudi, Mirat-ul-Akhbar)?",
+        "a": "Raja Ram Mohan Roy",
+        "o": [
+          "Raja Ram Mohan Roy",
+          "James Augustus Hicky",
+          "Bal Gangadhar Tilak",
+          "Mahatma Gandhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Interpersonal Communication'?",
+        "a": "Direct face-to-face or mediated two-way communication between two or a small number of people",
+        "o": [
+          "Direct face-to-face or mediated two-way communication between two or a small number of people",
+          "Talking to oneself",
+          "Broadcasting to millions",
+          "Writing a book"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Wilbur Schramm's Model' of communication famous for emphasizing?",
+        "a": "Shared 'Field of Experience' between sender and receiver and two-way circular feedback",
+        "o": [
+          "Shared 'Field of Experience' between sender and receiver and two-way circular feedback",
+          "One-way propaganda only",
+          "Zero feedback",
+          "Mathematical binary code"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cultivation Theory' (George Gerbner)?",
+        "a": "Long-term, heavy exposure to television gradually shapes viewers' perceptions of social reality",
+        "o": [
+          "Long-term, heavy exposure to television gradually shapes viewers' perceptions of social reality",
+          "Farming news on radio",
+          "Growing newspaper readership",
+          "Editing photos"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Uses and Gratifications Theory' in Mass Communication?",
+        "a": "Audiences are active users who choose specific media to satisfy personal needs (information, entertainment, social connection)",
+        "o": [
+          "Audiences are active users who choose specific media to satisfy personal needs (information, entertainment, social connection)",
+          "Audiences are passive victims",
+          "Media controls minds directly",
+          "Only print media works"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -111,6 +166,61 @@
           "Marshall McLuhan",
           "Noam Chomsky",
           "Joseph Pulitzer"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the 'Hypodermic Needle' (Magic Bullet) Theory of media effects?",
+        "a": "An early theory claiming media messages are injected directly into a passive audience with immediate uniform effect",
+        "o": [
+          "An early theory claiming media messages are injected directly into a passive audience with immediate uniform effect",
+          "Medical journalism",
+          "Fact-checking",
+          "Two-step flow"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Two-Step Flow Theory' of communication (Lazarsfeld and Katz)?",
+        "a": "Media messages first reach 'Opinion Leaders', who then interpret and pass them on to the wider public",
+        "o": [
+          "Media messages first reach 'Opinion Leaders', who then interpret and pass them on to the wider public",
+          "Two newspapers per day",
+          "Radio followed by TV",
+          "Writing a draft twice"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Semantic Noise' in communication?",
+        "a": "Misunderstanding caused by jargon, ambiguous words, or language differences between sender and receiver",
+        "o": [
+          "Misunderstanding caused by jargon, ambiguous words, or language differences between sender and receiver",
+          "Loud traffic sound",
+          "Poor microphone battery",
+          "Blurry newspaper ink"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Development Communication' (coined by Nora Quebral)?",
+        "a": "Strategic use of communication to promote social, economic, and rural development and empower communities",
+        "o": [
+          "Strategic use of communication to promote social, economic, and rural development and empower communities",
+          "Real estate advertising",
+          "Celebrity gossip",
+          "Stock market news"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Manufacturing Consent' (1988), analyzing the Propaganda Model of mass media?",
+        "a": "Edward S. Herman and Noam Chomsky",
+        "o": [
+          "Edward S. Herman and Noam Chomsky",
+          "Marshall McLuhan",
+          "Walter Lippmann",
+          "Harold Lasswell"
         ],
         "diff": "hard"
       }
@@ -170,6 +280,61 @@
           "5 June"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Bengali newspaper was launched in 1922 by Prafulla Kumar Sarkar and Suresh Chandra Majumdar?",
+        "a": "Anandabazar Patrika",
+        "o": [
+          "Anandabazar Patrika",
+          "Sambad Prabhakar",
+          "Samachar Darpan",
+          "Jugantar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mass Communication'?",
+        "a": "The process of transmitting messages simultaneously to a large, diverse, and anonymous audience via mass media",
+        "o": [
+          "The process of transmitting messages simultaneously to a large, diverse, and anonymous audience via mass media",
+          "A private phone call",
+          "A family dinner chat",
+          "Writing a personal diary"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which news agency was founded in London in 1851 by Paul Julius Reuter?",
+        "a": "Reuters",
+        "o": [
+          "Reuters",
+          "PTI",
+          "AFP",
+          "Associated Press"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Media Literacy'?",
+        "a": "The ability to critically analyze, evaluate, and verify media messages rather than accepting them blindly",
+        "o": [
+          "The ability to critically analyze, evaluate, and verify media messages rather than accepting them blindly",
+          "Knowing how to operate a TV remote",
+          "Reading only headlines",
+          "Memorizing news anchor names"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kinesics' in Non-Verbal Communication?",
+        "a": "Communication through body language, gestures, posture, and facial expressions",
+        "o": [
+          "Communication through body language, gestures, posture, and facial expressions",
+          "Communication through voice tone",
+          "Communication through time",
+          "Communication through personal space"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -229,6 +394,61 @@
           "Financial news"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the 'Lead' (or Intro) of a hard news story?",
+        "a": "The opening paragraph that summarizes the most crucial facts (usually Who, What, When, Where)",
+        "o": [
+          "The opening paragraph that summarizes the most crucial facts (usually Who, What, When, Where)",
+          "The final paragraph",
+          "The reporter's name",
+          "The photo caption"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Feature Story' in journalism?",
+        "a": "A creative, in-depth, human-interest article focusing on people, trends, or background rather than urgent breaking news",
+        "o": [
+          "A creative, in-depth, human-interest article focusing on people, trends, or background rather than urgent breaking news",
+          "A 2-line breaking alert",
+          "A classified job ad",
+          "A weather table"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Investigative Journalism'?",
+        "a": "Deep, long-term reporting that uncovers hidden corruption, wrongdoing, or matters of major public interest",
+        "o": [
+          "Deep, long-term reporting that uncovers hidden corruption, wrongdoing, or matters of major public interest",
+          "Copying press releases",
+          "Reporting daily weather",
+          "Covering movie premieres"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Kicker' in newspaper layout?",
+        "a": "A short, catchy line placed above the main headline to introduce or categorize the story",
+        "o": [
+          "A short, catchy line placed above the main headline to introduce or categorize the story",
+          "The bottom page number",
+          "A sports photo",
+          "An editorial cartoon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Broadsheet' vs 'Tabloid' newspaper format?",
+        "a": "Broadsheet is large-format (serious news); Tabloid is compact half-size format",
+        "o": [
+          "Broadsheet is large-format (serious news); Tabloid is compact half-size format",
+          "Broadsheet is online only",
+          "Tabloid is a magazine",
+          "Both are identical in size"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -284,6 +504,61 @@
           "Reporting from the field",
           "Selling ad space",
           "Operating the printing press"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Caption' (or Cutline) in print journalism?",
+        "a": "The brief explanatory text printed beneath a photograph",
+        "o": [
+          "The brief explanatory text printed beneath a photograph",
+          "The newspaper's logo",
+          "The main headline",
+          "The reporter's bio"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is an 'Op-Ed' page in a newspaper?",
+        "a": "The page 'Opposite the Editorial' page featuring signed opinion columns by guest writers and experts",
+        "o": [
+          "The page 'Opposite the Editorial' page featuring signed opinion columns by guest writers and experts",
+          "Only sports news",
+          "Obituary notices only",
+          "Classified ads"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Off the Record' in news reporting?",
+        "a": "Information shared by a source on the strict condition that it will NOT be published or attributed to them",
+        "o": [
+          "Information shared by a source on the strict condition that it will NOT be published or attributed to them",
+          "Recording an audio interview",
+          "Publishing on the front page",
+          "A live TV broadcast"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Attribution' in journalism?",
+        "a": "Clearly stating the source of a quote, fact, or claim to ensure credibility and accountability",
+        "o": [
+          "Clearly stating the source of a quote, fact, or claim to ensure credibility and accountability",
+          "Hiding all sources",
+          "Making up quotes",
+          "Writing anonymous headlines"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Proofreading'?",
+        "a": "The final careful check of formatted pages before printing to catch typos, spelling, and layout errors",
+        "o": [
+          "The final careful check of formatted pages before printing to catch typos, spelling, and layout errors",
+          "Conducting an interview",
+          "Taking news photos",
+          "Selling subscriptions"
         ],
         "diff": "easy"
       }
@@ -343,6 +618,61 @@
           "There is no difference"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'UNI' stand for in Indian news agencies?",
+        "a": "United News of India",
+        "o": [
+          "United News of India",
+          "Universal Network of India",
+          "Union Newspaper Institute",
+          "United National Index"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Photojournalism'?",
+        "a": "Telling news stories powerfully through candid, authentic, and ethical photographs",
+        "o": [
+          "Telling news stories powerfully through candid, authentic, and ethical photographs",
+          "Studio wedding photography",
+          "Heavy AI photo editing",
+          "Drawing cartoons"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deadline' in a newsroom?",
+        "a": "The strict cutoff time by which a reporter or editor must submit a story for publication/broadcast",
+        "o": [
+          "The strict cutoff time by which a reporter or editor must submit a story for publication/broadcast",
+          "A story about accidents",
+          "The bottom margin of a page",
+          "The newspaper's closing day"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sensationalism' in media?",
+        "a": "Presenting stories in a shocking or exaggerated way to provoke emotional reactions and boost ratings",
+        "o": [
+          "Presenting stories in a shocking or exaggerated way to provoke emotional reactions and boost ratings",
+          "Balanced, calm reporting",
+          "Academic research",
+          "Public service announcements"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Stringer' in journalism?",
+        "a": "A freelance or part-time correspondent paid per story/clip, often covering remote or district areas",
+        "o": [
+          "A freelance or part-time correspondent paid per story/clip, often covering remote or district areas",
+          "A studio camera operator",
+          "The chief editor",
+          "A printing machine"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -402,6 +732,61 @@
           "Program Content Register"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'AM' vs 'FM' in radio broadcasting?",
+        "a": "AM is Amplitude Modulation (longer range, lower audio quality); FM is Frequency Modulation (shorter range, clearer stereo sound)",
+        "o": [
+          "AM is Amplitude Modulation (longer range, lower audio quality); FM is Frequency Modulation (shorter range, clearer stereo sound)",
+          "AM works only in morning",
+          "FM works only at night",
+          "Both use the exact same modulation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Voice-Over (VO)' in television news?",
+        "a": "A news anchor or reporter reading a script while relevant video footage plays on screen",
+        "o": [
+          "A news anchor or reporter reading a script while relevant video footage plays on screen",
+          "Silent text on screen",
+          "A live studio debate",
+          "Background song"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'News Package' in TV journalism?",
+        "a": "A complete, pre-edited broadcast report combining reporter voice-over, visuals, sound bites, and PTC",
+        "o": [
+          "A complete, pre-edited broadcast report combining reporter voice-over, visuals, sound bites, and PTC",
+          "A bundle of printed newspapers",
+          "A camera bag",
+          "An ad break"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Teleprompter' (Autocue) used for in TV news studios?",
+        "a": "Displaying the scrolling news script in front of the camera lens so the anchor reads while maintaining eye contact",
+        "o": [
+          "Displaying the scrolling news script in front of the camera lens so the anchor reads while maintaining eye contact",
+          "Recording audio",
+          "Editing video clips",
+          "Lighting the studio"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did Colour Television broadcasting begin in India (coinciding with the Asian Games in New Delhi)?",
+        "a": "1982",
+        "o": [
+          "1982",
+          "1959",
+          "1975",
+          "1991"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "A studio blackout"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Vox Pop' (Vox Populi) in broadcast journalism?",
+        "a": "Short street interviews with ordinary members of the public to gauge popular opinion on an issue",
+        "o": [
+          "Short street interviews with ordinary members of the public to gauge popular opinion on an issue",
+          "A studio music show",
+          "A government press briefing",
+          "A documentary voice"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Ticker' (or Crawl) on a TV news screen?",
+        "a": "The continuously scrolling text bar at the bottom of the screen displaying breaking news and headlines",
+        "o": [
+          "The continuously scrolling text bar at the bottom of the screen displaying breaking news and headlines",
+          "The studio clock",
+          "The channel logo",
+          "The weather map"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'B-Roll' in video journalism?",
+        "a": "Supplemental footage (cutaways, establishing shots) layered over interviews or voice-overs to illustrate the story",
+        "o": [
+          "Supplemental footage (cutaways, establishing shots) layered over interviews or voice-overs to illustrate the story",
+          "Blurry unused video",
+          "The main anchor shot",
+          "The audio track only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Podcasting'?",
+        "a": "Distributing episodic digital audio programs over the internet for on-demand listening",
+        "o": [
+          "Distributing episodic digital audio programs over the internet for on-demand listening",
+          "Live AM radio only",
+          "Printing newspapers",
+          "Live TV news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rule of Thirds' in camera framing and photography?",
+        "a": "Dividing the frame into a 3×3 grid and placing key subjects along the lines or intersections for visual balance",
+        "o": [
+          "Dividing the frame into a 3×3 grid and placing key subjects along the lines or intersections for visual balance",
+          "Taking 3 photos of every event",
+          "Using 3 cameras at once",
+          "Keeping videos under 3 minutes"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "3 May",
           "16 November",
           "21 February"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which film was India's first talkie (sound film), released in 1931?",
+        "a": "Alam Ara (directed by Ardeshir Irani)",
+        "o": [
+          "Alam Ara (directed by Ardeshir Irani)",
+          "Raja Harishchandra",
+          "Pather Panchali",
+          "Mother India"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Film and Television Institute of India (FTII)' located?",
+        "a": "Pune, Maharashtra",
+        "o": [
+          "Pune, Maharashtra",
+          "Mumbai",
+          "Kolkata",
+          "New Delhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Satyajit Ray Film and Television Institute (SRFTI)' located?",
+        "a": "Kolkata, West Bengal",
+        "o": [
+          "Kolkata, West Bengal",
+          "Pune",
+          "Chennai",
+          "Hyderabad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'OTT' stand for in digital streaming platforms (e.g., Netflix, Hotstar, Hoichoi)?",
+        "a": "Over-The-Top",
+        "o": [
+          "Over-The-Top",
+          "Online Television Transmission",
+          "Open Telecast Technology",
+          "Official Theatre Track"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Prime Time' in television broadcasting?",
+        "a": "The evening peak viewing hours (typically 8 PM – 11 PM) when TV viewership is highest",
+        "o": [
+          "The evening peak viewing hours (typically 8 PM – 11 PM) when TV viewership is highest",
+          "Early morning 5 AM",
+          "Midnight 2 AM",
+          "Afternoon 2 PM"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Writing fiction"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Copyright' in Media Law (Indian Copyright Act, 1957)?",
+        "a": "Legal protection granting creators exclusive rights over the reproduction and distribution of their original works",
+        "o": [
+          "Legal protection granting creators exclusive rights over the reproduction and distribution of their original works",
+          "Right to copy anyone's article",
+          "Government censorship",
+          "Right to protest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Contempt of Court' in Media Law?",
+        "a": "Publishing material that scandalizes the court, interferes with a fair trial, or disobeys court orders",
+        "o": [
+          "Publishing material that scandalizes the court, interferes with a fair trial, or disobeys court orders",
+          "Reporting a court verdict accurately",
+          "Interviewing a lawyer outside court",
+          "Studying law"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Official Secrets Act (1923)' in India related to?",
+        "a": "Protecting sensitive national security and state secrets from unauthorized disclosure",
+        "o": [
+          "Protecting sensitive national security and state secrets from unauthorized disclosure",
+          "Hiding election results",
+          "Protecting company ads",
+          "Regulating cinema tickets"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Crisis Communication' in Public Relations?",
+        "a": "Managing and communicating transparently with the public and media during an organizational emergency to protect reputation",
+        "o": [
+          "Managing and communicating transparently with the public and media during an organizational emergency to protect reputation",
+          "Writing daily ads",
+          "Designing logos",
+          "Organizing parties"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Trial by Media'?",
+        "a": "When aggressive media coverage declares an accused person guilty before a court of law delivers a verdict",
+        "o": [
+          "When aggressive media coverage declares an accused person guilty before a court of law delivers a verdict",
+          "Broadcasting a court drama",
+          "Studying media law",
+          "Fact-checking a speech"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Broadcasting only on AM radio"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is a 'USP' in Advertising (coined by Rosser Reeves)?",
+        "a": "Unique Selling Proposition (the distinct benefit that makes a product stand out from competitors)",
+        "o": [
+          "Unique Selling Proposition (the distinct benefit that makes a product stand out from competitors)",
+          "Universal Sales Price",
+          "United Studio Plan",
+          "User Support Portal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Copywriting' in Advertising?",
+        "a": "Writing persuasive text (headlines, slogans, ad scripts) designed to promote a brand or product",
+        "o": [
+          "Writing persuasive text (headlines, slogans, ad scripts) designed to promote a brand or product",
+          "Photocopying documents",
+          "Filing copyright cases",
+          "Editing news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'CSR Communication' in Public Relations?",
+        "a": "Communicating a company's ethical, social, and environmental initiatives to stakeholders",
+        "o": [
+          "Communicating a company's ethical, social, and environmental initiatives to stakeholders",
+          "Customer Service Repair",
+          "Commercial Sales Report",
+          "Cable Signal Relay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Native Advertising'?",
+        "a": "Paid advertising designed to match the look, feel, and format of the surrounding editorial content",
+        "o": [
+          "Paid advertising designed to match the look, feel, and format of the surrounding editorial content",
+          "Advertising only in local villages",
+          "Traditional radio jingles",
+          "Outdoor billboards"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'House Journal' in internal Public Relations?",
+        "a": "An internal publication (newsletter/magazine) produced by an organization for its own employees and stakeholders",
+        "o": [
+          "An internal publication (newsletter/magazine) produced by an organization for its own employees and stakeholders",
+          "A real estate magazine",
+          "A daily national newspaper",
+          "A personal diary"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "3 May",
           "15 August",
           "26 January"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Misinformation' vs 'Disinformation'?",
+        "a": "Misinformation is false info shared unintentionally; Disinformation is false info created and spread deliberately to deceive",
+        "o": [
+          "Misinformation is false info shared unintentionally; Disinformation is false info created and spread deliberately to deceive",
+          "Both are always accidental",
+          "Disinformation is true news",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mojo' (MoJo) in modern digital journalism?",
+        "a": "Mobile Journalism (reporting, filming, editing, and publishing news using a smartphone)",
+        "o": [
+          "Mobile Journalism (reporting, filming, editing, and publishing news using a smartphone)",
+          "Morning Journalism",
+          "Motion Graphics",
+          "Modern Journal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Data Journalism'?",
+        "a": "Using large datasets, statistics, and visual charts/maps to uncover and tell compelling news stories",
+        "o": [
+          "Using large datasets, statistics, and visual charts/maps to uncover and tell compelling news stories",
+          "Repairing internet routers",
+          "Reporting only tech news",
+          "Writing short tweets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Algorithmic Bias' on social media news feeds?",
+        "a": "When platform algorithms disproportionately amplify polarizing or sensational content over balanced journalism",
+        "o": [
+          "When platform algorithms disproportionately amplify polarizing or sensational content over balanced journalism",
+          "Equal promotion of all posts",
+          "Manual newspaper editing",
+          "Fast internet speed"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Creative Commons' licensing?",
+        "a": "A system of public copyright licenses allowing creators to share their work legally for reuse under specific conditions",
+        "o": [
+          "A system of public copyright licenses allowing creators to share their work legally for reuse under specific conditions",
+          "Illegal piracy",
+          "Paid stock photos only",
+          "Government news only"
         ],
         "diff": "easy"
       }

@@ -56,6 +56,61 @@
           "Montesquieu"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who defined Politics as 'Who gets What, When, How'?",
+        "a": "Harold Lasswell",
+        "o": [
+          "Harold Lasswell",
+          "David Easton",
+          "Robert Dahl",
+          "Gabriel Almond"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which political thinker wrote 'Politics' and classified governments into Monarchy, Aristocracy, and Polity?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Plato",
+          "Cicero",
+          "Polybius"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Behavioural Revolution' in Political Science during the 1950s–60s?",
+        "a": "David Easton (and Charles Merriam)",
+        "o": [
+          "David Easton (and Charles Merriam)",
+          "Karl Marx",
+          "Thomas Hobbes",
+          "Jean Bodin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'A Grammar of Politics' (1925) and advocated Pluralist Sovereignty?",
+        "a": "Harold J. Laski",
+        "o": [
+          "Harold J. Laski",
+          "John Austin",
+          "A. V. Dicey",
+          "Ernest Barker"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Post-Behaviouralism' (1969, David Easton) summarized by?",
+        "a": "Relevance and Action (combining scientific methods with social values)",
+        "o": [
+          "Relevance and Action (combining scientific methods with social values)",
+          "Rejecting all data",
+          "Returning to monarchy",
+          "Studying only ancient texts"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Freedom from taxation"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Negative Liberty' as defined by Isaiah Berlin?",
+        "a": "Freedom from external interference or coercion by others/the state",
+        "o": [
+          "Freedom from external interference or coercion by others/the state",
+          "Right to free education",
+          "Duty to obey the king",
+          "Economic equality"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'On Liberty' (1859), defending individual freedom of thought and expression?",
+        "a": "John Stuart Mill",
+        "o": [
+          "John Stuart Mill",
+          "Jeremy Bentham",
+          "John Locke",
+          "Thomas Paine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Social Contract Theory' of the origin of the State?",
+        "a": "The State was created by a voluntary agreement among individuals to protect order and rights",
+        "o": [
+          "The State was created by a voluntary agreement among individuals to protect order and rights",
+          "The State was created by God directly",
+          "The State evolved from military conquest only",
+          "The State is a biological organism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who advocated 'Divine Right Theory' of kingship in 'Patriarcha'?",
+        "a": "Sir Robert Filmer",
+        "o": [
+          "Sir Robert Filmer",
+          "John Locke",
+          "Rousseau",
+          "Montesquieu"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Rule of Law' (popularized by A. V. Dicey)?",
+        "a": "Supremacy of law, equality before law, and absence of arbitrary power",
+        "o": [
+          "Supremacy of law, equality before law, and absence of arbitrary power",
+          "Rule by judges only",
+          "Rule by military decree",
+          "Rule by majority religion"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -170,6 +280,61 @@
           "Part V (The Union)"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Equality before Law'?",
+        "a": "Article 14",
+        "o": [
+          "Article 14",
+          "Article 17",
+          "Article 21",
+          "Article 25"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Protection of Life and Personal Liberty'?",
+        "a": "Article 21",
+        "o": [
+          "Article 21",
+          "Article 15",
+          "Article 19",
+          "Article 32"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the minimum age to contest Lok Sabha elections in India?",
+        "a": "25 years",
+        "o": [
+          "25 years",
+          "18 years",
+          "21 years",
+          "30 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the minimum age to become a member of the Rajya Sabha in India?",
+        "a": "30 years",
+        "o": [
+          "30 years",
+          "25 years",
+          "35 years",
+          "21 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the minimum age to become the President of India?",
+        "a": "35 years",
+        "o": [
+          "35 years",
+          "30 years",
+          "25 years",
+          "40 years"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -229,6 +394,61 @@
           "Article 324"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "From which country's constitution did India borrow the 'Parliamentary System of Government' and 'Single Citizenship'?",
+        "a": "United Kingdom (Britain)",
+        "o": [
+          "United Kingdom (Britain)",
+          "USA",
+          "Canada",
+          "Australia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "From which country's constitution did India borrow 'Fundamental Rights' and 'Judicial Review'?",
+        "a": "United States of America (USA)",
+        "o": [
+          "United States of America (USA)",
+          "UK",
+          "Ireland",
+          "USSR"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the 'Anti-Defection Law' (52nd Amendment, 1985)?",
+        "a": "Tenth Schedule",
+        "o": [
+          "Tenth Schedule",
+          "Eighth Schedule",
+          "Ninth Schedule",
+          "Eleventh Schedule"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution deals with 'National Emergency'?",
+        "a": "Article 352",
+        "o": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 368"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article deals with 'Financial Emergency' (never proclaimed in India so far)?",
+        "a": "Article 360",
+        "o": [
+          "Article 360",
+          "Article 352",
+          "Article 356",
+          "Article 280"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "73rd Amendment Act"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who presides over a Joint Sitting of both Houses of the Indian Parliament (Article 108)?",
+        "a": "Speaker of the Lok Sabha",
+        "o": [
+          "Speaker of the Lok Sabha",
+          "President of India",
+          "Vice-President of India",
+          "Prime Minister"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which House of the Indian Parliament is a permanent body that cannot be dissolved?",
+        "a": "Rajya Sabha",
+        "o": [
+          "Rajya Sabha",
+          "Lok Sabha",
+          "Vidhan Sabha",
+          "Gram Sabha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the head of the Union Council of Ministers in India?",
+        "a": "Prime Minister",
+        "o": [
+          "Prime Minister",
+          "President",
+          "Chief Justice",
+          "Cabinet Secretary"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for the 'Finance Commission'?",
+        "a": "Article 280",
+        "o": [
+          "Article 280",
+          "Article 324",
+          "Article 148",
+          "Article 315"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Constitutional Amendment Act is known as the 'Mini-Constitution' (1976)?",
+        "a": "42nd Amendment Act",
+        "o": [
+          "42nd Amendment Act",
+          "44th Amendment Act",
+          "73rd Amendment Act",
+          "86th Amendment Act"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -343,6 +618,61 @@
           "Certiorari"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who is the Supreme Commander of the Indian Armed Forces?",
+        "a": "President of India",
+        "o": [
+          "President of India",
+          "Prime Minister",
+          "Defence Minister",
+          "Chief of Defence Staff"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Money Bill' (Article 110) certified by?",
+        "a": "Speaker of the Lok Sabha",
+        "o": [
+          "Speaker of the Lok Sabha",
+          "Finance Minister",
+          "President of India",
+          "Chairman of Rajya Sabha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which writ is issued by a higher court to a public official compelling them to perform their legal duty?",
+        "a": "Mandamus",
+        "o": [
+          "Mandamus",
+          "Habeas Corpus",
+          "Prohibition",
+          "Quo Warranto"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the Comptroller and Auditor General (CAG) of India appointed by (Article 148)?",
+        "a": "President of India",
+        "o": [
+          "President of India",
+          "Prime Minister",
+          "Parliament",
+          "Supreme Court"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which body recruits officers for All-India Services like IAS and IPS?",
+        "a": "UPSC (Union Public Service Commission)",
+        "o": [
+          "UPSC (Union Public Service Commission)",
+          "SSC",
+          "NITI Aayog",
+          "Election Commission"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -402,6 +732,61 @@
           "Montesquieu"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian text by Manu is a famous Dharmashastra on law and social order?",
+        "a": "Manusmriti",
+        "o": [
+          "Manusmriti",
+          "Arthashastra",
+          "Mahabharata",
+          "Mudrarakshasa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Gitanjali' and criticized narrow aggressive nationalism in his lectures on 'Nationalism' (1917)?",
+        "a": "Rabindranath Tagore",
+        "o": [
+          "Rabindranath Tagore",
+          "Bankim Chandra Chattopadhyay",
+          "Aurobindo Ghosh",
+          "Bal Gangadhar Tilak"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of Indian Renaissance' and championed constitutional rights and press freedom?",
+        "a": "Raja Ram Mohan Roy",
+        "o": [
+          "Raja Ram Mohan Roy",
+          "Ishwar Chandra Vidyasagar",
+          "Swami Vivekananda",
+          "Dadabhai Naoroji"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who propounded the concept of 'Satyagraha' (truth-force / non-violent resistance)?",
+        "a": "Mahatma Gandhi",
+        "o": [
+          "Mahatma Gandhi",
+          "Subhas Chandra Bose",
+          "Bhagat Singh",
+          "M. N. Roy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Das Kapital' (1867), analyzing capitalist production and surplus value?",
+        "a": "Karl Marx",
+        "o": [
+          "Karl Marx",
+          "Friedrich Engels",
+          "Vladimir Lenin",
+          "Max Weber"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "John Stuart Mill"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Trusteeship' in Gandhian economic and political thought?",
+        "a": "The wealthy should act as trustees of their surplus wealth for the welfare of society",
+        "o": [
+          "The wealthy should act as trustees of their surplus wealth for the welfare of society",
+          "State nationalization of all farms",
+          "Abolishing all private savings",
+          "Rule by foreign corporations"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who advocated 'Spiritual Nationalism' and 'Passive Resistance' during the Swadeshi era?",
+        "a": "Sri Aurobindo (Aurobindo Ghosh)",
+        "o": [
+          "Sri Aurobindo (Aurobindo Ghosh)",
+          "M. N. Roy",
+          "B. R. Ambedkar",
+          "G. K. Gokhale"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Anarchy, State, and Utopia' (1974), defending the 'Minimal State' (Libertarianism)?",
+        "a": "Robert Nozick",
+        "o": [
+          "Robert Nozick",
+          "John Rawls",
+          "Karl Marx",
+          "Ronald Dworkin"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who coined the concept of 'Capabilities Approach' to justice and development?",
+        "a": "Amartya Sen (and Martha Nussbaum)",
+        "o": [
+          "Amartya Sen (and Martha Nussbaum)",
+          "John Rawls",
+          "Milton Friedman",
+          "Friedrich Hayek"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Origin of the Family, Private Property and the State' (1884)?",
+        "a": "Friedrich Engels",
+        "o": [
+          "Friedrich Engels",
+          "Karl Marx",
+          "Antonio Gramsci",
+          "Rosa Luxemburg"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "Private Investigation Law",
           "Parliamentary Inquiry List",
           "Police Information Log"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'Federalism' mean in political systems?",
+        "a": "Division of powers between a central (national) government and regional (state) governments",
+        "o": [
+          "Division of powers between a central (national) government and regional (state) governments",
+          "All power held by one city",
+          "Rule by a single dictator",
+          "No written laws"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Gram Sabha' in Panchayati Raj?",
+        "a": "The general assembly of all registered voters in a village Panchayat area",
+        "o": [
+          "The general assembly of all registered voters in a village Panchayat area",
+          "A committee of state ministers",
+          "The district court",
+          "A school board"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What percentage of seats are constitutionally reserved for women in Panchayati Raj institutions (73rd Amendment)?",
+        "a": "At least one-third (33%, raised to 50% in many states including West Bengal)",
+        "o": [
+          "At least one-third (33%, raised to 50% in many states including West Bengal)",
+          "10%",
+          "20%",
+          "75%"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coalition Government'?",
+        "a": "A government formed jointly by two or more political parties when no single party wins a clear majority",
+        "o": [
+          "A government formed jointly by two or more political parties when no single party wins a clear majority",
+          "A one-party dictatorship",
+          "President's rule",
+          "Military government"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NOTA' on Indian Electronic Voting Machines (EVMs)?",
+        "a": "None of the Above",
+        "o": [
+          "None of the Above",
+          "National Official Tax Agency",
+          "Notice of Total Assembly",
+          "New Option To Apply"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Nepal"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'NAM' stand for in International Relations?",
+        "a": "Non-Aligned Movement",
+        "o": [
+          "Non-Aligned Movement",
+          "North Atlantic Mission",
+          "National Asian Market",
+          "New Alliance Model"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Bandung Conference' (Afro-Asian Conference) held, laying the groundwork for NAM?",
+        "a": "1955",
+        "o": [
+          "1955",
+          "1945",
+          "1961",
+          "1971"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Where was the First Summit of the Non-Aligned Movement (NAM) held in 1961?",
+        "a": "Belgrade (Yugoslavia)",
+        "o": [
+          "Belgrade (Yugoslavia)",
+          "New Delhi",
+          "Cairo",
+          "Jakarta"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Balance of Power' in International Relations?",
+        "a": "A situation where military/political power is distributed so no single state can dominate others",
+        "o": [
+          "A situation where military/political power is distributed so no single state can dominate others",
+          "Equal GDP for all nations",
+          "Disbanding all armies",
+          "A UN trade tariff"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Twenty Years' Crisis' (1939), critiquing Interwar Idealism in International Relations?",
+        "a": "E. H. Carr",
+        "o": [
+          "E. H. Carr",
+          "Hans Morgenthau",
+          "Kenneth Waltz",
+          "John Mearsheimer"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Plato"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is a 'Bicameral Legislature'?",
+        "a": "A legislature consisting of two houses/chambers (e.g., Lok Sabha & Rajya Sabha)",
+        "o": [
+          "A legislature consisting of two houses/chambers (e.g., Lok Sabha & Rajya Sabha)",
+          "A legislature with only one house",
+          "A judicial bench of two judges",
+          "A two-party system"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which country has a 'Semi-Presidential System' (combining a directly elected President and a Prime Minister)?",
+        "a": "France",
+        "o": [
+          "France",
+          "United Kingdom",
+          "United States",
+          "Australia"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Judicial Review'?",
+        "a": "The power of courts to examine and strike down laws or executive actions that violate the Constitution",
+        "o": [
+          "The power of courts to examine and strike down laws or executive actions that violate the Constitution",
+          "Reviewing judges' salaries",
+          "Writing new laws in court",
+          "Conducting elections"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Proportional Representation' in electoral systems?",
+        "a": "Allocating legislative seats in proportion to the percentage of votes each party receives",
+        "o": [
+          "Allocating legislative seats in proportion to the percentage of votes each party receives",
+          "Winner-takes-all in every constituency",
+          "Appointing MPs by lottery",
+          "Indirect election by governors"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which political scientist wrote 'Polyarchy' (1971), analyzing modern pluralist democracy?",
+        "a": "Robert A. Dahl",
+        "o": [
+          "Robert A. Dahl",
+          "Giovanni Sartori",
+          "Samuel Huntington",
+          "Francis Fukuyama"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "24 October",
           "5 June",
           "26 January"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the headquarters of 'SAARC' (South Asian Association for Regional Cooperation) located?",
+        "a": "Kathmandu, Nepal",
+        "o": [
+          "Kathmandu, Nepal",
+          "New Delhi, India",
+          "Dhaka, Bangladesh",
+          "Colombo, Sri Lanka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'BRICS' originally stand for?",
+        "a": "Brazil, Russia, India, China, South Africa",
+        "o": [
+          "Brazil, Russia, India, China, South Africa",
+          "Britain, Russia, Italy, Canada, Spain",
+          "Bangladesh, Russia, India, China, Sri Lanka",
+          "Belgium, Romania, Ireland, Cyprus, Sweden"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is India's 'Look East' / 'Act East' Policy aimed at?",
+        "a": "Strengthening economic, strategic, and cultural ties with Southeast and East Asian nations (ASEAN)",
+        "o": [
+          "Strengthening economic, strategic, and cultural ties with Southeast and East Asian nations (ASEAN)",
+          "Building walls on eastern borders",
+          "Ending trade with Europe",
+          "Focusing only on Arctic research"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which UN agency is dedicated to Education, Science, and Culture (headquartered in Paris)?",
+        "a": "UNESCO",
+        "o": [
+          "UNESCO",
+          "WHO",
+          "UNICEF",
+          "ILO"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which UN agency focuses on global public health (headquartered in Geneva)?",
+        "a": "WHO (World Health Organization)",
+        "o": [
+          "WHO (World Health Organization)",
+          "UNESCO",
+          "FAO",
+          "IMF"
         ],
         "diff": "easy"
       }

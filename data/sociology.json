@@ -56,6 +56,61 @@
           "Georg Simmel"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who is known for applying Charles Darwin's evolutionary theory to society ('Social Darwinism' / 'Survival of the Fittest')?",
+        "a": "Herbert Spencer",
+        "o": [
+          "Herbert Spencer",
+          "Auguste Comte",
+          "Emile Durkheim",
+          "Karl Marx"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who distinguished between 'Gemeinschaft' (traditional community) and 'Gesellschaft' (modern industrial society)?",
+        "a": "Ferdinand Tonnies",
+        "o": [
+          "Ferdinand Tonnies",
+          "Charles Cooley",
+          "Max Weber",
+          "Georg Simmel"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Social Institution' in Sociology?",
+        "a": "An established, organized system of norms and roles meeting basic societal needs (e.g., Family, Education, Economy)",
+        "o": [
+          "An established, organized system of norms and roles meeting basic societal needs (e.g., Family, Education, Economy)",
+          "A concrete building only",
+          "A temporary crowd",
+          "A single person's habit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed 'Symbolic Interactionism' emphasizing the 'I' and the 'Me' in self-development?",
+        "a": "George Herbert Mead",
+        "o": [
+          "George Herbert Mead",
+          "Emile Durkheim",
+          "Talcott Parsons",
+          "Karl Marx"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who introduced 'Dramaturgy' (viewing social life as a stage with 'front stage' and 'back stage') in 'The Presentation of Self in Everyday Life'?",
+        "a": "Erving Goffman",
+        "o": [
+          "Erving Goffman",
+          "Harold Garfinkel",
+          "Herbert Blumer",
+          "C. Wright Mills"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Jean Piaget"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Cultural Relativism'?",
+        "a": "Understanding and evaluating a culture by its own internal standards rather than judging it by one's own",
+        "o": [
+          "Understanding and evaluating a culture by its own internal standards rather than judging it by one's own",
+          "Believing one's own culture is superior",
+          "Rejecting all cultures",
+          "Forcing one culture globally"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sanction' in Sociology?",
+        "a": "A reward (positive sanction) or punishment (negative sanction) used to enforce social norms",
+        "o": [
+          "A reward (positive sanction) or punishment (negative sanction) used to enforce social norms",
+          "Only a prison sentence",
+          "A religious festival",
+          "A census count"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Resocialization'?",
+        "a": "The process of discarding former behavior patterns and adopting new ones during a major life transition (e.g., military training)",
+        "o": [
+          "The process of discarding former behavior patterns and adopting new ones during a major life transition (e.g., military training)",
+          "Making friends online",
+          "Retiring from work",
+          "Going on vacation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Reference Group' (Robert K. Merton)?",
+        "a": "A group that individuals use as a standard for evaluating themselves and shaping their aspirations",
+        "o": [
+          "A group that individuals use as a standard for evaluating themselves and shaping their aspirations",
+          "A library book list",
+          "Only one's biological family",
+          "A random crowd at a station"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'In-group' vs 'Out-group' (William Graham Sumner)?",
+        "a": "In-group is a group one identifies with ('we'); Out-group is one viewed as different or rival ('they')",
+        "o": [
+          "In-group is a group one identifies with ('we'); Out-group is one viewed as different or rival ('they')",
+          "Indoor vs outdoor clubs",
+          "Rich vs poor only",
+          "Urban vs rural only"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Disagreement between two friends",
           "Unemployment",
           "A debate in parliament"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Joint Family' (Extended Family)?",
+        "a": "A family where multiple generations (grandparents, parents, uncles, cousins) live together sharing resources",
+        "o": [
+          "A family where multiple generations (grandparents, parents, uncles, cousins) live together sharing resources",
+          "Two friends sharing a flat",
+          "A married couple without children",
+          "A single parent household"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Monogamy'?",
+        "a": "A form of marriage in which an individual has only one spouse at a time",
+        "o": [
+          "A form of marriage in which an individual has only one spouse at a time",
+          "Having multiple husbands",
+          "Having multiple wives",
+          "Remaining unmarried"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peer Group'?",
+        "a": "A social group of people of roughly similar age, status, and shared interests (e.g., classmates)",
+        "o": [
+          "A social group of people of roughly similar age, status, and shared interests (e.g., classmates)",
+          "Parents and grandparents",
+          "Government officials",
+          "Teachers only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deviance' in Sociology?",
+        "a": "Behavior that violates the recognized social norms or expectations of a society",
+        "o": [
+          "Behavior that violates the recognized social norms or expectations of a society",
+          "Following all traditions",
+          "Getting high marks",
+          "Working in an office"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Assimilation'?",
+        "a": "The process by which a minority group gradually adopts the culture and identity of the dominant society",
+        "o": [
+          "The process by which a minority group gradually adopts the culture and identity of the dominant society",
+          "Total isolation of groups",
+          "Armed conflict",
+          "Strict segregation"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Radhakamal Mukerjee"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Caste and Race in India' (1932), listing six key features of the caste system?",
+        "a": "G. S. Ghurye",
+        "o": [
+          "G. S. Ghurye",
+          "M. N. Srinivas",
+          "A. R. Desai",
+          "Andre Beteille"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Westernization' as defined by M. N. Srinivas?",
+        "a": "Changes brought about in Indian society and culture as a result of over 150 years of British rule",
+        "o": [
+          "Changes brought about in Indian society and culture as a result of over 150 years of British rule",
+          "Moving to Western India",
+          "Studying geography",
+          "Abolishing agriculture"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who studied Sripuram village in Tamil Nadu in 'Caste, Class and Power' (1965)?",
+        "a": "Andre Beteille",
+        "o": [
+          "Andre Beteille",
+          "M. N. Srinivas",
+          "S. C. Dube",
+          "G. S. Ghurye"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Varna' vs 'Jati' in Indian society?",
+        "a": "Varna is the four-fold textual/ideal model; Jati refers to the thousands of localized, hereditary endogamous caste groups",
+        "o": [
+          "Varna is the four-fold textual/ideal model; Jati refers to the thousands of localized, hereditary endogamous caste groups",
+          "Varna is a village; Jati is a city",
+          "They are completely unrelated",
+          "Jati has only 4 groups"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who coined the terms 'Universalization' and 'Parochialization' in the study of Indian village culture?",
+        "a": "McKim Marriott",
+        "o": [
+          "McKim Marriott",
+          "Robert Redfield",
+          "Louis Dumont",
+          "M. N. Srinivas"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Talcott Parsons"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Matrilineal' descent (practiced traditionally among the Khasi and Garo tribes of Meghalaya and Nairs of Kerala)?",
+        "a": "Tracing kinship, lineage, and inheritance through the mother's line",
+        "o": [
+          "Tracing kinship, lineage, and inheritance through the mother's line",
+          "Tracing lineage through the father",
+          "Tracing lineage through the eldest brother only",
+          "No family lineage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Tribal India' and studied the impact of industrialization on Indian tribes (e.g., 'Sacred Complex of Gaya')?",
+        "a": "L. P. Vidyarthi",
+        "o": [
+          "L. P. Vidyarthi",
+          "Verrier Elwin",
+          "N. K. Bose",
+          "G. S. Ghurye"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which anthropologist advocated the 'National Park' / isolationist approach initially for protecting Indian tribes?",
+        "a": "Verrier Elwin",
+        "o": [
+          "Verrier Elwin",
+          "G. S. Ghurye",
+          "M. N. Srinivas",
+          "A. R. Desai"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Hypergamy' (Anuloma marriage) in traditional Indian kinship?",
+        "a": "Marriage of a woman to a man of higher social or caste status",
+        "o": [
+          "Marriage of a woman to a man of higher social or caste status",
+          "Marriage within the same village",
+          "Marriage of a woman to a lower status man",
+          "Divorce"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Secularization of Caste' (observed by D. L. Sheth and M. N. Srinivas)?",
+        "a": "Caste losing its ritual purity aspect while transforming into a political interest group/vote bank",
+        "o": [
+          "Caste losing its ritual purity aspect while transforming into a political interest group/vote bank",
+          "Abolition of all elections",
+          "Return to ancient rituals",
+          "Banning caste names"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "Total separation of village and city",
           "Demolition of villages",
           "Building highways only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dowry Prohibition Act' enacted in India in which year?",
+        "a": "1961",
+        "o": [
+          "1961",
+          "1950",
+          "1975",
+          "1986"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Demographic Transition' in India?",
+        "a": "The shift from high birth and death rates to low birth and death rates as society develops",
+        "o": [
+          "The shift from high birth and death rates to low birth and death rates as society develops",
+          "Changing state borders",
+          "Building metro rails",
+          "Switching languages"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Regionalism' in India?",
+        "a": "Strong attachment to one's own geographic/linguistic region, sometimes leading to demands for autonomy or separate statehood",
+        "o": [
+          "Strong attachment to one's own geographic/linguistic region, sometimes leading to demands for autonomy or separate statehood",
+          "Studying world maps",
+          "International tourism",
+          "National unity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Untouchability' legally recognized as in India (Protection of Civil Rights Act, 1955)?",
+        "a": "A punishable criminal offence",
+        "o": [
+          "A punishable criminal offence",
+          "A personal choice",
+          "A protected custom",
+          "A state tax"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which sociologist is known for studying 'Dalit Feminism' and writing 'Writing Caste/Writing Gender'?",
+        "a": "Sharmila Rege",
+        "o": [
+          "Sharmila Rege",
+          "Irawati Karve",
+          "Veena Das",
+          "Leela Dube"
         ],
         "diff": "medium"
       }
@@ -402,6 +732,61 @@
           "Biological evolution"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Emile Durkheim's 'The Elementary Forms of Religious Life' (1912), religion is based on the distinction between:",
+        "a": "The Sacred and the Profane",
+        "o": [
+          "The Sacred and the Profane",
+          "Good and Evil",
+          "Rich and Poor",
+          "Science and Magic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ideal Type' in Max Weber's sociological methodology?",
+        "a": "An analytical mental construct highlighting essential features of a social phenomenon for comparison",
+        "o": [
+          "An analytical mental construct highlighting essential features of a social phenomenon for comparison",
+          "A morally perfect person",
+          "A statistical average",
+          "A religious ideal"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Karl Marx's theory, what is 'Class Consciousness'?",
+        "a": "Awareness among workers (Proletariat) of their shared exploitation and collective class interests",
+        "o": [
+          "Awareness among workers (Proletariat) of their shared exploitation and collective class interests",
+          "Studying in a classroom",
+          "Personal ambition",
+          "Respecting employers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anomie' according to Emile Durkheim?",
+        "a": "A state of normlessness or weak moral regulation in society",
+        "o": [
+          "A state of normlessness or weak moral regulation in society",
+          "Excessive wealth",
+          "Strong community bonds",
+          "Religious devotion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded 'Ethnomethodology' (studying the everyday methods people use to make sense of their social world)?",
+        "a": "Harold Garfinkel",
+        "o": [
+          "Harold Garfinkel",
+          "Erving Goffman",
+          "Alfred Schutz",
+          "George Herbert Mead"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Jeffrey Alexander"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Karl Marx's theory, what is the 'Base' (Infrastructure) and 'Superstructure'?",
+        "a": "Base is the economic mode of production; Superstructure is law, politics, religion, and culture built upon it",
+        "o": [
+          "Base is the economic mode of production; Superstructure is law, politics, religion, and culture built upon it",
+          "Base is religion; Superstructure is factories",
+          "Base is government; Superstructure is family",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Altruistic Suicide' in Emile Durkheim's typology?",
+        "a": "Suicide resulting from excessive social integration where an individual sacrifices themselves for the group",
+        "o": [
+          "Suicide resulting from excessive social integration where an individual sacrifices themselves for the group",
+          "Suicide due to loneliness",
+          "Suicide due to economic crash",
+          "Suicide due to strict imprisonment"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Iron Cage of Rationality' (Max Weber)?",
+        "a": "The trapping of modern individuals in rigid, impersonal bureaucratic efficiency and calculation",
+        "o": [
+          "The trapping of modern individuals in rigid, impersonal bureaucratic efficiency and calculation",
+          "A prison cell",
+          "Industrial iron factories",
+          "A military fortress"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Social Theory and Social Structure' (1949) and developed 'Middle-Range Theory'?",
+        "a": "Robert K. Merton",
+        "o": [
+          "Robert K. Merton",
+          "Talcott Parsons",
+          "C. Wright Mills",
+          "Ralf Dahrendorf"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the key Conflict Theorist who argued that authority (not just property) is the root of class conflict?",
+        "a": "Ralf Dahrendorf",
+        "o": [
+          "Ralf Dahrendorf",
+          "Emile Durkheim",
+          "Talcott Parsons",
+          "Auguste Comte"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "Biological anatomy only",
           "Genetic chromosomes",
           "Age group"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Upward Social Mobility'?",
+        "a": "Moving to a higher socioeconomic position (e.g., through education or career advancement)",
+        "o": [
+          "Moving to a higher socioeconomic position (e.g., through education or career advancement)",
+          "Moving to a hill station",
+          "Losing one's job",
+          "Staying in the same occupation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Feminism' in Sociology?",
+        "a": "A movement and perspective advocating social, political, and economic equality of the sexes",
+        "o": [
+          "A movement and perspective advocating social, political, and economic equality of the sexes",
+          "Hatred of men",
+          "Ignoring women's issues",
+          "Promoting patriarchy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Inequality'?",
+        "a": "Unequal distribution of wealth, opportunities, rights, and privileges among individuals or groups in society",
+        "o": [
+          "Unequal distribution of wealth, opportunities, rights, and privileges among individuals or groups in society",
+          "People having different hobbies",
+          "Different heights and weights",
+          "Natural weather differences"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Welfare State'?",
+        "a": "A state that actively protects and promotes the economic and social well-being of its citizens (healthcare, education, pensions)",
+        "o": [
+          "A state that actively protects and promotes the economic and social well-being of its citizens (healthcare, education, pensions)",
+          "A state with zero taxes",
+          "A military state",
+          "A state run by private companies"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Civil Society'?",
+        "a": "The sphere of voluntary organizations, NGOs, unions, and citizen groups operating independently of the state and market",
+        "o": [
+          "The sphere of voluntary organizations, NGOs, unions, and citizen groups operating independently of the state and market",
+          "Government ministries",
+          "The police force",
+          "Private stock exchanges"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Dividing a survey into three pages"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is a 'Case Study' in Social Research?",
+        "a": "An in-depth, comprehensive investigation of a single individual, group, community, or event",
+        "o": [
+          "An in-depth, comprehensive investigation of a single individual, group, community, or event",
+          "A nationwide survey of 1 million people",
+          "A quick 2-minute poll",
+          "A lab experiment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stratified Random Sampling'?",
+        "a": "Dividing the population into homogeneous subgroups (strata like gender/age) and randomly sampling from each",
+        "o": [
+          "Dividing the population into homogeneous subgroups (strata like gender/age) and randomly sampling from each",
+          "Picking whoever walks by",
+          "Sampling only one stratum",
+          "Interviewing only leaders"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Research Design'?",
+        "a": "The overall blueprint or logical plan for collecting, measuring, and analyzing data to answer a research question",
+        "o": [
+          "The overall blueprint or logical plan for collecting, measuring, and analyzing data to answer a research question",
+          "Designing the book cover",
+          "Typing the bibliography",
+          "Printing survey forms"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the difference between an 'Independent Variable' and a 'Dependent Variable'?",
+        "a": "Independent variable is the presumed cause; Dependent variable is the presumed effect being measured",
+        "o": [
+          "Independent variable is the presumed cause; Dependent variable is the presumed effect being measured",
+          "Dependent variable causes the independent variable",
+          "Both are always constant",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Content Analysis' in sociological research?",
+        "a": "Systematic analysis of the content of written, spoken, or visual communications (newspapers, films, social media)",
+        "o": [
+          "Systematic analysis of the content of written, spoken, or visual communications (newspapers, films, social media)",
+          "Checking table of contents",
+          "Counting pages in a book",
+          "Interviewing respondents"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Publishing real names without permission"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which measure of central tendency is the most frequently occurring value in a dataset?",
+        "a": "Mode",
+        "o": [
+          "Mode",
+          "Mean",
+          "Median",
+          "Range"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Pilot Study' in social research?",
+        "a": "A small-scale preliminary trial run to test the questionnaire and methodology before the full study",
+        "o": [
+          "A small-scale preliminary trial run to test the questionnaire and methodology before the full study",
+          "A study of airplane pilots",
+          "The final published report",
+          "A historical archive"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Objectivity' in Social Research?",
+        "a": "Minimizing personal bias, prejudices, and value judgments so findings reflect empirical reality",
+        "o": [
+          "Minimizing personal bias, prejudices, and value judgments so findings reflect empirical reality",
+          "Using only personal feelings",
+          "Supporting a political party",
+          "Ignoring contrary evidence"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Focus Group Discussion (FGD)'?",
+        "a": "A guided group interview (typically 6–12 participants) exploring shared attitudes and perceptions on a topic",
+        "o": [
+          "A guided group interview (typically 6–12 participants) exploring shared attitudes and perceptions on a topic",
+          "A solo written exam",
+          "A public rally",
+          "A census count"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Null Hypothesis ($H_0$)'?",
+        "a": "A statistical hypothesis stating that there is no significant relationship or difference between the variables studied",
+        "o": [
+          "A statistical hypothesis stating that there is no significant relationship or difference between the variables studied",
+          "A hypothesis with zero data",
+          "A proven law",
+          "An invalid survey"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -689,6 +1294,61 @@
           "Translating scriptures"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Urban Poverty' often visibly associated with in developing megacities?",
+        "a": "Slums / informal settlements with inadequate housing, sanitation, and basic services",
+        "o": [
+          "Slums / informal settlements with inadequate housing, sanitation, and basic services",
+          "Luxury malls",
+          "Large farmlands",
+          "Airports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cyberbullying'?",
+        "a": "Harassment, intimidation, or humiliation of individuals using digital platforms and social media",
+        "o": [
+          "Harassment, intimidation, or humiliation of individuals using digital platforms and social media",
+          "Fixing computer viruses",
+          "Online shopping",
+          "Learning coding"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aging Population' (Gerontology in Sociology)?",
+        "a": "An increasing proportion of elderly citizens (60+ years) in a country's population due to higher life expectancy",
+        "o": [
+          "An increasing proportion of elderly citizens (60+ years) in a country's population due to higher life expectancy",
+          "Building more schools",
+          "High birth rates",
+          "Youth migration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sustainable Community Development'?",
+        "a": "Improving community well-being economically and socially while protecting local ecology for future generations",
+        "o": [
+          "Improving community well-being economically and socially while protecting local ecology for future generations",
+          "Rapid deforestation",
+          "Short-term profit only",
+          "Ignoring local residents"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Media Echo Chamber'?",
+        "a": "An online environment where users only encounter opinions and information that reinforce their existing beliefs",
+        "o": [
+          "An online environment where users only encounter opinions and information that reinforce their existing beliefs",
+          "A music recording studio",
+          "A fast Wi-Fi router",
+          "A video conferencing app"
+        ],
+        "diff": "easy"
       }
     ]
   }

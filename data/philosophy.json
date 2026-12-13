@@ -56,6 +56,61 @@
           "Vedanta"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Indian Philosophy, how many 'Astika' (orthodox) and 'Nastika' (heterodox) schools are traditionally classified?",
+        "a": "6 Astika and 3 Nastika (Charvaka, Buddhism, Jainism)",
+        "o": [
+          "6 Astika and 3 Nastika (Charvaka, Buddhism, Jainism)",
+          "3 Astika and 6 Nastika",
+          "4 Astika and 4 Nastika",
+          "5 Astika and 2 Nastika"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Pramana' accepted by the Charvaka school of Indian philosophy?",
+        "a": "Pratyaksha (Direct Perception) only",
+        "o": [
+          "Pratyaksha (Direct Perception) only",
+          "Anumana (Inference)",
+          "Shabda (Testimony)",
+          "Upamana (Comparison)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which branch of philosophy studies the principles of valid reasoning and inference?",
+        "a": "Logic",
+        "o": [
+          "Logic",
+          "Aesthetics",
+          "Metaphysics",
+          "Political Philosophy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Buddhism, what does 'Anatmavada' (Anatta) mean?",
+        "a": "The doctrine of No-Self (denial of a permanent, unchanging soul)",
+        "o": [
+          "The doctrine of No-Self (denial of a permanent, unchanging soul)",
+          "Eternal soul",
+          "Creator God",
+          "Materialism"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Jainism, what are the two fundamental categories of reality?",
+        "a": "Jiva (conscious soul) and Ajiva (non-conscious matter/space/time)",
+        "o": [
+          "Jiva (conscious soul) and Ajiva (non-conscious matter/space/time)",
+          "Purusha and Prakriti",
+          "Brahman and Maya",
+          "Mind and Body"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Vaisheshika"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which pre-Socratic Greek philosopher argued that 'Change is an illusion' and Being is one and unchanging?",
+        "a": "Parmenides",
+        "o": [
+          "Parmenides",
+          "Heraclitus",
+          "Thales",
+          "Anaximenes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the ancient Greek 'Atomic Theory' (everything is made of indivisible atoms and void)?",
+        "a": "Democritus (and Leucippus)",
+        "o": [
+          "Democritus (and Leucippus)",
+          "Socrates",
+          "Plato",
+          "Pythagoras"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are Aristotle's 'Four Causes' explaining why a thing exists?",
+        "a": "Material, Formal, Efficient, and Final Cause",
+        "o": [
+          "Material, Formal, Efficient, and Final Cause",
+          "Physical, Mental, Spiritual, Social",
+          "Past, Present, Future, Eternal",
+          "Earth, Water, Air, Fire"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Academy' in Athens, the first institution of higher learning in the Western world?",
+        "a": "Plato",
+        "o": [
+          "Plato",
+          "Aristotle",
+          "Socrates",
+          "Epicurus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Lyceum' in Athens?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Plato",
+          "Zeno",
+          "Thales"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "I see, therefore I know",
           "Knowledge is power",
           "Everything changes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Axiology' in Philosophy?",
+        "a": "The philosophical study of value (including both Ethics and Aesthetics)",
+        "o": [
+          "The philosophical study of value (including both Ethics and Aesthetics)",
+          "The study of atoms",
+          "The study of language",
+          "The study of logic"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Solipsism'?",
+        "a": "The philosophical idea that only one's own mind is sure to exist",
+        "o": [
+          "The philosophical idea that only one's own mind is sure to exist",
+          "Belief in solar energy",
+          "Belief in social harmony",
+          "Worship of nature"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Materialism' in Metaphysics?",
+        "a": "The view that matter is the fundamental substance in nature and all phenomena are material",
+        "o": [
+          "The view that matter is the fundamental substance in nature and all phenomena are material",
+          "Loving shopping",
+          "Belief that only ideas exist",
+          "Belief in spirits"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Idealism' in Metaphysics?",
+        "a": "The view that reality is fundamentally mental, spiritual, or mind-dependent",
+        "o": [
+          "The view that reality is fundamentally mental, spiritual, or mind-dependent",
+          "Being overly optimistic",
+          "Only physical matter is real",
+          "Rejecting all knowledge"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous dialogue 'Apology', recording Socrates' defense speech at his trial?",
+        "a": "Plato",
+        "o": [
+          "Plato",
+          "Aristotle",
+          "Xenophon only",
+          "Homer"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Friedrich Nietzsche"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is Rene Descartes' 'Method of Doubt' (Cartesian Doubt)?",
+        "a": "Systematically doubting every belief that can possibly be doubted to find an indubitable foundation",
+        "o": [
+          "Systematically doubting every belief that can possibly be doubted to find an indubitable foundation",
+          "Doubting nothing",
+          "Rejecting mathematics",
+          "Trusting only the senses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Primary Qualities' vs 'Secondary Qualities' according to John Locke?",
+        "a": "Primary (shape, size, motion) exist in objects; Secondary (color, taste, smell) are produced in our minds",
+        "o": [
+          "Primary (shape, size, motion) exist in objects; Secondary (color, taste, smell) are produced in our minds",
+          "Primary are colors; Secondary are shapes",
+          "Both exist only in dreams",
+          "Locke rejected qualities"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is David Hume's 'Fork' (two kinds of knowledge)?",
+        "a": "Relations of Ideas (a priori/analytic) and Matters of Fact (a posteriori/empirical)",
+        "o": [
+          "Relations of Ideas (a priori/analytic) and Matters of Fact (a posteriori/empirical)",
+          "Mind and Body",
+          "Good and Evil",
+          "Faith and Reason"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are 'Analytic' vs 'Synthetic' propositions in Immanuel Kant's philosophy?",
+        "a": "Analytic: predicate is contained in subject (e.g., all bachelors are unmarried); Synthetic: adds new information",
+        "o": [
+          "Analytic: predicate is contained in subject (e.g., all bachelors are unmarried); Synthetic: adds new information",
+          "Analytic is false; Synthetic is true",
+          "Synthetic is always mathematical",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is Kant's distinction between 'Phenomena' and 'Noumena'?",
+        "a": "Phenomena are things as they appear to us; Noumena are things-in-themselves beyond sensory experience",
+        "o": [
+          "Phenomena are things as they appear to us; Noumena are things-in-themselves beyond sensory experience",
+          "Phenomena are dreams; Noumena are numbers",
+          "Both are identical",
+          "Noumena are physical objects"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Rene Descartes"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is Leibniz's 'Principle of Pre-established Harmony'?",
+        "a": "God synchronized all windowless monads from creation so mind and body appear to interact",
+        "o": [
+          "God synchronized all windowless monads from creation so mind and body appear to interact",
+          "Social harmony in cities",
+          "Musical tuning",
+          "Political treaties"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is Spinoza's 'Monism'?",
+        "a": "There is only one infinite substance — God or Nature (Deus sive Natura)",
+        "o": [
+          "There is only one infinite substance — God or Nature (Deus sive Natura)",
+          "There are two substances",
+          "There are infinite monads",
+          "Nothing exists"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Meditations on First Philosophy' (1641)?",
+        "a": "Rene Descartes",
+        "o": [
+          "Rene Descartes",
+          "John Locke",
+          "David Hume",
+          "Immanuel Kant"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'A Treatise of Human Nature' (1739)?",
+        "a": "David Hume",
+        "o": [
+          "David Hume",
+          "George Berkeley",
+          "John Locke",
+          "Thomas Hobbes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'A Priori' knowledge?",
+        "a": "Knowledge independent of sensory experience (e.g., 2 + 2 = 4)",
+        "o": [
+          "Knowledge independent of sensory experience (e.g., 2 + 2 = 4)",
+          "Knowledge gained only through experiments",
+          "Historical facts",
+          "Personal opinions"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "David Hume",
           "George Berkeley",
           "Francis Bacon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'A Posteriori' knowledge?",
+        "a": "Knowledge dependent on sensory experience and observation",
+        "o": [
+          "Knowledge dependent on sensory experience and observation",
+          "Pure mathematical axioms",
+          "Innate ideas",
+          "Logical tautologies"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pragmatism' (associated with William James and John Dewey)?",
+        "a": "The view that the truth or meaning of an idea is tested by its practical consequences and usefulness",
+        "o": [
+          "The view that the truth or meaning of an idea is tested by its practical consequences and usefulness",
+          "Rejecting all action",
+          "Pure abstract speculation",
+          "Strict dogmatism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Phenomenology' (founded by Edmund Husserl)?",
+        "a": "The philosophical study of the structures of conscious experience from the first-person point of view",
+        "o": [
+          "The philosophical study of the structures of conscious experience from the first-person point of view",
+          "The study of weather phenomena",
+          "Behavioural psychology",
+          "Computer science"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Tractatus Logico-Philosophicus' (1921)?",
+        "a": "Ludwig Wittgenstein",
+        "o": [
+          "Ludwig Wittgenstein",
+          "Bertrand Russell",
+          "G. E. Moore",
+          "Karl Popper"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is Karl Popper's criterion for distinguishing science from non-science?",
+        "a": "Falsifiability (a scientific theory must be testable and potentially refutable)",
+        "o": [
+          "Falsifiability (a scientific theory must be testable and potentially refutable)",
+          "Popularity",
+          "Unprovable faith",
+          "Ancient origin"
         ],
         "diff": "medium"
       }
@@ -402,6 +732,61 @@
           "Post Hoc"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Aristotelian Logic, what is the 'Middle Term' (M) in a syllogism?",
+        "a": "The term that appears in both premises to connect the major and minor terms, but never in the conclusion",
+        "o": [
+          "The term that appears in both premises to connect the major and minor terms, but never in the conclusion",
+          "The subject of the conclusion",
+          "The predicate of the conclusion",
+          "The verb 'is'"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Symbolic Logic, what is the truth value of a Disjunction (p v q) when both p and q are False?",
+        "a": "False",
+        "o": [
+          "False",
+          "True",
+          "Uncertain",
+          "Tautology"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Modus Tollens' in deductive logic?",
+        "a": "If p then q; not q; therefore not p",
+        "o": [
+          "If p then q; not q; therefore not p",
+          "If p then q; p; therefore q",
+          "p and q; therefore p",
+          "If p then q; q; therefore p"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Self-Contradiction' in Symbolic Logic?",
+        "a": "A statement form that is False under every possible truth-value assignment (e.g., p • ~p)",
+        "o": [
+          "A statement form that is False under every possible truth-value assignment (e.g., p • ~p)",
+          "A statement that is always True",
+          "A valid argument",
+          "An inductive generalization"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'De Morgan's Law' in Symbolic Logic?",
+        "a": "~(p • q) ≡ (~p v ~q) and ~(p v q) ≡ (~p • ~q)",
+        "o": [
+          "~(p • q) ≡ (~p v ~q) and ~(p v q) ≡ (~p • ~q)",
+          "p ⊃ q ≡ q ⊃ p",
+          "p • q ≡ p v q",
+          "~~p ≡ ~p"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "An invalid syllogism"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Aristotelian Logic, what type of proposition is 'No reptiles are mammals'?",
+        "a": "Universal Negative (E)",
+        "o": [
+          "Universal Negative (E)",
+          "Universal Affirmative (A)",
+          "Particular Affirmative (I)",
+          "Particular Negative (O)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What type of proposition is 'Some students are athletes'?",
+        "a": "Particular Affirmative (I)",
+        "o": [
+          "Particular Affirmative (I)",
+          "Universal Affirmative (A)",
+          "Universal Negative (E)",
+          "Particular Negative (O)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Fallacy of Undistributed Middle'?",
+        "a": "A formal syllogistic fallacy where the middle term is not distributed in either premise",
+        "o": [
+          "A formal syllogistic fallacy where the middle term is not distributed in either premise",
+          "Attacking the person",
+          "Appealing to emotion",
+          "Hasty generalization"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the 'Post Hoc Ergo Propter Hoc' fallacy?",
+        "a": "Assuming that because event B followed event A, A must have caused B",
+        "o": [
+          "Assuming that because event B followed event A, A must have caused B",
+          "Attacking the speaker",
+          "Using circular logic",
+          "Drawing a false dilemma"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Begging the Question' (Petitio Principii)?",
+        "a": "Circular reasoning where the conclusion is already assumed within the premises",
+        "o": [
+          "Circular reasoning where the conclusion is already assumed within the premises",
+          "Asking too many questions",
+          "Ignoring the question",
+          "Appealing to popularity"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "An argument with true premises only",
           "An argument everyone agrees with",
           "A long persuasive speech"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Ad Populum' (Bandwagon) fallacy?",
+        "a": "Claiming something is true or right simply because many people believe it",
+        "o": [
+          "Claiming something is true or right simply because many people believe it",
+          "Appealing to an expert",
+          "Attacking a person",
+          "Using statistics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'False Dilemma' (Either-Or Fallacy)?",
+        "a": "Presenting only two extreme options when other reasonable alternatives exist",
+        "o": [
+          "Presenting only two extreme options when other reasonable alternatives exist",
+          "Having too many choices",
+          "Making a valid deduction",
+          "Asking a neutral question"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hasty Generalization'?",
+        "a": "Drawing a broad conclusion about a whole group based on a very small or unrepresentative sample",
+        "o": [
+          "Drawing a broad conclusion about a whole group based on a very small or unrepresentative sample",
+          "Studying a large census",
+          "Using deductive proof",
+          "Checking facts carefully"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Sound' deductive argument?",
+        "a": "An argument that is both logically valid AND has all true premises",
+        "o": [
+          "An argument that is both logically valid AND has all true premises",
+          "Any loud speech",
+          "A valid argument with false premises",
+          "An argument with true premises that is invalid"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Nyaya logic, what is 'Hetvabhasa'?",
+        "a": "A fallacy of inference (a defective or pseudo-reason)",
+        "o": [
+          "A fallacy of inference (a defective or pseudo-reason)",
+          "A valid perception",
+          "A sacred scripture",
+          "A poetic metaphor"
         ],
         "diff": "medium"
       }
@@ -575,6 +1070,61 @@
           "Following rituals blindly"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Deontological Ethics' (Immanuel Kant)?",
+        "a": "Duty-based ethics where actions are intrinsically right or wrong regardless of their consequences",
+        "o": [
+          "Duty-based ethics where actions are intrinsically right or wrong regardless of their consequences",
+          "Outcome-based ethics",
+          "Pleasure-seeking ethics",
+          "Relativist ethics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Virtue Ethics' (Aristotle) primarily focused on?",
+        "a": "Developing moral character and virtues (like courage, temperance, wisdom) rather than just rules",
+        "o": [
+          "Developing moral character and virtues (like courage, temperance, wisdom) rather than just rules",
+          "Calculating pleasure units",
+          "Obeying state laws blindly",
+          "Maximizing wealth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ethical Egoism'?",
+        "a": "The normative view that individuals ought to act exclusively in their own self-interest",
+        "o": [
+          "The normative view that individuals ought to act exclusively in their own self-interest",
+          "Acting selflessly for others",
+          "Following universal duty",
+          "Protecting nature"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Moral Relativism'?",
+        "a": "The view that moral judgments are not universally absolute, but relative to specific cultures or individuals",
+        "o": [
+          "The view that moral judgments are not universally absolute, but relative to specific cultures or individuals",
+          "One universal moral law for all",
+          "Rejecting all human society",
+          "Scientific determinism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Immanuel Kant's 'Humanity Formula' of the Categorical Imperative, how must we treat human beings?",
+        "a": "Always as an end in themselves, never merely as a means to an end",
+        "o": [
+          "Always as an end in themselves, never merely as a means to an end",
+          "As tools for utility",
+          "According to their wealth",
+          "Based on social status"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "Kanada"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Capital Punishment' (Death Penalty) debated under in Applied Ethics?",
+        "a": "Social and Legal Ethics (Retributive vs Reformative Justice)",
+        "o": [
+          "Social and Legal Ethics (Retributive vs Reformative Justice)",
+          "Aesthetics",
+          "Epistemology",
+          "Symbolic Logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Retributive Theory of Punishment'?",
+        "a": "Punishment is justified because the offender deserves to pay proportionally for the wrong committed ('an eye for an eye')",
+        "o": [
+          "Punishment is justified because the offender deserves to pay proportionally for the wrong committed ('an eye for an eye')",
+          "Punishing only to scare others",
+          "Rehabilitating the criminal",
+          "Forgiving all crimes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Reformative Theory of Punishment'?",
+        "a": "Punishment should aim to educate, rehabilitate, and reintegrate the offender into society",
+        "o": [
+          "Punishment should aim to educate, rehabilitate, and reintegrate the offender into society",
+          "Revenge against the criminal",
+          "Permanent exile",
+          "Harsh public torture"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deep Ecology' (coined by Arne Naess)?",
+        "a": "An environmental philosophy recognizing the intrinsic worth of all living beings regardless of their usefulness to humans",
+        "o": [
+          "An environmental philosophy recognizing the intrinsic worth of all living beings regardless of their usefulness to humans",
+          "Mining deep underground",
+          "Studying only ocean trenches",
+          "Human-centered resource use"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Anthropocentrism' in Environmental Ethics?",
+        "a": "The human-centered view that nature has value primarily because it serves human needs",
+        "o": [
+          "The human-centered view that nature has value primarily because it serves human needs",
+          "Animal-centered ethics",
+          "Plant-centered ethics",
+          "Ecosystem-centered ethics"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -689,6 +1294,61 @@
           "Only science is real"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Empathy' in moral life?",
+        "a": "The ability to understand and share the feelings and perspective of another person",
+        "o": [
+          "The ability to understand and share the feelings and perspective of another person",
+          "Feeling superior to others",
+          "Ignoring others' pain",
+          "Strict legal punishment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Secular Ethics'?",
+        "a": "A framework of morality based on human reason, empathy, and universal well-being rather than religious dogma",
+        "o": [
+          "A framework of morality based on human reason, empathy, and universal well-being rather than religious dogma",
+          "Rejecting all morality",
+          "Following one sect's rules",
+          "Political campaigning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'AI Ethics' concerned with?",
+        "a": "Ensuring artificial intelligence is fair, transparent, safe, unbiased, and respects human privacy",
+        "o": [
+          "Ensuring artificial intelligence is fair, transparent, safe, unbiased, and respects human privacy",
+          "Building faster microchips",
+          "Writing video games",
+          "Selling smartphones"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Whistleblowing' in Professional Ethics?",
+        "a": "Exposing illegal, unethical, or dangerous practices within an organization for the public good",
+        "o": [
+          "Exposing illegal, unethical, or dangerous practices within an organization for the public good",
+          "Refereeing a football match",
+          "Spreading office gossip",
+          "Advertising a product"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stoicism' (ancient philosophy of Marcus Aurelius and Epictetus)?",
+        "a": "Cultivating inner virtue, calm resilience, and focusing only on what is within our control",
+        "o": [
+          "Cultivating inner virtue, calm resilience, and focusing only on what is within our control",
+          "Pursuing maximum physical pleasure",
+          "Doubting everything",
+          "Living in total luxury"
+        ],
+        "diff": "easy"
       }
     ]
   }

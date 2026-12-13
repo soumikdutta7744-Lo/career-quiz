@@ -56,6 +56,61 @@
           "Realism"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous educational classic 'Emile' (1762) advocating natural, child-centered education?",
+        "a": "Jean-Jacques Rousseau",
+        "o": [
+          "Jean-Jacques Rousseau",
+          "John Locke",
+          "John Dewey",
+          "Johann Pestalozzi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Democracy and Education' (1916)?",
+        "a": "John Dewey",
+        "o": [
+          "John Dewey",
+          "Plato",
+          "Maria Montessori",
+          "Friedrich Froebel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the 'Kindergarten' (Garden of Children) system of early childhood education?",
+        "a": "Friedrich Froebel",
+        "o": [
+          "Friedrich Froebel",
+          "Maria Montessori",
+          "Jean Piaget",
+          "Rousseau"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who developed the 'Montessori Method' emphasizing self-directed activity and prepared sensory environments?",
+        "a": "Dr. Maria Montessori",
+        "o": [
+          "Dr. Maria Montessori",
+          "Friedrich Froebel",
+          "John Dewey",
+          "Lev Vygotsky"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Realism' in Philosophy of Education (Aristotle, John Locke)?",
+        "a": "Education should prepare students for the real physical world through scientific observation and practical knowledge",
+        "o": [
+          "Education should prepare students for the real physical world through scientific observation and practical knowledge",
+          "Only spiritual meditation matters",
+          "Rejecting all science",
+          "Learning only myths"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -113,6 +168,61 @@
           "Materialism"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Non-Formal Education'?",
+        "a": "Organized, flexible educational activity outside the formal school system (e.g., adult literacy, open universities, skill workshops)",
+        "o": [
+          "Organized, flexible educational activity outside the formal school system (e.g., adult literacy, open universities, skill workshops)",
+          "Studying in a regular college",
+          "Learning to walk as a baby",
+          "Watching random TV"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Hidden Curriculum' in schools?",
+        "a": "Unwritten, unofficial lessons, values, and social norms students learn through school culture and routines",
+        "o": [
+          "Unwritten, unofficial lessons, values, and social norms students learn through school culture and routines",
+          "Secret exam papers",
+          "Extra math chapters",
+          "Online homework"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed 'Integral Education' (harmonious development of physical, vital, mental, psychic, and spiritual faculties)?",
+        "a": "Sri Aurobindo",
+        "o": [
+          "Sri Aurobindo",
+          "Mahatma Gandhi",
+          "Swami Vivekananda",
+          "Ishwar Chandra Vidyasagar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Child-Centered Education'?",
+        "a": "An approach where the learner's interests, needs, abilities, and active participation are at the center of teaching",
+        "o": [
+          "An approach where the learner's interests, needs, abilities, and active participation are at the center of teaching",
+          "Strict teacher-only lecturing",
+          "Rote memorization",
+          "Corporal punishment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aims of Education: Individual vs Social'?",
+        "a": "Individual aim focuses on personal self-development; Social aim focuses on citizenship and societal welfare",
+        "o": [
+          "Individual aim focuses on personal self-development; Social aim focuses on citizenship and societal welfare",
+          "Both mean the exact same thing",
+          "Individual aim bans schools",
+          "Social aim ignores students"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -168,6 +278,61 @@
           "Universal Grading Council",
           "Union Graduate Committee",
           "United Governance Center"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Mid-Day Meal Scheme' (now PM POSHAN) aimed at?",
+        "a": "Improving nutritional status of school children and boosting enrollment and attendance",
+        "o": [
+          "Improving nutritional status of school children and boosting enrollment and attendance",
+          "Providing free laptops",
+          "Building university hostels",
+          "Training teachers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'FLN' stand for in NEP 2020 (NIPUN Bharat Mission)?",
+        "a": "Foundational Literacy and Numeracy",
+        "o": [
+          "Foundational Literacy and Numeracy",
+          "Foreign Language Network",
+          "First Level National Exam",
+          "Free Learning Notes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Distance Education' (e.g., IGNOU, NSOU)?",
+        "a": "A mode of education where learners study remotely using print/digital materials without daily physical classroom attendance",
+        "o": [
+          "A mode of education where learners study remotely using print/digital materials without daily physical classroom attendance",
+          "Walking long distances to school",
+          "Studying only geography",
+          "Sports training"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'DIKSHA' stand for (Ministry of Education digital platform)?",
+        "a": "Digital Infrastructure for Knowledge Sharing",
+        "o": [
+          "Digital Infrastructure for Knowledge Sharing",
+          "Direct Indian Knowledge School Hub",
+          "District Institute of Knowledge",
+          "Digital India Kids Study App"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Vocational Education'?",
+        "a": "Education and training that equips learners with practical job-ready skills for specific trades or professions",
+        "o": [
+          "Education and training that equips learners with practical job-ready skills for specific trades or professions",
+          "Pure ancient philosophy",
+          "Only poetry reading",
+          "Abstract mathematics only"
         ],
         "diff": "easy"
       }
@@ -229,6 +394,61 @@
           "Howard Gardner"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Social Learning Theory' (Observational Learning) demonstrated through the 'Bobo Doll' experiment?",
+        "a": "Albert Bandura",
+        "o": [
+          "Albert Bandura",
+          "B. F. Skinner",
+          "Ivan Pavlov",
+          "Jean Piaget"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Two-Factor Theory of Intelligence' (General factor 'g' and Specific factor 's')?",
+        "a": "Charles Spearman",
+        "o": [
+          "Charles Spearman",
+          "Howard Gardner",
+          "Louis Thurstone",
+          "Robert Sternberg"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who developed the first practical Intelligence Test in 1905?",
+        "a": "Alfred Binet (and Theodore Simon)",
+        "o": [
+          "Alfred Binet (and Theodore Simon)",
+          "David Wechsler",
+          "Lewis Terman",
+          "Charles Spearman"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Eight Stages of Psychosocial Development' (e.g., Identity vs Role Confusion in adolescence)?",
+        "a": "Erik Erikson",
+        "o": [
+          "Erik Erikson",
+          "Sigmund Freud",
+          "Jean Piaget",
+          "Lawrence Kohlberg"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Stages of Moral Development' (Pre-conventional, Conventional, Post-conventional)?",
+        "a": "Lawrence Kohlberg",
+        "o": [
+          "Lawrence Kohlberg",
+          "Jean Piaget",
+          "Erik Erikson",
+          "Abraham Maslow"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -286,6 +506,61 @@
           "Albert Bandura"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Jean Piaget's theory, what is 'Assimilation'?",
+        "a": "Fitting new information into existing mental schemas",
+        "o": [
+          "Fitting new information into existing mental schemas",
+          "Creating a brand new schema",
+          "Forgetting old memories",
+          "Memorizing a poem"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Piaget's theory, what is 'Accommodation'?",
+        "a": "Modifying existing mental schemas or creating new ones to fit new information",
+        "o": [
+          "Modifying existing mental schemas or creating new ones to fit new information",
+          "Repeating the same mistake",
+          "Ignoring new facts",
+          "Sleeping in class"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Positive Reinforcement' in Skinner's Operant Conditioning?",
+        "a": "Adding a pleasant stimulus (like praise or a reward) after a behavior to increase its likelihood",
+        "o": [
+          "Adding a pleasant stimulus (like praise or a reward) after a behavior to increase its likelihood",
+          "Taking away recess",
+          "Giving extra punishment",
+          "Ignoring the student"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Transfer of Learning'?",
+        "a": "Applying knowledge or skills learned in one situation to a new, different situation",
+        "o": [
+          "Applying knowledge or skills learned in one situation to a new, different situation",
+          "Changing schools",
+          "Copying homework",
+          "Forgetting a lesson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dyslexia'?",
+        "a": "A specific learning disability primarily affecting reading, spelling, and decoding written words",
+        "o": [
+          "A specific learning disability primarily affecting reading, spelling, and decoding written words",
+          "Difficulty in hearing",
+          "Loss of eyesight",
+          "Physical paralysis"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -341,6 +616,61 @@
           "Education Quality",
           "Exam Qualification",
           "Equal Questioning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Creativity' according to J. P. Guilford associated with?",
+        "a": "Divergent Thinking (generating many novel, original solutions)",
+        "o": [
+          "Divergent Thinking (generating many novel, original solutions)",
+          "Convergent Thinking only",
+          "Rote memorization",
+          "Copying others"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Short-Term Memory' vs 'Long-Term Memory'?",
+        "a": "Short-term holds small amounts of info briefly (seconds); Long-term stores vast info relatively permanently",
+        "o": [
+          "Short-term holds small amounts of info briefly (seconds); Long-term stores vast info relatively permanently",
+          "Short-term lasts 10 years",
+          "Long-term lasts 5 seconds",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Attention Span'?",
+        "a": "The length of time a person can concentrate on a single task without becoming distracted",
+        "o": [
+          "The length of time a person can concentrate on a single task without becoming distracted",
+          "The height of a student",
+          "The number of books read",
+          "Exam duration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peer Tutoring'?",
+        "a": "A collaborative strategy where students help teach and support one another under teacher guidance",
+        "o": [
+          "A collaborative strategy where students help teach and support one another under teacher guidance",
+          "Hiring a private coaching center",
+          "Self-study alone",
+          "Online exams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mental Health' in schools?",
+        "a": "Emotional, psychological, and social well-being of students, enabling them to cope with stress and learn effectively",
+        "o": [
+          "Emotional, psychological, and social well-being of students, enabling them to cope with stress and learn effectively",
+          "Only getting 100% marks",
+          "Physical height and weight",
+          "Never feeling sad"
         ],
         "diff": "easy"
       }
@@ -402,6 +732,61 @@
           "Hartog Committee"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What was the initiation ceremony into Vedic education called?",
+        "a": "Upanayana",
+        "o": [
+          "Upanayana",
+          "Pabbajja",
+          "Samavartana",
+          "Bismillah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the graduation/convocation ceremony at the end of Vedic Gurukul education called?",
+        "a": "Samavartana",
+        "o": [
+          "Samavartana",
+          "Upanayana",
+          "Upasampada",
+          "Vidyarambha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which commission of 1882 was the first Indian Education Commission appointed by Lord Ripon, focusing on primary and secondary education?",
+        "a": "Hunter Commission",
+        "o": [
+          "Hunter Commission",
+          "Sadler Commission",
+          "Raleigh Commission",
+          "Kothari Commission"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the famous 'Operation Blackboard' (1987) launched under NPE 1986 aimed at?",
+        "a": "Providing minimum essential facilities (classrooms, teachers, teaching aids) to all primary schools in India",
+        "o": [
+          "Providing minimum essential facilities (classrooms, teachers, teaching aids) to all primary schools in India",
+          "Buying only blackboards for colleges",
+          "Replacing teachers with computers",
+          "Conducting board exams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Sargent Report' (1944) in Indian educational history?",
+        "a": "Post-War Educational Development Plan in India aiming for universal free education (ages 6–14)",
+        "o": [
+          "Post-War Educational Development Plan in India aiming for universal free education (ages 6–14)",
+          "A report on railways",
+          "A university act of 1904",
+          "A tax reform"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -459,6 +844,61 @@
           "Kasturirangan Committee"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Act of 1904 (during Lord Curzon's tenure) tightened government control over Indian universities?",
+        "a": "Indian Universities Act, 1904",
+        "o": [
+          "Indian Universities Act, 1904",
+          "Charter Act, 1813",
+          "RTE Act, 2009",
+          "UGC Act, 1956"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who played a pioneering role in establishing girls' schools in 19th-century Bengal (including Bethune School, 1849)?",
+        "a": "Ishwar Chandra Vidyasagar and J. E. D. Bethune",
+        "o": [
+          "Ishwar Chandra Vidyasagar and J. E. D. Bethune",
+          "Lord Macaulay",
+          "Warren Hastings",
+          "Lord Curzon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SSA' (launched in 2001, now merged into Samagra Shiksha) stand for?",
+        "a": "Sarva Shiksha Abhiyan",
+        "o": [
+          "Sarva Shiksha Abhiyan",
+          "Secondary School Association",
+          "State Scholarship Authority",
+          "Student Support Agency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'RUSA' stand for in Indian higher education?",
+        "a": "Rashtriya Uchchatar Shiksha Abhiyan",
+        "o": [
+          "Rashtriya Uchchatar Shiksha Abhiyan",
+          "Regional University Sports Association",
+          "Rural Urban School Act",
+          "Research Union of South Asia"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the University Grants Commission (UGC) formally established as a statutory body?",
+        "a": "1956",
+        "o": [
+          "1956",
+          "1947",
+          "1950",
+          "1968"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -514,6 +954,61 @@
           "A scholarship bank",
           "A sports tournament",
           "A textbook printing press"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'NCTE' stand for in India?",
+        "a": "National Council for Teacher Education",
+        "o": [
+          "National Council for Teacher Education",
+          "National Center for Technical Exams",
+          "New Council of Textbook Editors",
+          "National College Training Establishment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'AICTE' regulate in India?",
+        "a": "Technical and Management Education (All India Council for Technical Education)",
+        "o": [
+          "Technical and Management Education (All India Council for Technical Education)",
+          "Primary schools",
+          "Medical colleges",
+          "Law colleges"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NIRF' in Indian higher education?",
+        "a": "National Institutional Ranking Framework (ranks Indian colleges and universities annually)",
+        "o": [
+          "National Institutional Ranking Framework (ranks Indian colleges and universities annually)",
+          "National Indian Research Fund",
+          "New Internet Resource Facility",
+          "National Institute of Rural Farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Multiple Entry and Exit' under NEP 2020 UG courses?",
+        "a": "Students can exit with a Certificate (1 yr), Diploma (2 yrs), Degree (3 yrs), or Honours/Research Degree (4 yrs)",
+        "o": [
+          "Students can exit with a Certificate (1 yr), Diploma (2 yrs), Degree (3 yrs), or Honours/Research Degree (4 yrs)",
+          "Entering college from multiple gates",
+          "Taking the same exam 4 times",
+          "Studying only 1 year"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated in India as 'National Education Day' (birth anniversary of Maulana Abul Kalam Azad)?",
+        "a": "11 November",
+        "o": [
+          "11 November",
+          "5 September",
+          "14 November",
+          "26 January"
         ],
         "diff": "easy"
       }
@@ -575,6 +1070,61 @@
           "Teaching 500 students at once"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What are the three domains of Benjamin Bloom's Taxonomy of Educational Objectives?",
+        "a": "Cognitive (Head/Knowledge), Affective (Heart/Attitudes), and Psychomotor (Hands/Skills)",
+        "o": [
+          "Cognitive (Head/Knowledge), Affective (Heart/Attitudes), and Psychomotor (Hands/Skills)",
+          "Primary, Secondary, Tertiary",
+          "Easy, Medium, Hard",
+          "Reading, Writing, Speaking"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Continuous and Comprehensive Evaluation (CCE)'?",
+        "a": "Evaluating both scholastic and co-scholastic aspects of a student's growth continuously throughout the year",
+        "o": [
+          "Evaluating both scholastic and co-scholastic aspects of a student's growth continuously throughout the year",
+          "Only one final annual exam",
+          "Weekly surprise punishments",
+          "Evaluating only sports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Action Research' in Education?",
+        "a": "Practical, small-scale research conducted by teachers in their own classrooms to solve immediate teaching-learning problems",
+        "o": [
+          "Practical, small-scale research conducted by teachers in their own classrooms to solve immediate teaching-learning problems",
+          "Action movies in school",
+          "Large national census",
+          "Laboratory chemistry"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Rubric' in educational assessment?",
+        "a": "A clear scoring guide listing specific criteria and performance levels for grading assignments or projects",
+        "o": [
+          "A clear scoring guide listing specific criteria and performance levels for grading assignments or projects",
+          "A type of puzzle",
+          "A student attendance sheet",
+          "A textbook index"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Objectivity' of a test?",
+        "a": "Different examiners scoring the same answer sheet arrive at the exact same marks (e.g., MCQs)",
+        "o": [
+          "Different examiners scoring the same answer sheet arrive at the exact same marks (e.g., MCQs)",
+          "Asking very long essay questions",
+          "Making the test easy",
+          "Testing only one chapter"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -632,6 +1182,61 @@
           "The most frequent score"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Educational Technology'?",
+        "a": "Systematic application of scientific knowledge, digital tools, and instructional design to improve learning",
+        "o": [
+          "Systematic application of scientific knowledge, digital tools, and instructional design to improve learning",
+          "Only repairing computers",
+          "Buying projectors only",
+          "Typing notes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Flipped Classroom'?",
+        "a": "Students watch recorded lectures/read materials at home and use classroom time for interactive problem-solving and discussion",
+        "o": [
+          "Students watch recorded lectures/read materials at home and use classroom time for interactive problem-solving and discussion",
+          "Turning desks upside down",
+          "Students teaching the teacher",
+          "Cancelling homework"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Programmed Instruction' (pioneered by B. F. Skinner)?",
+        "a": "Self-paced learning broken into small logical steps with immediate feedback after each response",
+        "o": [
+          "Self-paced learning broken into small logical steps with immediate feedback after each response",
+          "Computer coding classes",
+          "Group drama",
+          "Memorizing whole textbooks"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Educational Statistics, what is a 'Normal Probability Curve (NPC)'?",
+        "a": "A symmetrical, bell-shaped curve where Mean = Median = Mode",
+        "o": [
+          "A symmetrical, bell-shaped curve where Mean = Median = Mode",
+          "A straight vertical line",
+          "A skewed bar chart",
+          "A pie chart"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Correlation' ($r$) in Educational Statistics?",
+        "a": "A statistical measure (from -1 to +1) showing the strength and direction of relationship between two variables",
+        "o": [
+          "A statistical measure (from -1 to +1) showing the strength and direction of relationship between two variables",
+          "The average of one variable",
+          "The highest mark",
+          "Total number of students"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -687,6 +1292,61 @@
           "The study of children's medicine",
           "The study of ancient ruins",
           "The management of school finances"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'LMS' in digital education (e.g., Moodle, Google Classroom)?",
+        "a": "Learning Management System",
+        "o": [
+          "Learning Management System",
+          "Library Management Software",
+          "Local Marks Sheet",
+          "Lecture Making Service"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'OER' in modern education?",
+        "a": "Open Educational Resources (freely accessible, openly licensed teaching and learning materials)",
+        "o": [
+          "Open Educational Resources (freely accessible, openly licensed teaching and learning materials)",
+          "Online Exam Results",
+          "Official Education Rules",
+          "Oral English Reading"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gamification' in education?",
+        "a": "Using game elements (points, badges, leaderboards, quizzes) to increase student engagement and motivation",
+        "o": [
+          "Using game elements (points, badges, leaderboards, quizzes) to increase student engagement and motivation",
+          "Playing video games instead of studying",
+          "Banning sports",
+          "Removing exams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Digital Literacy'?",
+        "a": "The ability to safely, critically, and effectively find, evaluate, create, and communicate information using digital technologies",
+        "o": [
+          "The ability to safely, critically, and effectively find, evaluate, create, and communicate information using digital technologies",
+          "Typing fast only",
+          "Owning a smartphone",
+          "Watching videos"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated in India as 'Teachers' Day' (birth anniversary of Dr. S. Radhakrishnan)?",
+        "a": "5 September",
+        "o": [
+          "5 September",
+          "11 November",
+          "14 November",
+          "5 October"
         ],
         "diff": "easy"
       }
