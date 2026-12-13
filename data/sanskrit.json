@@ -221,6 +221,61 @@
           "Shatapatha Brahmana"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Vedic hymn in the 10th Mandala of the Rigveda is a philosophical inquiry into the origin of creation?",
+        "a": "Nasadiya Sukta (Hymn of Creation)",
+        "o": [
+          "Nasadiya Sukta (Hymn of Creation)",
+          "Purusha Sukta",
+          "Hiranyagarbha Sukta",
+          "Devi Sukta"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which two main recensions (Shakhas) divide the Yajurveda?",
+        "a": "Shukla (White) and Krishna (Black) Yajurveda",
+        "o": [
+          "Shukla (White) and Krishna (Black) Yajurveda",
+          "Northern and Southern Yajurveda",
+          "Old and New Yajurveda",
+          "Eastern and Western Yajurveda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the traditional author of the 'Vedanga Jyotisha'?",
+        "a": "Lagadha",
+        "o": [
+          "Lagadha",
+          "Aryabhata",
+          "Varahamihira",
+          "Yaska"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are the four divisions (strata) of each Veda?",
+        "a": "Samhita, Brahmana, Aranyaka, and Upanishad",
+        "o": [
+          "Samhita, Brahmana, Aranyaka, and Upanishad",
+          "Rig, Yajur, Sama, Atharva",
+          "Shiksha, Kalpa, Nirukta, Chhandas",
+          "Sutra, Bhashya, Varttika, Tika"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Upanishad is attached to the Samaveda?",
+        "a": "Chandogya Upanishad (and Kena Upanishad)",
+        "o": [
+          "Chandogya Upanishad (and Kena Upanishad)",
+          "Kathopanishad",
+          "Mundakopanishad",
+          "Taittiriya Upanishad"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Narada"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Kanda of Valmiki Ramayana narrates the exile of Rama to the forest?",
+        "a": "Ayodhya Kanda",
+        "o": [
+          "Ayodhya Kanda",
+          "Bala Kanda",
+          "Kishkindha Kanda",
+          "Yuddha Kanda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Parva of the Mahabharata contains the famous 'Yaksha Prashna' (dialogue between Yudhishthira and Yaksha)?",
+        "a": "Vana Parva (Aranyaka Parva)",
+        "o": [
+          "Vana Parva (Aranyaka Parva)",
+          "Adi Parva",
+          "Sabha Parva",
+          "Virata Parva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is the famous female philosopher who debates Sage Yajnavalkya in the Brihadaranyaka Upanishad?",
+        "a": "Gargi Vachaknavi (and Maitreyi)",
+        "o": [
+          "Gargi Vachaknavi (and Maitreyi)",
+          "Lopamudra",
+          "Apala",
+          "Ghosha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Upanishad contains the famous metaphor of the human body as a chariot (Ratha-kalpana)?",
+        "a": "Katha Upanishad",
+        "o": [
+          "Katha Upanishad",
+          "Isha Upanishad",
+          "Mandukya Upanishad",
+          "Aitareya Upanishad"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the 'Harivamsha' considered to be an appendix (Khila) to?",
+        "a": "The Mahabharata",
+        "o": [
+          "The Mahabharata",
+          "The Ramayana",
+          "The Rigveda",
+          "The Manusmriti"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Tamil",
           "Persian",
           "Arabic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of the Sanskrit phrase 'Satyam Bruyat Priyam Bruyat'?",
+        "a": "Speak the truth, and speak it pleasantly",
+        "o": [
+          "Speak the truth, and speak it pleasantly",
+          "Always remain silent",
+          "Speak loudly",
+          "Truth is bitter"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Sanskrit word for 'Sun'?",
+        "a": "Suryah (Aditya / Ravi / Bhanu)",
+        "o": [
+          "Suryah (Aditya / Ravi / Bhanu)",
+          "Chandrah",
+          "Vayuh",
+          "Meghah"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the Sanskrit word for 'Friend'?",
+        "a": "Mitram (Sakha)",
+        "o": [
+          "Mitram (Sakha)",
+          "Shatruh",
+          "Rajah",
+          "Guruh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian epic is known as 'Adi Kavya'?",
+        "a": "Ramayana",
+        "o": [
+          "Ramayana",
+          "Mahabharata",
+          "Raghuvamsha",
+          "Buddhacharita"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many 'Ashramas' (stages of life) are described in classical Sanskrit Dharmashastras?",
+        "a": "Four (Brahmacharya, Grihastha, Vanaprastha, Sannyasa)",
+        "o": [
+          "Four (Brahmacharya, Grihastha, Vanaprastha, Sannyasa)",
+          "Three",
+          "Five",
+          "Six"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "The stage curtain"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Kalidasa's 'Abhijnanashakuntalam', who curses Shakuntala that Dushyanta will forget her?",
+        "a": "Sage Durvasa",
+        "o": [
+          "Sage Durvasa",
+          "Sage Kanva",
+          "Sage Vishvamitra",
+          "Sage Narada"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the foster father of Shakuntala in 'Abhijnanashakuntalam'?",
+        "a": "Sage Kanva (Kashyapa)",
+        "o": [
+          "Sage Kanva (Kashyapa)",
+          "Sage Maricha",
+          "Sage Vashishtha",
+          "Sage Agastya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which play of Bhasa is based on the Ramayana and depicts Rama's coronation and exile?",
+        "a": "Pratimanataka (and Abhishekanataka)",
+        "o": [
+          "Pratimanataka (and Abhishekanataka)",
+          "Urubhanga",
+          "Karnabhara",
+          "Dutavakya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which one-act play of Bhasa depicts the tragic death of Duryodhana?",
+        "a": "Urubhanga",
+        "o": [
+          "Urubhanga",
+          "Svapnavasavadatta",
+          "Pratijnayaugandharayana",
+          "Charudatta"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Sanskrit dramaturgy, what is 'Bharatavakya'?",
+        "a": "The closing benedictory verse recited at the end of a Sanskrit play",
+        "o": [
+          "The closing benedictory verse recited at the end of a Sanskrit play",
+          "The opening prayer",
+          "The stage manager's entry",
+          "An aside"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "The Wind"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "How many cantos (Sargas) are there in Sriharsha's 'Naishadhiyacharita'?",
+        "a": "22",
+        "o": [
+          "22",
+          "18",
+          "19",
+          "20"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who is the hero of Sriharsha's Mahakavya 'Naishadhiyacharita'?",
+        "a": "King Nala (and Damayanti)",
+        "o": [
+          "King Nala (and Damayanti)",
+          "Arjuna",
+          "Rama",
+          "Krishna"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Sanskrit prose writer is famous for his intricate, long compounds ('Banochchhishtam jagat sarvam')?",
+        "a": "Banabhatta",
+        "o": [
+          "Banabhatta",
+          "Dandin",
+          "Subandhu",
+          "Vishnu Sharma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Vikramankadevacharita', a historical Mahakavya about Chalukya King Vikramaditya VI?",
+        "a": "Bilhana",
+        "o": [
+          "Bilhana",
+          "Kalhana",
+          "Hemachandra",
+          "Padmagupta"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the two parts of Kalidasa's lyrical poem 'Meghaduta'?",
+        "a": "Purvamegha and Uttaramegha",
+        "o": [
+          "Purvamegha and Uttaramegha",
+          "Adimegha and Antyamegha",
+          "Prathamamegha and Dvitiyamegha",
+          "Shuklamegha and Krishnamegha"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "A long epic",
           "A grammar rule",
           "A dramatic act"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the meaning of 'Vidya Sarvatra Pujyate'?",
+        "a": "Knowledge (a scholar) is worshipped everywhere",
+        "o": [
+          "Knowledge (a scholar) is worshipped everywhere",
+          "A king is worshipped everywhere",
+          "Wealth is worshipped everywhere",
+          "Strength wins everything"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the author of 'Manusmriti' (traditionally)?",
+        "a": "Manu",
+        "o": [
+          "Manu",
+          "Yajnavalkya",
+          "Parashara",
+          "Narada"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Sanskrit text by Kautilya divides statecraft into 15 books (Adhikaranas)?",
+        "a": "Arthashastra",
+        "o": [
+          "Arthashastra",
+          "Nitishataka",
+          "Kamasutra",
+          "Panchatantra"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the meaning of 'Arogya Paramam Bhagyam'?",
+        "a": "Health is the greatest fortune",
+        "o": [
+          "Health is the greatest fortune",
+          "Wealth is the greatest fortune",
+          "Fame is eternal",
+          "Power is supreme"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous Sanskrit stotra is traditionally attributed to Ravana in praise of Lord Shiva?",
+        "a": "Shiva Tandava Stotram",
+        "o": [
+          "Shiva Tandava Stotram",
+          "Vishnu Sahasranama",
+          "Bhaja Govindam",
+          "Aditya Hridayam"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Vamana"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Rasa theory, what is the 'Sthayibhava' of 'Hasya Rasa' (Comic sentiment)?",
+        "a": "Hasa (Laughter/Mirth)",
+        "o": [
+          "Hasa (Laughter/Mirth)",
+          "Rati",
+          "Shoka",
+          "Utsaha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Sthayibhava' of 'Bhayanaka Rasa' (Terrible/Fearful sentiment)?",
+        "a": "Bhaya (Fear)",
+        "o": [
+          "Bhaya (Fear)",
+          "Krodha",
+          "Jugupsa",
+          "Vismaya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Sthayibhava' of 'Bibhatsa Rasa' (Disgustful sentiment)?",
+        "a": "Jugupsa (Disgust/Aversion)",
+        "o": [
+          "Jugupsa (Disgust/Aversion)",
+          "Bhaya",
+          "Shoka",
+          "Shama"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Sthayibhava' of 'Shanta Rasa' (Peaceful sentiment)?",
+        "a": "Shama / Nirveda (Tranquility/Detachment)",
+        "o": [
+          "Shama / Nirveda (Tranquility/Detachment)",
+          "Rati",
+          "Vismaya",
+          "Utsaha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Rasa-sutra' ('Vibhavanubhava-vyabhichari-samyogad rasanishpattih')?",
+        "a": "Bharata Muni",
+        "o": [
+          "Bharata Muni",
+          "Anandavardhana",
+          "Mammata",
+          "Vishwanatha"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Bhartrihari"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Rama + Ayanam'?",
+        "a": "Ramayanam",
+        "o": [
+          "Ramayanam",
+          "Ramyanam",
+          "Ramoyanam",
+          "Ramaenam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sanskrit Sandhi, what is the result of 'Tatha + Eva'?",
+        "a": "Tathaiva",
+        "o": [
+          "Tathaiva",
+          "Tatheva",
+          "Tathava",
+          "Tathova"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Karaka takes the Panchami Vibhakti (Ablative case) for separation (e.g., 'Vrikshat patram patati')?",
+        "a": "Apadana Karaka",
+        "o": [
+          "Apadana Karaka",
+          "Karana Karaka",
+          "Sampradana Karaka",
+          "Adhikarana Karaka"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Karaka takes the Saptami Vibhakti (Locative case) for location/place?",
+        "a": "Adhikarana Karaka",
+        "o": [
+          "Adhikarana Karaka",
+          "Apadana Karaka",
+          "Karma Karaka",
+          "Karta Karaka"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the 14 foundational phonetic sutras at the beginning of Panini's grammar called?",
+        "a": "Maheshvara Sutras (Shiva Sutras / Pratyahara Sutras)",
+        "o": [
+          "Maheshvara Sutras (Shiva Sutras / Pratyahara Sutras)",
+          "Brahma Sutras",
+          "Yoga Sutras",
+          "Nyaya Sutras"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2001,6 +2441,61 @@
           "Metallurgy"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Patanjali's Ashtanga Yoga, what is 'Dhyana'?",
+        "a": "Uninterrupted flow of meditation/contemplation",
+        "o": [
+          "Uninterrupted flow of meditation/contemplation",
+          "Physical exercise",
+          "Breath control",
+          "Moral code"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Patanjali's Ashtanga Yoga, what is the final (8th) limb?",
+        "a": "Samadhi (Complete absorption / union)",
+        "o": [
+          "Samadhi (Complete absorption / union)",
+          "Dharana",
+          "Pratyahara",
+          "Niyama"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian metallurgist/alchemist wrote 'Rasaratnakara'?",
+        "a": "Nagarjuna (the alchemist)",
+        "o": [
+          "Nagarjuna (the alchemist)",
+          "Charaka",
+          "Sushruta",
+          "Aryabhata"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Sangeet Ratnakara', a major 13th-century Sanskrit treatise on Indian music?",
+        "a": "Sharngadeva",
+        "o": [
+          "Sharngadeva",
+          "Bharata Muni",
+          "Matanga",
+          "Jayadeva"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In ancient Indian astronomy, what did Aryabhata correctly explain about solar and lunar eclipses?",
+        "a": "They are caused by shadows of the Earth and Moon (not Rahu-Ketu)",
+        "o": [
+          "They are caused by shadows of the Earth and Moon (not Rahu-Ketu)",
+          "They are caused by comets",
+          "They happen only every 100 years",
+          "They are caused by clouds"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -2225,6 +2720,61 @@
           "Arambhavada"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "In Nyaya philosophy, what is 'Upamana'?",
+        "a": "Knowledge gained through comparison / analogy",
+        "o": [
+          "Knowledge gained through comparison / analogy",
+          "Direct perception",
+          "Logical inference",
+          "Verbal testimony"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Pramanas (means of valid knowledge) are accepted by the Bhatta Mimamsa and Advaita Vedanta schools?",
+        "a": "6 (Pratyaksha, Anumana, Upamana, Shabda, Arthapatti, Anupalabdhi)",
+        "o": [
+          "6 (Pratyaksha, Anumana, Upamana, Shabda, Arthapatti, Anupalabdhi)",
+          "4",
+          "3",
+          "2"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Arthapatti' in Mimamsa and Vedanta epistemology?",
+        "a": "Postulation / presumption to explain an otherwise inexplicable fact",
+        "o": [
+          "Postulation / presumption to explain an otherwise inexplicable fact",
+          "Direct perception",
+          "Non-cognition",
+          "Comparison"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Nyaya syllogism (Panchavayava), how many steps (members) are used in a formal proof for others?",
+        "a": "5 (Pratijna, Hetu, Udaharana, Upanaya, Nigamana)",
+        "o": [
+          "5 (Pratijna, Hetu, Udaharana, Upanaya, Nigamana)",
+          "3",
+          "4",
+          "7"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Advaita Vedanta, what are the three levels of reality (Satta)?",
+        "a": "Paramarthika, Vyavaharika, and Pratibhasika",
+        "o": [
+          "Paramarthika, Vyavaharika, and Pratibhasika",
+          "Sattva, Rajas, Tamas",
+          "Jiva, Jagat, Ishvara",
+          "Gross, Subtle, Causal"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Sattva, Rajas, Tamas"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Samkhya philosophy, how many 'Tattvas' (principles of reality) evolve from Prakriti and Purusha?",
+        "a": "25 Tattvas",
+        "o": [
+          "25 Tattvas",
+          "18 Tattvas",
+          "6 Tattvas",
+          "10 Tattvas"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Yoga philosophy, how many Tattvas are accepted (adding Ishvara to Samkhya's 25)?",
+        "a": "26 Tattvas",
+        "o": [
+          "26 Tattvas",
+          "25 Tattvas",
+          "24 Tattvas",
+          "36 Tattvas"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Buddhist school holds that only consciousness (Vijnana) is real?",
+        "a": "Yogachara (Vijnanavada)",
+        "o": [
+          "Yogachara (Vijnanavada)",
+          "Madhyamaka",
+          "Vaibhashika",
+          "Sautrantika"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Kshanikavada' in Buddhist philosophy?",
+        "a": "The doctrine of momentariness (all conditioned things exist only for a moment)",
+        "o": [
+          "The doctrine of momentariness (all conditioned things exist only for a moment)",
+          "Eternalism",
+          "Atomism",
+          "Dualism"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Sarvadarshanasamgraha', a famous 14th-century compendium of 16 Indian philosophical systems?",
+        "a": "Madhavacharya (Vidyaranya)",
+        "o": [
+          "Madhavacharya (Vidyaranya)",
+          "Adi Shankaracharya",
+          "Annambhatta",
+          "Sadananda"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Satyameva Jayate",
           "Vasudhaiva Kutumbakam",
           "Aham Brahmasmi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Sanskrit university was located in present-day Bhagalpur, Bihar (founded by Dharmapala)?",
+        "a": "Vikramashila",
+        "o": [
+          "Vikramashila",
+          "Taxila",
+          "Vallabhi",
+          "Sharada Peeth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the motto of the Indian Navy, taken from the Taittiriya Upanishad?",
+        "a": "Sham No Varunah (May the Lord of the Oceans be auspicious unto us)",
+        "o": [
+          "Sham No Varunah (May the Lord of the Oceans be auspicious unto us)",
+          "Satyameva Jayate",
+          "Nabhah Sprisham Diptam",
+          "Yato Dharmastato Jayah"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the motto of the Indian Air Force, taken from the Bhagavad Gita?",
+        "a": "Nabhah Sprisham Diptam (Touch the Sky with Glory)",
+        "o": [
+          "Nabhah Sprisham Diptam (Touch the Sky with Glory)",
+          "Sham No Varunah",
+          "Satyameva Jayate",
+          "Seva Paramo Dharmah"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which UNESCO recognition was given to Vedic Chanting in 2003/2008?",
+        "a": "Intangible Cultural Heritage of Humanity",
+        "o": [
+          "Intangible Cultural Heritage of Humanity",
+          "World Monument",
+          "World Biosphere",
+          "Memory of Nature"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the Sanskrit term 'Moksha' (or Mukti) signify in Indian philosophy?",
+        "a": "Liberation from the cycle of birth and rebirth (Samsara)",
+        "o": [
+          "Liberation from the cycle of birth and rebirth (Samsara)",
+          "Material prosperity",
+          "Political power",
+          "Ritual sacrifice"
         ],
         "diff": "easy"
       }

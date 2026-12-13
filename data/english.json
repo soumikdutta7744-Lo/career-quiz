@@ -221,6 +221,61 @@
           "Alcuin"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Tale in Chaucer's 'Canterbury Tales' is told by the Knight and is a chivalric romance?",
+        "a": "The Knight's Tale (Palamon and Arcite)",
+        "o": [
+          "The Knight's Tale (Palamon and Arcite)",
+          "The Miller's Tale",
+          "The Nun's Priest's Tale",
+          "The Pardoner's Tale"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Tale in 'The Canterbury Tales' is a beast fable featuring the rooster Chanticleer?",
+        "a": "The Nun's Priest's Tale",
+        "o": [
+          "The Nun's Priest's Tale",
+          "The Reeve's Tale",
+          "The Clerk's Tale",
+          "The Franklin's Tale"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Old English poem is a vision of the Cross speaking about Christ's crucifixion?",
+        "a": "The Dream of the Rood",
+        "o": [
+          "The Dream of the Rood",
+          "Beowulf",
+          "The Seafarer",
+          "Deor"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who translated Boethius's 'Consolation of Philosophy' into Old English?",
+        "a": "King Alfred the Great",
+        "o": [
+          "King Alfred the Great",
+          "The Venerable Bede",
+          "Geoffrey Chaucer",
+          "William Caxton"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the name of the 15th-century Morality Play where Death summons the protagonist to give an account of his life?",
+        "a": "Everyman",
+        "o": [
+          "Everyman",
+          "Mankind",
+          "The Castle of Perseverance",
+          "Gorboduc"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "A sudden pause in verse"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Apostrophe' as a figure of speech (e.g., 'O Wild West Wind!')?",
+        "a": "Directly addressing an absent person, abstract idea, or inanimate object",
+        "o": [
+          "Directly addressing an absent person, abstract idea, or inanimate object",
+          "A punctuation mark only",
+          "Comparing two things using 'as'",
+          "Repeating consonant sounds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Euphemism'?",
+        "a": "Substituting a mild or polite expression for a harsh or unpleasant one (e.g., 'passed away')",
+        "o": [
+          "Substituting a mild or polite expression for a harsh or unpleasant one (e.g., 'passed away')",
+          "Deliberate exaggeration",
+          "Contradictory words together",
+          "Imitating sounds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In tragedy, what is 'Peripeteia' according to Aristotle?",
+        "a": "A sudden reversal of fortune or circumstances",
+        "o": [
+          "A sudden reversal of fortune or circumstances",
+          "The hero's tragic flaw",
+          "Emotional purification",
+          "The moment of recognition"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In tragedy, what is 'Anagnorisis'?",
+        "a": "The moment of critical discovery or recognition by the protagonist",
+        "o": [
+          "The moment of critical discovery or recognition by the protagonist",
+          "A sudden reversal of fortune",
+          "The opening prologue",
+          "The comic relief"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Blank Verse'?",
+        "a": "Unrhymed Iambic Pentameter",
+        "o": [
+          "Unrhymed Iambic Pentameter",
+          "Rhymed Iambic Pentameter",
+          "Poetry with no meter or rhyme",
+          "Four-line rhyming stanzas"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Using very long paragraphs",
           "Repeating the same point",
           "Using slang words"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Shakespearean comedy 'Twelfth Night'?",
+        "a": "William Shakespeare",
+        "o": [
+          "William Shakespeare",
+          "Ben Jonson",
+          "Oscar Wilde",
+          "Oliver Goldsmith"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the synonym of 'Meticulous'?",
+        "a": "Very careful and thorough about details",
+        "o": [
+          "Very careful and thorough about details",
+          "Careless",
+          "Hasty",
+          "Lazy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Choose the correct sentence:",
+        "a": "Neither of the boys has arrived.",
+        "o": [
+          "Neither of the boys has arrived.",
+          "Neither of the boys have arrived.",
+          "Neither of the boy have arrived.",
+          "Neither of the boys are arrived."
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does the idiom 'Under the weather' mean?",
+        "a": "Feeling slightly unwell or sick",
+        "o": [
+          "Feeling slightly unwell or sick",
+          "Walking in the rain",
+          "Checking the forecast",
+          "Travelling abroad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In reading skills, what is 'Scanning'?",
+        "a": "Looking rapidly through a text to locate a specific piece of information (like a date or name)",
+        "o": [
+          "Looking rapidly through a text to locate a specific piece of information (like a date or name)",
+          "Reading slowly for deep pleasure",
+          "Summarizing every chapter",
+          "Translating word by word"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "John Vanbrugh"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Shakespearean tragedy centers on an aging British king who divides his kingdom among his three daughters?",
+        "a": "King Lear",
+        "o": [
+          "King Lear",
+          "Macbeth",
+          "Othello",
+          "Julius Caesar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the first English tragedy in blank verse, 'Gorboduc' (1561)?",
+        "a": "Thomas Norton and Thomas Sackville",
+        "o": [
+          "Thomas Norton and Thomas Sackville",
+          "Christopher Marlowe",
+          "Thomas Kyd",
+          "William Shakespeare"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which Metaphysical poet wrote 'The Retreat' and 'The World'?",
+        "a": "Henry Vaughan",
+        "o": [
+          "Henry Vaughan",
+          "John Donne",
+          "George Herbert",
+          "Andrew Marvell"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the name of John Milton's closet drama about the biblical strongman?",
+        "a": "Samson Agonistes",
+        "o": [
+          "Samson Agonistes",
+          "Comus",
+          "Paradise Regained",
+          "Il Penseroso"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous prose allegory 'The Pilgrim's Progress' (1678)?",
+        "a": "John Bunyan",
+        "o": [
+          "John Bunyan",
+          "John Milton",
+          "John Dryden",
+          "Francis Bacon"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Edmund Burke"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'An Essay on Criticism' (1711), containing the line 'A little learning is a dangerous thing'?",
+        "a": "Alexander Pope",
+        "o": [
+          "Alexander Pope",
+          "Jonathan Swift",
+          "Samuel Johnson",
+          "John Dryden"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous 18th-century satire 'A Modest Proposal' (1729)?",
+        "a": "Jonathan Swift",
+        "o": [
+          "Jonathan Swift",
+          "Alexander Pope",
+          "Daniel Defoe",
+          "Henry Fielding"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which 18th-century writer authored 'The Mysteries of Udolpho' (1794), a famous Gothic romance?",
+        "a": "Ann Radcliffe",
+        "o": [
+          "Ann Radcliffe",
+          "Horace Walpole",
+          "Mary Shelley",
+          "Jane Austen"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Beggar's Opera' (1728)?",
+        "a": "John Gay",
+        "o": [
+          "John Gay",
+          "Oliver Goldsmith",
+          "Richard Sheridan",
+          "William Congreve"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which 18th-century philosopher wrote 'A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful'?",
+        "a": "Edmund Burke",
+        "o": [
+          "Edmund Burke",
+          "David Hume",
+          "John Locke",
+          "Adam Smith"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "To do carpentry work",
           "To make a mistake",
           "To get angry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the novel 'Emma'?",
+        "a": "Jane Austen",
+        "o": [
+          "Jane Austen",
+          "Charlotte Bronte",
+          "Emily Bronte",
+          "George Eliot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the indirect speech of: She asked me, 'Where do you live?'",
+        "a": "She asked me where I lived.",
+        "o": [
+          "She asked me where I lived.",
+          "She asked me where did I live.",
+          "She asked me where do I live.",
+          "She told me where I lived."
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'One-word substitution' for 'A person who looks at the bright side of things'?",
+        "a": "Optimist",
+        "o": [
+          "Optimist",
+          "Pessimist",
+          "Altruist",
+          "Stoic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which preposition correctly completes the sentence: 'She is fond ___ classical music'?",
+        "a": "of",
+        "o": [
+          "of",
+          "in",
+          "at",
+          "for"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does the idiom 'Spill the beans' mean?",
+        "a": "To reveal a secret accidentally or prematurely",
+        "o": [
+          "To reveal a secret accidentally or prematurely",
+          "To drop food",
+          "To waste money",
+          "To start a garden"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Hannah More"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Romantic poem 'Ode to a Nightingale'?",
+        "a": "John Keats",
+        "o": [
+          "John Keats",
+          "P. B. Shelley",
+          "William Wordsworth",
+          "S. T. Coleridge"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Romantic poet wrote 'Ozymandias'?",
+        "a": "P. B. Shelley",
+        "o": [
+          "P. B. Shelley",
+          "Lord Byron",
+          "John Keats",
+          "William Blake"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Romantic poem 'The Tyger'?",
+        "a": "William Blake",
+        "o": [
+          "William Blake",
+          "William Wordsworth",
+          "S. T. Coleridge",
+          "Robert Burns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Adonais', an elegy on the death of John Keats?",
+        "a": "P. B. Shelley",
+        "o": [
+          "P. B. Shelley",
+          "Lord Byron",
+          "William Wordsworth",
+          "Alfred Tennyson"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Romantic critic wrote 'Characters of Shakespear's Plays' and 'The Spirit of the Age'?",
+        "a": "William Hazlitt",
+        "o": [
+          "William Hazlitt",
+          "Charles Lamb",
+          "S. T. Coleridge",
+          "Thomas De Quincey"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1777,6 +2162,61 @@
           "Matthew Arnold",
           "Thomas Carlyle",
           "Walter Pater"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Victorian novel 'Hard Times' (1854), critiquing utilitarian industrialism?",
+        "a": "Charles Dickens",
+        "o": [
+          "Charles Dickens",
+          "Elizabeth Gaskell",
+          "Thomas Hardy",
+          "George Eliot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Victorian novelist wrote 'Jude the Obscure' and 'The Mayor of Casterbridge'?",
+        "a": "Thomas Hardy",
+        "o": [
+          "Thomas Hardy",
+          "Charles Dickens",
+          "Anthony Trollope",
+          "George Meredith"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Victorian poem 'Sonnets from the Portuguese' ('How do I love thee?')?",
+        "a": "Elizabeth Barrett Browning",
+        "o": [
+          "Elizabeth Barrett Browning",
+          "Christina Rossetti",
+          "Emily Bronte",
+          "Charlotte Bronte"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Strange Case of Dr. Jekyll and Mr. Hyde'?",
+        "a": "Robert Louis Stevenson",
+        "o": [
+          "Robert Louis Stevenson",
+          "Oscar Wilde",
+          "Bram Stoker",
+          "Arthur Conan Doyle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Culture and Anarchy' (1869), dividing Victorian society into Barbarians, Philistines, and Populace?",
+        "a": "Matthew Arnold",
+        "o": [
+          "Matthew Arnold",
+          "John Ruskin",
+          "Thomas Carlyle",
+          "John Stuart Mill"
         ],
         "diff": "hard"
       }
@@ -2001,6 +2441,61 @@
           "The preface"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Indian English novel 'Coolie' (1936)?",
+        "a": "Mulk Raj Anand",
+        "o": [
+          "Mulk Raj Anand",
+          "R. K. Narayan",
+          "Raja Rao",
+          "Bhabani Bhattacharya"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who authored 'The Palace of Illusions', retelling the Mahabharata from Draupadi's perspective?",
+        "a": "Chitra Banerjee Divakaruni",
+        "o": [
+          "Chitra Banerjee Divakaruni",
+          "Jhumpa Lahiri",
+          "Arundhati Roy",
+          "Kiran Desai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the plural form of 'Analysis'?",
+        "a": "Analyses",
+        "o": [
+          "Analyses",
+          "Analysises",
+          "Analysii",
+          "Analysae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Choose the correctly spelled word:",
+        "a": "Questionnaire",
+        "o": [
+          "Questionnaire",
+          "Questionaire",
+          "Questionnare",
+          "Questioneer"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In research writing, what is a 'Literature Review'?",
+        "a": "A critical survey of existing scholarly books and articles on a specific topic",
+        "o": [
+          "A critical survey of existing scholarly books and articles on a specific topic",
+          "A review of a movie",
+          "A list of novels you like",
+          "The bibliography page only"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -2225,6 +2720,61 @@
           "Ngugi wa Thiong'o"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the Modernist novel 'A Portrait of the Artist as a Young Man'?",
+        "a": "James Joyce",
+        "o": [
+          "James Joyce",
+          "Virginia Woolf",
+          "D. H. Lawrence",
+          "Samuel Beckett"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which poet wrote 'Funeral Blues' ('Stop all the clocks') and 'September 1, 1939'?",
+        "a": "W. H. Auden",
+        "o": [
+          "W. H. Auden",
+          "T. S. Eliot",
+          "W. B. Yeats",
+          "Philip Larkin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous play 'Pygmalion' (later adapted as 'My Fair Lady')?",
+        "a": "George Bernard Shaw",
+        "o": [
+          "George Bernard Shaw",
+          "Oscar Wilde",
+          "John Galsworthy",
+          "Sean O'Casey"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Imagined Communities' (1983), a key theory on nationalism?",
+        "a": "Benedict Anderson",
+        "o": [
+          "Benedict Anderson",
+          "Edward Said",
+          "Homi Bhabha",
+          "Ernest Gellner"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who proposed the theory of 'Cultural Hegemony' in 'Prison Notebooks'?",
+        "a": "Antonio Gramsci",
+        "o": [
+          "Antonio Gramsci",
+          "Karl Marx",
+          "Louis Althusser",
+          "Raymond Williams"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Julia Kristeva"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who wrote the American classic 'To Kill a Mockingbird'?",
+        "a": "Harper Lee",
+        "o": [
+          "Harper Lee",
+          "Mark Twain",
+          "John Steinbeck",
+          "F. Scott Fitzgerald"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous American Gothic poem 'The Raven'?",
+        "a": "Edgar Allan Poe",
+        "o": [
+          "Edgar Allan Poe",
+          "Walt Whitman",
+          "Emily Dickinson",
+          "Robert Frost"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Indian English play 'Final Solutions'?",
+        "a": "Mahesh Dattani",
+        "o": [
+          "Mahesh Dattani",
+          "Girish Karnad",
+          "Vijay Tendulkar",
+          "Badal Sircar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Kenyan writer authored 'Decolonising the Mind' and 'Weep Not, Child'?",
+        "a": "Ngugi wa Thiong'o",
+        "o": [
+          "Ngugi wa Thiong'o",
+          "Chinua Achebe",
+          "Wole Soyinka",
+          "Ben Okri"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the postcolonial classic 'Wide Sargasso Sea', a prequel to 'Jane Eyre'?",
+        "a": "Jean Rhys",
+        "o": [
+          "Jean Rhys",
+          "Margaret Atwood",
+          "Doris Lessing",
+          "Nadine Gordimer"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Reading every word slowly",
           "Memorizing a poem",
           "Checking spelling errors"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the classic science fiction novel 'The Time Machine'?",
+        "a": "H. G. Wells",
+        "o": [
+          "H. G. Wells",
+          "Jules Verne",
+          "George Orwell",
+          "Isaac Asimov"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'etc.' stand for?",
+        "a": "Et cetera (and other similar things)",
+        "o": [
+          "Et cetera (and other similar things)",
+          "End to copy",
+          "Extra text citation",
+          "Every time counted"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the synonym of 'Eloquent'?",
+        "a": "Fluent and persuasive in speaking or writing",
+        "o": [
+          "Fluent and persuasive in speaking or writing",
+          "Silent",
+          "Confused",
+          "Rude"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Netiquette'?",
+        "a": "Polite and respectful behavior while communicating online",
+        "o": [
+          "Polite and respectful behavior while communicating online",
+          "Internet speed",
+          "A type of network cable",
+          "Online shopping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In formal presentations, what does the 'KISS' principle stand for?",
+        "a": "Keep It Short and Simple",
+        "o": [
+          "Keep It Short and Simple",
+          "Keep Information Strictly Secret",
+          "Know Important Slides Soon",
+          "Key Ideas Stay Static"
         ],
         "diff": "easy"
       }

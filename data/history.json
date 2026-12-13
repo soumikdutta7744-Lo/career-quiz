@@ -221,6 +221,61 @@
           "Kundalvana (Kashmir)"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Indus Valley site is famous for the steatite sculpture of the 'Priest-King'?",
+        "a": "Mohenjo-daro",
+        "o": [
+          "Mohenjo-daro",
+          "Harappa",
+          "Lothal",
+          "Dholavira"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Vedic assembly was a general assembly of the entire tribe (Vish) that even elected the Rajan?",
+        "a": "Samiti",
+        "o": [
+          "Samiti",
+          "Sabha",
+          "Vidatha",
+          "Parishad"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which ancient Indian text lists the 16 Mahajanapadas?",
+        "a": "Anguttara Nikaya (Buddhist text) & Bhagavati Sutra (Jain text)",
+        "o": [
+          "Anguttara Nikaya (Buddhist text) & Bhagavati Sutra (Jain text)",
+          "Rigveda",
+          "Arthashastra",
+          "Indica"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the contemporary ruler of Magadha when Alexander invaded northwestern India (326 BCE)?",
+        "a": "Dhana Nanda",
+        "o": [
+          "Dhana Nanda",
+          "Chandragupta Maurya",
+          "Bimbisara",
+          "Ajatashatru"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where was the Second Buddhist Council held around 383 BCE?",
+        "a": "Vaishali",
+        "o": [
+          "Vaishali",
+          "Rajagriha",
+          "Pataliputra",
+          "Kashmir"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Udayagiri Caves"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Ashokan Rock Edict gives the detailed account of the Kalinga War and Ashoka's remorse?",
+        "a": "Major Rock Edict XIII",
+        "o": [
+          "Major Rock Edict XIII",
+          "Major Rock Edict I",
+          "Major Rock Edict VII",
+          "Pillar Edict VII"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the Saka ruler famous for repairing the Sudarshana Lake (recorded in the Junagadh inscription)?",
+        "a": "Rudradaman I",
+        "o": [
+          "Rudradaman I",
+          "Nahapana",
+          "Kanishka",
+          "Menander"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Gupta emperor took the title 'Vikramaditya' and had the Navaratnas (including Kalidasa) at his court?",
+        "a": "Chandragupta II",
+        "o": [
+          "Chandragupta II",
+          "Chandragupta I",
+          "Samudragupta",
+          "Kumaragupta I"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote the famous Tamil ethical classic 'Tirukkural'?",
+        "a": "Tiruvalluvar",
+        "o": [
+          "Tiruvalluvar",
+          "Ilango Adigal",
+          "Sattanar",
+          "Kapilar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient Indian dynasty issued the first gold coins in India on a large scale with king's portraits?",
+        "a": "Indo-Greeks (followed extensively by Kushanas)",
+        "o": [
+          "Indo-Greeks (followed extensively by Kushanas)",
+          "Mauryas",
+          "Satavahanas",
+          "Shungas"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "West Bengal",
           "Tamil Nadu",
           "Gujarat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the 23rd Tirthankara of Jainism (predecessor of Mahavira)?",
+        "a": "Parshvanatha",
+        "o": [
+          "Parshvanatha",
+          "Rishabhanatha",
+          "Neminatha",
+          "Ajitanatha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient rock-cut monument in Ellora (Maharashtra) was carved out of a single rock by Rashtrakuta king Krishna I?",
+        "a": "Kailasa Temple (Cave 16)",
+        "o": [
+          "Kailasa Temple (Cave 16)",
+          "Ajanta Cave 1",
+          "Elephanta Cave",
+          "Shore Temple"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the greatest ruler of the Vardhana (Pushyabhuti) Dynasty who made Kannauj his capital?",
+        "a": "Harshavardhana",
+        "o": [
+          "Harshavardhana",
+          "Prabhakaravardhana",
+          "Rajyavardhana",
+          "Shashanka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Pallava king wrote the Sanskrit farce 'Mattavilasa Prahasana'?",
+        "a": "Mahendravarman I",
+        "o": [
+          "Mahendravarman I",
+          "Narasimhavarman I",
+          "Simhavishnu",
+          "Nandivarman"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which ancient port on the eastern coast of Bengal (near Tamluk) was famous for maritime trade?",
+        "a": "Tamralipti",
+        "o": [
+          "Tamralipti",
+          "Bharuch",
+          "Arikamedu",
+          "Muziris"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Babur"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which tripartite struggle (8th–9th century) for control of Kannauj involved the Palas of Bengal and which other two dynasties?",
+        "a": "Gurjara-Pratiharas and Rashtrakutas",
+        "o": [
+          "Gurjara-Pratiharas and Rashtrakutas",
+          "Cholas and Pallavas",
+          "Senas and Chalukyas",
+          "Chauhans and Paramaras"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the founder of the Tughlaq Dynasty in 1320?",
+        "a": "Ghiyas-ud-din Tughlaq",
+        "o": [
+          "Ghiyas-ud-din Tughlaq",
+          "Muhammad bin Tughlaq",
+          "Firoz Shah Tughlaq",
+          "Alauddin Khalji"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the founder of the Lodi Dynasty (first Afghan dynasty of Delhi Sultanate)?",
+        "a": "Bahlul Lodi",
+        "o": [
+          "Bahlul Lodi",
+          "Sikandar Lodi",
+          "Ibrahim Lodi",
+          "Sher Shah Suri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which invader from Central Asia sacked Delhi in 1398 during the Tughlaq period?",
+        "a": "Timur (Tamerlane)",
+        "o": [
+          "Timur (Tamerlane)",
+          "Genghis Khan",
+          "Nadir Shah",
+          "Ahmad Shah Abdali"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Diwan-i-Arz' department in the Delhi Sultanate?",
+        "a": "Department of Military Affairs",
+        "o": [
+          "Department of Military Affairs",
+          "Department of Finance",
+          "Department of Justice",
+          "Department of Agriculture"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Todar Mal"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In which year was the Battle of Khanwa fought between Babur and Rana Sanga?",
+        "a": "1527",
+        "o": [
+          "1527",
+          "1526",
+          "1528",
+          "1529"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Mughal emperor was defeated by Sher Shah Suri at the Battles of Chausa (1539) and Kannauj (1540)?",
+        "a": "Humayun",
+        "o": [
+          "Humayun",
+          "Babur",
+          "Akbar",
+          "Jahangir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who built 'Fatehpur Sikri' near Agra as his new capital?",
+        "a": "Akbar",
+        "o": [
+          "Akbar",
+          "Shah Jahan",
+          "Jahangir",
+          "Babur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the powerful wife of Mughal emperor Jahangir who issued coins in her name?",
+        "a": "Nur Jahan",
+        "o": [
+          "Nur Jahan",
+          "Mumtaz Mahal",
+          "Jodha Bai",
+          "Gulbadan Begum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Persian invader looted Delhi in 1739 and took away the Peacock Throne and Koh-i-Noor diamond?",
+        "a": "Nadir Shah",
+        "o": [
+          "Nadir Shah",
+          "Ahmad Shah Abdali",
+          "Timur",
+          "Mahmud of Ghazni"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1333,6 +1608,61 @@
           "1600"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the famous woman Bhakti saint of Rajasthan devoted to Lord Krishna?",
+        "a": "Mirabai",
+        "o": [
+          "Mirabai",
+          "Andal",
+          "Lalleshwari",
+          "Akka Mahadevi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Ramcharitmanas' in Awadhi during Akbar's reign?",
+        "a": "Goswami Tulsidas",
+        "o": [
+          "Goswami Tulsidas",
+          "Surdas",
+          "Kabir",
+          "Valmiki"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who founded the Khalsa Panth in 1699?",
+        "a": "Guru Gobind Singh",
+        "o": [
+          "Guru Gobind Singh",
+          "Guru Nanak Dev",
+          "Guru Arjan Dev",
+          "Guru Tegh Bahadur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was 'Ashtapradhan' in Chhatrapati Shivaji Maharaj's administration?",
+        "a": "Council of Eight Ministers",
+        "o": [
+          "Council of Eight Ministers",
+          "Eight forts",
+          "Eight tax collectors",
+          "Eight military divisions"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who built the 'Bara Sona Mosque' (Baroduari) at Gaur in Malda, West Bengal?",
+        "a": "Nasiruddin Nusrat Shah",
+        "o": [
+          "Nasiruddin Nusrat Shah",
+          "Alauddin Husain Shah",
+          "Ilyas Shah",
+          "Sikandar Shah"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -1557,6 +1887,61 @@
           "Morley-Minto Reforms, 1909"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Charter Act of 1833 made the Governor-General of Bengal the 'Governor-General of India' (first: Lord William Bentinck)?",
+        "a": "Charter Act of 1833",
+        "o": [
+          "Charter Act of 1833",
+          "Charter Act of 1813",
+          "Regulating Act of 1773",
+          "Charter Act of 1853"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the first railway line in India opened (between Bombay and Thane)?",
+        "a": "1853",
+        "o": [
+          "1853",
+          "1857",
+          "1835",
+          "1869"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who led the Revolt of 1857 in Lucknow (Awadh)?",
+        "a": "Begum Hazrat Mahal",
+        "o": [
+          "Begum Hazrat Mahal",
+          "Rani Lakshmibai",
+          "Nana Saheb",
+          "Tantia Tope"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The Indian War of Independence of 1857', calling 1857 the First War of Independence?",
+        "a": "V. D. Savarkar",
+        "o": [
+          "V. D. Savarkar",
+          "R. C. Majumdar",
+          "S. N. Sen",
+          "Karl Marx"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Viceroy introduced the 'Vernacular Press Act' in 1878 to curb Indian-language newspapers?",
+        "a": "Lord Lytton",
+        "o": [
+          "Lord Lytton",
+          "Lord Ripon",
+          "Lord Curzon",
+          "Lord Canning"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "1892"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Viceroy is known as the 'Father of Local Self-Government in India' (1882)?",
+        "a": "Lord Ripon",
+        "o": [
+          "Lord Ripon",
+          "Lord Lytton",
+          "Lord Curzon",
+          "Lord Mayo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year were the first three modern Indian universities (Calcutta, Bombay, Madras) established?",
+        "a": "1857",
+        "o": [
+          "1857",
+          "1817",
+          "1835",
+          "1885"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman graduate of Calcutta University (along with Chandramukhi Basu in 1883)?",
+        "a": "Kadambini Ganguly",
+        "o": [
+          "Kadambini Ganguly",
+          "Sarojini Naidu",
+          "Kamini Roy",
+          "Begum Rokeya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'Servants of India Society' in 1905?",
+        "a": "Gopal Krishna Gokhale",
+        "o": [
+          "Gopal Krishna Gokhale",
+          "Bal Gangadhar Tilak",
+          "Lala Lajpat Rai",
+          "Dadabhai Naoroji"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who started the Marathi newspaper 'Kesari' and English newspaper 'Mahratta'?",
+        "a": "Bal Gangadhar Tilak",
+        "o": [
+          "Bal Gangadhar Tilak",
+          "Gopal Krishna Gokhale",
+          "M. G. Ranade",
+          "Bipin Chandra Pal"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2001,6 +2441,61 @@
           "Matangini Hazra"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who founded the 'All-India Muslim League' in Dhaka in 1906?",
+        "a": "Nawab Salimullah, Aga Khan, and Mohsin-ul-Mulk",
+        "o": [
+          "Nawab Salimullah, Aga Khan, and Mohsin-ul-Mulk",
+          "Muhammad Ali Jinnah",
+          "Sir Syed Ahmad Khan",
+          "Maulana Azad"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which trio of Extremist leaders was popularly known as 'Lal-Bal-Pal'?",
+        "a": "Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal",
+        "o": [
+          "Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal",
+          "Lal Bahadur Shastri, Bal Gangadhar Tilak, Pal",
+          "Lala Hardayal, Bipin Pal, Tilak",
+          "Lala Lajpat Rai, Bhagat Singh, Pal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the youngest Bengali revolutionary executed by the British at Muzaffarpur in 1908?",
+        "a": "Khudiram Bose",
+        "o": [
+          "Khudiram Bose",
+          "Bagha Jatin",
+          "Surya Sen",
+          "Binoy Basu"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which three Bengali revolutionaries stormed the Writers' Building in Calcutta in 1930 ('Verandah Battle')?",
+        "a": "Binoy, Badal, and Dinesh",
+        "o": [
+          "Binoy, Badal, and Dinesh",
+          "Khudiram, Prafulla, Surya",
+          "Bhagat, Rajguru, Sukhdev",
+          "Barindra, Ullaskar, Hemchandra"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Gandhi-Irwin Pact' signed?",
+        "a": "1931",
+        "o": [
+          "1931",
+          "1930",
+          "1932",
+          "1935"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -2225,6 +2720,61 @@
           "The Korean War"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the absolute monarch of France known as the 'Sun King' ('L'etat, c'est moi')?",
+        "a": "Louis XIV",
+        "o": [
+          "Louis XIV",
+          "Louis XVI",
+          "Napoleon Bonaparte",
+          "Henry IV"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Reign of Terror' (1793–94) during the French Revolution led by?",
+        "a": "Maximilien Robespierre",
+        "o": [
+          "Maximilien Robespierre",
+          "Napoleon Bonaparte",
+          "Jean-Paul Marat",
+          "Georges Danton"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which US President proposed the 'Fourteen Points' peace plan after World War I?",
+        "a": "Woodrow Wilson",
+        "o": [
+          "Woodrow Wilson",
+          "Franklin D. Roosevelt",
+          "Harry S. Truman",
+          "Theodore Roosevelt"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year did Japan attack Pearl Harbor, bringing the USA into World War II?",
+        "a": "1941 (7 December)",
+        "o": [
+          "1941 (7 December)",
+          "1939",
+          "1940",
+          "1942"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Soviet leader introduced 'Glasnost' (openness) and 'Perestroika' (restructuring) in the 1980s?",
+        "a": "Mikhail Gorbachev",
+        "o": [
+          "Mikhail Gorbachev",
+          "Nikita Khrushchev",
+          "Leonid Brezhnev",
+          "Boris Yeltsin"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Tamil Nadu"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who was the first Prime Minister of independent India?",
+        "a": "Jawaharlal Nehru",
+        "o": [
+          "Jawaharlal Nehru",
+          "Sardar Vallabhbhai Patel",
+          "Dr. Rajendra Prasad",
+          "Lal Bahadur Shastri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who gave the famous slogan 'Jai Jawan, Jai Kisan'?",
+        "a": "Lal Bahadur Shastri",
+        "o": [
+          "Lal Bahadur Shastri",
+          "Jawaharlal Nehru",
+          "Indira Gandhi",
+          "Atal Bihari Vajpayee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the 'Shimla Agreement' take place between India (Indira Gandhi) and Pakistan (Z. A. Bhutto)?",
+        "a": "1972",
+        "o": [
+          "1972",
+          "1971",
+          "1965",
+          "1999"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In which year was the 'Right to Information (RTI) Act' enacted in India?",
+        "a": "2005",
+        "o": [
+          "2005",
+          "2000",
+          "2002",
+          "2010"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'Panchayati Raj' system given constitutional status via the 73rd Amendment?",
+        "a": "1992 (came into force 1993)",
+        "o": [
+          "1992 (came into force 1993)",
+          "1959",
+          "1976",
+          "2000"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2669,6 +3274,61 @@
           "Lisbon Treaty"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who sailed across the Atlantic in 1492 and reached the Americas?",
+        "a": "Christopher Columbus",
+        "o": [
+          "Christopher Columbus",
+          "Vasco da Gama",
+          "Ferdinand Magellan",
+          "Marco Polo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ancient trade route connected China with Europe and the Mediterranean?",
+        "a": "The Silk Road",
+        "o": [
+          "The Silk Road",
+          "The Spice Route",
+          "The Amber Road",
+          "The Grand Trunk Road"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the 'Russian Revolution' overthrow Tsar Nicholas II?",
+        "a": "1917",
+        "o": [
+          "1917",
+          "1905",
+          "1914",
+          "1922"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the headquarters of the United Nations (UN) located?",
+        "a": "New York City, USA",
+        "o": [
+          "New York City, USA",
+          "Geneva, Switzerland",
+          "Paris, France",
+          "London, UK"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was the 'South Asian Association for Regional Cooperation' (SAARC) founded?",
+        "a": "1985 (in Dhaka)",
+        "o": [
+          "1985 (in Dhaka)",
+          "1947",
+          "1971",
+          "1991"
+        ],
+        "diff": "medium"
       }
     ]
   }

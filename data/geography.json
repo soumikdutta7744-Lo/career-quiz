@@ -221,6 +221,61 @@
           "Arthur Holmes"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is the point inside the Earth where an earthquake originates called?",
+        "a": "Focus (Hypocenter)",
+        "o": [
+          "Focus (Hypocenter)",
+          "Epicenter",
+          "Seismograph",
+          "Fault line"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the point on the Earth's surface directly above the earthquake focus called?",
+        "a": "Epicenter",
+        "o": [
+          "Epicenter",
+          "Focus",
+          "Caldera",
+          "Anticline"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Granite transforms into which metamorphic rock under intense heat and pressure?",
+        "a": "Gneiss",
+        "o": [
+          "Gneiss",
+          "Marble",
+          "Slate",
+          "Quartzite"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are 'Moraines'?",
+        "a": "Accumulations of rock debris deposited by glaciers",
+        "o": [
+          "Accumulations of rock debris deposited by glaciers",
+          "Sand dunes in deserts",
+          "River floodplains",
+          "Volcanic ash cones"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Isostasy' in Geomorphology?",
+        "a": "Gravitational equilibrium between the Earth's crust (lithosphere) and the denser mantle (asthenosphere)",
+        "o": [
+          "Gravitational equilibrium between the Earth's crust (lithosphere) and the denser mantle (asthenosphere)",
+          "Sea-floor spreading",
+          "Chemical weathering of limestone",
+          "Wind erosion in deserts"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Ocean evaporation"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the 'Coriolis Effect' deflection direction in the Northern Hemisphere?",
+        "a": "To the right of the direction of motion",
+        "o": [
+          "To the right of the direction of motion",
+          "To the left of the direction of motion",
+          "Straight upward",
+          "No deflection"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which instrument measures the amount of rainfall?",
+        "a": "Rain Gauge",
+        "o": [
+          "Rain Gauge",
+          "Barometer",
+          "Anemometer",
+          "Hygrometer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Jet Streams'?",
+        "a": "Narrow bands of very fast-moving westerly winds in the upper Troposphere / Tropopause",
+        "o": [
+          "Narrow bands of very fast-moving westerly winds in the upper Troposphere / Tropopause",
+          "Warm ocean currents",
+          "Local desert winds",
+          "Tidal waves"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which type of earthquake wave (seismic wave) travels fastest and can pass through solids, liquids, and gases?",
+        "a": "P-waves (Primary waves)",
+        "o": [
+          "P-waves (Primary waves)",
+          "S-waves (Secondary waves)",
+          "Love waves",
+          "Rayleigh waves"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Temperature Inversion'?",
+        "a": "A condition where air temperature increases with altitude instead of decreasing",
+        "o": [
+          "A condition where air temperature increases with altitude instead of decreasing",
+          "Normal lapse rate",
+          "Melting of polar ice",
+          "Global cooling"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Gosaba Island",
           "Nayachar Island",
           "Majuli Island"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which river is known as the 'Lifeline of North Bengal' (flowing from Sikkim through Jalpaiguri)?",
+        "a": "Teesta",
+        "o": [
+          "Teesta",
+          "Damodar",
+          "Kangsabati",
+          "Mayurakshi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Singalila National Park' (famous for Red Pandas) located?",
+        "a": "Darjeeling district, West Bengal",
+        "o": [
+          "Darjeeling district, West Bengal",
+          "Alipurduar district",
+          "South 24 Parganas",
+          "Purulia district"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hill is the highest peak in Purulia district (Ayodhya Hills)?",
+        "a": "Gorgaburu",
+        "o": [
+          "Gorgaburu",
+          "Susunia Hill",
+          "Biharinath Hill",
+          "Tiger Hill"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which river flows through Shantiniketan (Birbhum district)?",
+        "a": "Kopai River (and Ajay nearby)",
+        "o": [
+          "Kopai River (and Ajay nearby)",
+          "Damodar",
+          "Teesta",
+          "Hooghly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which soil covers most of the Gangetic plain of West Bengal?",
+        "a": "Alluvial Soil",
+        "o": [
+          "Alluvial Soil",
+          "Black Soil",
+          "Desert Soil",
+          "Laterite Soil"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Strait of Malacca"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which warm ocean current flows southward along the east coast of South America?",
+        "a": "Brazil Current",
+        "o": [
+          "Brazil Current",
+          "Peru Current",
+          "Benguela Current",
+          "Falkland Current"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Sargasso Sea' (in the North Atlantic) famous for?",
+        "a": "Being a sea with no land boundaries, bounded by ocean currents and floating Sargassum seaweed",
+        "o": [
+          "Being a sea with no land boundaries, bounded by ocean currents and floating Sargassum seaweed",
+          "Being the shallowest sea",
+          "Being completely frozen",
+          "Having zero salinity"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are 'Doldrums'?",
+        "a": "The equatorial low-pressure belt of calm winds and rising air",
+        "o": [
+          "The equatorial low-pressure belt of calm winds and rising air",
+          "Strong polar winds",
+          "Dry subtropical deserts",
+          "Mountain valley winds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Mid-Atlantic Ridge'?",
+        "a": "A giant underwater mountain range formed at a divergent plate boundary",
+        "o": [
+          "A giant underwater mountain range formed at a divergent plate boundary",
+          "A deep ocean trench",
+          "A coral atoll",
+          "A coastal delta"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which strait connects the Persian Gulf to the Gulf of Oman (vital for world oil trade)?",
+        "a": "Strait of Hormuz",
+        "o": [
+          "Strait of Hormuz",
+          "Strait of Malacca",
+          "Strait of Gibraltar",
+          "Palk Strait"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "1 degree"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Lines joining places of equal cloudiness on a weather map are called:",
+        "a": "Isonephs",
+        "o": [
+          "Isonephs",
+          "Isohels",
+          "Isohyets",
+          "Isobars"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is a 'Climograph' (by Griffith Taylor) used to plot?",
+        "a": "Wet-bulb temperature against relative humidity to assess human comfort",
+        "o": [
+          "Wet-bulb temperature against relative humidity to assess human comfort",
+          "River depth against width",
+          "Population against area",
+          "Soil pH against rainfall"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the difference between a 'Large-Scale Map' (e.g., 1:10,000) and a 'Small-Scale Map' (e.g., 1:1,000,000)?",
+        "a": "Large-scale maps show a smaller area in greater detail; small-scale maps show a larger area with less detail",
+        "o": [
+          "Large-scale maps show a smaller area in greater detail; small-scale maps show a larger area with less detail",
+          "Large-scale maps cover the whole world",
+          "Small-scale maps show individual houses",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bearing' in surveying?",
+        "a": "The horizontal angle measured clockwise from North to a survey line",
+        "o": [
+          "The horizontal angle measured clockwise from North to a survey line",
+          "The height of a hill",
+          "The length of a chain",
+          "The width of a river"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In India, what is the standard scale of a 'Degree Sheet' topographical map?",
+        "a": "1:2,50,000 (1° × 1°)",
+        "o": [
+          "1:2,50,000 (1° × 1°)",
+          "1:50,000",
+          "1:25,000",
+          "1:10,00,000"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1333,6 +1608,61 @@
           "Assam"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which river originates from the Gangotri Glacier in Uttarakhand?",
+        "a": "Bhagirathi (Ganga)",
+        "o": [
+          "Bhagirathi (Ganga)",
+          "Yamuna",
+          "Brahmaputra",
+          "Satluj"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the highest waterfall in India (in Karnataka, on the Varahi River)?",
+        "a": "Kunchikal Falls (and Jog Falls on Sharavathi is also famous)",
+        "o": [
+          "Kunchikal Falls (and Jog Falls on Sharavathi is also famous)",
+          "Dudhsagar Falls",
+          "Athirappilly Falls",
+          "Hundru Falls"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian state is the largest producer of rice?",
+        "a": "West Bengal",
+        "o": [
+          "West Bengal",
+          "Punjab",
+          "Rajasthan",
+          "Gujarat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Jim Corbett National Park' (India's oldest National Park, 1936) located?",
+        "a": "Uttarakhand",
+        "o": [
+          "Uttarakhand",
+          "Madhya Pradesh",
+          "Assam",
+          "Rajasthan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which island group of India is of coral origin in the Arabian Sea?",
+        "a": "Lakshadweep Islands",
+        "o": [
+          "Lakshadweep Islands",
+          "Andaman Islands",
+          "Nicobar Islands",
+          "Sagar Island"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -1557,6 +1887,61 @@
           "The birth rate of a country"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Rimland Theory' in Political Geography as a counter to Mackinder's Heartland Theory?",
+        "a": "Nicholas Spykman",
+        "o": [
+          "Nicholas Spykman",
+          "Halford Mackinder",
+          "Friedrich Ratzel",
+          "Karl Haushofer"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who proposed the 'Law of the Primate City' (1939)?",
+        "a": "Mark Jefferson",
+        "o": [
+          "Mark Jefferson",
+          "G. K. Zipf",
+          "Walter Christaller",
+          "Ernest Burgess"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Total Fertility Rate (TFR)'?",
+        "a": "The average number of children a woman is expected to have during her childbearing years (15–49)",
+        "o": [
+          "The average number of children a woman is expected to have during her childbearing years (15–49)",
+          "Total births in a city",
+          "Infant death rate",
+          "Population growth rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Replacement Level Fertility' approximately?",
+        "a": "2.1 children per woman",
+        "o": [
+          "2.1 children per woman",
+          "1.0 child per woman",
+          "4.0 children per woman",
+          "5.0 children per woman"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which geographer is associated with 'Quantitative Revolution' and 'Locational Analysis'?",
+        "a": "Peter Haggett (and Richard Chorley / Fred Schaefer)",
+        "o": [
+          "Peter Haggett (and Richard Chorley / Fred Schaefer)",
+          "Carl Sauer",
+          "Vidal de la Blache",
+          "Ellen Semple"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "A city with over 1 million people"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is a 'Pull Factor' in migration?",
+        "a": "Attractive conditions (e.g., higher wages, better education, safety) drawing people to a destination",
+        "o": [
+          "Attractive conditions (e.g., higher wages, better education, safety) drawing people to a destination",
+          "Drought and famine at home",
+          "War and conflict",
+          "Unemployment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Brain Drain'?",
+        "a": "Emigration of highly skilled and educated professionals from a country to more developed nations",
+        "o": [
+          "Emigration of highly skilled and educated professionals from a country to more developed nations",
+          "Loss of memory",
+          "Shortage of schools",
+          "Rural-to-rural migration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which type of settlement pattern develops along a road, railway line, or river bank?",
+        "a": "Linear Settlement Pattern",
+        "o": [
+          "Linear Settlement Pattern",
+          "Radial Pattern",
+          "Circular Pattern",
+          "Dispersed Pattern"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Conurbation' (term coined by Patrick Geddes)?",
+        "a": "A large continuous urban area formed by the merging of several growing cities and towns",
+        "o": [
+          "A large continuous urban area formed by the merging of several growing cities and towns",
+          "A small farming village",
+          "An isolated tribal hamlet",
+          "A desert oasis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian state had the highest percentage of urban population according to Census 2011?",
+        "a": "Goa (62.2%)",
+        "o": [
+          "Goa (62.2%)",
+          "Maharashtra",
+          "Tamil Nadu",
+          "West Bengal"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "NH 19",
           "NH 27",
           "NH 16"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is the largest producer of coal?",
+        "a": "Chhattisgarh / Jharkhand / Odisha (Eastern coal belt)",
+        "o": [
+          "Chhattisgarh / Jharkhand / Odisha (Eastern coal belt)",
+          "Kerala",
+          "Punjab",
+          "Goa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Barauni' oil refinery located?",
+        "a": "Bihar",
+        "o": [
+          "Bihar",
+          "Assam",
+          "West Bengal",
+          "Gujarat"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Where is India's oldest oil refinery (1901) located?",
+        "a": "Digboi, Assam",
+        "o": [
+          "Digboi, Assam",
+          "Haldia, West Bengal",
+          "Jamnagar, Gujarat",
+          "Mathura, UP"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which railway station in West Bengal is the busiest railway complex in India?",
+        "a": "Howrah Junction (and Sealdah)",
+        "o": [
+          "Howrah Junction (and Sealdah)",
+          "Siliguri Junction",
+          "Malda Town",
+          "Asansol"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which city in West Bengal is famous for the 'IIT' (India's first IIT, 1951)?",
+        "a": "Kharagpur (Paschim Medinipur)",
+        "o": [
+          "Kharagpur (Paschim Medinipur)",
+          "Kolkata",
+          "Durgapur",
+          "Siliguri"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Forecasting earthquakes"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Radiometric Resolution' in Remote Sensing?",
+        "a": "The sensitivity of a sensor to detect slight differences in reflected/emitted energy (bit depth, e.g., 8-bit)",
+        "o": [
+          "The sensitivity of a sensor to detect slight differences in reflected/emitted energy (bit depth, e.g., 8-bit)",
+          "The pixel size on the ground",
+          "The number of days between satellite passes",
+          "The orbit height"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Overlay Analysis' in GIS?",
+        "a": "Combining multiple spatial data layers (e.g., soil + slope + land use) to identify suitable zones",
+        "o": [
+          "Combining multiple spatial data layers (e.g., soil + slope + land use) to identify suitable zones",
+          "Deleting a map",
+          "Zooming into a point",
+          "Printing in black and white"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian satellite series is specifically designed for high-resolution cartography and mapping?",
+        "a": "Cartosat series",
+        "o": [
+          "Cartosat series",
+          "INSAT series",
+          "GSAT series",
+          "Astrosat"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'GNSS'?",
+        "a": "Global Navigation Satellite System (umbrella term for GPS, GLONASS, Galileo, BeiDou, NavIC)",
+        "o": [
+          "Global Navigation Satellite System (umbrella term for GPS, GLONASS, Galileo, BeiDou, NavIC)",
+          "Global Natural Soil Survey",
+          "Geographic Network Service System",
+          "General National Satellite Software"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Remote Sensing, what is the difference between 'Active' and 'Passive' sensors?",
+        "a": "Active sensors (like Radar/LiDAR) emit their own energy; Passive sensors detect natural sunlight/thermal energy",
+        "o": [
+          "Active sensors (like Radar/LiDAR) emit their own energy; Passive sensors detect natural sunlight/thermal energy",
+          "Active sensors work only in daytime",
+          "Passive sensors emit lasers",
+          "There is no difference"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "2002"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In which year was the 'Biological Diversity Act' enacted in India?",
+        "a": "2002",
+        "o": [
+          "2002",
+          "1972",
+          "1986",
+          "1995"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'National Green Tribunal (NGT)' in India (established 2010)?",
+        "a": "A specialized judicial body for speedy disposal of environmental protection cases",
+        "o": [
+          "A specialized judicial body for speedy disposal of environmental protection cases",
+          "A forest nursery",
+          "A political party",
+          "A weather forecasting agency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ecological Footprint'?",
+        "a": "The biologically productive land and sea area needed to support a person's/population's consumption and waste",
+        "o": [
+          "The biologically productive land and sea area needed to support a person's/population's consumption and waste",
+          "An animal track in mud",
+          "The size of a National Park",
+          "The depth of a river"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which international treaty deals with the control of transboundary movements of hazardous wastes?",
+        "a": "Basel Convention",
+        "o": [
+          "Basel Convention",
+          "Ramsar Convention",
+          "Montreal Protocol",
+          "CITES"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Coral Bleaching'?",
+        "a": "Loss of colorful symbiotic algae (zooxanthellae) by corals due to ocean warming and stress",
+        "o": [
+          "Loss of colorful symbiotic algae (zooxanthellae) by corals due to ocean warming and stress",
+          "Painting corals white",
+          "Natural growth of coral reefs",
+          "Freezing of seawater"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Stopping all electricity use",
           "Using only coal",
           "Increasing CO2 levels"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which renewable energy source uses the rise and fall of ocean tides to generate electricity?",
+        "a": "Tidal Energy",
+        "o": [
+          "Tidal Energy",
+          "Geothermal Energy",
+          "Solar Energy",
+          "Biomass Energy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'AQI'?",
+        "a": "Air Quality Index (a measure of how polluted the air currently is)",
+        "o": [
+          "Air Quality Index (a measure of how polluted the air currently is)",
+          "Aquatic Quality Indicator",
+          "Agricultural Quota Index",
+          "Atmospheric Quantity Interval"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which particulate matter size is most hazardous because it penetrates deep into human lungs?",
+        "a": "PM 2.5 (fine particles <= 2.5 micrometers)",
+        "o": [
+          "PM 2.5 (fine particles <= 2.5 micrometers)",
+          "Sand grains",
+          "Large dust pebbles",
+          "Water droplets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Zero Waste' lifestyle?",
+        "a": "Designing and managing consumption so that minimal or no trash is sent to landfills",
+        "o": [
+          "Designing and managing consumption so that minimal or no trash is sent to landfills",
+          "Throwing all waste into rivers",
+          "Burning garbage daily",
+          "Buying only plastic products"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SDGs' (2015–2030) adopted by the United Nations?",
+        "a": "17 Sustainable Development Goals",
+        "o": [
+          "17 Sustainable Development Goals",
+          "10 Space Development Guidelines",
+          "5 Solar Data Grids",
+          "20 Sea Defense Groups"
         ],
         "diff": "easy"
       }
