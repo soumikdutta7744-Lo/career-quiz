@@ -111,6 +111,61 @@
           "Godavari"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which is the National Song of India (composed by Bankim Chandra Chattopadhyay)?",
+        "a": "Vande Mataram",
+        "o": [
+          "Vande Mataram",
+          "Jana Gana Mana",
+          "Sare Jahan Se Achha",
+          "Ae Mere Watan Ke Logon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the National Emblem of India adapted from?",
+        "a": "The Lion Capital of Ashoka at Sarnath",
+        "o": [
+          "The Lion Capital of Ashoka at Sarnath",
+          "The Iron Pillar of Delhi",
+          "The Sanchi Stupa",
+          "The Konark Wheel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many lions are visible on the National Emblem of India (though there are 4 in total)?",
+        "a": "3 visible (4th is hidden at the back)",
+        "o": [
+          "3 visible (4th is hidden at the back)",
+          "2 visible",
+          "4 visible",
+          "1 visible"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the National Calendar of India (adopted in 1957 alongside Gregorian)?",
+        "a": "Saka Calendar (starts on Chaitra 1)",
+        "o": [
+          "Saka Calendar (starts on Chaitra 1)",
+          "Vikram Samvat",
+          "Hijri Calendar",
+          "Julian Calendar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National Game/Sport officially? (Common GK trick question)",
+        "a": "India has NOT officially declared any single sport as its National Game (Hockey is popularly associated)",
+        "o": [
+          "India has NOT officially declared any single sport as its National Game (Hockey is popularly associated)",
+          "Cricket officially",
+          "Kabaddi officially",
+          "Football officially"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Lungs"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which planet is known as the 'Blue Planet'?",
+        "a": "Earth",
+        "o": [
+          "Earth",
+          "Neptune",
+          "Uranus",
+          "Mars"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the closest star to Earth?",
+        "a": "The Sun",
+        "o": [
+          "The Sun",
+          "Proxima Centauri",
+          "Sirius",
+          "Polaris"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the speed of light in vacuum approximately?",
+        "a": "3,00,000 km per second ($3 \\times 10^8$ m/s)",
+        "o": [
+          "3,00,000 km per second ($3 \\times 10^8$ m/s)",
+          "3,000 km/s",
+          "30,000 km/s",
+          "343 m/s"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gas is most abundant in Earth's atmosphere (~78%)?",
+        "a": "Nitrogen",
+        "o": [
+          "Nitrogen",
+          "Oxygen",
+          "Carbon Dioxide",
+          "Argon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the hardest naturally occurring substance on Earth?",
+        "a": "Diamond",
+        "o": [
+          "Diamond",
+          "Gold",
+          "Iron",
+          "Quartz"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "New Delhi",
           "Kolkata",
           "Bengaluru"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest country in the world by land area?",
+        "a": "Russia",
+        "o": [
+          "Russia",
+          "Canada",
+          "China",
+          "United States"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is India's rank in the world by land area?",
+        "a": "7th largest",
+        "o": [
+          "7th largest",
+          "2nd largest",
+          "5th largest",
+          "10th largest"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the smallest country in the world by area?",
+        "a": "Vatican City",
+        "o": [
+          "Vatican City",
+          "Monaco",
+          "Maldives",
+          "Singapore"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest state in India by land area?",
+        "a": "Rajasthan",
+        "o": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Uttar Pradesh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the smallest state in India by land area?",
+        "a": "Goa",
+        "o": [
+          "Goa",
+          "Sikkim",
+          "Tripura",
+          "Mizoram"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "Anna Hazare"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman to win an Olympic Medal?",
+        "a": "Karnam Malleswari (2000)",
+        "o": [
+          "Karnam Malleswari (2000)",
+          "P. V. Sindhu",
+          "Mary Kom",
+          "Saina Nehwal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman to become an IPS officer?",
+        "a": "Kiran Bedi",
+        "o": [
+          "Kiran Bedi",
+          "Anna Rajam Malhotra",
+          "Fathima Beevi",
+          "Sucheta Kripalani"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman Chief Minister of an Indian state (Uttar Pradesh, 1963)?",
+        "a": "Sucheta Kripalani",
+        "o": [
+          "Sucheta Kripalani",
+          "Sarojini Naidu",
+          "Mamata Banerjee",
+          "Jayalalithaa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman Governor of an Indian state (United Provinces / UP)?",
+        "a": "Sarojini Naidu",
+        "o": [
+          "Sarojini Naidu",
+          "Vijayalakshmi Pandit",
+          "Indira Gandhi",
+          "Pratibha Patil"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first woman Judge of the Supreme Court of India (1989)?",
+        "a": "Justice M. Fathima Beevi",
+        "o": [
+          "Justice M. Fathima Beevi",
+          "Justice Leila Seth",
+          "Justice Indu Malhotra",
+          "Justice B. V. Nagarathna"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Rajshahi"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the currency of Bangladesh?",
+        "a": "Taka",
+        "o": [
+          "Taka",
+          "Rupee",
+          "Ngultrum",
+          "Kyat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Bhutan?",
+        "a": "Thimphu",
+        "o": [
+          "Thimphu",
+          "Kathmandu",
+          "Dhaka",
+          "Naypyidaw"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Nepal?",
+        "a": "Kathmandu",
+        "o": [
+          "Kathmandu",
+          "Pokhara",
+          "Thimphu",
+          "Colombo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Sri Lanka (legislative capital)?",
+        "a": "Sri Jayawardenepura Kotte (Colombo is commercial capital)",
+        "o": [
+          "Sri Jayawardenepura Kotte (Colombo is commercial capital)",
+          "Kandy",
+          "Galle",
+          "Jaffna"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the currency of the United States of America?",
+        "a": "US Dollar ($)",
+        "o": [
+          "US Dollar ($)",
+          "Euro",
+          "Pound",
+          "Peso"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "Vidyasagar Setu",
           "Bandra-Worli Sea Link",
           "Pamban Bridge"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Taj Mahal' (one of the New Seven Wonders of the World) located?",
+        "a": "Agra, Uttar Pradesh",
+        "o": [
+          "Agra, Uttar Pradesh",
+          "New Delhi",
+          "Jaipur",
+          "Lucknow"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Golden Temple' (Harmandir Sahib) located?",
+        "a": "Amritsar, Punjab",
+        "o": [
+          "Amritsar, Punjab",
+          "Chandigarh",
+          "Ludhiana",
+          "Patiala"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Charminar' located?",
+        "a": "Hyderabad, Telangana",
+        "o": [
+          "Hyderabad, Telangana",
+          "Bengaluru",
+          "Chennai",
+          "Pune"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Hawa Mahal' located?",
+        "a": "Jaipur, Rajasthan",
+        "o": [
+          "Jaipur, Rajasthan",
+          "Udaipur",
+          "Jodhpur",
+          "Bikaner"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Dakshineswar Kali Temple' located?",
+        "a": "North 24 Parganas (near Kolkata), West Bengal",
+        "o": [
+          "North 24 Parganas (near Kolkata), West Bengal",
+          "Howrah",
+          "Nadia",
+          "Murshidabad"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "Verghese Kurien"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who invented the World Wide Web (WWW) in 1989 at CERN?",
+        "a": "Sir Tim Berners-Lee",
+        "o": [
+          "Sir Tim Berners-Lee",
+          "Bill Gates",
+          "Steve Jobs",
+          "Mark Zuckerberg"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of the Computer' (designed the Analytical Engine)?",
+        "a": "Charles Babbage",
+        "o": [
+          "Charles Babbage",
+          "Alan Turing",
+          "John von Neumann",
+          "Ada Lovelace"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is widely recognized as the world's first computer programmer?",
+        "a": "Ada Lovelace",
+        "o": [
+          "Ada Lovelace",
+          "Grace Hopper",
+          "Marie Curie",
+          "Katherine Johnson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'PARAM 8000' (1991, developed by C-DAC Pune under Vijay Bhatkar) famous for?",
+        "a": "India's first indigenous Supercomputer",
+        "o": [
+          "India's first indigenous Supercomputer",
+          "India's first satellite",
+          "India's first nuclear reactor",
+          "India's first electric train"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was India's first artificial satellite launched in 1975?",
+        "a": "Aryabhata",
+        "o": [
+          "Aryabhata",
+          "Bhaskara-I",
+          "Rohini",
+          "INSAT-1A"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Smart India Mobile"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'ROM' stand for in computers?",
+        "a": "Read-Only Memory",
+        "o": [
+          "Read-Only Memory",
+          "Random Online Memory",
+          "Rapid Operating Mode",
+          "Remote Output Machine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'USB' stand for?",
+        "a": "Universal Serial Bus",
+        "o": [
+          "Universal Serial Bus",
+          "United System Board",
+          "Ultra Speed Byte",
+          "User Storage Base"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'VPN' stand for in internet privacy?",
+        "a": "Virtual Private Network",
+        "o": [
+          "Virtual Private Network",
+          "Verified Public Node",
+          "Visual Protocol Network",
+          "Variable Port Name"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'DNS' stand for in networking?",
+        "a": "Domain Name System",
+        "o": [
+          "Domain Name System",
+          "Digital Network Server",
+          "Data Number Service",
+          "Direct Net Signal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Open Source Software' (e.g., Linux, Android, Python, QGIS)?",
+        "a": "Software whose source code is freely available to view, modify, and distribute under an open license",
+        "o": [
+          "Software whose source code is freely available to view, modify, and distribute under an open license",
+          "Paid proprietary software",
+          "Computer viruses",
+          "Trial-only apps"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "1 May",
           "5 June",
           "10 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is famous for the 'Hornbill Festival'?",
+        "a": "Nagaland",
+        "o": [
+          "Nagaland",
+          "Assam",
+          "Manipur",
+          "Sikkim"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which harvest festival is celebrated in Assam?",
+        "a": "Bihu",
+        "o": [
+          "Bihu",
+          "Pongal",
+          "Onam",
+          "Lohri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which harvest festival is celebrated in Tamil Nadu?",
+        "a": "Pongal",
+        "o": [
+          "Pongal",
+          "Onam",
+          "Bihu",
+          "Baisakhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which festival is celebrated in Kerala featuring snake boat races (Vallam Kali)?",
+        "a": "Onam",
+        "o": [
+          "Onam",
+          "Pongal",
+          "Ugadi",
+          "Gudi Padwa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in Kerala (famous for elaborate makeup and storytelling)?",
+        "a": "Kathakali (and Mohiniyattam)",
+        "o": [
+          "Kathakali (and Mohiniyattam)",
+          "Bharatanatyam",
+          "Kathak",
+          "Odissi"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Instant Fast Settlement Code"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Sensex' (BSE 30) and 'Nifty 50' (NSE)?",
+        "a": "Benchmark stock market indices tracking the performance of top listed Indian companies",
+        "o": [
+          "Benchmark stock market indices tracking the performance of top listed Indian companies",
+          "Government tax rates",
+          "Bank interest rates",
+          "Weather indices"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Demat Account' in India?",
+        "a": "Dematerialized account used to hold shares, ETFs, and securities electronically instead of paper certificates",
+        "o": [
+          "Dematerialized account used to hold shares, ETFs, and securities electronically instead of paper certificates",
+          "A savings passbook",
+          "A fixed deposit",
+          "A loan account"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ETF' stand for in investing (e.g., Gold ETF, Nifty 50 ETF)?",
+        "a": "Exchange-Traded Fund",
+        "o": [
+          "Exchange-Traded Fund",
+          "Electronic Tax Form",
+          "Equity Transfer Fee",
+          "External Trade Fund"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'PPF' (Public Provident Fund) in India?",
+        "a": "A long-term (15-year), government-backed, tax-exempt savings scheme offering compound interest",
+        "o": [
+          "A long-term (15-year), government-backed, tax-exempt savings scheme offering compound interest",
+          "Private Pension Fund",
+          "Personal Profit Formula",
+          "Public Property Fee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'EPF' (Employees' Provident Fund) managed by in India?",
+        "a": "EPFO (Employees' Provident Fund Organisation)",
+        "o": [
+          "EPFO (Employees' Provident Fund Organisation)",
+          "RBI",
+          "SEBI",
+          "LIC"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "A 6-digit PIN"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Malware' in Cybersecurity?",
+        "a": "Malicious software (viruses, ransomware, spyware, trojans) designed to harm or steal data from devices",
+        "o": [
+          "Malicious software (viruses, ransomware, spyware, trojans) designed to harm or steal data from devices",
+          "Hardware repair tool",
+          "Antivirus app",
+          "Operating system"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'HTTPS' (padlock icon in browser) compared to 'HTTP'?",
+        "a": "The 'S' stands for Secure — data between your browser and the website is encrypted (TLS/SSL)",
+        "o": [
+          "The 'S' stands for Secure — data between your browser and the website is encrypted (TLS/SSL)",
+          "Super fast speed",
+          "Static page",
+          "Serverless"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'PIN' stand for in ATM/UPI?",
+        "a": "Personal Identification Number",
+        "o": [
+          "Personal Identification Number",
+          "Postal Index Number",
+          "Public Internet Node",
+          "Private Invoice Number"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'BHIM' app in India named after?",
+        "a": "Bharat Interface for Money (honoring Dr. B. R. Ambedkar)",
+        "o": [
+          "Bharat Interface for Money (honoring Dr. B. R. Ambedkar)",
+          "Banking Hub of India",
+          "Bharat Instant Mail",
+          "Basic Hindi Mobile"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'POSB' in Indian banking?",
+        "a": "Post Office Savings Bank (operated by India Post)",
+        "o": [
+          "Post Office Savings Bank (operated by India Post)",
+          "Private Online Savings Bank",
+          "Public Overseas State Bank",
+          "Primary Official Security Bureau"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "29 August",
           "15 August",
           "1 May"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Active Listening'?",
+        "a": "Paying full attention to a speaker, understanding their message, and responding thoughtfully without interrupting",
+        "o": [
+          "Paying full attention to a speaker, understanding their message, and responding thoughtfully without interrupting",
+          "Waiting for your turn to talk",
+          "Looking at your phone",
+          "Hearing background noise"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Emotional Resilience'?",
+        "a": "The ability to adapt calmly to stress, setbacks, and life challenges without losing balance",
+        "o": [
+          "The ability to adapt calmly to stress, setbacks, and life challenges without losing balance",
+          "Suppressing all feelings",
+          "Never facing problems",
+          "Being angry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Networking' in career development?",
+        "a": "Building genuine, mutually supportive professional relationships with peers, mentors, and industry professionals",
+        "o": [
+          "Building genuine, mutually supportive professional relationships with peers, mentors, and industry professionals",
+          "Repairing Wi-Fi routers",
+          "Collecting random contacts",
+          "Spamming emails"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SMART Goal' framework?",
+        "a": "Specific, Measurable, Achievable, Relevant, and Time-bound",
+        "o": [
+          "Specific, Measurable, Achievable, Relevant, and Time-bound",
+          "Simple, Modern, Active, Real, True",
+          "Short, Medium, Annual, Rapid, Total",
+          "None of these"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'International Workers' Day' (May Day)?",
+        "a": "1 May",
+        "o": [
+          "1 May",
+          "8 March",
+          "5 June",
+          "10 December"
         ],
         "diff": "easy"
       }

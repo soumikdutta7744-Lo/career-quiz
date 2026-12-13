@@ -111,6 +111,61 @@
           "Zygomycetes"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which group of unicellular golden-brown algae has silica-impregnated cell walls called 'Frustules' (Diatomaceous earth)?",
+        "a": "Diatoms (Bacillariophyceae)",
+        "o": [
+          "Diatoms (Bacillariophyceae)",
+          "Chlorophyceae",
+          "Rhodophyceae",
+          "Cyanophyceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Pyrenoid' found inside the chloroplasts of many Green Algae (like Spirogyra, Chlamydomonas)?",
+        "a": "A proteinaceous body surrounded by starch plates involved in carbon fixation and starch storage",
+        "o": [
+          "A proteinaceous body surrounded by starch plates involved in carbon fixation and starch storage",
+          "A reproductive spore",
+          "A flagellum base",
+          "A toxic vacuole"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungal disease is known as 'Red Rot of Sugarcane'?",
+        "a": "Colletotrichum falcatum",
+        "o": [
+          "Colletotrichum falcatum",
+          "Puccinia graminis",
+          "Ustilago tritici",
+          "Phytophthora infestans"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungus causes 'Loose Smut of Wheat'?",
+        "a": "Ustilago tritici (Ustilago nuda)",
+        "o": [
+          "Ustilago tritici (Ustilago nuda)",
+          "Puccinia graminis",
+          "Albugo candida",
+          "Alternaria solani"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Gram Staining' (developed by Hans Christian Gram) used to differentiate?",
+        "a": "Gram-positive bacteria (thick peptidoglycan wall, violet) from Gram-negative bacteria (thin wall + outer lipid membrane, pink/red)",
+        "o": [
+          "Gram-positive bacteria (thick peptidoglycan wall, violet) from Gram-negative bacteria (thin wall + outer lipid membrane, pink/red)",
+          "Algae from Fungi",
+          "Viruses from Bacteria",
+          "Mosses from Ferns"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Lichens"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is a 'Bacteriophage'?",
+        "a": "A virus that specifically infects and replicates within bacteria",
+        "o": [
+          "A virus that specifically infects and replicates within bacteria",
+          "A bacterium that eats fungi",
+          "An antibiotic",
+          "A beneficial soil alga"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mycoplasma' (PPLO) famous for in Microbiology?",
+        "a": "The smallest known free-living prokaryotic cells that completely lack a cell wall",
+        "o": [
+          "The smallest known free-living prokaryotic cells that completely lack a cell wall",
+          "Largest fungal spores",
+          "Giant marine algae",
+          "Plant viruses"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungus is called 'Bread Mould'?",
+        "a": "Rhizopus stolonifer",
+        "o": [
+          "Rhizopus stolonifer",
+          "Penicillium",
+          "Agaricus",
+          "Saccharomyces"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Litmus' (acid-base indicator dye) traditionally extracted from?",
+        "a": "Lichens (e.g., Roccella tinctoria)",
+        "o": [
+          "Lichens (e.g., Roccella tinctoria)",
+          "Mosses",
+          "Ferns",
+          "Mushrooms"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eutrophication' in ponds often visibly marked by?",
+        "a": "Dense surface 'Algal Blooms' (especially Cyanobacteria like Microcystis)",
+        "o": [
+          "Dense surface 'Algal Blooms' (especially Cyanobacteria like Microcystis)",
+          "Crystal clear water",
+          "Absence of algae",
+          "Rapid coral growth"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -335,6 +445,61 @@
           "Volvariella"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which bacterium is used in genetic engineering of plants as 'Nature's Genetic Engineer' (Ti plasmid)?",
+        "a": "Agrobacterium tumefaciens",
+        "o": [
+          "Agrobacterium tumefaciens",
+          "Rhizobium",
+          "Lactobacillus",
+          "Vibrio cholerae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which green alga is famously used in space research for oxygen generation and as a protein-rich food supplement?",
+        "a": "Chlorella",
+        "o": [
+          "Chlorella",
+          "Spirogyra",
+          "Oedogonium",
+          "Chara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biopesticide' (e.g., Neem oil / Azadirachtin, Trichoderma)?",
+        "a": "Natural biological agents derived from plants, fungi, or bacteria used to control crop pests safely",
+        "o": [
+          "Natural biological agents derived from plants, fungi, or bacteria used to control crop pests safely",
+          "Synthetic DDT",
+          "Chemical urea",
+          "Plastic sheeting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungus is widely used as a biocontrol agent against soil-borne plant fungal pathogens?",
+        "a": "Trichoderma viride / harzianum",
+        "o": [
+          "Trichoderma viride / harzianum",
+          "Puccinia",
+          "Ustilago",
+          "Phytophthora"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Composting'?",
+        "a": "Aerobic microbial decomposition of organic kitchen and farm waste into nutrient-rich humus",
+        "o": [
+          "Aerobic microbial decomposition of organic kitchen and farm waste into nutrient-rich humus",
+          "Burning dry leaves",
+          "Dumping plastic",
+          "Spraying herbicides"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "Ginkgo"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which Bryophyte group is known as 'Hornworts' (e.g., Anthoceros)?",
+        "a": "Anthocerotopsida",
+        "o": [
+          "Anthocerotopsida",
+          "Hepaticopsida",
+          "Bryopsida",
+          "Pteropsida"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Heterospory' (production of two different spore sizes: microspores and megaspores, a precursor to seed habit) seen in?",
+        "a": "Selaginella and Salvinia (Pteridophytes)",
+        "o": [
+          "Selaginella and Salvinia (Pteridophytes)",
+          "Riccia",
+          "Funaria",
+          "Lycopodium"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sorus' (plural: Sori) on the underside of fern leaflets (sporophylls)?",
+        "a": "Clusters of sporangia producing spores",
+        "o": [
+          "Clusters of sporangia producing spores",
+          "Root hairs",
+          "Pollen sacs",
+          "Nectar glands"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Gymnosperms, what is the ploidy of the 'Endosperm' (female gametophyte formed BEFORE fertilization)?",
+        "a": "Haploid (n)",
+        "o": [
+          "Haploid (n)",
+          "Triploid (3n)",
+          "Diploid (2n)",
+          "Tetraploid (4n)"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Stele' in Pteridophyte anatomy?",
+        "a": "The central vascular cylinder of stem and root (xylem, phloem, pericycle, and pith if present)",
+        "o": [
+          "The central vascular cylinder of stem and root (xylem, phloem, pericycle, and pith if present)",
+          "The outer bark",
+          "A leaf vein",
+          "A spore coat"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Soil pH"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Pteridophyte is known as 'Walking Fern' because its leaf tips strike roots and form new plants?",
+        "a": "Adiantum caudatum",
+        "o": [
+          "Adiantum caudatum",
+          "Equisetum",
+          "Marsilea",
+          "Azolla"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant meristem is located at the tips of roots and shoots, responsible for primary growth (increase in length)?",
+        "a": "Apical Meristem",
+        "o": [
+          "Apical Meristem",
+          "Lateral Meristem",
+          "Intercalary Meristem",
+          "Cork Cambium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which meristem is found at the base of nodes/internodes in grasses, allowing rapid regrowth after grazing?",
+        "a": "Intercalary Meristem",
+        "o": [
+          "Intercalary Meristem",
+          "Apical Meristem",
+          "Vascular Cambium",
+          "Phellogen"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Heartwood' (Duramen) vs 'Sapwood' (Alburnum) in mature woody trees?",
+        "a": "Heartwood is dark, central, dead, and durable (no water conduction); Sapwood is lighter, outer, and actively conducts water",
+        "o": [
+          "Heartwood is dark, central, dead, and durable (no water conduction); Sapwood is lighter, outer, and actively conducts water",
+          "Heartwood conducts water",
+          "Sapwood is dead",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Casparian Strip' (suberin band) found in the root Endodermis?",
+        "a": "A waterproof barrier forcing water and minerals to pass selectively through cell membranes into the xylem",
+        "o": [
+          "A waterproof barrier forcing water and minerals to pass selectively through cell membranes into the xylem",
+          "A leaf pigment",
+          "A bark pore",
+          "A pollen tube"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -673,6 +948,61 @@
           "Trichomes"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Gymnosperm yields the anti-cancer drug 'Taxol' (Paclitaxel) from its bark?",
+        "a": "Taxus brevifolia / Taxus wallichiana (Pacific/Himalayan Yew)",
+        "o": [
+          "Taxus brevifolia / Taxus wallichiana (Pacific/Himalayan Yew)",
+          "Pinus",
+          "Cycas",
+          "Ginkgo"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which aquatic fern is used as a leafy vegetable in parts of Bengal ('Sushni Shak')?",
+        "a": "Marsilea quadrifolia / minuta",
+        "o": [
+          "Marsilea quadrifolia / minuta",
+          "Azolla",
+          "Equisetum",
+          "Dryopteris"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cork' (bottle stoppers) commercially obtained from the outer bark of?",
+        "a": "Quercus suber (Cork Oak)",
+        "o": [
+          "Quercus suber (Cork Oak)",
+          "Pinus",
+          "Ficus",
+          "Bamboo"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Girdling' (Ringing) a tree trunk harmful for?",
+        "a": "Removing the bark/phloem ring blocks downward food transport to the roots, eventually killing the tree",
+        "o": [
+          "Removing the bark/phloem ring blocks downward food transport to the roots, eventually killing the tree",
+          "Stopping upward water flow immediately",
+          "Increasing fruit size permanently",
+          "Helping photosynthesis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which tissue forms the outer protective covering of young leaves and stems (coated with waxy Cuticle)?",
+        "a": "Epidermis",
+        "o": [
+          "Epidermis",
+          "Xylem",
+          "Pith",
+          "Cortex"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -787,6 +1117,61 @@
           "Seed dormancy"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'ICN' (formerly ICBN) in Plant Taxonomy?",
+        "a": "International Code of Nomenclature for algae, fungi, and plants",
+        "o": [
+          "International Code of Nomenclature for algae, fungi, and plants",
+          "Indian Council of Nature",
+          "International Crop Network",
+          "Institute of Cellular Nutrition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Holotype' in Botanical Taxonomy?",
+        "a": "The single physical herbarium specimen designated by the author as the official nomenclatural type of a new species",
+        "o": [
+          "The single physical herbarium specimen designated by the author as the official nomenclatural type of a new species",
+          "A duplicate specimen",
+          "A fossil leaf",
+          "A photograph only"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which plant family is characterized by 'Verticillaster' inflorescence, square stem, and aromatic oils (e.g., Tulsi, Mint)?",
+        "a": "Lamiaceae (Labiatae)",
+        "o": [
+          "Lamiaceae (Labiatae)",
+          "Poaceae",
+          "Fabaceae",
+          "Solanaceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant family includes Onion, Garlic, and Aloe (monocots with perianth)?",
+        "a": "Liliaceae (and Amaryllidaceae/Asphodelaceae in APG)",
+        "o": [
+          "Liliaceae (and Amaryllidaceae/Asphodelaceae in APG)",
+          "Brassicaceae",
+          "Malvaceae",
+          "Asteraceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pollen Viability'?",
+        "a": "The period for which pollen grains remain alive and capable of germinating on a stigma",
+        "o": [
+          "The period for which pollen grains remain alive and capable of germinating on a stigma",
+          "The color of pollen",
+          "The size of a flower",
+          "Seed weight"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Underground fruiting"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Hydrophily'?",
+        "a": "Pollination by water (e.g., Vallisneria, Zostera)",
+        "o": [
+          "Pollination by water (e.g., Vallisneria, Zostera)",
+          "Pollination by wind",
+          "Pollination by bats",
+          "Pollination by snails"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ornithophily'?",
+        "a": "Pollination by birds (e.g., Silk Cotton / Shimul, Butea / Palash)",
+        "o": [
+          "Pollination by birds (e.g., Silk Cotton / Shimul, Butea / Palash)",
+          "Pollination by insects",
+          "Pollination by wind",
+          "Pollination by water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Chiropterophily'?",
+        "a": "Pollination by bats (e.g., Kadam, Kigelia / Sausage tree)",
+        "o": [
+          "Pollination by bats (e.g., Kadam, Kigelia / Sausage tree)",
+          "Pollination by birds",
+          "Pollination by butterflies",
+          "Pollination by ants"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is a 'Drupe' (stone fruit) exemplified by?",
+        "a": "Mango and Coconut",
+        "o": [
+          "Mango and Coconut",
+          "Tomato and Grape",
+          "Pea and Bean",
+          "Apple and Pear"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Phyllotaxy' in Plant Morphology?",
+        "a": "The pattern of arrangement of leaves on a stem or branch (alternate, opposite, whorled)",
+        "o": [
+          "The pattern of arrangement of leaves on a stem or branch (alternate, opposite, whorled)",
+          "Arrangement of petals",
+          "Root branching",
+          "Seed dispersal"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "New Delhi",
           "Mumbai",
           "Chennai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Wheat'?",
+        "a": "Triticum aestivum",
+        "o": [
+          "Triticum aestivum",
+          "Oryza sativa",
+          "Zea mays",
+          "Saccharum officinarum"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Sugarcane'?",
+        "a": "Saccharum officinarum",
+        "o": [
+          "Saccharum officinarum",
+          "Corchorus capsularis",
+          "Gossypium hirsutum",
+          "Camellia sinensis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant is known as 'Indian Ginseng' (Ashwagandha) in Ayurveda?",
+        "a": "Withania somnifera",
+        "o": [
+          "Withania somnifera",
+          "Ocimum tenuiflorum",
+          "Azadirachta indica",
+          "Rauvolfia serpentina"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant yields natural 'Rubber' (latex) commercially?",
+        "a": "Hevea brasiliensis",
+        "o": [
+          "Hevea brasiliensis",
+          "Ficus religiosa",
+          "Tectona grandis",
+          "Shorea robusta"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Teak' (Segun, famous timber tree) botanically named?",
+        "a": "Tectona grandis",
+        "o": [
+          "Tectona grandis",
+          "Shorea robusta (Sal)",
+          "Dalbergia sissoo",
+          "Mangifera indica"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Thylakoid"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'CAM Photosynthesis' (Crassulacean Acid Metabolism, e.g., Cactus, Pineapple, Aloe) adapted for?",
+        "a": "Conserving water in arid habitats by opening stomata at NIGHT to fix CO2 and closing them during the hot day",
+        "o": [
+          "Conserving water in arid habitats by opening stomata at NIGHT to fix CO2 and closing them during the hot day",
+          "Aquatic photosynthesis",
+          "High-altitude cold",
+          "Deep shade"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Photorespiration' ($C_2$ cycle) in $C_3$ plants?",
+        "a": "A wasteful process occurring in bright light/high $O_2$ where RuBisCO binds $O_2$ instead of $CO_2$, releasing $CO_2$ without making ATP",
+        "o": [
+          "A wasteful process occurring in bright light/high $O_2$ where RuBisCO binds $O_2$ instead of $CO_2$, releasing $CO_2$ without making ATP",
+          "Normal respiration at night",
+          "ATP synthesis",
+          "Nitrogen fixation"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Linkage' in Genetics (discovered by Bateson & Punnett; mapped by T. H. Morgan)?",
+        "a": "The tendency of genes located close together on the same chromosome to be inherited together during meiosis",
+        "o": [
+          "The tendency of genes located close together on the same chromosome to be inherited together during meiosis",
+          "Independent assortment",
+          "Point mutation",
+          "Polyploidy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Epistasis' in Genetics?",
+        "a": "An interaction where one gene masks or modifies the phenotypic expression of another gene at a different locus",
+        "o": [
+          "An interaction where one gene masks or modifies the phenotypic expression of another gene at a different locus",
+          "Incomplete dominance",
+          "Codominance",
+          "Crossing over"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Osmosis' in Plant-Water Relations?",
+        "a": "Movement of water molecules across a semi-permeable membrane from a region of higher water potential (dilute) to lower water potential (concentrated)",
+        "o": [
+          "Movement of water molecules across a semi-permeable membrane from a region of higher water potential (dilute) to lower water potential (concentrated)",
+          "Movement of solutes only",
+          "Active pumping of glucose",
+          "Evaporation from leaves"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Auxin"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Plasmolysis' in a plant cell?",
+        "a": "Shrinkage of the protoplasm away from the cell wall when a plant cell is placed in a hypertonic (concentrated) solution",
+        "o": [
+          "Shrinkage of the protoplasm away from the cell wall when a plant cell is placed in a hypertonic (concentrated) solution",
+          "Bursting of a cell",
+          "Cell division",
+          "Chloroplast movement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Root Pressure'?",
+        "a": "Positive hydrostatic pressure developed in the root xylem due to active mineral uptake followed by osmotic water entry",
+        "o": [
+          "Positive hydrostatic pressure developed in the root xylem due to active mineral uptake followed by osmotic water entry",
+          "Gravity pulling water down",
+          "Wind blowing leaves",
+          "Transpiration pull"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which theory best explains the ascent of sap (water transport to the top of tall trees)?",
+        "a": "Cohesion-Tension (Transpiration Pull) Theory by Dixon and Joly",
+        "o": [
+          "Cohesion-Tension (Transpiration Pull) Theory by Dixon and Joly",
+          "Root pressure alone",
+          "Capillarity alone",
+          "Diffusion alone"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Nitrogenase' enzyme responsible for in root nodules (protected from oxygen by pink Leghemoglobin)?",
+        "a": "Converting atmospheric nitrogen ($N_2$) into ammonia ($NH_3$)",
+        "o": [
+          "Converting atmospheric nitrogen ($N_2$) into ammonia ($NH_3$)",
+          "Digesting starch",
+          "Splitting water",
+          "Synthesizing DNA"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Polyploidy' in Plant Breeding?",
+        "a": "Having more than two complete sets of chromosomes (e.g., triploid 3n seedless watermelon, hexaploid 6n bread wheat)",
+        "o": [
+          "Having more than two complete sets of chromosomes (e.g., triploid 3n seedless watermelon, hexaploid 6n bread wheat)",
+          "Losing one chromosome",
+          "A single gene mutation",
+          "Self-pollination"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Norman Borlaug",
           "Verghese Kurien",
           "J. C. Bose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aeroponics'?",
+        "a": "Growing plants with their roots suspended in air and periodically misted with a nutrient-rich solution",
+        "o": [
+          "Growing plants with their roots suspended in air and periodically misted with a nutrient-rich solution",
+          "Growing plants in deep ponds",
+          "Traditional ploughing",
+          "Forestry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Seed Bank' (e.g., Svalbard Global Seed Vault, NBPGR New Delhi) used for?",
+        "a": "Ex-situ conservation of crop genetic diversity and endangered plant seeds for future food security",
+        "o": [
+          "Ex-situ conservation of crop genetic diversity and endangered plant seeds for future food security",
+          "Lending money to farmers",
+          "Selling hybrid seeds only",
+          "Storing fertilizers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Agroforestry'?",
+        "a": "Integrating trees and shrubs with crops and/or livestock on the same land for ecological and economic benefits",
+        "o": [
+          "Integrating trees and shrubs with crops and/or livestock on the same land for ecological and economic benefits",
+          "Cutting forests for cities",
+          "Monoculture farming",
+          "Hydroponics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biofuel' (e.g., Biodiesel from Jatropha, Ethanol from Sugarcane)?",
+        "a": "Renewable fuel derived directly from plant biomass rather than fossil petroleum",
+        "o": [
+          "Renewable fuel derived directly from plant biomass rather than fossil petroleum",
+          "Coal gas",
+          "Nuclear energy",
+          "Natural gas"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant is known as 'Kalpavriksha' in India because every part of it is useful?",
+        "a": "Coconut Palm (Cocos nucifera)",
+        "o": [
+          "Coconut Palm (Cocos nucifera)",
+          "Cactus",
+          "Rose",
+          "Sunflower"
         ],
         "diff": "easy"
       }

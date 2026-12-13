@@ -111,6 +111,61 @@
           "10"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Roman Emperor abolished the Ancient Olympic Games in 393 CE?",
+        "a": "Emperor Theodosius I",
+        "o": [
+          "Emperor Theodosius I",
+          "Julius Caesar",
+          "Nero",
+          "Augustus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the first President of the International Olympic Committee (IOC, 1894)?",
+        "a": "Demetrius Vikelas (followed by Baron Pierre de Coubertin)",
+        "o": [
+          "Demetrius Vikelas (followed by Baron Pierre de Coubertin)",
+          "Thomas Bach",
+          "Juan Antonio Samaranch",
+          "Avery Brundage"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are the 5 colors of the Olympic Rings (from left to right)?",
+        "a": "Blue, Yellow, Black, Green, and Red (on a white background)",
+        "o": [
+          "Blue, Yellow, Black, Green, and Red (on a white background)",
+          "Red, Orange, Yellow, Green, Blue",
+          "White, Black, Red, Blue, Purple",
+          "Gold, Silver, Bronze, Blue, Green"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where were the 2024 Summer Olympic Games held?",
+        "a": "Paris, France",
+        "o": [
+          "Paris, France",
+          "Tokyo, Japan",
+          "Los Angeles, USA",
+          "London, UK"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where are the 2028 Summer Olympic Games scheduled to be held?",
+        "a": "Los Angeles, USA",
+        "o": [
+          "Los Angeles, USA",
+          "Brisbane, Australia",
+          "Paris, France",
+          "Rome, Italy"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Indian Officials Association"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Indian athlete won two Olympic medals in Badminton (Silver 2016, Bronze 2020)?",
+        "a": "P. V. Sindhu",
+        "o": [
+          "P. V. Sindhu",
+          "Saina Nehwal",
+          "Sania Mirza",
+          "Manu Bhaker"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian shooter became the first Indian athlete in independent India to win TWO medals in a single Olympic Games (Paris 2024)?",
+        "a": "Manu Bhaker",
+        "o": [
+          "Manu Bhaker",
+          "Abhinav Bindra",
+          "Neeraj Chopra",
+          "Gagan Narang"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Maulana Abul Kalam Azad (MAKA) Trophy' awarded to in India?",
+        "a": "The overall top-performing University in inter-university sports tournaments in India",
+        "o": [
+          "The overall top-performing University in inter-university sports tournaments in India",
+          "Best school",
+          "Best cricket team",
+          "Best coach"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Arjuna Award' (instituted 1961) given for in India?",
+        "a": "Consistent outstanding performance in international/national sports over the previous four years",
+        "o": [
+          "Consistent outstanding performance in international/national sports over the previous four years",
+          "Lifetime coaching",
+          "Sports journalism",
+          "Stadium design"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Flying Sikh' of India?",
+        "a": "Milkha Singh",
+        "o": [
+          "Milkha Singh",
+          "P. T. Usha",
+          "Dhyan Chand",
+          "Neeraj Chopra"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "Mandatory gym membership",
           "Only Olympic athletes",
           "Diet supplements"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Reaction Time' in Skill-Related Fitness?",
+        "a": "The time elapsed between receiving a stimulus (e.g., starter's gun) and initiating a physical response",
+        "o": [
+          "The time elapsed between receiving a stimulus (e.g., starter's gun) and initiating a physical response",
+          "Time to run 100m",
+          "Time to recover heart rate",
+          "Sleep duration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coordination' in Sports?",
+        "a": "The ability to use senses (vision, hearing) together with body parts smoothly and accurately (e.g., hand-eye coordination in table tennis)",
+        "o": [
+          "The ability to use senses (vision, hearing) together with body parts smoothly and accurately (e.g., hand-eye coordination in table tennis)",
+          "Running fast",
+          "Lifting heavy weights",
+          "Sitting still"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Muscular Endurance' vs 'Muscular Strength'?",
+        "a": "Strength is the maximum force a muscle can exert once; Endurance is the ability to sustain repeated contractions over time",
+        "o": [
+          "Strength is the maximum force a muscle can exert once; Endurance is the ability to sustain repeated contractions over time",
+          "Both are identical",
+          "Endurance is 1-rep max",
+          "Strength is running 10 km"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Body Composition'?",
+        "a": "The relative proportion of lean body mass (muscle, bone, water) to body fat percentage",
+        "o": [
+          "The relative proportion of lean body mass (muscle, bone, water) to body fat percentage",
+          "Height only",
+          "Weight only",
+          "Shoe size"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Static Stretching' vs 'Dynamic Stretching'?",
+        "a": "Dynamic stretching (controlled moving stretches) is best for warm-up; Static stretching (holding a stretch 15–30 sec) is best for cool-down",
+        "o": [
+          "Dynamic stretching (controlled moving stretches) is best for warm-up; Static stretching (holding a stretch 15–30 sec) is best for cool-down",
+          "Static is best before sprinting",
+          "Dynamic is done while sleeping",
+          "Both are identical"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "Drinking water"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "How many vertebrae are in the adult human vertebral column (spine)?",
+        "a": "26 (33 in children before sacral/coccygeal fusion)",
+        "o": [
+          "26 (33 in children before sacral/coccygeal fusion)",
+          "12",
+          "40",
+          "18"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which type of muscle is voluntary and attached to bones for body movement?",
+        "a": "Skeletal Muscle (Striated)",
+        "o": [
+          "Skeletal Muscle (Striated)",
+          "Smooth Muscle",
+          "Cardiac Muscle",
+          "Visceral Muscle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Sliding Filament Theory' of muscle contraction (Huxley & Niedergerke)?",
+        "a": "Actin (thin) filaments slide over Myosin (thick) filaments using ATP and Calcium ions, shortening the sarcomere",
+        "o": [
+          "Actin (thin) filaments slide over Myosin (thick) filaments using ATP and Calcium ions, shortening the sarcomere",
+          "Bones stretch",
+          "Muscles fill with air",
+          "Tendons melt"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Maximum Heart Rate (MHR)' commonly estimated by for healthy adults?",
+        "a": "220 minus Age (e.g., for a 20-year-old, ~200 bpm)",
+        "o": [
+          "220 minus Age (e.g., for a 20-year-old, ~200 bpm)",
+          "100 plus Age",
+          "72 bpm always",
+          "300 minus Age"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Minute Ventilation'?",
+        "a": "Total volume of air breathed in or out per minute (Tidal Volume × Respiratory Rate)",
+        "o": [
+          "Total volume of air breathed in or out per minute (Tidal Volume × Respiratory Rate)",
+          "Air in one breath",
+          "Heart rate",
+          "Oxygen in blood"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Flat feet"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Flat Foot' (Pes Planus) in postural deformities?",
+        "a": "Absence or collapse of the normal medial longitudinal arch of the foot",
+        "o": [
+          "Absence or collapse of the normal medial longitudinal arch of the foot",
+          "High arch",
+          "Curved spine",
+          "Outward knees"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Knock Knees' (Genu Valgum)?",
+        "a": "A postural deformity where the knees touch or knock together while standing with feet apart",
+        "o": [
+          "A postural deformity where the knees touch or knock together while standing with feet apart",
+          "Bow legs",
+          "Flat feet",
+          "Round shoulders"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bow Legs' (Genu Varum)?",
+        "a": "A postural deformity where the knees remain wide apart when the ankles are brought together",
+        "o": [
+          "A postural deformity where the knees remain wide apart when the ankles are brought together",
+          "Knock knees",
+          "Scoliosis",
+          "Kyphosis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Pivot Joint' in the human body (allowing rotational movement)?",
+        "a": "Atlanto-axial joint in the neck (turning the head side-to-side)",
+        "o": [
+          "Atlanto-axial joint in the neck (turning the head side-to-side)",
+          "Knee joint",
+          "Hip joint",
+          "Finger joint"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Agonist' vs 'Antagonist' muscle during a bicep curl?",
+        "a": "Biceps brachii is the Agonist (prime mover contracting); Triceps brachii is the Antagonist (relaxing/opposing)",
+        "o": [
+          "Biceps brachii is the Agonist (prime mover contracting); Triceps brachii is the Antagonist (relaxing/opposing)",
+          "Both contract equally",
+          "Triceps is the agonist",
+          "Neither moves"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "Mild sweating",
           "Muscle soreness",
           "Sunburn only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Abrasion' in sports first aid?",
+        "a": "A superficial scrape of the top layer of skin caused by friction against a rough surface (e.g., falling on a track)",
+        "o": [
+          "A superficial scrape of the top layer of skin caused by friction against a rough surface (e.g., falling on a track)",
+          "A deep bone break",
+          "A joint dislocation",
+          "A muscle tear"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Contusion' (Bruise)?",
+        "a": "A closed soft-tissue injury caused by a direct blunt impact, rupturing small blood vessels under the skin",
+        "o": [
+          "A closed soft-tissue injury caused by a direct blunt impact, rupturing small blood vessels under the skin",
+          "An open cut",
+          "A fracture",
+          "A burn"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Concussion' in contact sports (e.g., Football, Boxing, Rugby)?",
+        "a": "A mild traumatic brain injury caused by a blow or jolt to the head — requires immediate removal from play and medical evaluation",
+        "o": [
+          "A mild traumatic brain injury caused by a blow or jolt to the head — requires immediate removal from play and medical evaluation",
+          "A minor ankle sprain",
+          "Muscle cramp",
+          "Nosebleed only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Muscle Cramp' commonly caused by during prolonged sports?",
+        "a": "Dehydration, electrolyte imbalance (sodium/potassium/magnesium), and neuromuscular fatigue",
+        "o": [
+          "Dehydration, electrolyte imbalance (sodium/potassium/magnesium), and neuromuscular fatigue",
+          "Drinking too much water",
+          "Too much rest",
+          "Cold weather only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sports Massage' used for?",
+        "a": "Improving blood circulation, reducing muscle tension, aiding recovery, and preventing soft-tissue stiffness",
+        "o": [
+          "Improving blood circulation, reducing muscle tension, aiding recovery, and preventing soft-tissue stiffness",
+          "Healing broken bones",
+          "Replacing warm-up",
+          "Weight loss"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "Isometric planks"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Torque' (Moment of Force) in Sports Biomechanics?",
+        "a": "The rotational effect of a force applied at a distance from an axis of rotation (Force × Moment Arm)",
+        "o": [
+          "The rotational effect of a force applied at a distance from an axis of rotation (Force × Moment Arm)",
+          "Linear speed",
+          "Air resistance",
+          "Body weight"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Momentum' ($p = mv$) in Sports Biomechanics?",
+        "a": "The quantity of motion of a moving body, equal to its mass multiplied by its velocity",
+        "o": [
+          "The quantity of motion of a moving body, equal to its mass multiplied by its velocity",
+          "Force divided by time",
+          "Speed only",
+          "Gravity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Magnus Effect' in ball sports (e.g., spinning football free kick, cricket swing/spin, table tennis)?",
+        "a": "The curved flight path of a spinning ball caused by pressure differences on opposite sides of the ball",
+        "o": [
+          "The curved flight path of a spinning ball caused by pressure differences on opposite sides of the ball",
+          "Gravity pulling straight down",
+          "Friction on grass",
+          "Bounce height"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Continuous Training' method?",
+        "a": "Exercising steadily at a moderate aerobic intensity for a prolonged duration (20–60+ minutes) without rest breaks",
+        "o": [
+          "Exercising steadily at a moderate aerobic intensity for a prolonged duration (20–60+ minutes) without rest breaks",
+          "Short 10-second sprints",
+          "Heavy 1-rep lifts",
+          "Yoga poses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Supercompensation' in Sports Training?",
+        "a": "The physiological rebound where, after proper training stress and adequate recovery, the body adapts to a higher fitness level than before",
+        "o": [
+          "The physiological rebound where, after proper training stress and adequate recovery, the body adapts to a higher fitness level than before",
+          "Overtraining injury",
+          "Paying athletes extra",
+          "Skipping rest days"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Gravity"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Concentric' vs 'Eccentric' muscle contraction?",
+        "a": "Concentric: muscle shortens while generating force (lifting weight up); Eccentric: muscle lengthens under tension (lowering weight slowly)",
+        "o": [
+          "Concentric: muscle shortens while generating force (lifting weight up); Eccentric: muscle lengthens under tension (lowering weight slowly)",
+          "Both mean no movement",
+          "Eccentric is lifting up",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Overtraining Syndrome'?",
+        "a": "A state of chronic fatigue, declining performance, mood swings, and higher injury risk caused by excessive training without sufficient rest/recovery",
+        "o": [
+          "A state of chronic fatigue, declining performance, mood swings, and higher injury risk caused by excessive training without sufficient rest/recovery",
+          "Training 3 days a week",
+          "Warming up properly",
+          "High fitness"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Progression Principle' in Fitness Training?",
+        "a": "Gradually and systematically increasing training intensity, volume, or complexity over time to keep improving safely",
+        "o": [
+          "Gradually and systematically increasing training intensity, volume, or complexity over time to keep improving safely",
+          "Doubling weights every day",
+          "Never changing workouts",
+          "Stopping exercise"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Equilibrium (Static vs Dynamic)' in Biomechanics?",
+        "a": "Static equilibrium is balance while stationary (e.g., handstand); Dynamic equilibrium is maintaining balance while moving (e.g., sprinting, skating)",
+        "o": [
+          "Static equilibrium is balance while stationary (e.g., handstand); Dynamic equilibrium is maintaining balance while moving (e.g., sprinting, skating)",
+          "Both mean standing still",
+          "Dynamic means falling",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aerodynamics / Hydrodynamics' in sports (e.g., cycling helmets, streamlined swimming)?",
+        "a": "Minimizing air or water drag (resistance) to move faster with less energy",
+        "o": [
+          "Minimizing air or water drag (resistance) to move faster with less energy",
+          "Increasing drag",
+          "Heavy uniforms",
+          "Running uphill"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "9",
           "10",
           "12"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Arousal and Performance' (Inverted-U Hypothesis / Yerkes-Dodson Law) in Sports Psychology?",
+        "a": "Performance peaks at an optimal moderate level of arousal; too little (boredom) or too much (panic/anxiety) lowers performance",
+        "o": [
+          "Performance peaks at an optimal moderate level of arousal; too little (boredom) or too much (panic/anxiety) lowers performance",
+          "Higher anxiety always improves performance",
+          "Zero arousal is best",
+          "Emotions don't affect sports"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Goal Setting' (SMART Goals) in Sports Psychology?",
+        "a": "Setting Specific, Measurable, Achievable, Relevant, and Time-bound targets to boost motivation and focus",
+        "o": [
+          "Setting Specific, Measurable, Achievable, Relevant, and Time-bound targets to boost motivation and focus",
+          "Wishing to win randomly",
+          "Impossible dreams",
+          "No planning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the field for one team in a standard Field Hockey match?",
+        "a": "11",
+        "o": [
+          "11",
+          "9",
+          "7",
+          "6"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Kho-Kho match (playing 9)?",
+        "a": "9 (with 3 substitutes)",
+        "o": [
+          "9 (with 3 substitutes)",
+          "7",
+          "11",
+          "6"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Table Tennis' (Ping-Pong) standard match game won by reaching how many points (with 2-point lead)?",
+        "a": "11 points",
+        "o": [
+          "11 points",
+          "21 points",
+          "15 points",
+          "25 points"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Flexibility"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In a Knock-Out Tournament with 8 teams, how many rounds are required ($2^3 = 8$)?",
+        "a": "3 rounds (Quarter-finals, Semi-finals, Final)",
+        "o": [
+          "3 rounds (Quarter-finals, Semi-finals, Final)",
+          "4 rounds",
+          "2 rounds",
+          "7 rounds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Consolation Tournament'?",
+        "a": "A tournament format giving teams defeated in the first round a second chance to compete for a consolation prize",
+        "o": [
+          "A tournament format giving teams defeated in the first round a second chance to compete for a consolation prize",
+          "Only final match",
+          "A league of 20 teams",
+          "No elimination"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Challenge Tournament' (Ladder / Pyramid) commonly used in?",
+        "a": "Individual sports like Badminton, Tennis, Chess, and Squash",
+        "o": [
+          "Individual sports like Badminton, Tennis, Chess, and Squash",
+          "Football World Cup",
+          "Olympics Athletics",
+          "Cricket"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Kraus-Weber Test' used to measure?",
+        "a": "Minimum muscular strength and flexibility of key postural muscles (6 simple pass/fail items)",
+        "o": [
+          "Minimum muscular strength and flexibility of key postural muscles (6 simple pass/fail items)",
+          "100m sprint speed",
+          "VO2 Max",
+          "Basketball shooting"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Beep Test' (20m Multi-Stage Shuttle Run Test) used to estimate?",
+        "a": "Aerobic fitness / VO2 Max",
+        "o": [
+          "Aerobic fitness / VO2 Max",
+          "Hand grip strength",
+          "Flexibility",
+          "Vertical jump"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Attendance counting"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the 'Vertical Jump Test' (Sargent Jump) used to measure?",
+        "a": "Explosive leg power",
+        "o": [
+          "Explosive leg power",
+          "Flexibility",
+          "Aerobic stamina",
+          "Balance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Handgrip Dynamometer' used to measure?",
+        "a": "Isometric grip / forearm muscular strength",
+        "o": [
+          "Isometric grip / forearm muscular strength",
+          "Running speed",
+          "Lung capacity",
+          "Body fat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Skinfold Caliper' used to estimate in Physical Education?",
+        "a": "Body fat percentage (by measuring subcutaneous fat thickness at specific body sites)",
+        "o": [
+          "Body fat percentage (by measuring subcutaneous fat thickness at specific body sites)",
+          "Height",
+          "Blood pressure",
+          "Bone density"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the standard weight of a Men's Olympic Shot Put?",
+        "a": "7.26 kg (4 kg for Women)",
+        "o": [
+          "7.26 kg (4 kg for Women)",
+          "5 kg",
+          "10 kg",
+          "2 kg"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the standard length of a Men's Olympic Javelin?",
+        "a": "2.6 to 2.7 meters (weight 800g; Women's is 600g)",
+        "o": [
+          "2.6 to 2.7 meters (weight 800g; Women's is 600g)",
+          "1.5 meters",
+          "4 meters",
+          "1 meter"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "Games for junior kids",
           "Winter sports only",
           "Exhibition matches"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic asana is known as 'Mountain Pose', the foundation of standing posture alignment?",
+        "a": "Tadasana",
+        "o": [
+          "Tadasana",
+          "Shavasana",
+          "Bhujangasana",
+          "Padmasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic asana is known as 'Lotus Pose', classic seated posture for meditation and pranayama?",
+        "a": "Padmasana",
+        "o": [
+          "Padmasana",
+          "Tadasana",
+          "Vrikshasana",
+          "Dhanurasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kapalabhati' in Yoga (Shatkarma / Cleansing Kriya)?",
+        "a": "Forceful rhythmic exhalations with passive inhalations to cleanse respiratory passages and energize",
+        "o": [
+          "Forceful rhythmic exhalations with passive inhalations to cleanse respiratory passages and energize",
+          "A standing balance pose",
+          "Deep sleep",
+          "Running"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Recreation' in Physical Education?",
+        "a": "Voluntary, enjoyable leisure-time activities that refresh the body and mind and relieve daily stress",
+        "o": [
+          "Voluntary, enjoyable leisure-time activities that refresh the body and mind and relieve daily stress",
+          "Mandatory overtime work",
+          "Exam preparation",
+          "Medical surgery"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sports Tourism'?",
+        "a": "Travelling to watch or participate in major sporting events (like Olympics, Cricket World Cup, marathons, trekking)",
+        "o": [
+          "Travelling to watch or participate in major sporting events (like Olympics, Cricket World Cup, marathons, trekking)",
+          "Watching sports on TV at home",
+          "Building gyms",
+          "Sports journalism"
         ],
         "diff": "easy"
       }

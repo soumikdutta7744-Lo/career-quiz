@@ -111,6 +111,61 @@
           "Vitamin B12"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which disaccharide is known as 'Malt Sugar' (formed during starch digestion and malting of barley)?",
+        "a": "Maltose (Glucose + Glucose)",
+        "o": [
+          "Maltose (Glucose + Glucose)",
+          "Sucrose",
+          "Lactose",
+          "Fructose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which monosaccharide is the sweetest natural sugar found in fruits and honey?",
+        "a": "Fructose",
+        "o": [
+          "Fructose",
+          "Glucose",
+          "Galactose",
+          "Maltose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which polysaccharide makes up plant cell walls and cannot be digested by human enzymes (acts as dietary fiber)?",
+        "a": "Cellulose",
+        "o": [
+          "Cellulose",
+          "Starch",
+          "Glycogen",
+          "Maltose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the chemical name of Vitamin B6 (important for amino acid metabolism and neurotransmitter synthesis)?",
+        "a": "Pyridoxine",
+        "o": [
+          "Pyridoxine",
+          "Thiamine",
+          "Riboflavin",
+          "Niacin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the chemical name of Vitamin B9 (Folate)?",
+        "a": "Folic Acid",
+        "o": [
+          "Folic Acid",
+          "Ascorbic Acid",
+          "Pantothenic Acid",
+          "Biotin"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -221,6 +276,61 @@
           "Goitre",
           "Anaemia",
           "Rickets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mineral is a key component of Haemoglobin and Myoglobin for oxygen transport?",
+        "a": "Iron (Fe)",
+        "o": [
+          "Iron (Fe)",
+          "Calcium",
+          "Iodine",
+          "Potassium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mineral works with Sodium to maintain fluid balance, nerve impulses, and healthy blood pressure (abundant in bananas, coconut water, potatoes)?",
+        "a": "Potassium (K)",
+        "o": [
+          "Potassium (K)",
+          "Iron",
+          "Iodine",
+          "Fluoride"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamin is also known as 'Biotin' (Vitamin B7, important for hair, skin, and metabolism)?",
+        "a": "Vitamin B7",
+        "o": [
+          "Vitamin B7",
+          "Vitamin B1",
+          "Vitamin B12",
+          "Vitamin K"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bitot's Spots' (foamy white patches on the conjunctiva of the eye) a classic clinical sign of?",
+        "a": "Vitamin A Deficiency",
+        "o": [
+          "Vitamin A Deficiency",
+          "Vitamin C Deficiency",
+          "Iron Deficiency",
+          "Iodine Deficiency"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Osteoporosis'?",
+        "a": "A condition of weakened, porous, fragile bones with high fracture risk (linked to low Calcium, Vitamin D, and aging)",
+        "o": [
+          "A condition of weakened, porous, fragile bones with high fracture risk (linked to low Calcium, Vitamin D, and aging)",
+          "Enlarged thyroid",
+          "Bleeding gums",
+          "Low haemoglobin"
         ],
         "diff": "easy"
       }
@@ -335,6 +445,61 @@
           "Only meat"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Millets' (Shree Anna — e.g., Ragi, Jowar, Bajra, Foxtail Millet) celebrated for in 2023 (International Year of Millets)?",
+        "a": "Climate-resilient, gluten-free, high-fiber, nutrient-dense traditional grains rich in minerals like calcium and iron",
+        "o": [
+          "Climate-resilient, gluten-free, high-fiber, nutrient-dense traditional grains rich in minerals like calcium and iron",
+          "Refined white flour",
+          "High sugar snacks",
+          "Imported luxury food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which millet is exceptionally rich in Calcium (great for bone health and infants)?",
+        "a": "Ragi (Finger Millet)",
+        "o": [
+          "Ragi (Finger Millet)",
+          "White rice",
+          "Maida",
+          "Sugar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Whole Grain' vs 'Refined Grain' (e.g., Atta vs Maida)?",
+        "a": "Whole grains retain bran, germ, and endosperm (rich in fiber & B-vitamins); Refined grains strip away bran and germ",
+        "o": [
+          "Whole grains retain bran, germ, and endosperm (rich in fiber & B-vitamins); Refined grains strip away bran and germ",
+          "Maida has more fiber",
+          "Both are identical",
+          "Whole grains have no carbs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant food is the richest vegetarian source of Protein (approx. 36–40% protein)?",
+        "a": "Soybean",
+        "o": [
+          "Soybean",
+          "Potato",
+          "Cucumber",
+          "Apple"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Heme Iron' vs 'Non-Heme Iron'?",
+        "a": "Heme iron (from animal foods like meat/fish) is absorbed more efficiently; Non-heme iron (from plants) needs Vitamin C to boost absorption",
+        "o": [
+          "Heme iron (from animal foods like meat/fish) is absorbed more efficiently; Non-heme iron (from plants) needs Vitamin C to boost absorption",
+          "Both come only from plants",
+          "Non-heme is absorbed 100%",
+          "There is no difference"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -449,6 +614,61 @@
           "Blood pressure"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Harris-Benedict Equation' or 'Mifflin-St Jeor Equation' used to estimate?",
+        "a": "Basal Metabolic Rate (BMR) / Resting Energy Expenditure",
+        "o": [
+          "Basal Metabolic Rate (BMR) / Resting Energy Expenditure",
+          "Body Mass Index",
+          "Blood pressure",
+          "Glycemic Index"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Glycemic Load (GL)' compared to Glycemic Index (GI)?",
+        "a": "Glycemic Load accounts for BOTH the Glycemic Index AND the actual portion size (grams of carbs) in a serving",
+        "o": [
+          "Glycemic Load accounts for BOTH the Glycemic Index AND the actual portion size (grams of carbs) in a serving",
+          "Only the sugar taste",
+          "The weight of the plate",
+          "Total fat grams"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'PER' (Protein Efficiency Ratio) and 'PDCAAS' used to evaluate?",
+        "a": "Protein quality and digestibility of a food",
+        "o": [
+          "Protein quality and digestibility of a food",
+          "Calorie cost",
+          "Shelf life",
+          "Vitamin content"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'HDL Cholesterol' vs 'LDL Cholesterol'?",
+        "a": "HDL is 'Good' cholesterol (carries excess cholesterol back to liver); LDL is 'Bad' cholesterol (can deposit in artery walls)",
+        "o": [
+          "HDL is 'Good' cholesterol (carries excess cholesterol back to liver); LDL is 'Bad' cholesterol (can deposit in artery walls)",
+          "LDL is good",
+          "HDL causes heart attacks",
+          "Both are vitamins"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ketosis'?",
+        "a": "A metabolic state where the body burns fat for fuel producing ketone bodies when carbohydrate intake is very low or during prolonged fasting",
+        "o": [
+          "A metabolic state where the body burns fat for fuel producing ketone bodies when carbohydrate intake is very low or during prolonged fasting",
+          "High blood sugar",
+          "Vitamin toxicity",
+          "Allergy"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "Skipping meals"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'First 1,000 Days of Life' in Maternal & Child Nutrition?",
+        "a": "The critical window from conception through a child's 2nd birthday that shapes lifelong brain development, immunity, and growth",
+        "o": [
+          "The critical window from conception through a child's 2nd birthday that shapes lifelong brain development, immunity, and growth",
+          "Ages 5 to 8",
+          "Teenage years",
+          "First 100 days only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gestational Diabetes'?",
+        "a": "High blood sugar that develops during pregnancy and requires careful diet and medical monitoring",
+        "o": [
+          "High blood sugar that develops during pregnancy and requires careful diet and medical monitoring",
+          "Diabetes in elderly men",
+          "Low blood sugar",
+          "Iron deficiency"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sports Nutrition: Carbohydrate Loading'?",
+        "a": "Increasing complex carbohydrate intake 2–3 days before an endurance event (like a marathon) to maximize muscle glycogen stores",
+        "o": [
+          "Increasing complex carbohydrate intake 2–3 days before an endurance event (like a marathon) to maximize muscle glycogen stores",
+          "Eating only butter",
+          "Fasting before a race",
+          "Drinking zero water"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sarcopenia' in Geriatric Nutrition?",
+        "a": "Age-related progressive loss of skeletal muscle mass and strength, combated by adequate protein and resistance exercise",
+        "o": [
+          "Age-related progressive loss of skeletal muscle mass and strength, combated by adequate protein and resistance exercise",
+          "Excessive muscle growth",
+          "Bone hardening",
+          "High IQ"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Why should Honey NOT be given to infants under 1 year of age?",
+        "a": "Risk of Infant Botulism from dormant Clostridium botulinum spores",
+        "o": [
+          "Risk of Infant Botulism from dormant Clostridium botulinum spores",
+          "It is too sour",
+          "It causes rickets",
+          "It has no calories"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "20 grams per day",
           "15 grams per day",
           "Zero grams"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Parboiled Rice' (Siddha Chaal, popular in West Bengal) nutritionally superior to raw white polished rice in?",
+        "a": "Retains more B-vitamins (like Thiamine/B1) and minerals driven into the grain during steaming before milling",
+        "o": [
+          "Retains more B-vitamins (like Thiamine/B1) and minerals driven into the grain during steaming before milling",
+          "Zero carbohydrates",
+          "High fat",
+          "High Vitamin C"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why should leafy vegetables be washed BEFORE chopping rather than after chopping?",
+        "a": "Washing after chopping leaches out water-soluble vitamins (B-complex and C) and minerals",
+        "o": [
+          "Washing after chopping leaches out water-soluble vitamins (B-complex and C) and minerals",
+          "They taste bitter",
+          "They turn black",
+          "It takes longer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Maillard Reaction' in cooking?",
+        "a": "A non-enzymatic browning chemical reaction between amino acids and reducing sugars when heated (gives toasted bread and roasted coffee their flavor/aroma)",
+        "o": [
+          "A non-enzymatic browning chemical reaction between amino acids and reducing sugars when heated (gives toasted bread and roasted coffee their flavor/aroma)",
+          "Milk curdling",
+          "Fruit rotting",
+          "Ice melting"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Caramelization'?",
+        "a": "Browning of sugars alone when heated to high temperatures (without proteins)",
+        "o": [
+          "Browning of sugars alone when heated to high temperatures (without proteins)",
+          "Fermenting milk",
+          "Freezing vegetables",
+          "Boiling eggs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intermittent Fasting'?",
+        "a": "An eating pattern cycling between periods of voluntary fasting and eating windows (e.g., 16:8)",
+        "o": [
+          "An eating pattern cycling between periods of voluntary fasting and eating windows (e.g., 16:8)",
+          "Never eating again",
+          "Eating 10 meals a day",
+          "Only drinking soda"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "Frying"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Water Activity ($a_w$)' in Food Microbiology?",
+        "a": "The measure of free, unbound water available in food for microbial growth (lowering $a_w$ by drying/salting preserves food)",
+        "o": [
+          "The measure of free, unbound water available in food for microbial growth (lowering $a_w$ by drying/salting preserves food)",
+          "Total water weight",
+          "Boiling point",
+          "Water pH"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'FSSAI's Food Safety Act' enacted in India in which year?",
+        "a": "2006 (Food Safety and Standards Act, 2006)",
+        "o": [
+          "2006 (Food Safety and Standards Act, 2006)",
+          "1954",
+          "1986",
+          "2015"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Codex Alimentarius'?",
+        "a": "A collection of internationally recognized food standards, guidelines, and codes of practice established jointly by FAO and WHO",
+        "o": [
+          "A collection of internationally recognized food standards, guidelines, and codes of practice established jointly by FAO and WHO",
+          "An Indian recipe book",
+          "A spice brand",
+          "A medical dictionary"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Food Additive: Preservative' (e.g., Sodium Benzoate, Potassium Metabisulphite)?",
+        "a": "Substances added in regulated safe amounts to prevent microbial spoilage and extend shelf life",
+        "o": [
+          "Substances added in regulated safe amounts to prevent microbial spoilage and extend shelf life",
+          "Illegal adulterants",
+          "Vitamins",
+          "Digestive enzymes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rancidity' in fats and oils?",
+        "a": "Oxidative or hydrolytic spoilage of fats/oils producing unpleasant off-odors and stale tastes",
+        "o": [
+          "Oxidative or hydrolytic spoilage of fats/oils producing unpleasant off-odors and stale tastes",
+          "Freezing of ghee",
+          "Melting of butter",
+          "Boiling of water"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Expiry is only for taste"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Staphylococcal Food Poisoning' caused by?",
+        "a": "Heat-stable enterotoxins produced by 'Staphylococcus aureus' in improperly handled/unrefrigerated foods",
+        "o": [
+          "Heat-stable enterotoxins produced by 'Staphylococcus aureus' in improperly handled/unrefrigerated foods",
+          "Plant viruses",
+          "Pesticides",
+          "Heavy metals"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Modified Atmosphere Packaging (MAP)' (e.g., nitrogen-flushed chip packets)?",
+        "a": "Replacing oxygen inside food packages with inert gases like Nitrogen ($N_2$) or $CO_2$ to prevent rancidity and microbial growth",
+        "o": [
+          "Replacing oxygen inside food packages with inert gases like Nitrogen ($N_2$) or $CO_2$ to prevent rancidity and microbial growth",
+          "Vacuum sealing only",
+          "Paper wrapping",
+          "Open baskets"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'ISO 22000'?",
+        "a": "An international standard for Food Safety Management Systems across the food chain",
+        "o": [
+          "An international standard for Food Safety Management Systems across the food chain",
+          "A software license",
+          "A car safety rating",
+          "A clothing size"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'DART Book' published by FSSAI?",
+        "a": "Detect Adulteration with Rapid Test — a handbook of simple home-based tests for citizens to check common food adulterants",
+        "o": [
+          "Detect Adulteration with Rapid Test — a handbook of simple home-based tests for citizens to check common food adulterants",
+          "A sports rulebook",
+          "A diet chart",
+          "A restaurant directory"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cold Sterilization' in Food Processing?",
+        "a": "Non-thermal preservation methods like Irradiation or High-Pressure Processing (HPP) that kill microbes without high heat",
+        "o": [
+          "Non-thermal preservation methods like Irradiation or High-Pressure Processing (HPP) that kill microbes without high heat",
+          "Boiling at 100°C",
+          "Deep frying",
+          "Sun drying"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "Baking powder",
           "Turmeric only",
           "Water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'FIFO' in Food Storage and Kitchen Management?",
+        "a": "First In, First Out — using older stock before newer stock to prevent expiry and waste",
+        "o": [
+          "First In, First Out — using older stock before newer stock to prevent expiry and waste",
+          "Fast In, Fast Out",
+          "Food In, Food Out",
+          "Fresh Ice For Oil"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Organic Certification' mark in India (Jaivik Bharat / India Organic)?",
+        "a": "Official certification verifying that food was produced without synthetic pesticides, chemical fertilizers, or GMOs",
+        "o": [
+          "Official certification verifying that food was produced without synthetic pesticides, chemical fertilizers, or GMOs",
+          "Any green packet",
+          "Cheap street food",
+          "Imported food only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why should hot cooked food NOT be placed directly into a refrigerator while steaming hot?",
+        "a": "It raises the internal fridge temperature, putting other stored foods into the bacterial Danger Zone",
+        "o": [
+          "It raises the internal fridge temperature, putting other stored foods into the bacterial Danger Zone",
+          "It breaks the glass shelf only",
+          "It freezes instantly",
+          "It loses salt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Allergy' (e.g., peanuts, shellfish, milk, eggs)?",
+        "a": "An abnormal immune system reaction to a specific food protein that can range from hives to life-threatening anaphylaxis",
+        "o": [
+          "An abnormal immune system reaction to a specific food protein that can range from hives to life-threatening anaphylaxis",
+          "Disliking the taste of a vegetable",
+          "Indigestion from overeating",
+          "Food poisoning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Clean Street Food Hub' initiative by FSSAI?",
+        "a": "Upgrading hygiene, safe water, waste disposal, and training of Indian street food vendors to ensure safe public eating",
+        "o": [
+          "Upgrading hygiene, safe water, waste disposal, and training of Indian street food vendors to ensure safe public eating",
+          "Banning all street food",
+          "Opening 5-star hotels",
+          "Online delivery only"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "There is no difference"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'BMI Cut-off for Overweight and Obesity' for Asian Indians (recommended by ICMR/WHO Asia-Pacific)?",
+        "a": "Overweight: 23.0–24.9 kg/m²; Obese: >= 25.0 kg/m² (lower than Western cut-off of 30 due to higher abdominal fat risk)",
+        "o": [
+          "Overweight: 23.0–24.9 kg/m²; Obese: >= 25.0 kg/m² (lower than Western cut-off of 30 due to higher abdominal fat risk)",
+          "Overweight: > 35",
+          "Obese: > 40",
+          "Normal: 10–15"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Waist-to-Hip Ratio (WHR)' used to assess?",
+        "a": "Abdominal (visceral) obesity and cardiometabolic risk (heart disease, Type 2 diabetes)",
+        "o": [
+          "Abdominal (visceral) obesity and cardiometabolic risk (heart disease, Type 2 diabetes)",
+          "Bone density",
+          "Lung capacity",
+          "Muscle flexibility"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In 'Jaundice / Viral Hepatitis' dietary management, what is recommended?",
+        "a": "High-carbohydrate, moderate-protein, low-fat, easily digestible diet with plenty of fluids and zero alcohol",
+        "o": [
+          "High-carbohydrate, moderate-protein, low-fat, easily digestible diet with plenty of fluids and zero alcohol",
+          "Heavy fried oily food",
+          "Fasting completely",
+          "High-salt pickles"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In 'Gout' (high uric acid levels), which dietary compounds should be limited?",
+        "a": "Purine-rich foods (e.g., red meat, organ meats, certain shellfish, sugary fructose drinks, alcohol)",
+        "o": [
+          "Purine-rich foods (e.g., red meat, organ meats, certain shellfish, sugary fructose drinks, alcohol)",
+          "Vitamin C",
+          "Plain water",
+          "Leafy salads"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Clinical Examination' in Nutritional Assessment?",
+        "a": "Physically inspecting hair, eyes, skin, gums, nails, and thyroid for visible signs of nutrient deficiencies",
+        "o": [
+          "Physically inspecting hair, eyes, skin, gums, nails, and thyroid for visible signs of nutrient deficiencies",
+          "Asking what they ate",
+          "Weighing food",
+          "Lab blood test only"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "Testing milk purity"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Mid-Day Meal / PM POSHAN' calorie norm for Primary (Classes 1–5) school children?",
+        "a": "450 kcal and 12 grams of protein per child per school day (700 kcal & 20g protein for Upper Primary)",
+        "o": [
+          "450 kcal and 12 grams of protein per child per school day (700 kcal & 20g protein for Upper Primary)",
+          "100 kcal",
+          "1,500 kcal",
+          "50 kcal"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'National Iodine Deficiency Disorders Control Programme (NIDDCP)' in India?",
+        "a": "Universal salt iodization programme to eliminate Goitre and iodine deficiency disorders across India",
+        "o": [
+          "Universal salt iodization programme to eliminate Goitre and iodine deficiency disorders across India",
+          "Distributing iron tablets",
+          "Distributing Vitamin D",
+          "Free milk"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Public Distribution System (PDS)' (Ration Shop) under National Food Security Act (NFSA) 2013?",
+        "a": "Providing subsidized staple food grains (rice, wheat, coarse grains) to eligible households to ensure food security",
+        "o": [
+          "Providing subsidized staple food grains (rice, wheat, coarse grains) to eligible households to ensure food security",
+          "Private supermarkets",
+          "Online food delivery",
+          "Exporting grains"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Diet Counselling'?",
+        "a": "Personalized guidance by a qualified dietitian/nutritionist to help individuals adopt sustainable healthy eating habits for disease management or wellness",
+        "o": [
+          "Personalized guidance by a qualified dietitian/nutritionist to help individuals adopt sustainable healthy eating habits for disease management or wellness",
+          "Selling weight-loss pills",
+          "Crash dieting",
+          "Generic internet memes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biochemical Assessment' in Nutrition?",
+        "a": "Laboratory analysis of blood, urine, or tissue samples (e.g., Haemoglobin, HbA1c, Lipid profile, Serum Vitamin D) to detect subclinical deficiencies",
+        "o": [
+          "Laboratory analysis of blood, urine, or tissue samples (e.g., Haemoglobin, HbA1c, Lipid profile, Serum Vitamin D) to detect subclinical deficiencies",
+          "Measuring height",
+          "24-hour diet recall",
+          "Checking skin"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "1 to 7 January",
           "1 to 7 May",
           "1 to 7 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'HbA1c' blood test used to monitor in Diabetes?",
+        "a": "Average blood glucose (sugar) levels over the past 2 to 3 months",
+        "o": [
+          "Average blood glucose (sugar) levels over the past 2 to 3 months",
+          "Cholesterol level",
+          "Iron level",
+          "Kidney filtration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Crash Dieting' harmful for?",
+        "a": "Causes muscle loss, nutrient deficiencies, slowed metabolism, fatigue, and rapid rebound weight gain",
+        "o": [
+          "Causes muscle loss, nutrient deficiencies, slowed metabolism, fatigue, and rapid rebound weight gain",
+          "Permanent healthy fat loss",
+          "Boosting immunity",
+          "Building bone density"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Functional Food' (e.g., oats, flaxseeds, curd, turmeric, fortified foods)?",
+        "a": "Whole or fortified foods that offer specific health benefits beyond basic nutrition",
+        "o": [
+          "Whole or fortified foods that offer specific health benefits beyond basic nutrition",
+          "Artificial plastic food",
+          "Fast food burgers",
+          "Energy drinks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nutraceutical'?",
+        "a": "A food-derived product (like omega-3 capsules, curcumin extracts, probiotics) marketed for health or medicinal benefits",
+        "o": [
+          "A food-derived product (like omega-3 capsules, curcumin extracts, probiotics) marketed for health or medicinal benefits",
+          "A kitchen appliance",
+          "A farming tractor",
+          "A food preservative"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is observed globally as 'World Health Day' (founding of WHO)?",
+        "a": "7 April",
+        "o": [
+          "7 April",
+          "16 October",
+          "5 June",
+          "1 December"
         ],
         "diff": "easy"
       }

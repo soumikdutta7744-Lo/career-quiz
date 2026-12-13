@@ -111,6 +111,61 @@
           "Arthropoda"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is the 'Canal System' (Ascon, Sycon, Leucon types) a unique characteristic feature of?",
+        "a": "Phylum Porifera (Sponges)",
+        "o": [
+          "Phylum Porifera (Sponges)",
+          "Cnidaria",
+          "Annelida",
+          "Echinodermata"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Flame Cell' (Solenocyte) function in Platyhelminthes?",
+        "a": "Excretion and Osmoregulation",
+        "o": [
+          "Excretion and Osmoregulation",
+          "Respiration",
+          "Locomotion",
+          "Digestion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Radula' found in the mouth of most Molluscs (except Bivalves)?",
+        "a": "A rasping, file-like chitinous ribbon used for scraping food",
+        "o": [
+          "A rasping, file-like chitinous ribbon used for scraping food",
+          "A breathing gill",
+          "A shell gland",
+          "A sensory antenna"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Green Gland' (Antennary Gland) the excretory organ of?",
+        "a": "Crustaceans (e.g., Prawn / Palaemon)",
+        "o": [
+          "Crustaceans (e.g., Prawn / Palaemon)",
+          "Insects",
+          "Earthworms",
+          "Sponges"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Metamorphosis' in Insects (Complete / Holometabolous: Egg -> Larva -> Pupa -> Adult) seen in?",
+        "a": "Butterflies, Mosquitoes, Houseflies, Beetles",
+        "o": [
+          "Butterflies, Mosquitoes, Houseflies, Beetles",
+          "Cockroaches",
+          "Grasshoppers",
+          "Silverfish"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -223,6 +278,61 @@
           "Cephalopoda"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which protozoan causes 'Amoebic Dysentery' (Amoebiasis) in humans?",
+        "a": "Entamoeba histolytica",
+        "o": [
+          "Entamoeba histolytica",
+          "Plasmodium vivax",
+          "Giardia lamblia",
+          "Paramecium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which protozoan causes 'African Sleeping Sickness' (transmitted by Tsetse fly)?",
+        "a": "Trypanosoma gambiense",
+        "o": [
+          "Trypanosoma gambiense",
+          "Leishmania donovani",
+          "Plasmodium falciparum",
+          "Entamoeba"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Tube Feet' (Podia) in Starfish (Echinodermata) used for?",
+        "a": "Locomotion, capturing food, and respiration (part of Water Vascular System)",
+        "o": [
+          "Locomotion, capturing food, and respiration (part of Water Vascular System)",
+          "Excretion only",
+          "Sound production",
+          "Blood circulation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which annelid is known as the 'Indian Cattle Leech' (sanguivorous / blood-sucking with anticoagulant Hirudin)?",
+        "a": "Hirudinaria granulosa",
+        "o": [
+          "Hirudinaria granulosa",
+          "Pheretima posthuma",
+          "Nereis",
+          "Ascaris"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coelom' in Animal Classification?",
+        "a": "A true body cavity lined completely by mesoderm",
+        "o": [
+          "A true body cavity lined completely by mesoderm",
+          "The digestive tract",
+          "The mouth opening",
+          "An outer shell"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -333,6 +443,61 @@
           "Mating display",
           "Frightening predators",
           "Cooling the hive"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Prawn Culture' (Shrimp Farming) called?",
+        "a": "Aquaculture / Brackishwater Prawn Culture (e.g., Penaeus monodon / Tiger Prawn)",
+        "o": [
+          "Aquaculture / Brackishwater Prawn Culture (e.g., Penaeus monodon / Tiger Prawn)",
+          "Apiculture",
+          "Sericulture",
+          "Aviculture"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which honeybee species is the 'Indian Hive Bee' commonly reared in boxes?",
+        "a": "Apis cerana indica (and Italian bee Apis mellifera)",
+        "o": [
+          "Apis cerana indica (and Italian bee Apis mellifera)",
+          "Apis dorsata (Giant rock bee)",
+          "Bombus",
+          "Vespa"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Integrated Pest Management (IPM)'?",
+        "a": "Combining biological, cultural, mechanical, and minimal targeted chemical methods to manage pests sustainably",
+        "o": [
+          "Combining biological, cultural, mechanical, and minimal targeted chemical methods to manage pests sustainably",
+          "Spraying maximum poison",
+          "Ignoring pests",
+          "Burning crops"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which insect is responsible for pollinating the vast majority of flowering crops globally?",
+        "a": "Honeybees (and wild bees)",
+        "o": [
+          "Honeybees (and wild bees)",
+          "Mosquitoes",
+          "Cockroaches",
+          "Termites"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Coral Reef' built by?",
+        "a": "Colonial marine Cnidarians (Coral polyps) secreting calcium carbonate skeletons",
+        "o": [
+          "Colonial marine Cnidarians (Coral polyps) secreting calcium carbonate skeletons",
+          "Sponges",
+          "Mollusc shells only",
+          "Seaweed"
         ],
         "diff": "easy"
       }
@@ -449,6 +614,61 @@
           "All vertebrates are warm-blooded"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Lateral Line System' in Fishes used for?",
+        "a": "Detecting water vibrations, pressure changes, and movement of nearby prey or predators",
+        "o": [
+          "Detecting water vibrations, pressure changes, and movement of nearby prey or predators",
+          "Breathing oxygen",
+          "Digesting food",
+          "Maintaining buoyancy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anadromous Migration' in fishes (e.g., Hilsa / Ilish, Salmon)?",
+        "a": "Migrating from marine seawater into freshwater rivers to spawn (breed)",
+        "o": [
+          "Migrating from marine seawater into freshwater rivers to spawn (breed)",
+          "Migrating from rivers to sea to spawn",
+          "Staying in one pond",
+          "Deep-sea diving"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Catadromous Migration' in fishes (e.g., Freshwater Eel / Anguilla)?",
+        "a": "Migrating from freshwater rivers to the marine ocean to spawn",
+        "o": [
+          "Migrating from freshwater rivers to the marine ocean to spawn",
+          "Migrating from sea to rivers",
+          "Swimming in circles",
+          "Hibernating in mud"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Jacobson's Organ' absent in, and what is 'Pit Organ' in Pit Vipers used for?",
+        "a": "Pit organ detects infrared thermal radiation (body heat) of warm-blooded prey in the dark",
+        "o": [
+          "Pit organ detects infrared thermal radiation (body heat) of warm-blooded prey in the dark",
+          "Hearing",
+          "Tasting water",
+          "Smelling flowers"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Double Circulation' in Birds and Mammals?",
+        "a": "Blood passes through the heart twice in one complete cycle (Pulmonary circulation to lungs + Systemic circulation to body) with zero mixing of oxygenated and deoxygenated blood",
+        "o": [
+          "Blood passes through the heart twice in one complete cycle (Pulmonary circulation to lungs + Systemic circulation to body) with zero mixing of oxygenated and deoxygenated blood",
+          "Having two hearts",
+          "Blood flowing backward",
+          "Open circulation"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -561,6 +781,61 @@
           "There is no difference"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Neoteny' (Paedomorphosis, famously seen in Axolotl larva of Ambystoma)?",
+        "a": "Retention of larval/juvenile traits (like external gills) into sexually mature adulthood",
+        "o": [
+          "Retention of larval/juvenile traits (like external gills) into sexually mature adulthood",
+          "Rapid aging",
+          "Losing limbs",
+          "Hibernation"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Syrinx' in Birds (Aves)?",
+        "a": "The vocal organ located at the base of the trachea that produces bird songs",
+        "o": [
+          "The vocal organ located at the base of the trachea that produces bird songs",
+          "The beak",
+          "The air sac",
+          "The feather quill"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which is the only venomous lizard genus in the world (e.g., Gila Monster)?",
+        "a": "Heloderma",
+        "o": [
+          "Heloderma",
+          "Varanus",
+          "Chamaeleo",
+          "Hemidactylus"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Placenta' in Eutherian (Placental) Mammals?",
+        "a": "A specialized organ connecting the developing fetus to the uterine wall for nutrient, gas, and waste exchange",
+        "o": [
+          "A specialized organ connecting the developing fetus to the uterine wall for nutrient, gas, and waste exchange",
+          "A milk gland",
+          "An egg shell",
+          "A pouch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ruminant' stomach (e.g., Cow, Deer) characterized by?",
+        "a": "A four-chambered stomach (Rumen, Reticulum, Omasum, Abomasum) for microbial fermentation of cellulose",
+        "o": [
+          "A four-chambered stomach (Rumen, Reticulum, Omasum, Abomasum) for microbial fermentation of cellulose",
+          "A single small stomach",
+          "No stomach",
+          "Gizzard only"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -671,6 +946,61 @@
           "Indian Python",
           "Rat Snake",
           "Green Vine Snake"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Poultry Farming'?",
+        "a": "Domesticated rearing of birds (chickens, ducks, turkeys) for eggs and meat",
+        "o": [
+          "Domesticated rearing of birds (chickens, ducks, turkeys) for eggs and meat",
+          "Fish farming",
+          "Dairy farming",
+          "Goat rearing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian bird sanctuary in Rajasthan (UNESCO site) is famous for migratory birds?",
+        "a": "Keoladeo National Park (Bharatpur)",
+        "o": [
+          "Keoladeo National Park (Bharatpur)",
+          "Sundarbans",
+          "Kaziranga",
+          "Gir"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Wildlife Corridor'?",
+        "a": "A protected strip of natural habitat connecting two fragmented forest areas so wild animals (like elephants, tigers) can move safely",
+        "o": [
+          "A protected strip of natural habitat connecting two fragmented forest areas so wild animals (like elephants, tigers) can move safely",
+          "A zoo cage",
+          "A highway tunnel for cars",
+          "A tourist trail"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the National Heritage Animal of India (declared 2010)?",
+        "a": "Indian Elephant",
+        "o": [
+          "Indian Elephant",
+          "Royal Bengal Tiger",
+          "Asiatic Lion",
+          "Snow Leopard"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Zoological Survey of India (ZSI)' headquartered at?",
+        "a": "Kolkata, West Bengal",
+        "o": [
+          "Kolkata, West Bengal",
+          "New Delhi",
+          "Mumbai",
+          "Dehradun"
         ],
         "diff": "easy"
       }
@@ -787,6 +1117,61 @@
           "GGG, CCC, UUU"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Transcription' in Molecular Biology?",
+        "a": "Synthesizing a complementary mRNA strand from a DNA template using RNA Polymerase",
+        "o": [
+          "Synthesizing a complementary mRNA strand from a DNA template using RNA Polymerase",
+          "Making DNA from DNA",
+          "Making protein from mRNA",
+          "Breaking down glucose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Translation' in Molecular Biology?",
+        "a": "Decoding the mRNA sequence at the Ribosome (with tRNA carrying amino acids) to synthesize a polypeptide/protein",
+        "o": [
+          "Decoding the mRNA sequence at the Ribosome (with tRNA carrying amino acids) to synthesize a polypeptide/protein",
+          "Copying DNA",
+          "Splicing introns",
+          "Cell division"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Lac Operon' model (proposed by Francois Jacob and Jacques Monod, 1961)?",
+        "a": "An inducible gene regulation system in E. coli bacteria controlling lactose metabolism",
+        "o": [
+          "An inducible gene regulation system in E. coli bacteria controlling lactose metabolism",
+          "Human blood clotting",
+          "DNA replication",
+          "Photosynthesis"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are 'Introns' vs 'Exons' in Eukaryotic genes?",
+        "a": "Exons are coding sequences retained in mature mRNA; Introns are non-coding intervening sequences removed by RNA splicing",
+        "o": [
+          "Exons are coding sequences retained in mature mRNA; Introns are non-coding intervening sequences removed by RNA splicing",
+          "Introns code for proteins",
+          "Exons are deleted",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Apoptosis'?",
+        "a": "Programmed, orderly cell death essential for normal embryonic development and removing damaged cells",
+        "o": [
+          "Programmed, orderly cell death essential for normal embryonic development and removing damaged cells",
+          "Uncontrolled cancer growth",
+          "Sudden cell bursting (necrosis)",
+          "Mitosis"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -899,6 +1284,61 @@
           "Centriole"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Turner Syndrome' (45, XO) in humans?",
+        "a": "A chromosomal disorder in females caused by the absence of one X chromosome",
+        "o": [
+          "A chromosomal disorder in females caused by the absence of one X chromosome",
+          "Extra chromosome 21",
+          "XXY males",
+          "Point mutation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Klinefelter Syndrome' (47, XXY) in humans?",
+        "a": "A chromosomal condition in males having an extra X chromosome",
+        "o": [
+          "A chromosomal condition in males having an extra X chromosome",
+          "45, XO females",
+          "Trisomy 21",
+          "Haemophilia"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sex Determination in Humans' based on?",
+        "a": "XX-XY system (females are XX, males are XY; the father's sperm carrying X or Y determines the child's sex)",
+        "o": [
+          "XX-XY system (females are XX, males are XY; the father's sperm carrying X or Y determines the child's sex)",
+          "Temperature of environment",
+          "Mother's egg",
+          "Diet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Oncogene'?",
+        "a": "A mutated or overexpressed gene (from a normal proto-oncogene) that has the potential to cause uncontrolled cell division (cancer)",
+        "o": [
+          "A mutated or overexpressed gene (from a normal proto-oncogene) that has the potential to cause uncontrolled cell division (cancer)",
+          "A gene for eye color",
+          "A bacterial gene",
+          "A vitamin enzyme"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which organelle is responsible for detoxifying harmful substances and synthesizing lipids/steroids?",
+        "a": "Smooth Endoplasmic Reticulum (SER)",
+        "o": [
+          "Smooth Endoplasmic Reticulum (SER)",
+          "Rough ER",
+          "Ribosome",
+          "Lysosome"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1009,6 +1449,61 @@
           "William Harvey",
           "Louis Pasteur",
           "Edward Jenner"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'mRNA Vaccine' technology (Nobel Prize 2023 to Katalin Kariko & Drew Weissman)?",
+        "a": "Delivering synthetic mRNA instructions to cells to produce a harmless viral spike protein, training the immune system safely",
+        "o": [
+          "Delivering synthetic mRNA instructions to cells to produce a harmless viral spike protein, training the immune system safely",
+          "Injecting live active virus",
+          "Taking antibiotics",
+          "Blood transfusion"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Monoclonal Antibody'?",
+        "a": "Laboratory-produced identical antibodies designed to target a single specific antigen (used in cancer therapy and diagnostics)",
+        "o": [
+          "Laboratory-produced identical antibodies designed to target a single specific antigen (used in cancer therapy and diagnostics)",
+          "A broad antibiotic",
+          "A red blood cell",
+          "A painkiller"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Biotechnology'?",
+        "a": "Using living organisms, cells, or biological molecules to develop useful products in medicine, agriculture, and industry",
+        "o": [
+          "Using living organisms, cells, or biological molecules to develop useful products in medicine, agriculture, and industry",
+          "Building robots only",
+          "Mining minerals",
+          "Traditional carpentry"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rh Factor' in Human Blood Groups (discovered in Rhesus monkeys)?",
+        "a": "An antigen (D antigen) on RBCs; Rh-negative mothers carrying an Rh-positive fetus need anti-D prophylaxis to prevent Erythroblastosis fetalis",
+        "o": [
+          "An antigen (D antigen) on RBCs; Rh-negative mothers carrying an Rh-positive fetus need anti-D prophylaxis to prevent Erythroblastosis fetalis",
+          "A vitamin",
+          "A platelet count",
+          "Blood sugar"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Blood Bank'?",
+        "a": "A facility that collects, tests, separates (RBCs, plasma, platelets), and safely stores donated human blood for medical transfusions",
+        "o": [
+          "A facility that collects, tests, separates (RBCs, plasma, platelets), and safely stores donated human blood for medical transfusions",
+          "A financial bank",
+          "A DNA vault",
+          "A pharmacy"
         ],
         "diff": "easy"
       }
@@ -1125,6 +1620,61 @@
           "Gregor Mendel"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which part of the human brain (Brainstem) controls involuntary vital functions like breathing, heart rate, and blood pressure?",
+        "a": "Medulla Oblongata",
+        "o": [
+          "Medulla Oblongata",
+          "Cerebellum",
+          "Cerebrum",
+          "Olfactory lobe"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Synapse' in the Nervous System?",
+        "a": "The microscopic junction between two neurons where nerve impulses are transmitted via neurotransmitters (like Acetylcholine, Dopamine)",
+        "o": [
+          "The microscopic junction between two neurons where nerve impulses are transmitted via neurotransmitters (like Acetylcholine, Dopamine)",
+          "A bone joint",
+          "A blood vessel",
+          "A muscle fiber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hormone regulates the sleep-wake cycle (Circadian Rhythm) and is secreted by the Pineal Gland?",
+        "a": "Melatonin",
+        "o": [
+          "Melatonin",
+          "Insulin",
+          "Thyroxine",
+          "Cortisol"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hormone produced by the Thyroid Gland regulates Basal Metabolic Rate (BMR) and requires Iodine?",
+        "a": "Thyroxine ($T_4$) and Triiodothyronine ($T_3$)",
+        "o": [
+          "Thyroxine ($T_4$) and Triiodothyronine ($T_3$)",
+          "Adrenaline",
+          "Insulin",
+          "Glucagon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bohr Effect' in Respiratory Physiology?",
+        "a": "Increased $CO_2$ and acidity (lower pH) in active tissues lowers haemoglobin's affinity for $O_2$, promoting faster oxygen release to tissues",
+        "o": [
+          "Increased $CO_2$ and acidity (lower pH) in active tissues lowers haemoglobin's affinity for $O_2$, promoting faster oxygen release to tissues",
+          "Water absorption in kidneys",
+          "Heart valve closing",
+          "Nerve conduction"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1237,6 +1787,61 @@
           "1 year"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Platelets' (Thrombocytes) main function in human blood?",
+        "a": "Initiating blood clotting (coagulation) to stop bleeding from wounds",
+        "o": [
+          "Initiating blood clotting (coagulation) to stop bleeding from wounds",
+          "Carrying oxygen",
+          "Fighting viruses only",
+          "Digesting fats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Glomerular Filtration' in the human Kidney?",
+        "a": "The first step of urine formation where blood plasma is filtered under pressure in Bowman's capsule",
+        "o": [
+          "The first step of urine formation where blood plasma is filtered under pressure in Bowman's capsule",
+          "Reabsorbing glucose",
+          "Storing urine in bladder",
+          "Digesting protein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Speciation' in Evolutionary Biology?",
+        "a": "The evolutionary process by which populations evolve to become distinct new species (e.g., Allopatric speciation via geographic isolation)",
+        "o": [
+          "The evolutionary process by which populations evolve to become distinct new species (e.g., Allopatric speciation via geographic isolation)",
+          "Extinction of all species",
+          "Individual growth",
+          "Seasonal migration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Genetic Drift'?",
+        "a": "Random fluctuations in allele frequencies in small populations due to chance events (e.g., Bottleneck or Founder Effect)",
+        "o": [
+          "Random fluctuations in allele frequencies in small populations due to chance events (e.g., Bottleneck or Founder Effect)",
+          "Directed natural selection",
+          "Intentional breeding",
+          "Migration"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Vestigial Organ' in humans (e.g., Vermiform Appendix, Wisdom teeth, Coccyx)?",
+        "a": "Anatomical structures that have lost most or all of their original ancestral function through evolution",
+        "o": [
+          "Anatomical structures that have lost most or all of their original ancestral function through evolution",
+          "Vital organs like the heart",
+          "Newly evolved organs",
+          "Artificial implants"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1347,6 +1952,61 @@
           "The most numerous insect",
           "Any invasive weed",
           "An extinct fossil"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dialysis' (Haemodialysis) used for?",
+        "a": "Artificially filtering waste products (like urea) and excess fluid from the blood when a patient's kidneys fail",
+        "o": [
+          "Artificially filtering waste products (like urea) and excess fluid from the blood when a patient's kidneys fail",
+          "Treating asthma",
+          "Measuring heart rate",
+          "Checking eyesight"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'MRI' (Magnetic Resonance Imaging) in medical diagnostics?",
+        "a": "A non-invasive imaging technique using strong magnetic fields and radio waves (no ionizing X-rays) to create detailed images of organs and tissues",
+        "o": [
+          "A non-invasive imaging technique using strong magnetic fields and radio waves (no ionizing X-rays) to create detailed images of organs and tissues",
+          "An X-ray of bones only",
+          "A blood test",
+          "A surgical laser"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Herd Immunity'?",
+        "a": "Indirect protection from an infectious disease that occurs when a large percentage of a population becomes immune (via vaccination or prior infection), breaking transmission",
+        "o": [
+          "Indirect protection from an infectious disease that occurs when a large percentage of a population becomes immune (via vaccination or prior infection), breaking transmission",
+          "Immunity in cattle only",
+          "Taking antibiotics",
+          "Staying indoors"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Invasive Alien Species' (e.g., Water Hyacinth, Lantana, African Catfish)?",
+        "a": "Non-native species introduced into an ecosystem that spread rapidly and harm native biodiversity",
+        "o": [
+          "Non-native species introduced into an ecosystem that spread rapidly and harm native biodiversity",
+          "Endangered native tigers",
+          "Migratory birds",
+          "Farm crops"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'World Wildlife Day'?",
+        "a": "3 March",
+        "o": [
+          "3 March",
+          "5 June",
+          "22 April",
+          "16 September"
         ],
         "diff": "easy"
       }
