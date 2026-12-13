@@ -221,6 +221,61 @@
           "Counting ads"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Framing Theory' (Erving Goffman, Robert Entman) in Media Studies?",
+        "a": "How media selects, highlights, and packages certain aspects of an issue to shape how audiences interpret and judge it",
+        "o": [
+          "How media selects, highlights, and packages certain aspects of an issue to shape how audiences interpret and judge it",
+          "Putting photos in wooden frames",
+          "Camera tripod setup",
+          "Page borders"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Priming' in Mass Communication Effects?",
+        "a": "When media coverage makes certain issues more prominent in people's minds, influencing the standards they use to evaluate leaders or policies",
+        "o": [
+          "When media coverage makes certain issues more prominent in people's minds, influencing the standards they use to evaluate leaders or policies",
+          "Painting a TV studio",
+          "Prime-time ads",
+          "First page printing"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Knowledge Gap Hypothesis' (Tichenor, Donohue, Olien, 1970)?",
+        "a": "As mass media information increases in society, higher socioeconomic groups acquire information faster than lower groups, widening the knowledge gap",
+        "o": [
+          "As mass media information increases in society, higher socioeconomic groups acquire information faster than lower groups, widening the knowledge gap",
+          "Forgetting news",
+          "School syllabus gaps",
+          "Slow printing"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Medium Theory' (Harold Innis & Marshall McLuhan)?",
+        "a": "Focusing on how the physical/technological nature of a medium itself (print, radio, TV, internet) reshapes human perception and society",
+        "o": [
+          "Focusing on how the physical/technological nature of a medium itself (print, radio, TV, internet) reshapes human perception and society",
+          "Average news length",
+          "Medium-sized newspapers",
+          "Balanced reporting"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Hot Media' vs 'Cool Media' (Marshall McLuhan)?",
+        "a": "Hot media (radio, film, print) are high-definition requiring low audience participation; Cool media (TV, telephone, cartoons) are lower-definition requiring higher participation",
+        "o": [
+          "Hot media (radio, film, print) are high-definition requiring low audience participation; Cool media (TV, telephone, cartoons) are lower-definition requiring higher participation",
+          "Summer vs winter news",
+          "Breaking vs old news",
+          "Popular vs unpopular shows"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "No public accountability"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Artifactics' (Objectics) in Non-Verbal Communication?",
+        "a": "Communication through personal appearance, clothing, accessories, and physical objects/environment",
+        "o": [
+          "Communication through personal appearance, clothing, accessories, and physical objects/environment",
+          "Ancient museum artifacts",
+          "Hand gestures",
+          "Voice pitch"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cognitive Dissonance' (Leon Festinger) in Media Reception?",
+        "a": "Psychological discomfort felt when encountering media information that contradicts our existing beliefs or attitudes",
+        "o": [
+          "Psychological discomfort felt when encountering media information that contradicts our existing beliefs or attitudes",
+          "Losing internet signal",
+          "Agreeing with news",
+          "Listening to music"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Public Sphere' (Jurgen Habermas)?",
+        "a": "A social space (coffeehouses, independent press, digital forums) where citizens freely debate public affairs and form public opinion",
+        "o": [
+          "A social space (coffeehouses, independent press, digital forums) where citizens freely debate public affairs and form public opinion",
+          "A public park only",
+          "Government parliament",
+          "Private corporate offices"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Development Support Communication'?",
+        "a": "Targeted grassroots communication campaigns supporting specific welfare programs (e.g., Polio eradication, Swachh Bharat, agricultural extension)",
+        "o": [
+          "Targeted grassroots communication campaigns supporting specific welfare programs (e.g., Polio eradication, Swachh Bharat, agricultural extension)",
+          "Luxury branding",
+          "Political ads",
+          "Movie trailers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intercultural Communication'?",
+        "a": "Effective communication and mutual understanding across people from different cultural, linguistic, and national backgrounds",
+        "o": [
+          "Effective communication and mutual understanding across people from different cultural, linguistic, and national backgrounds",
+          "Talking within one family",
+          "Local gossip",
+          "Technical coding"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Official written circulars",
           "Board meeting minutes",
           "Press releases"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Bengali monthly magazine edited by Ramananda Chatterjee (1901) was famous for nationalism and literature?",
+        "a": "Prabasi (and Modern Review in English)",
+        "o": [
+          "Prabasi (and Modern Review in English)",
+          "Samachar Darpan",
+          "Digdarshan",
+          "Bengal Gazette"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which newspaper was started by Bal Gangadhar Tilak in Marathi in 1881?",
+        "a": "Kesari",
+        "o": [
+          "Kesari",
+          "Amrita Bazar Patrika",
+          "The Hindu",
+          "Indian Mirror"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Feedback Loop' in digital media (social media/news apps)?",
+        "a": "Instant audience interaction through comments, likes, shares, and polls that immediately informs content creators",
+        "o": [
+          "Instant audience interaction through comments, likes, shares, and polls that immediately informs content creators",
+          "Microphone screech only",
+          "Printing ink cycle",
+          "TV antenna"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Active Audience'?",
+        "a": "Viewers and readers who interpret, question, critique, and respond to media messages rather than passively absorbing them",
+        "o": [
+          "Viewers and readers who interpret, question, critique, and respond to media messages rather than passively absorbing them",
+          "People exercising while watching TV",
+          "Silent spectators",
+          "Paid studio crowds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Infotainment'?",
+        "a": "Media content that blends factual information/news with entertainment style to attract wider audiences",
+        "o": [
+          "Media content that blends factual information/news with entertainment style to attract wider audiences",
+          "Pure academic journals",
+          "Silent documentaries",
+          "Classified ads"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Buying printing paper"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Backgrounder' in journalism?",
+        "a": "An explanatory article providing historical context, facts, and deeper perspective behind a current breaking news event",
+        "o": [
+          "An explanatory article providing historical context, facts, and deeper perspective behind a current breaking news event",
+          "A studio backdrop",
+          "A photo background",
+          "A reporter's resume"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Embargo Breach'?",
+        "a": "Unethically publishing an embargoed press release or report before the agreed-upon release time",
+        "o": [
+          "Unethically publishing an embargoed press release or report before the agreed-upon release time",
+          "Breaking a story legally",
+          "Delaying a story",
+          "Editing a typo"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Solutions Journalism'?",
+        "a": "Rigorous, evidence-based reporting not just on social problems, but also on how communities and policies are effectively responding to solve them",
+        "o": [
+          "Rigorous, evidence-based reporting not just on social problems, but also on how communities and policies are effectively responding to solve them",
+          "Only positive PR ads",
+          "Ignoring all problems",
+          "Puzzle columns"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Precision Journalism' (pioneered by Philip Meyer)?",
+        "a": "Applying social science research methods, polls, and statistical data analysis directly to investigative news reporting",
+        "o": [
+          "Applying social science research methods, polls, and statistical data analysis directly to investigative news reporting",
+          "Writing short headlines",
+          "Fast typing",
+          "Sports scoring"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Churnalism'?",
+        "a": "Low-quality journalism that passively recycles press releases and wire copy without independent verification or field reporting",
+        "o": [
+          "Low-quality journalism that passively recycles press releases and wire copy without independent verification or field reporting",
+          "Dairy farming news",
+          "Investigative reporting",
+          "Photojournalism"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "The contact phone number"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Folio' in newspaper page design?",
+        "a": "The line at the top or bottom of a page displaying the page number, section name, newspaper name, and date",
+        "o": [
+          "The line at the top or bottom of a page displaying the page number, section name, newspaper name, and date",
+          "A photo portfolio",
+          "A front-page banner",
+          "An editorial box"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Gutter' in print newspaper/magazine layout?",
+        "a": "The blank white vertical space separating two adjacent columns or facing pages",
+        "o": [
+          "The blank white vertical space separating two adjacent columns or facing pages",
+          "A crime beat",
+          "The bottom margin",
+          "A headline font"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Pull Quote' in magazine and feature layout?",
+        "a": "A striking brief quote extracted from the article and displayed in larger, highlighted type to draw reader interest",
+        "o": [
+          "A striking brief quote extracted from the article and displayed in larger, highlighted type to draw reader interest",
+          "Deleting a quote",
+          "Citing a footnote",
+          "Writing a caption"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ear Panel' on the front page of a newspaper?",
+        "a": "The small advertisement or promotional boxes placed on the left and right corners beside the newspaper's masthead",
+        "o": [
+          "The small advertisement or promotional boxes placed on the left and right corners beside the newspaper's masthead",
+          "Audio podcasts",
+          "Letters to the editor",
+          "Weather map"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Print Run' (Circulation)?",
+        "a": "The total number of copies of a newspaper or magazine printed and distributed for a specific issue (audited by ABC in India)",
+        "o": [
+          "The total number of copies of a newspaper or magazine printed and distributed for a specific issue (audited by ABC in India)",
+          "Running to catch a story",
+          "Printer speed",
+          "Number of pages"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Real estate ads",
           "Crime reporting",
           "Fashion news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ABC' stand for in Indian Print Media?",
+        "a": "Audit Bureau of Circulations (certifies newspaper/magazine circulation figures)",
+        "o": [
+          "Audit Bureau of Circulations (certifies newspaper/magazine circulation figures)",
+          "All Bengal Channels",
+          "Association of Broadcast Creators",
+          "Academic Book Council"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cartoonist' (like R. K. Laxman, creator of 'The Common Man') known for in Indian journalism?",
+        "a": "Using sharp wit and visual satire to critique politics, governance, and everyday middle-class struggles",
+        "o": [
+          "Using sharp wit and visual satire to critique politics, governance, and everyday middle-class struggles",
+          "Drawing maps",
+          "Taking news photos",
+          "Editing headlines"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Freelance Journalist'?",
+        "a": "An independent journalist who is not tied to a single newsroom and pitches/sells stories to multiple publications",
+        "o": [
+          "An independent journalist who is not tied to a single newsroom and pitches/sells stories to multiple publications",
+          "An unpaid intern",
+          "A chief editor",
+          "A government spokesperson"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Press Pass' (Accreditation Card)?",
+        "a": "Official identification issued to verified journalists granting access to press briefings, Parliament, and restricted news events",
+        "o": [
+          "Official identification issued to verified journalists granting access to press briefings, Parliament, and restricted news events",
+          "A movie ticket",
+          "A library card",
+          "A bus pass"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Editorial Calendar'?",
+        "a": "A forward-looking schedule planning upcoming themes, special supplements, and major coverage dates for a publication",
+        "o": [
+          "A forward-looking schedule planning upcoming themes, special supplements, and major coverage dates for a publication",
+          "A wall calendar",
+          "An employee holiday list",
+          "A printing invoice"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Flashing disco lights"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Dead Air' in radio and television broadcasting?",
+        "a": "An unintended, awkward period of complete silence during a live broadcast",
+        "o": [
+          "An unintended, awkward period of complete silence during a live broadcast",
+          "A radio drama about ghosts",
+          "Sign-off at midnight",
+          "Commercial break"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cue' in a broadcast studio?",
+        "a": "A hand signal, light, or verbal prompt from the floor manager/director telling the anchor or reporter to start speaking",
+        "o": [
+          "A hand signal, light, or verbal prompt from the floor manager/director telling the anchor or reporter to start speaking",
+          "A camera lens",
+          "A microphone wire",
+          "A script folder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lower Third' (Aston / Super) on a TV news screen?",
+        "a": "The graphic text overlay in the lower portion of the screen showing a speaker's name, designation, or breaking headline",
+        "o": [
+          "The graphic text overlay in the lower portion of the screen showing a speaker's name, designation, or breaking headline",
+          "The bottom third of a studio",
+          "A camera angle",
+          "An ad break"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dry Read' vs 'VO' in TV news?",
+        "a": "Dry Read is the anchor reading news on camera with no accompanying video; VO (Voice-Over) plays video while the anchor reads",
+        "o": [
+          "Dry Read is the anchor reading news on camera with no accompanying video; VO (Voice-Over) plays video while the anchor reads",
+          "Reading outdoors",
+          "Reading a radio script",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Multi-Camera Production' in TV studios?",
+        "a": "Using two or more synchronized cameras controlled from the PCR to switch smoothly between angles during live shows or debates",
+        "o": [
+          "Using two or more synchronized cameras controlled from the PCR to switch smoothly between angles during live shows or debates",
+          "Using one smartphone",
+          "Still photography",
+          "Audio recording"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Bengal Arts Research Club"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Depth of Field' in photography and videography?",
+        "a": "The range of distance in front of the camera that appears sharply in focus (shallow depth blurs the background)",
+        "o": [
+          "The range of distance in front of the camera that appears sharply in focus (shallow depth blurs the background)",
+          "Height of the tripod",
+          "Length of a video",
+          "Size of the memory card"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lavalier (Lapel) Microphone'?",
+        "a": "A tiny hands-free clip-on microphone attached to a speaker's collar for clear interviews and TV anchors",
+        "o": [
+          "A tiny hands-free clip-on microphone attached to a speaker's collar for clear interviews and TV anchors",
+          "A giant studio speaker",
+          "A camera flash",
+          "A headphone jack"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Non-Linear Editing (NLE)' (e.g., Premiere Pro, DaVinci Resolve)?",
+        "a": "Digital video editing allowing editors to access, cut, rearrange, and modify any frame in any order without altering the original raw file",
+        "o": [
+          "Digital video editing allowing editors to access, cut, rearrange, and modify any frame in any order without altering the original raw file",
+          "Cutting physical film tape with scissors",
+          "Live broadcasting only",
+          "Audio cassette recording"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Frame Rate (FPS)' in video production (e.g., 24fps cinema, 30fps/60fps digital)?",
+        "a": "The number of individual still images (frames) captured or displayed per second to create smooth motion",
+        "o": [
+          "The number of individual still images (frames) captured or displayed per second to create smooth motion",
+          "Size of the TV screen",
+          "Battery life",
+          "Audio volume"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Podcast RSS Feed'?",
+        "a": "A standardized XML web feed that automatically distributes new podcast episodes to apps like Spotify and Apple Podcasts",
+        "o": [
+          "A standardized XML web feed that automatically distributes new podcast episodes to apps like Spotify and Apple Podcasts",
+          "A radio tower",
+          "A live TV cable",
+          "A print magazine"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "The file size in MB",
           "The audio loudness",
           "The camera price"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Documentary: Observational (Cinema Verite)' style?",
+        "a": "Filming real-life events naturally as they unfold with minimal intervention, voice-over, or staged interviews",
+        "o": [
+          "Filming real-life events naturally as they unfold with minimal intervention, voice-over, or staged interviews",
+          "Scripted Bollywood drama",
+          "Studio news debate",
+          "Animated cartoon"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Voice Modulation' in radio and TV anchoring?",
+        "a": "Varying pitch, pace, tone, emphasis, and pauses to make speech engaging, clear, and expressive",
+        "o": [
+          "Varying pitch, pace, tone, emphasis, and pauses to make speech engaging, clear, and expressive",
+          "Speaking in a flat monotone",
+          "Shouting continuously",
+          "Whispering"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Jingle / Stinger' in Radio Production?",
+        "a": "A very short musical signature or sound transition separating news segments, ads, or station IDs",
+        "o": [
+          "A very short musical signature or sound transition separating news segments, ads, or station IDs",
+          "A 30-minute interview",
+          "Dead air",
+          "A listener call"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Subtitles / Closed Captions (CC)' in video and OTT?",
+        "a": "On-screen text transcribing spoken dialogue and sound cues for accessibility (hearing-impaired viewers) and multilingual audiences",
+        "o": [
+          "On-screen text transcribing spoken dialogue and sound cues for accessibility (hearing-impaired viewers) and multilingual audiences",
+          "Movie titles only",
+          "Sponsor logos",
+          "End credits"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Live Streaming' (YouTube Live, Instagram Live)?",
+        "a": "Broadcasting real-time video and audio directly over the internet to viewers worldwide",
+        "o": [
+          "Broadcasting real-time video and audio directly over the internet to viewers worldwide",
+          "Downloading an old movie",
+          "Editing a photo",
+          "Sending an email"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "A film festival"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Prior Restraint' in Media Law?",
+        "a": "Government censorship that prohibits publication or broadcast of material BEFORE it is even released (generally disfavored in democracies)",
+        "o": [
+          "Government censorship that prohibits publication or broadcast of material BEFORE it is even released (generally disfavored in democracies)",
+          "Punishing defamation after publication",
+          "Self-editing by a reporter",
+          "Copyright registration"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Right to Reply' in Journalistic Ethics?",
+        "a": "Giving a person or organization criticized in a news story a fair opportunity to present their side of the story",
+        "o": [
+          "Giving a person or organization criticized in a news story a fair opportunity to present their side of the story",
+          "Commenting on social media",
+          "Deleting negative comments",
+          "Ignoring criticism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Conflict of Interest' in Journalism?",
+        "a": "When a journalist's personal, financial, or political ties could compromise their objective, impartial reporting",
+        "o": [
+          "When a journalist's personal, financial, or political ties could compromise their objective, impartial reporting",
+          "Covering a political debate",
+          "Interviewing two rivals",
+          "Working on a tight deadline"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NBA / NBDSA' in Indian Television News?",
+        "a": "News Broadcasters & Digital Standards Authority (a self-regulatory body for private TV news and digital broadcasters in India)",
+        "o": [
+          "News Broadcasters & Digital Standards Authority (a self-regulatory body for private TV news and digital broadcasters in India)",
+          "National Basketball Association",
+          "National Book Distributors Agency",
+          "New Broadcast Design Studio"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ombudsman / Readers' Editor' in a newspaper (e.g., The Hindu)?",
+        "a": "An independent internal representative who investigates readers' complaints about accuracy, fairness, and ethics and publishes corrections",
+        "o": [
+          "An independent internal representative who investigates readers' complaints about accuracy, fairness, and ethics and publishes corrections",
+          "The ad sales manager",
+          "The printing supervisor",
+          "A freelance photographer"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Printing books"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'ATL' vs 'BTL' Advertising?",
+        "a": "ATL (Above The Line) uses mass media (TV, radio, print, billboards) for broad reach; BTL (Below The Line) uses targeted direct marketing (events, samples, email)",
+        "o": [
+          "ATL (Above The Line) uses mass media (TV, radio, print, billboards) for broad reach; BTL (Below The Line) uses targeted direct marketing (events, samples, email)",
+          "Air vs land ads",
+          "Online vs offline only",
+          "Free vs paid ads"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Storytelling in Brand PR'?",
+        "a": "Building emotional connection and authentic brand identity through relatable human stories rather than hard-sell slogans",
+        "o": [
+          "Building emotional connection and authentic brand identity through relatable human stories rather than hard-sell slogans",
+          "Writing fairy tales",
+          "Fake reviews",
+          "Price discounts only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Media Kit / Rate Card' in Advertising?",
+        "a": "A document provided by a media outlet detailing its audience demographics, reach, ad sizes, and advertising prices",
+        "o": [
+          "A document provided by a media outlet detailing its audience demographics, reach, ad sizes, and advertising prices",
+          "A reporter's camera bag",
+          "A press release",
+          "A news script"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Greenwashing' in Advertising and PR?",
+        "a": "Misleading consumers into believing a company's products or practices are environmentally friendly when they are not",
+        "o": [
+          "Misleading consumers into believing a company's products or practices are environmentally friendly when they are not",
+          "Genuine eco-friendly recycling",
+          "Cleaning solar panels",
+          "Planting forests"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stakeholder' in Public Relations?",
+        "a": "Any individual or group affected by or able to influence an organization (employees, customers, investors, media, community, government)",
+        "o": [
+          "Any individual or group affected by or able to influence an organization (employees, customers, investors, media, community, government)",
+          "Only company owners",
+          "Only competitors",
+          "Only advertisers"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Deleting computer viruses",
           "Updating phone software",
           "Charging a laptop"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Verification / Triangulation' in Digital Fact-Checking?",
+        "a": "Cross-checking a viral claim using at least two or more independent, credible primary sources before publishing",
+        "o": [
+          "Cross-checking a viral claim using at least two or more independent, credible primary sources before publishing",
+          "Forwarding WhatsApp messages quickly",
+          "Trusting anonymous posts",
+          "Checking likes count"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Metadata' in verifying digital photos/videos (EXIF data)?",
+        "a": "Hidden technical information embedded in a file showing camera model, date/time taken, and sometimes GPS location",
+        "o": [
+          "Hidden technical information embedded in a file showing camera model, date/time taken, and sometimes GPS location",
+          "The photo caption",
+          "Social media hashtags",
+          "Image filters"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Newsletter Journalism' (e.g., Substack)?",
+        "a": "Independent journalists and newsrooms delivering curated analysis and reporting directly to subscribers' email inboxes",
+        "o": [
+          "Independent journalists and newsrooms delivering curated analysis and reporting directly to subscribers' email inboxes",
+          "Printing flyers",
+          "SMS spam",
+          "Radio news"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'AI-Assisted Journalism'?",
+        "a": "Using AI tools responsibly for transcription, data sorting, translation, and research while keeping human editorial verification and ethics central",
+        "o": [
+          "Using AI tools responsibly for transcription, data sorting, translation, and research while keeping human editorial verification and ethics central",
+          "Publishing unverified AI hallucinations",
+          "Deleting human editors",
+          "Plagiarizing articles"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Correction / Errata Policy' in ethical journalism?",
+        "a": "Promptly, transparently acknowledging and correcting factual errors once discovered to maintain public trust",
+        "o": [
+          "Promptly, transparently acknowledging and correcting factual errors once discovered to maintain public trust",
+          "Quietly hiding mistakes",
+          "Blaming readers",
+          "Deleting the entire website"
         ],
         "diff": "easy"
       }

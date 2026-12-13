@@ -221,6 +221,61 @@
           "Ignoring society"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Macrosociology' vs 'Microsociology'?",
+        "a": "Macrosociology studies large-scale structures and institutions (class, state, economy); Microsociology studies small-scale face-to-face interactions",
+        "o": [
+          "Macrosociology studies large-scale structures and institutions (class, state, economy); Microsociology studies small-scale face-to-face interactions",
+          "Macro is only economics; Micro is biology",
+          "Micro studies entire nations",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Group' vs 'Social Aggregate'?",
+        "a": "A social group has regular interaction and shared identity (e.g., a class); an aggregate is people merely in the same place (e.g., bus stop crowd)",
+        "o": [
+          "A social group has regular interaction and shared identity (e.g., a class); an aggregate is people merely in the same place (e.g., bus stop crowd)",
+          "Both are identical",
+          "An aggregate is a family",
+          "A social group never interacts"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Category' in Sociology?",
+        "a": "People who share a common characteristic (e.g., college students, senior citizens) without necessarily interacting with one another",
+        "o": [
+          "People who share a common characteristic (e.g., college students, senior citizens) without necessarily interacting with one another",
+          "A close-knit club",
+          "A family",
+          "A political party"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Role' (Ralph Linton)?",
+        "a": "The dynamic behavioral aspect of a status — the expected duties and actions performed by someone occupying a status",
+        "o": [
+          "The dynamic behavioral aspect of a status — the expected duties and actions performed by someone occupying a status",
+          "Acting in a movie",
+          "A fixed birth title",
+          "A bank balance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Organic Analogy' in Sociology (Herbert Spencer)?",
+        "a": "Comparing society to a living biological organism whose specialized organs (institutions) work together to keep the whole alive",
+        "o": [
+          "Comparing society to a living biological organism whose specialized organs (institutions) work together to keep the whole alive",
+          "Organic farming",
+          "Environmental sociology",
+          "Evolution of plants"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "A public park"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Material Culture' vs 'Non-Material Culture'?",
+        "a": "Material culture includes physical objects (tools, clothes, buildings); Non-material culture includes ideas, beliefs, language, and norms",
+        "o": [
+          "Material culture includes physical objects (tools, clothes, buildings); Non-material culture includes ideas, beliefs, language, and norms",
+          "Material culture is values; Non-material is machines",
+          "Both are physical objects",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cultural Shock'?",
+        "a": "Feelings of disorientation, anxiety, or confusion experienced when suddenly exposed to an unfamiliar culture or way of life",
+        "o": [
+          "Feelings of disorientation, anxiety, or confusion experienced when suddenly exposed to an unfamiliar culture or way of life",
+          "An electric shock",
+          "Enjoying a vacation",
+          "Learning a new word"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Values' vs 'Norms' in Sociology?",
+        "a": "Values are broad abstract ideals of what is desirable (e.g., honesty, freedom); Norms are specific rules guiding behavior based on those values",
+        "o": [
+          "Values are broad abstract ideals of what is desirable (e.g., honesty, freedom); Norms are specific rules guiding behavior based on those values",
+          "Values are prices; Norms are laws",
+          "Both are identical",
+          "Norms are always abstract"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Formal Social Control'?",
+        "a": "Regulation of behavior through official institutions like police, courts, prisons, and written laws",
+        "o": [
+          "Regulation of behavior through official institutions like police, courts, prisons, and written laws",
+          "Family scolding",
+          "Gossip",
+          "Religious customs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Informal Social Control'?",
+        "a": "Regulation of behavior through everyday social pressure like praise, ridicule, gossip, and family disapproval",
+        "o": [
+          "Regulation of behavior through everyday social pressure like praise, ridicule, gossip, and family disapproval",
+          "Supreme Court verdicts",
+          "Traffic fines",
+          "Parliamentary Acts"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Forced uniformity",
           "Segregation",
           "Cultural erasure"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Matriarchal' vs 'Matrilineal' Society?",
+        "a": "Matriarchal means women hold primary political authority; Matrilineal means lineage and property pass through the mother's line",
+        "o": [
+          "Matriarchal means women hold primary political authority; Matrilineal means lineage and property pass through the mother's line",
+          "Both are identical",
+          "Matrilineal means women rule armies",
+          "Neither exists"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cohabitation' / 'Live-in Relationship' in modern Family Sociology?",
+        "a": "An arrangement where an unmarried couple lives together in an intimate, long-term domestic partnership",
+        "o": [
+          "An arrangement where an unmarried couple lives together in an intimate, long-term domestic partnership",
+          "Roommates in a hostel",
+          "Joint family",
+          "Arranged marriage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Single-Parent Family'?",
+        "a": "A household where children are raised by one parent (due to divorce, widowhood, separation, or choice)",
+        "o": [
+          "A household where children are raised by one parent (due to divorce, widowhood, separation, or choice)",
+          "A childless couple",
+          "A joint family",
+          "A hostel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Cohesion' threatened by in modern societies?",
+        "a": "Extreme economic inequality, communal polarization, hate speech, and social exclusion",
+        "o": [
+          "Extreme economic inequality, communal polarization, hate speech, and social exclusion",
+          "Community festivals",
+          "Public libraries",
+          "Equal education"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Civic Engagement'?",
+        "a": "Active participation of citizens in community life, volunteering, voting, and public affairs to improve society",
+        "o": [
+          "Active participation of citizens in community life, volunteering, voting, and public affairs to improve society",
+          "Ignoring elections",
+          "Private shopping",
+          "Watching TV alone"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "A school class"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Village India' (1955), an edited collection of classic Indian village studies?",
+        "a": "McKim Marriott",
+        "o": [
+          "McKim Marriott",
+          "M. N. Srinivas",
+          "S. C. Dube",
+          "G. S. Ghurye"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Remembered Village' (1976), reconstructing his fieldwork of Rampura village in Karnataka from memory?",
+        "a": "M. N. Srinivas",
+        "o": [
+          "M. N. Srinivas",
+          "Andre Beteille",
+          "S. C. Dube",
+          "T. N. Madan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Family and Kinship: A Study of the Pandits of Rural Kashmir' (1965)?",
+        "a": "T. N. Madan",
+        "o": [
+          "T. N. Madan",
+          "Irawati Karve",
+          "M. N. Srinivas",
+          "A. M. Shah"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who studied the Household Dimension of the Family in India, debunking the myth that Indian joint families are completely disappearing?",
+        "a": "A. M. Shah",
+        "o": [
+          "A. M. Shah",
+          "G. S. Ghurye",
+          "Louis Dumont",
+          "A. R. Desai"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Subaltern Studies' (pioneered by Ranajit Guha) in Indian Sociology and History?",
+        "a": "Studying Indian society and history 'from below' — centering the voices and agency of peasants, tribals, Dalits, and marginalized groups",
+        "o": [
+          "Studying Indian society and history 'from below' — centering the voices and agency of peasants, tribals, Dalits, and marginalized groups",
+          "Studying only British Viceroys",
+          "Studying corporate CEOs",
+          "Studying ancient kings"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Foreign NGO"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Affirmative Action' (Reservation Policy) in India designed to achieve?",
+        "a": "Social justice, representation, and historical redressal for marginalized SC, ST, OBC, and EWS communities",
+        "o": [
+          "Social justice, representation, and historical redressal for marginalized SC, ST, OBC, and EWS communities",
+          "Favoring wealthy elites",
+          "Ending merit",
+          "Creating new castes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peasant Movement' in India (e.g., Champaran, Bardoli, Tebhaga, Telangana)?",
+        "a": "Organized collective struggles by farmers and sharecroppers against exploitative landlords, unfair taxes, and agrarian distress",
+        "o": [
+          "Organized collective struggles by farmers and sharecroppers against exploitative landlords, unfair taxes, and agrarian distress",
+          "Urban IT strikes",
+          "Student union elections",
+          "Trade fairs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Tribal Art & Culture' in West Bengal notably represented by?",
+        "a": "Santhal, Oraon, Munda, Bhumij, and Toto communities' music, dance, Sohrai art, and ecological traditions",
+        "o": [
+          "Santhal, Oraon, Munda, Bhumij, and Toto communities' music, dance, Sohrai art, and ecological traditions",
+          "Only Kolkata skyscrapers",
+          "European opera",
+          "Industrial factories"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rural-Urban Migration' in India primarily driven by?",
+        "a": "Search for better employment, higher wages, education, and healthcare in cities combined with agrarian distress in villages",
+        "o": [
+          "Search for better employment, higher wages, education, and healthcare in cities combined with agrarian distress in villages",
+          "Dislike of fresh air",
+          "Touring monuments",
+          "Sports events"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rurbanization' (Urban-Rural Fringe)?",
+        "a": "The blending of urban amenities and economic activities into semi-rural areas surrounding growing cities",
+        "o": [
+          "The blending of urban amenities and economic activities into semi-rural areas surrounding growing cities",
+          "Abandoning cities",
+          "Destroying farms",
+          "Building deserts"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Collecting income tax",
           "Running railways",
           "Foreign policy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'National Commission for Scheduled Castes (NCSC)' (Article 338)?",
+        "a": "A constitutional body safeguarding the rights, welfare, and socio-economic development of Scheduled Castes in India",
+        "o": [
+          "A constitutional body safeguarding the rights, welfare, and socio-economic development of Scheduled Castes in India",
+          "A private NGO",
+          "A university board",
+          "A trade union"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'National Commission for Women (NCW)' (established 1992)?",
+        "a": "A statutory body reviewing constitutional and legal safeguards for women and addressing women's grievances in India",
+        "o": [
+          "A statutory body reviewing constitutional and legal safeguards for women and addressing women's grievances in India",
+          "A fashion council",
+          "A women's sports club",
+          "A bank"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'POSH Act, 2013' in India?",
+        "a": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act",
+        "o": [
+          "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act",
+          "Primary Open School Health Act",
+          "Public Office Safety Housing Act",
+          "Personal Online Security Hub Act"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Demographic Dividend' in India's current population profile?",
+        "a": "A large proportion of young working-age citizens (15–59 years) that can boost economic growth if supported by education and jobs",
+        "o": [
+          "A large proportion of young working-age citizens (15–59 years) that can boost economic growth if supported by education and jobs",
+          "High elderly population",
+          "Declining youth numbers",
+          "High infant mortality"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Justice' as enshrined in the Preamble of the Indian Constitution?",
+        "a": "Eliminating discrimination based on caste, gender, religion, or wealth and ensuring equal dignity and opportunities for all",
+        "o": [
+          "Eliminating discrimination based on caste, gender, religion, or wealth and ensuring equal dignity and opportunities for all",
+          "Punishing only criminals",
+          "Taxing only farmers",
+          "Free luxury goods"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Harold Garfinkel"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Critical Theory' (Frankfurt School: Adorno, Horkheimer, Marcuse, Habermas)?",
+        "a": "A neo-Marxist tradition critiquing capitalism, mass 'culture industry', instrumental rationality, and ideological domination",
+        "o": [
+          "A neo-Marxist tradition critiquing capitalism, mass 'culture industry', instrumental rationality, and ideological domination",
+          "Literary book reviews",
+          "Positivist statistics",
+          "Biological evolution"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Culture Industry' (coined by Theodor Adorno and Max Horkheimer)?",
+        "a": "Mass-produced commercial entertainment (films, pop music, ads) that standardizes taste and makes citizens passive consumers",
+        "o": [
+          "Mass-produced commercial entertainment (films, pop music, ads) that standardizes taste and makes citizens passive consumers",
+          "Traditional village crafts",
+          "Public museums",
+          "Independent poetry"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Looking-Glass Self' (Charles Horton Cooley) composed of (3 elements)?",
+        "a": "Imagining how we appear to others, imagining their judgment of us, and developing a self-feeling (pride or shame) from that",
+        "o": [
+          "Imagining how we appear to others, imagining their judgment of us, and developing a self-feeling (pride or shame) from that",
+          "Looking in a physical mirror",
+          "Taking selfies",
+          "Comparing salaries"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In George Herbert Mead's theory, what is the 'Generalized Other'?",
+        "a": "The internalized attitudes, norms, and expectations of society as a whole that guide an individual's behavior",
+        "o": [
+          "The internalized attitudes, norms, and expectations of society as a whole that guide an individual's behavior",
+          "A stranger on the street",
+          "A best friend",
+          "A fictional character"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Risk Society' (coined by Ulrich Beck)?",
+        "a": "Modern industrial society increasingly preoccupied with managing human-made global risks (climate change, nuclear accidents, pandemics)",
+        "o": [
+          "Modern industrial society increasingly preoccupied with managing human-made global risks (climate change, nuclear accidents, pandemics)",
+          "Adventure sports",
+          "Stock market gambling",
+          "Insurance companies only"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Industrial factories"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'McDonaldization of Society' (coined by George Ritzer)?",
+        "a": "The spread of fast-food principles — efficiency, calculability, predictability, and control — into education, healthcare, and everyday life",
+        "o": [
+          "The spread of fast-food principles — efficiency, calculability, predictability, and control — into education, healthcare, and everyday life",
+          "Eating burgers daily",
+          "Opening restaurants",
+          "American foreign policy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Liquid Modernity' (coined by Zygmunt Bauman)?",
+        "a": "Contemporary society characterized by rapid change, temporary relationships, precarious jobs, and fluid identities rather than solid lifelong structures",
+        "o": [
+          "Contemporary society characterized by rapid change, temporary relationships, precarious jobs, and fluid identities rather than solid lifelong structures",
+          "Water management",
+          "Ocean trade",
+          "Industrial factories"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Panopticon' (Jeremy Bentham, analyzed by Michel Foucault in 'Discipline and Punish')?",
+        "a": "A circular surveillance model illustrating how modern institutions (prisons, schools, digital tech) make people internalize self-discipline",
+        "o": [
+          "A circular surveillance model illustrating how modern institutions (prisons, schools, digital tech) make people internalize self-discipline",
+          "A telescope",
+          "A parliament hall",
+          "A microscope"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Feminist Standpoint Theory' (Dorothy Smith, Sandra Harding)?",
+        "a": "Knowledge is socially situated, and marginalized groups (like women) often have unique critical insights into power structures",
+        "o": [
+          "Knowledge is socially situated, and marginalized groups (like women) often have unique critical insights into power structures",
+          "Standing during debates",
+          "Biological determinism",
+          "Rejecting all research"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Rational Choice Theory' in Sociology (James Coleman)?",
+        "a": "Explaining social behavior by assuming individuals make rational decisions to maximize personal benefits and minimize costs",
+        "o": [
+          "Explaining social behavior by assuming individuals make rational decisions to maximize personal benefits and minimize costs",
+          "Emotional decision making",
+          "Following blind tradition",
+          "Pure altruism"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "Forced labor",
           "Paid corporate jobs",
           "Mandatory military draft"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Safety Net'?",
+        "a": "Non-contributory welfare programs (food rations/PDS, scholarships, old-age pensions) protecting vulnerable households from extreme poverty",
+        "o": [
+          "Non-contributory welfare programs (food rations/PDS, scholarships, old-age pensions) protecting vulnerable households from extreme poverty",
+          "Construction safety nets",
+          "Internet firewalls",
+          "Police barricades"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'White-Collar Crime' (coined by Edwin Sutherland)?",
+        "a": "Non-violent financial or corporate crimes (fraud, insider trading, embezzlement) committed by high-status professionals",
+        "o": [
+          "Non-violent financial or corporate crimes (fraud, insider trading, embezzlement) committed by high-status professionals",
+          "Street theft",
+          "Traffic violations",
+          "Graffiti"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Corporate Social Responsibility' (mandatory for large Indian firms under Companies Act 2013: 2% of net profits)?",
+        "a": "Businesses investing a share of profits into education, healthcare, rural development, and environmental sustainability",
+        "o": [
+          "Businesses investing a share of profits into education, healthcare, rural development, and environmental sustainability",
+          "Paying employee salaries",
+          "TV advertising",
+          "Shareholder dividends"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gender Pay Gap'?",
+        "a": "The measurable average difference in earnings between men and women performing comparable work or across the labor market",
+        "o": [
+          "The measurable average difference in earnings between men and women performing comparable work or across the labor market",
+          "Different bank accounts",
+          "Tax brackets",
+          "Retirement age"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mental Health Stigma' in Sociology?",
+        "a": "Negative social stereotypes and shame attached to mental health struggles that discourage people from seeking timely support",
+        "o": [
+          "Negative social stereotypes and shame attached to mental health struggles that discourage people from seeking timely support",
+          "Medical diagnosis",
+          "Hospital fees",
+          "Healthy lifestyle"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "A statistical formula"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Grounded Theory' (Glaser and Strauss) in Qualitative Research?",
+        "a": "Developing sociological theories inductively directly from systematically gathered and analyzed field data rather than testing a pre-set hypothesis",
+        "o": [
+          "Developing sociological theories inductively directly from systematically gathered and analyzed field data rather than testing a pre-set hypothesis",
+          "Studying soil and agriculture",
+          "Testing existing surveys only",
+          "Pure armchair philosophy"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Life History / Narrative Method' in Qualitative Sociology?",
+        "a": "Collecting detailed personal life stories and autobiographies to understand how individuals experience broader social and historical changes",
+        "o": [
+          "Collecting detailed personal life stories and autobiographies to understand how individuals experience broader social and historical changes",
+          "Reading history textbooks",
+          "Counting census numbers",
+          "Lab experiments"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sampling Error'?",
+        "a": "The natural statistical difference between results obtained from a sample and the true value of the entire population",
+        "o": [
+          "The natural statistical difference between results obtained from a sample and the true value of the entire population",
+          "Typing a wrong number",
+          "Losing a questionnaire",
+          "Lying to respondents"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Response Bias' (e.g., Social Desirability Bias) in surveys?",
+        "a": "When respondents give answers they think are socially acceptable rather than their true opinions or behaviors",
+        "o": [
+          "When respondents give answers they think are socially acceptable rather than their true opinions or behaviors",
+          "Refusing to print surveys",
+          "Fast internet speed",
+          "Random sampling"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Mixed-Methods Research'?",
+        "a": "Combining both Quantitative (numerical surveys/statistics) and Qualitative (interviews/ethnography) approaches in a single study for deeper insight",
+        "o": [
+          "Combining both Quantitative (numerical surveys/statistics) and Qualitative (interviews/ethnography) approaches in a single study for deeper insight",
+          "Mixing two unrelated topics",
+          "Using only Excel",
+          "Copying two papers"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Drawing charts"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Cross-Tabulation' (Contingency Table) in Quantitative Data Analysis?",
+        "a": "A table displaying the frequency distribution of two or more categorical variables simultaneously to examine their relationship",
+        "o": [
+          "A table displaying the frequency distribution of two or more categorical variables simultaneously to examine their relationship",
+          "Drawing a pie chart",
+          "Calculating a single mean",
+          "Listing names alphabetically"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Chi-Square Test ($\\chi^2$)' commonly used for in Social Statistics?",
+        "a": "Testing whether there is a statistically significant association between two categorical variables",
+        "o": [
+          "Testing whether there is a statistically significant association between two categorical variables",
+          "Finding the average height",
+          "Drawing a map",
+          "Writing interview notes"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Operationalization' in Social Research?",
+        "a": "Defining an abstract concept (like 'poverty' or 'academic stress') in concrete, measurable indicators so it can be studied empirically",
+        "o": [
+          "Defining an abstract concept (like 'poverty' or 'academic stress') in concrete, measurable indicators so it can be studied empirically",
+          "Operating a computer",
+          "Running a factory",
+          "Editing a book"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'SPSS' / 'R' / 'Jamovi' used for in Sociology?",
+        "a": "Statistical software packages for analyzing quantitative survey data",
+        "o": [
+          "Statistical software packages for analyzing quantitative survey data",
+          "Word processing",
+          "Video editing",
+          "Web browsing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Field Notes' in Ethnographic Research?",
+        "a": "Detailed written observations, reflections, and descriptions recorded by a researcher during or immediately after fieldwork",
+        "o": [
+          "Detailed written observations, reflections, and descriptions recorded by a researcher during or immediately after fieldwork",
+          "Agricultural records",
+          "Sports scores",
+          "Final bibliography"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Only urban 5G",
           "Banning smartphones",
           "High-cost luxury gadgets"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Census of India' conducted by?",
+        "a": "Office of the Registrar General and Census Commissioner of India (Ministry of Home Affairs)",
+        "o": [
+          "Office of the Registrar General and Census Commissioner of India (Ministry of Home Affairs)",
+          "Election Commission",
+          "RBI",
+          "NITI Aayog"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NFHS' (National Family Health Survey) in India used for?",
+        "a": "Providing comprehensive national and state-level data on health, nutrition, fertility, and women's empowerment",
+        "o": [
+          "Providing comprehensive national and state-level data on health, nutrition, fertility, and women's empowerment",
+          "Counting highways",
+          "Tracking stock markets",
+          "School exam results"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NSSO' (National Sample Survey Office) known for in India?",
+        "a": "Conducting large-scale nationwide socio-economic sample surveys on employment, consumption, and education",
+        "o": [
+          "Conducting large-scale nationwide socio-economic sample surveys on employment, consumption, and education",
+          "Space launches",
+          "Weather forecasting",
+          "Defense research"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Data Privacy' in Social Research?",
+        "a": "Protecting respondents' personal identifiable information (PII) from unauthorized access, leaks, or misuse",
+        "o": [
+          "Protecting respondents' personal identifiable information (PII) from unauthorized access, leaks, or misuse",
+          "Selling survey contacts",
+          "Posting phone numbers online",
+          "Ignoring consent"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Evidence-Based Policy'?",
+        "a": "Designing government welfare and social policies grounded in rigorous empirical data and research rather than guesswork",
+        "o": [
+          "Designing government welfare and social policies grounded in rigorous empirical data and research rather than guesswork",
+          "Making laws randomly",
+          "Following rumors",
+          "Ignoring census data"
         ],
         "diff": "easy"
       }

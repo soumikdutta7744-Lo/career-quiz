@@ -221,6 +221,61 @@
           "Using electricity in schools"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Dalton Plan' of individualized, self-paced school education?",
+        "a": "Helen Parkhurst",
+        "o": [
+          "Helen Parkhurst",
+          "Maria Montessori",
+          "Friedrich Froebel",
+          "John Dewey"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'How Gertrude Teaches Her Children' and pioneered Pestalozzian child-friendly pedagogy ('Head, Heart, and Hand')?",
+        "a": "Johann Heinrich Pestalozzi",
+        "o": [
+          "Johann Heinrich Pestalozzi",
+          "Jean-Jacques Rousseau",
+          "John Amos Comenius",
+          "Plato"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Perennialism' in Educational Philosophy (Robert Hutchins, Mortimer Adler)?",
+        "a": "Teaching timeless, universal truths and 'Great Books' that remain relevant across all eras",
+        "o": [
+          "Teaching timeless, universal truths and 'Great Books' that remain relevant across all eras",
+          "Focusing only on modern tech",
+          "No fixed curriculum",
+          "Pure vocational skills"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Essentialism' in Educational Philosophy (William Bagley)?",
+        "a": "Focusing on core essential academic knowledge and disciplined mastery of foundational subjects",
+        "o": [
+          "Focusing on core essential academic knowledge and disciplined mastery of foundational subjects",
+          "Letting kids skip basics",
+          "Abolishing schools",
+          "Only sports"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Social Reconstructionism' in Education (George Counts, Theodore Brameld)?",
+        "a": "Viewing schools as active agents to address social inequalities and build a more just, democratic society",
+        "o": [
+          "Viewing schools as active agents to address social inequalities and build a more just, democratic society",
+          "Preserving old inequalities",
+          "Ignoring social problems",
+          "Private tutoring"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -441,6 +496,61 @@
           "Only planting one tree",
           "Memorizing river names",
           "Studying indoors only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Spiral Curriculum' (Jerome Bruner)?",
+        "a": "Revisiting core concepts repeatedly across grades with increasing depth and complexity",
+        "o": [
+          "Revisiting core concepts repeatedly across grades with increasing depth and complexity",
+          "Studying a topic once and forgetting it",
+          "Drawing spirals",
+          "Randomly picking chapters"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Integrated Curriculum'?",
+        "a": "Connecting concepts across multiple subjects around real-world themes rather than teaching subjects in isolated silos",
+        "o": [
+          "Connecting concepts across multiple subjects around real-world themes rather than teaching subjects in isolated silos",
+          "Teaching only math",
+          "Separating all disciplines",
+          "Online exams only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Human Rights Education'?",
+        "a": "Teaching awareness of universal human rights, dignity, equality, and respect for all people",
+        "o": [
+          "Teaching awareness of universal human rights, dignity, equality, and respect for all people",
+          "Studying only criminal law",
+          "Military history",
+          "Accounting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Gender-Sensitive Pedagogy'?",
+        "a": "Teaching practices and classroom materials free of gender stereotypes that ensure equal participation and respect for all genders",
+        "o": [
+          "Teaching practices and classroom materials free of gender stereotypes that ensure equal participation and respect for all genders",
+          "Teaching only boys",
+          "Using stereotyped examples",
+          "Segregating libraries"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'National Integration' through Education?",
+        "a": "Fostering unity, mutual respect for India's cultural diversity, and shared constitutional citizenship among students",
+        "o": [
+          "Fostering unity, mutual respect for India's cultural diversity, and shared constitutional citizenship among students",
+          "Uniform language for all",
+          "Banning regional festivals",
+          "Isolationism"
         ],
         "diff": "easy"
       }
@@ -665,6 +775,61 @@
           "PM GATI"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'APAAR ID' ('One Nation, One Student ID') introduced under NEP 2020 stand for?",
+        "a": "Automated Permanent Academic Account Registry",
+        "o": [
+          "Automated Permanent Academic Account Registry",
+          "All-India Primary Assessment Record",
+          "Annual Public Academic Report",
+          "Academic Portal for Arts Research"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Vidya Pravesh' under NEP 2020?",
+        "a": "A 3-month play-based school preparation module for Grade 1 students to ensure smooth transition to primary school",
+        "o": [
+          "A 3-month play-based school preparation module for Grade 1 students to ensure smooth transition to primary school",
+          "A PhD entrance exam",
+          "A college hostel scheme",
+          "An engineering degree"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'e-Pathshala'?",
+        "a": "A joint initiative of Ministry of Education and NCERT providing free digital textbooks and audio-video e-resources",
+        "o": [
+          "A joint initiative of Ministry of Education and NCERT providing free digital textbooks and audio-video e-resources",
+          "A private coaching app",
+          "A social media site",
+          "An exam hall"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'PM e-VIDYA'?",
+        "a": "A comprehensive digital/online/on-air education initiative unifying DIKSHA, SWAYAM Prabha TV channels, and radio podcasts",
+        "o": [
+          "A comprehensive digital/online/on-air education initiative unifying DIKSHA, SWAYAM Prabha TV channels, and radio podcasts",
+          "A bank loan",
+          "A sports league",
+          "A printed magazine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'SWAYAM Prabha'?",
+        "a": "A group of free DTH television channels telecasting high-quality educational programs 24×7 across India",
+        "o": [
+          "A group of free DTH television channels telecasting high-quality educational programs 24×7 across India",
+          "A solar energy scheme",
+          "A private OTT app",
+          "A scholarship"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -884,6 +1049,61 @@
         "a": "J. P. Guilford",
         "o": [
           "J. P. Guilford",
+          "Charles Spearman",
+          "Howard Gardner",
+          "Alfred Binet"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Equilibration' in Jean Piaget's cognitive development theory?",
+        "a": "The cognitive drive to maintain balance between Assimilation and Accommodation when encountering new experiences",
+        "o": [
+          "The cognitive drive to maintain balance between Assimilation and Accommodation when encountering new experiences",
+          "Physical balance in sports",
+          "Equal marks for all",
+          "Memorizing formulas"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Lev Vygotsky's theory, what is 'More Knowledgeable Other (MKO)'?",
+        "a": "Anyone (teacher, peer, parent, or even a digital tool) who has a better understanding of a task and helps guide the learner",
+        "o": [
+          "Anyone (teacher, peer, parent, or even a digital tool) who has a better understanding of a task and helps guide the learner",
+          "Only the school principal",
+          "Only a textbook",
+          "A strict examiner"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Latent Learning' (demonstrated by Edward Tolman using rats in a maze)?",
+        "a": "Learning that occurs without immediate obvious reinforcement and is demonstrated later when a motivation/incentive appears",
+        "o": [
+          "Learning that occurs without immediate obvious reinforcement and is demonstrated later when a motivation/incentive appears",
+          "Learning while sleeping",
+          "Forgetting immediately",
+          "Punishment-based learning"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Maslow's Deficiency Needs' vs 'Growth Needs'?",
+        "a": "Deficiency needs (physiological, safety, belonging, esteem) arise from deprivation; Growth needs (self-actualization) stem from desire to grow",
+        "o": [
+          "Deficiency needs (physiological, safety, belonging, esteem) arise from deprivation; Growth needs (self-actualization) stem from desire to grow",
+          "Both mean food only",
+          "Growth needs mean physical height",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who proposed the 'Fluid Intelligence ($G_f$)' and 'Crystallized Intelligence ($G_c$)' theory?",
+        "a": "Raymond Cattell (and John Horn)",
+        "o": [
+          "Raymond Cattell (and John Horn)",
           "Charles Spearman",
           "Howard Gardner",
           "Alfred Binet"
@@ -1111,6 +1331,61 @@
           "IQ score"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Bilateral Transfer' of learning?",
+        "a": "Skill learned with one side of the body (e.g., right hand) transferring partially to the opposite side (left hand)",
+        "o": [
+          "Skill learned with one side of the body (e.g., right hand) transferring partially to the opposite side (left hand)",
+          "Transferring between two schools",
+          "Group study",
+          "Online learning"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Proactive Interference' vs 'Retroactive Interference' in forgetting?",
+        "a": "Proactive: old memories interfere with learning new info; Retroactive: new info interferes with recalling old memories",
+        "o": [
+          "Proactive: old memories interfere with learning new info; Retroactive: new info interferes with recalling old memories",
+          "Both improve memory",
+          "Proactive is caused by sleep",
+          "There is no difference"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Aptitude' vs 'Interest' in Educational Psychology?",
+        "a": "Aptitude is innate/acquired potential to learn a skill well; Interest is personal liking or curiosity toward an activity",
+        "o": [
+          "Aptitude is innate/acquired potential to learn a skill well; Interest is personal liking or curiosity toward an activity",
+          "Both are identical",
+          "Interest guarantees high aptitude",
+          "Aptitude means marks only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Defense Mechanism: Rationalization' (Sigmund Freud)?",
+        "a": "Making up logical-sounding excuses to justify unacceptable behavior or failure (e.g., 'sour grapes')",
+        "o": [
+          "Making up logical-sounding excuses to justify unacceptable behavior or failure (e.g., 'sour grapes')",
+          "Thinking rationally in math",
+          "Studying hard",
+          "Admitting mistakes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Special Education' vs 'Inclusive Education'?",
+        "a": "Special education often uses separate specialized schools/settings; Inclusive education adapts mainstream classrooms so all children learn together",
+        "o": [
+          "Special education often uses separate specialized schools/settings; Inclusive education adapts mainstream classrooms so all children learn together",
+          "Both ban disabled students",
+          "Special education is only for gifted kids",
+          "There is no difference"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1331,6 +1606,61 @@
           "Criticizing students harshly",
           "Strict discipline",
           "Rote drills"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Feynman Technique' of learning?",
+        "a": "Testing true understanding by explaining a complex concept in simple, plain language as if teaching a beginner",
+        "o": [
+          "Testing true understanding by explaining a complex concept in simple, plain language as if teaching a beginner",
+          "Memorizing definitions word-for-word",
+          "Highlighting textbooks",
+          "Reading silently"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mnemonic Device' in memory improvement?",
+        "a": "A memory aid (like acronyms, rhymes, or visual associations, e.g., VIBGYOR) that helps encode and recall information",
+        "o": [
+          "A memory aid (like acronyms, rhymes, or visual associations, e.g., VIBGYOR) that helps encode and recall information",
+          "A digital calculator",
+          "A study timer",
+          "An audio recorder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sleep Consolidation' in learning science?",
+        "a": "During deep sleep, the brain strengthens and stabilizes newly learned memories from short-term to long-term storage",
+        "o": [
+          "During deep sleep, the brain strengthens and stabilizes newly learned memories from short-term to long-term storage",
+          "Wasting study time",
+          "Studying all night without sleep",
+          "Daydreaming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cognitive Load'?",
+        "a": "The total amount of mental effort being used in working memory at one time — overloading it hinders learning",
+        "o": [
+          "The total amount of mental effort being used in working memory at one time — overloading it hinders learning",
+          "Weight of a school bag",
+          "Number of exams",
+          "Internet bandwidth"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Resilience' in student psychology?",
+        "a": "The capacity to bounce back from academic setbacks, failures, or stress and keep progressing",
+        "o": [
+          "The capacity to bounce back from academic setbacks, failures, or stress and keep progressing",
+          "Never failing an exam",
+          "Avoiding challenges",
+          "Quitting early"
         ],
         "diff": "easy"
       }
@@ -1557,6 +1887,61 @@
           "Kothari Commission"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What was the 'Wood's Despatch (1854)' recommendation regarding teacher training and women's education?",
+        "a": "Recommended establishing teacher training institutes, grants-in-aid to private schools, universities in Calcutta/Bombay/Madras, and promoting women's education",
+        "o": [
+          "Recommended establishing teacher training institutes, grants-in-aid to private schools, universities in Calcutta/Bombay/Madras, and promoting women's education",
+          "Closing all Indian schools",
+          "Banning English",
+          "Teaching only Sanskrit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which commission (1902) led to the Indian Universities Act of 1904?",
+        "a": "Raleigh Commission (Indian Universities Commission)",
+        "o": [
+          "Raleigh Commission (Indian Universities Commission)",
+          "Hunter Commission",
+          "Sadler Commission",
+          "Hartog Committee"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What did the 'Radhakrishnan Commission (1948–49)' recommend regarding the medium of instruction in higher education?",
+        "a": "Gradually replacing English with regional/Indian languages while retaining English as a library/international language",
+        "o": [
+          "Gradually replacing English with regional/Indian languages while retaining English as a library/international language",
+          "Banning all regional languages",
+          "Only Sanskrit",
+          "Only French"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What did the 'Kothari Commission (1964–66)' recommend regarding public expenditure on education?",
+        "a": "Spending at least 6% of National Income (GDP) on education",
+        "o": [
+          "Spending at least 6% of National Income (GDP) on education",
+          "1% of GDP",
+          "2% of GDP",
+          "15% of GDP"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What was the 'Rammurti Review Committee (1990)' appointed to review?",
+        "a": "The implementation of the National Policy on Education (NPE) 1986",
+        "o": [
+          "The implementation of the National Policy on Education (NPE) 1986",
+          "NEP 2020",
+          "RTE Act 2009",
+          "Hunter Commission"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Dr. D. S. Kothari"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'NUEPA' (now NIEPA) in India?",
+        "a": "National Institute of Educational Planning and Administration (New Delhi)",
+        "o": [
+          "National Institute of Educational Planning and Administration (New Delhi)",
+          "National Union of English Professors",
+          "New University Exam Portal Agency",
+          "National Urban Education Program"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'CBSE' vs 'WBCHSE'?",
+        "a": "CBSE is the Central Board of Secondary Education; WBCHSE is the West Bengal Council of Higher Secondary Education (Class 11–12)",
+        "o": [
+          "CBSE is the Central Board of Secondary Education; WBCHSE is the West Bengal Council of Higher Secondary Education (Class 11–12)",
+          "Both are universities",
+          "WBCHSE is for Class 10",
+          "CBSE is only in Delhi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WBBSE' in West Bengal?",
+        "a": "West Bengal Board of Secondary Education (conducts Madhyamik Pariksha / Class 10)",
+        "o": [
+          "West Bengal Board of Secondary Education (conducts Madhyamik Pariksha / Class 10)",
+          "West Bengal Higher Secondary Council",
+          "West Bengal University Board",
+          "West Bengal Primary Board"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Kasturba Gandhi Balika Vidyalaya (KGBV)' scheme?",
+        "a": "Residential upper-primary/secondary schools for girls belonging predominantly to SC, ST, OBC, and minority communities in educationally backward blocks",
+        "o": [
+          "Residential upper-primary/secondary schools for girls belonging predominantly to SC, ST, OBC, and minority communities in educationally backward blocks",
+          "Private urban colleges",
+          "Boys' sports schools",
+          "Online tuition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mid-Day Meal' first pioneered at the state level in India by which state?",
+        "a": "Tamil Nadu (Madras Presidency 1925, expanded statewide by K. Kamaraj in 1956)",
+        "o": [
+          "Tamil Nadu (Madras Presidency 1925, expanded statewide by K. Kamaraj in 1956)",
+          "West Bengal",
+          "Maharashtra",
+          "Punjab"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "A shopping credit card",
           "A free bus pass",
           "A library card"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NSQF' in Indian vocational and skill education?",
+        "a": "National Skills Qualifications Framework",
+        "o": [
+          "National Skills Qualifications Framework",
+          "National School Quality Fund",
+          "New Student Quiz Format",
+          "National Science Quota Framework"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Skill India Mission' (PMKVY)?",
+        "a": "A national initiative to train millions of Indian youth in industry-relevant vocational and employable skills",
+        "o": [
+          "A national initiative to train millions of Indian youth in industry-relevant vocational and employable skills",
+          "Only college degrees",
+          "School sports",
+          "Foreign scholarships"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'GIAN' (Global Initiative of Academic Networks) in Indian higher education?",
+        "a": "A program inviting internationally renowned scholars and scientists to teach short-term courses at Indian universities",
+        "o": [
+          "A program inviting internationally renowned scholars and scientists to teach short-term courses at Indian universities",
+          "A primary school app",
+          "A sports tournament",
+          "A textbook publisher"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Shodhganga' (maintained by INFLIBNET)?",
+        "a": "A free digital repository of Indian electronic PhD theses and dissertations",
+        "o": [
+          "A free digital repository of Indian electronic PhD theses and dissertations",
+          "A river conservation project",
+          "An undergraduate quiz app",
+          "A library building"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'NDLI' (National Digital Library of India, developed by IIT Kharagpur)?",
+        "a": "A free virtual repository of millions of textbooks, articles, videos, and learning resources for learners of all ages",
+        "o": [
+          "A free virtual repository of millions of textbooks, articles, videos, and learning resources for learners of all ages",
+          "A paid bookstore",
+          "A social media platform",
+          "A school board"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Achievement predicts future height"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Ipsative Assessment'?",
+        "a": "Comparing a student's current performance against their OWN previous performance to measure personal growth over time",
+        "o": [
+          "Comparing a student's current performance against their OWN previous performance to measure personal growth over time",
+          "Comparing against class average",
+          "National ranking",
+          "Board exam only"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Authentic Assessment'?",
+        "a": "Evaluating students through real-world tasks (projects, lab work, portfolios, presentations) rather than only rote paper-pencil tests",
+        "o": [
+          "Evaluating students through real-world tasks (projects, lab work, portfolios, presentations) rather than only rote paper-pencil tests",
+          "Checking ID cards",
+          "Only MCQ tests",
+          "Oral attendance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Halo Effect' in subjective essay grading?",
+        "a": "When a teacher's general positive or negative impression of a student biases the marks given to their specific answer",
+        "o": [
+          "When a teacher's general positive or negative impression of a student biases the marks given to their specific answer",
+          "Lighting in the exam hall",
+          "Objective OMR scanning",
+          "Double-blind grading"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Standardized Test'?",
+        "a": "A test administered and scored in a consistent, uniform manner with established norms, high reliability, and validity (e.g., CUET, SAT)",
+        "o": [
+          "A test administered and scored in a consistent, uniform manner with established norms, high reliability, and validity (e.g., CUET, SAT)",
+          "A quick teacher-made quiz",
+          "An oral chat",
+          "Homework"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Flanders Interaction Analysis Categories (FIAC)' used for?",
+        "a": "Systematically observing and coding verbal classroom interaction between teacher and students (10 categories)",
+        "o": [
+          "Systematically observing and coding verbal classroom interaction between teacher and students (10 categories)",
+          "Grading math papers",
+          "Testing IQ",
+          "Designing timetables"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Sum of all scores"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Educational Management' (POSDCORB by Luther Gulick)?",
+        "a": "Planning, Organizing, Staffing, Directing, Coordinating, Reporting, and Budgeting in educational institutions",
+        "o": [
+          "Planning, Organizing, Staffing, Directing, Coordinating, Reporting, and Budgeting in educational institutions",
+          "Teaching only",
+          "Writing exams only",
+          "Cleaning classrooms"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Institutional Planning' in Education?",
+        "a": "A grassroots development plan prepared by an individual school/college using its own resources to improve quality",
+        "o": [
+          "A grassroots development plan prepared by an individual school/college using its own resources to improve quality",
+          "Only central government budgets",
+          "Personal study timetable",
+          "Exam seating plan"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Supervision' vs 'Inspection' in School Administration?",
+        "a": "Modern supervision is collaborative, supportive mentoring to help teachers improve; traditional inspection was fault-finding and authoritarian",
+        "o": [
+          "Modern supervision is collaborative, supportive mentoring to help teachers improve; traditional inspection was fault-finding and authoritarian",
+          "Both are harsh policing",
+          "Supervision means firing teachers",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Educational Statistics, what is 'Z-Score' (Standard Score)?",
+        "a": "Indicates how many standard deviations a raw score is above or below the mean: $Z = (X - M) / SD$",
+        "o": [
+          "Indicates how many standard deviations a raw score is above or below the mean: $Z = (X - M) / SD$",
+          "The lowest score",
+          "Zero marks",
+          "Percentage out of 100"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ogive' (Cumulative Frequency Curve) used for in Educational Statistics?",
+        "a": "Graphically estimating medians, quartiles, and percentile ranks from grouped score data",
+        "o": [
+          "Graphically estimating medians, quartiles, and percentile ranks from grouped score data",
+          "Drawing pie charts",
+          "Showing bar heights only",
+          "Measuring correlation"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Vacation travel",
           "Extra library hours",
           "Memorizing definitions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'AI in Education' (e.g., intelligent tutoring, instant quiz feedback) best used as?",
+        "a": "A supportive personalized learning tool that assists teachers and students rather than replacing human mentorship and critical thinking",
+        "o": [
+          "A supportive personalized learning tool that assists teachers and students rather than replacing human mentorship and critical thinking",
+          "A way to copy-paste homework",
+          "Replacing all human teachers completely",
+          "Banning textbooks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Universal Design for Learning (UDL)'?",
+        "a": "Designing flexible lessons and materials with multiple ways to represent info, engage learners, and express knowledge so everyone can succeed",
+        "o": [
+          "Designing flexible lessons and materials with multiple ways to represent info, engage learners, and express knowledge so everyone can succeed",
+          "One rigid textbook for all",
+          "Building uniform school desks",
+          "Standardized uniforms"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cyber Safety for Students'?",
+        "a": "Practicing strong passwords, protecting personal data, avoiding phishing scams, and reporting online harassment",
+        "o": [
+          "Practicing strong passwords, protecting personal data, avoiding phishing scams, and reporting online harassment",
+          "Sharing OTPs with friends",
+          "Using public Wi-Fi for banking",
+          "Clicking unknown links"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Lifelong Upskilling'?",
+        "a": "Continuously learning new digital, analytical, and interpersonal skills to adapt to changing careers and technologies",
+        "o": [
+          "Continuously learning new digital, analytical, and interpersonal skills to adapt to changing careers and technologies",
+          "Stopping learning after graduation",
+          "Memorizing old syllabi",
+          "Avoiding new tools"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Peer Learning Community'?",
+        "a": "A group of learners collaborating, discussing concepts, solving quizzes together, and supporting each other's academic growth",
+        "o": [
+          "A group of learners collaborating, discussing concepts, solving quizzes together, and supporting each other's academic growth",
+          "Studying in isolation only",
+          "Competing unfairly",
+          "Skipping classes"
         ],
         "diff": "easy"
       }

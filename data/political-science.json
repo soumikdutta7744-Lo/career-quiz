@@ -221,6 +221,61 @@
           "Rule by a single monarch"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The End of Ideology' (1960)?",
+        "a": "Daniel Bell",
+        "o": [
+          "Daniel Bell",
+          "Francis Fukuyama",
+          "Samuel Huntington",
+          "Robert Dahl"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which political philosopher introduced the concept of 'Communicative Action' and the 'Public Sphere'?",
+        "a": "Jurgen Habermas",
+        "o": [
+          "Jurgen Habermas",
+          "Hannah Arendt",
+          "Michel Foucault",
+          "John Rawls"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'The Human Condition' (1958), distinguishing between Labor, Work, and Action?",
+        "a": "Hannah Arendt",
+        "o": [
+          "Hannah Arendt",
+          "Simone de Beauvoir",
+          "Martha Nussbaum",
+          "Judith Butler"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Feminist Political Theory's' famous slogan popularized in the 1960s–70s?",
+        "a": "The Personal is Political",
+        "o": [
+          "The Personal is Political",
+          "Power Corrupts",
+          "Liberty or Death",
+          "Workers of the World Unite"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pluralism' in Political Science?",
+        "a": "The view that political power in a democracy is dispersed among many competing interest groups rather than held by a single elite",
+        "o": [
+          "The view that political power in a democracy is dispersed among many competing interest groups rather than held by a single elite",
+          "Rule by one party",
+          "Rule by military",
+          "Absolute monarchy"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Creating a single global culture"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Titular Sovereignty' vs 'Real Sovereignty'?",
+        "a": "Titular is nominal/ceremonial authority (e.g., British Monarch / Indian President); Real is actual governing power (e.g., Cabinet/PM)",
+        "o": [
+          "Titular is nominal/ceremonial authority (e.g., British Monarch / Indian President); Real is actual governing power (e.g., Cabinet/PM)",
+          "Titular is military power",
+          "Real is ceremonial",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Popular Sovereignty'?",
+        "a": "The principle that ultimate political authority and legitimacy reside in the people",
+        "o": [
+          "The principle that ultimate political authority and legitimacy reside in the people",
+          "Sovereignty of the king",
+          "Sovereignty of judges",
+          "Sovereignty of corporations"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Civil Rights' vs 'Political Rights'?",
+        "a": "Civil rights protect individual life, liberty, and equality before law; Political rights enable participation in governance (voting, contesting elections)",
+        "o": [
+          "Civil rights protect individual life, liberty, and equality before law; Political rights enable participation in governance (voting, contesting elections)",
+          "Both only apply to MPs",
+          "Civil rights exclude free speech",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Vindication of the Rights of Woman' (1792), a foundational text of Liberal Feminism?",
+        "a": "Mary Wollstonecraft",
+        "o": [
+          "Mary Wollstonecraft",
+          "John Stuart Mill",
+          "Simone de Beauvoir",
+          "Hannah Arendt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Communitarianism' in Political Theory (Michael Sandel, Charles Taylor, Alasdair MacIntyre)?",
+        "a": "Emphasizing the role of community, shared traditions, and social ties in shaping individual identity and justice",
+        "o": [
+          "Emphasizing the role of community, shared traditions, and social ties in shaping individual identity and justice",
+          "Extreme individualism",
+          "Total anarchy",
+          "Global free market only"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Maharashtra",
           "West Bengal",
           "Bihar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for 'Right to Constitutional Remedies' in High Courts (Writ jurisdiction of High Courts)?",
+        "a": "Article 226",
+        "o": [
+          "Article 226",
+          "Article 32",
+          "Article 124",
+          "Article 356"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution guarantees 'Equality of Opportunity in Public Employment'?",
+        "a": "Article 16",
+        "o": [
+          "Article 16",
+          "Article 14",
+          "Article 17",
+          "Article 19"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article of the Indian Constitution abolishes 'Titles' (except military and academic distinctions)?",
+        "a": "Article 18",
+        "o": [
+          "Article 18",
+          "Article 17",
+          "Article 15",
+          "Article 21"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many Union Territories does India currently have?",
+        "a": "8",
+        "o": [
+          "8",
+          "7",
+          "9",
+          "6"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many States does India currently have?",
+        "a": "28",
+        "o": [
+          "28",
+          "29",
+          "27",
+          "26"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Eighth Schedule"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "From which country's constitution did India borrow the ideals of 'Liberty, Equality, and Fraternity' in the Preamble?",
+        "a": "France (French Revolution)",
+        "o": [
+          "France (French Revolution)",
+          "USA",
+          "UK",
+          "USSR"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the administration of Scheduled Areas and Scheduled Tribes in Assam, Meghalaya, Tripura, and Mizoram?",
+        "a": "Sixth Schedule",
+        "o": [
+          "Sixth Schedule",
+          "Fifth Schedule",
+          "Seventh Schedule",
+          "Ninth Schedule"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Schedule of the Indian Constitution deals with the allocation of seats in the Rajya Sabha to States and UTs?",
+        "a": "Fourth Schedule",
+        "o": [
+          "Fourth Schedule",
+          "First Schedule",
+          "Second Schedule",
+          "Third Schedule"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution provides for 'Equal Justice and Free Legal Aid' under DPSP (added by 42nd Amendment)?",
+        "a": "Article 39A",
+        "o": [
+          "Article 39A",
+          "Article 40",
+          "Article 44",
+          "Article 48"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which landmark Supreme Court case (1978) expanded Article 21 to include 'Due Process of Law' and fair, just, and reasonable procedure?",
+        "a": "Maneka Gandhi v. Union of India",
+        "o": [
+          "Maneka Gandhi v. Union of India",
+          "A. K. Gopalan case",
+          "Golaknath case",
+          "Minerva Mills case"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "One-fourth (1/4th)"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Article of the Indian Constitution empowers the President to promulgate 'Ordinances' when Parliament is not in session?",
+        "a": "Article 123",
+        "o": [
+          "Article 123",
+          "Article 213",
+          "Article 72",
+          "Article 110"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article empowers the Governor of a State to promulgate 'Ordinances'?",
+        "a": "Article 213",
+        "o": [
+          "Article 213",
+          "Article 123",
+          "Article 161",
+          "Article 226"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Article grants the President of India the 'Pardoning Power' (including commuting death sentences)?",
+        "a": "Article 72",
+        "o": [
+          "Article 72",
+          "Article 61",
+          "Article 74",
+          "Article 123"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Article deals with the 'Impeachment of the President of India'?",
+        "a": "Article 61",
+        "o": [
+          "Article 61",
+          "Article 52",
+          "Article 72",
+          "Article 356"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (2016) introduced the 'Goods and Services Tax (GST)' in India?",
+        "a": "101st Constitutional Amendment Act",
+        "o": [
+          "101st Constitutional Amendment Act",
+          "100th Amendment",
+          "102nd Amendment",
+          "103rd Amendment"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1333,6 +1608,61 @@
           "Chief Secretary"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (2019) provided 10% reservation for Economically Weaker Sections (EWS)?",
+        "a": "103rd Constitutional Amendment Act",
+        "o": [
+          "103rd Constitutional Amendment Act",
+          "101st Amendment",
+          "104th Amendment",
+          "106th Amendment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Constitutional Amendment Act (2023) is the 'Nari Shakti Vandan Adhiniyam' (33% Women's Reservation in Lok Sabha & State Assemblies)?",
+        "a": "106th Constitutional Amendment Act",
+        "o": [
+          "106th Constitutional Amendment Act",
+          "103rd Amendment",
+          "104th Amendment",
+          "105th Amendment"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is the head of the Municipal Corporation in a major Indian city like Kolkata?",
+        "a": "Mayor",
+        "o": [
+          "Mayor",
+          "Governor",
+          "District Magistrate",
+          "Sarpanch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Question Hour' in the Indian Parliament?",
+        "a": "The first hour of every parliamentary sitting where MPs ask questions to ministers about government administration",
+        "o": [
+          "The first hour of every parliamentary sitting where MPs ask questions to ministers about government administration",
+          "The last hour of the day",
+          "Secret cabinet meeting",
+          "Voting on bills"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bicameral State Legislature' in India?",
+        "a": "A state having both a Legislative Assembly (Vidhan Sabha) and a Legislative Council (Vidhan Parishad) — currently 6 states",
+        "o": [
+          "A state having both a Legislative Assembly (Vidhan Sabha) and a Legislative Council (Vidhan Parishad) — currently 6 states",
+          "All 28 states",
+          "West Bengal currently",
+          "Only Union Territories"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1557,6 +1887,61 @@
           "Voltaire"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'Sultana's Dream' and championed women's education and political emancipation in early 20th-century Bengal?",
+        "a": "Begum Rokeya Sakhawat Hossain",
+        "o": [
+          "Begum Rokeya Sakhawat Hossain",
+          "Sarojini Naidu",
+          "Annie Besant",
+          "Pandita Ramabai"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who wrote 'The High-Caste Hindu Woman' (1887) and founded Sharada Sadan for widows?",
+        "a": "Pandita Ramabai",
+        "o": [
+          "Pandita Ramabai",
+          "Savitribai Phule",
+          "Tarabai Shinde",
+          "Begum Rokeya"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Stri Purush Tulana' (A Comparison Between Women and Men, 1882), considered India's first modern feminist critique?",
+        "a": "Tarabai Shinde",
+        "o": [
+          "Tarabai Shinde",
+          "Pandita Ramabai",
+          "Savitribai Phule",
+          "Rassundari Devi"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Politics of the Governed' (2004), distinguishing between 'Civil Society' and 'Political Society' in India?",
+        "a": "Partha Chatterjee",
+        "o": [
+          "Partha Chatterjee",
+          "Rajni Kothari",
+          "Amartya Sen",
+          "Ramachandra Guha"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Politics in India' (1970) and coined the term 'Congress System'?",
+        "a": "Rajni Kothari",
+        "o": [
+          "Rajni Kothari",
+          "Partha Chatterjee",
+          "Atul Kohli",
+          "Christophe Jaffrelot"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Kate Millett"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Swadeshi' in Indian Nationalist Political Thought?",
+        "a": "Self-reliance and using indigenous/locally produced goods while boycotting foreign colonial products",
+        "o": [
+          "Self-reliance and using indigenous/locally produced goods while boycotting foreign colonial products",
+          "Importing foreign machines",
+          "Emigrating abroad",
+          "Free trade treaties"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Drain of Wealth' critique of British colonialism in India?",
+        "a": "Dadabhai Naoroji",
+        "o": [
+          "Dadabhai Naoroji",
+          "Lord Curzon",
+          "A. O. Hume",
+          "W. C. Bonnerjee"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dictatorship of the Proletariat' in Marxist political theory?",
+        "a": "A transitional phase after socialist revolution where the working class holds state power to dismantle capitalism",
+        "o": [
+          "A transitional phase after socialist revolution where the working class holds state power to dismantle capitalism",
+          "Rule by a military general",
+          "Capitalist democracy",
+          "Feudal monarchy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Critique of the Gotha Programme' (1875), stating 'From each according to his ability, to each according to his needs'?",
+        "a": "Karl Marx",
+        "o": [
+          "Karl Marx",
+          "Vladimir Lenin",
+          "Max Weber",
+          "John Rawls"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'The Idea of Justice' (2009), distinguishing between 'Niti' (institutional rules) and 'Nyaya' (realized justice in people's lives)?",
+        "a": "Amartya Sen",
+        "o": [
+          "Amartya Sen",
+          "John Rawls",
+          "Robert Nozick",
+          "Martha Nussbaum"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1999,6 +2439,61 @@
           "A passport",
           "A voter ID card",
           "A tax receipt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'e-Governance' in India (e.g., Digital India, UMANG, DigiLocker)?",
+        "a": "Using Information and Communication Technology (ICT) to deliver transparent, fast, and accessible government services to citizens",
+        "o": [
+          "Using Information and Communication Technology (ICT) to deliver transparent, fast, and accessible government services to citizens",
+          "Online gaming",
+          "Electronic voting only",
+          "Private e-commerce"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ombudsman'?",
+        "a": "An independent public official appointed to investigate citizens' complaints against government maladministration or corruption",
+        "o": [
+          "An independent public official appointed to investigate citizens' complaints against government maladministration or corruption",
+          "A military commander",
+          "A tax collector",
+          "A newspaper editor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Audit' in Indian welfare schemes like MGNREGA?",
+        "a": "Verification of government project records and work quality directly by local villagers in an open Gram Sabha",
+        "o": [
+          "Verification of government project records and work quality directly by local villagers in an open Gram Sabha",
+          "Income tax audit of companies",
+          "Bank loan review",
+          "Census survey"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Right to Information (RTI)' primarily designed to promote?",
+        "a": "Transparency and accountability in public authorities",
+        "o": [
+          "Transparency and accountability in public authorities",
+          "Government secrecy",
+          "Censorship",
+          "Commercial advertising"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Good Governance' (emphasized by UN / World Bank)?",
+        "a": "Governance that is participatory, transparent, accountable, rule-of-law based, responsive, and inclusive",
+        "o": [
+          "Governance that is participatory, transparent, accountable, rule-of-law based, responsive, and inclusive",
+          "Rule by decree",
+          "High taxes only",
+          "Strict censorship"
         ],
         "diff": "easy"
       }
@@ -2225,6 +2720,61 @@
           "Sharing nuclear weapons"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Detente' in Cold War International Relations (1970s)?",
+        "a": "The easing of strained tensions and hostility between the USA and USSR through arms control treaties (e.g., SALT)",
+        "o": [
+          "The easing of strained tensions and hostility between the USA and USSR through arms control treaties (e.g., SALT)",
+          "Outbreak of nuclear war",
+          "Creation of NATO",
+          "Collapse of the League of Nations"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dependency Theory' (Andre Gunder Frank, Raul Prebisch) in International Political Economy?",
+        "a": "Resources flow from poor 'Periphery' (developing) nations to wealthy 'Core' (developed) nations, perpetuating underdevelopment",
+        "o": [
+          "Resources flow from poor 'Periphery' (developing) nations to wealthy 'Core' (developed) nations, perpetuating underdevelopment",
+          "Free trade enriches everyone equally",
+          "Only geography causes poverty",
+          "Military alliances"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'World-Systems Theory' (Immanuel Wallerstein)?",
+        "a": "Dividing the global capitalist economy into Core, Semi-Periphery, and Periphery nations",
+        "o": [
+          "Dividing the global capitalist economy into Core, Semi-Periphery, and Periphery nations",
+          "Dividing Earth into hemispheres",
+          "UN voting blocs",
+          "Space exploration"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Human Security' (introduced by UNDP Human Development Report 1994)?",
+        "a": "Shifting security focus from merely state borders/military to protecting individuals from hunger, disease, poverty, and violence ('freedom from fear and want')",
+        "o": [
+          "Shifting security focus from merely state borders/military to protecting individuals from hunger, disease, poverty, and violence ('freedom from fear and want')",
+          "Hiring private bodyguards",
+          "Building border fences",
+          "Cybersecurity only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Global Governance'?",
+        "a": "Cooperative management of transnational issues (climate change, pandemics, trade, terrorism) through international institutions and treaties",
+        "o": [
+          "Cooperative management of transnational issues (climate change, pandemics, trade, terrorism) through international institutions and treaties",
+          "One single world dictator",
+          "Abolishing all countries",
+          "Local village councils"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Running for office"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Parliamentary Sovereignty' in the United Kingdom?",
+        "a": "Parliament is the supreme legal authority and can make or unmake any law without being struck down by courts",
+        "o": [
+          "Parliament is the supreme legal authority and can make or unmake any law without being struck down by courts",
+          "The King makes all laws",
+          "Courts override Parliament",
+          "Local mayors override Parliament"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Shadow Cabinet' in the British Parliamentary system?",
+        "a": "A team of senior Opposition MPs who mirror government ministers, scrutinize policies, and prepare to form an alternative government",
+        "o": [
+          "A team of senior Opposition MPs who mirror government ministers, scrutinize policies, and prepare to form an alternative government",
+          "Secret illegal ministers",
+          "Retired judges",
+          "Military advisors"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Recall' in Direct Democracy (practiced in some US states and Swiss cantons)?",
+        "a": "The power of voters to remove an elected official from office before their term expires via a petition and vote",
+        "o": [
+          "The power of voters to remove an elected official from office before their term expires via a petition and vote",
+          "Remembering past elections",
+          "Recounting ballots",
+          "Calling Parliament for a session"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Plebiscite'?",
+        "a": "A direct vote by the entire electorate on a major political or territorial question (e.g., sovereignty or constitutional status)",
+        "o": [
+          "A direct vote by the entire electorate on a major political or territorial question (e.g., sovereignty or constitutional status)",
+          "A parliamentary committee",
+          "A court verdict",
+          "A local municipal tax"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Authoritarianism' vs 'Totalitarianism'?",
+        "a": "Authoritarianism concentrates political power while leaving some social/private spheres intact; Totalitarianism seeks total state control over all aspects of public and private life",
+        "o": [
+          "Authoritarianism concentrates political power while leaving some social/private spheres intact; Totalitarianism seeks total state control over all aspects of public and private life",
+          "Both are forms of direct democracy",
+          "Totalitarianism has free elections",
+          "There is no difference"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Military exercises",
           "Trade sanctions",
           "Border blockades"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SCO' stand for in Eurasian regional diplomacy (India joined as a full member in 2017)?",
+        "a": "Shanghai Cooperation Organisation",
+        "o": [
+          "Shanghai Cooperation Organisation",
+          "South China Organization",
+          "Security Council Office",
+          "Southern Customs Order"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'ILO' (headquartered in Geneva) stand for?",
+        "a": "International Labour Organization",
+        "o": [
+          "International Labour Organization",
+          "Indian Legal Office",
+          "International Logistics Order",
+          "Inter-State Law Organization"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'UNHCR' stand for?",
+        "a": "United Nations High Commissioner for Refugees",
+        "o": [
+          "United Nations High Commissioner for Refugees",
+          "United Nations Health Care Registry",
+          "Universal Human Civil Rights",
+          "UN Higher Council for Research"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Climate Diplomacy' (e.g., UNFCCC COP summits, International Solar Alliance co-founded by India & France)?",
+        "a": "International negotiations and agreements among nations to tackle climate change and transition to clean energy",
+        "o": [
+          "International negotiations and agreements among nations to tackle climate change and transition to clean energy",
+          "Weather forecasting on TV",
+          "Selling air conditioners",
+          "Local tree planting only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vasudhaiva Kutumbakam' ('One Earth, One Family, One Future') used as the theme of?",
+        "a": "India's G20 Presidency (2023)",
+        "o": [
+          "India's G20 Presidency (2023)",
+          "UN founding in 1945",
+          "SAARC 1985",
+          "BRICS 2009"
         ],
         "diff": "easy"
       }

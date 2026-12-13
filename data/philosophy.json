@@ -221,6 +221,61 @@
           "Eternal rebirth"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In Indian Epistemology, what is 'Svatah-Pramanyavada' (held by Mimamsa and Advaita Vedanta)?",
+        "a": "The theory of intrinsic validity of knowledge — knowledge is self-evidently valid unless contradicted",
+        "o": [
+          "The theory of intrinsic validity of knowledge — knowledge is self-evidently valid unless contradicted",
+          "Knowledge must always be tested externally",
+          "No knowledge is valid",
+          "Only inference is valid"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Nyaya Epistemology, what is 'Paratah-Pramanyavada'?",
+        "a": "The theory of extrinsic validity — the truth of a cognition must be verified externally through practical success (Samvadi Pravritti)",
+        "o": [
+          "The theory of extrinsic validity — the truth of a cognition must be verified externally through practical success (Samvadi Pravritti)",
+          "Knowledge is self-evident",
+          "Knowledge is impossible",
+          "Only scriptures are valid"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Samkhya Philosophy, what is 'Evolution' (Sarga) triggered by?",
+        "a": "The proximity/contact (Samyoga) of Purusha (pure consciousness) and Prakriti (primordial matter), disturbing the equilibrium of the three Gunas",
+        "o": [
+          "The proximity/contact (Samyoga) of Purusha (pure consciousness) and Prakriti (primordial matter), disturbing the equilibrium of the three Gunas",
+          "Creation from nothing",
+          "Atomic collision",
+          "Pure illusion"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Khyativada' in Indian Philosophy?",
+        "a": "The theories of perceptual error (illusion, e.g., mistaking a rope for a snake)",
+        "o": [
+          "The theories of perceptual error (illusion, e.g., mistaking a rope for a snake)",
+          "Theories of liberation",
+          "Theories of grammar",
+          "Theories of politics"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Advaita Vedanta, what is the theory of perceptual error called ('Anirvachaniya-khyati')?",
+        "a": "The illusory snake seen in a rope is indescribable — neither wholly real (Sat) nor wholly unreal (Asat)",
+        "o": [
+          "The illusory snake seen in a rope is indescribable — neither wholly real (Sat) nor wholly unreal (Asat)",
+          "The snake is real elsewhere",
+          "The snake is purely mental",
+          "There is no error"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -443,6 +498,61 @@
           "Political fame"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the Cynic philosopher in ancient Greece famous for living in a barrel and searching Athens with a lantern for an honest man?",
+        "a": "Diogenes of Sinope",
+        "o": [
+          "Diogenes of Sinope",
+          "Epicurus",
+          "Aristotle",
+          "Thales"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the pre-Socratic philosopher who proposed that 'Fire' is the fundamental element symbolizing constant change?",
+        "a": "Heraclitus",
+        "o": [
+          "Heraclitus",
+          "Thales",
+          "Anaximenes",
+          "Empedocles"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed that all matter is composed of four classical elements — Earth, Water, Air, and Fire — moved by Love and Strife?",
+        "a": "Empedocles",
+        "o": [
+          "Empedocles",
+          "Thales",
+          "Parmenides",
+          "Democritus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is Aristotle's concept of the 'Unmoved Mover' (Prime Mover)?",
+        "a": "An eternal, immaterial, pure actuality that serves as the ultimate final cause of all motion in the universe without itself being moved",
+        "o": [
+          "An eternal, immaterial, pure actuality that serves as the ultimate final cause of all motion in the universe without itself being moved",
+          "A physical engine",
+          "The Earth's core",
+          "Human free will"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Who wrote 'Meditations', a famous personal journal of Stoic philosophy while serving as Roman Emperor?",
+        "a": "Marcus Aurelius",
+        "o": [
+          "Marcus Aurelius",
+          "Seneca",
+          "Epictetus",
+          "Cicero"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -663,6 +773,61 @@
           "Active free will",
           "Scientific experimentation",
           "Optimistic planning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Philosophy of Religion'?",
+        "a": "Rational and critical examination of religious concepts, arguments for/against God, faith, and the problem of evil",
+        "o": [
+          "Rational and critical examination of religious concepts, arguments for/against God, faith, and the problem of evil",
+          "Preaching a specific sect",
+          "Performing rituals",
+          "Memorizing myths"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mysticism' in Philosophy?",
+        "a": "The pursuit of direct, intuitive union or experience of ultimate reality/the divine beyond ordinary sensory or discursive thought",
+        "o": [
+          "The pursuit of direct, intuitive union or experience of ultimate reality/the divine beyond ordinary sensory or discursive thought",
+          "Magic tricks",
+          "Scientific experiments",
+          "Strict logic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Human Nature: Blank Slate vs Nativism'?",
+        "a": "Blank Slate (Empiricism) says traits come from experience; Nativism says certain mental capacities/ideas are hardwired from birth",
+        "o": [
+          "Blank Slate (Empiricism) says traits come from experience; Nativism says certain mental capacities/ideas are hardwired from birth",
+          "Both reject learning",
+          "Nativism means living in villages",
+          "There is no debate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Socratic Ignorance' ('I know that I know nothing')?",
+        "a": "Intellectual humility — recognizing the limits of one's own knowledge as the starting point of true wisdom",
+        "o": [
+          "Intellectual humility — recognizing the limits of one's own knowledge as the starting point of true wisdom",
+          "Refusing to study",
+          "Forgetting answers",
+          "Boasting about intelligence"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dialectic' in Socratic philosophy?",
+        "a": "A method of reasoned dialogue, questioning, and cross-examination to uncover contradictions and move closer to truth",
+        "o": [
+          "A method of reasoned dialogue, questioning, and cross-examination to uncover contradictions and move closer to truth",
+          "Speaking a local dialect",
+          "Giving a one-sided lecture",
+          "Winning by shouting"
         ],
         "diff": "easy"
       }
@@ -889,6 +1054,61 @@
           "Sensory illusions"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is Rene Descartes' 'Clear and Distinct Perception' criterion of truth?",
+        "a": "Whatever is perceived clearly and distinctly by the rational intellect (like the Cogito or math axioms) must be true",
+        "o": [
+          "Whatever is perceived clearly and distinctly by the rational intellect (like the Cogito or math axioms) must be true",
+          "Whatever feels emotionally comforting",
+          "Whatever the senses show",
+          "Whatever is traditional"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is John Locke's view on 'Personal Identity'?",
+        "a": "Personal identity over time is grounded in continuity of consciousness and memory, not in an immaterial soul-substance",
+        "o": [
+          "Personal identity over time is grounded in continuity of consciousness and memory, not in an immaterial soul-substance",
+          "Identity is only physical DNA",
+          "Identity never exists",
+          "Identity depends on social class"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is David Hume's 'Is-Ought Problem' (Hume's Guillotine)?",
+        "a": "One cannot logically derive a prescriptive moral statement ('ought') solely from descriptive factual statements ('is')",
+        "o": [
+          "One cannot logically derive a prescriptive moral statement ('ought') solely from descriptive factual statements ('is')",
+          "Facts do not exist",
+          "Morality is math",
+          "Logic is useless"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What are Immanuel Kant's 'Forms of Intuition' that structure all sensory experience?",
+        "a": "Space and Time",
+        "o": [
+          "Space and Time",
+          "Cause and Effect",
+          "Substance and Quality",
+          "Mind and Matter"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "How many 'Categories of the Understanding' did Immanuel Kant identify in 'Critique of Pure Reason'?",
+        "a": "12 Categories (grouped under Quantity, Quality, Relation, Modality)",
+        "o": [
+          "12 Categories (grouped under Quantity, Quality, Relation, Modality)",
+          "4 Categories",
+          "6 Categories",
+          "24 Categories"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1111,6 +1331,61 @@
           "Soren Kierkegaard"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Functionalism' in contemporary Philosophy of Mind?",
+        "a": "Mental states are defined by their functional roles (inputs, outputs, relations to other states), not just the physical stuff they are made of",
+        "o": [
+          "Mental states are defined by their functional roles (inputs, outputs, relations to other states), not just the physical stuff they are made of",
+          "Only humans can think",
+          "Minds are ghosts",
+          "Functionalism is a political party"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Behaviorism' in Philosophy of Mind (Gilbert Ryle's 'The Concept of Mind', critiquing 'Ghost in the Machine')?",
+        "a": "Mental terms refer to dispositions and patterns of observable behavior rather than a separate ghostly inner substance",
+        "o": [
+          "Mental terms refer to dispositions and patterns of observable behavior rather than a separate ghostly inner substance",
+          "Mind is a separate spirit",
+          "Only dreams are real",
+          "Rejecting psychology"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Linguistic Turn' in 20th-century Philosophy (Wittgenstein, Austin, Russell)?",
+        "a": "Focusing philosophical investigation on the structure, meaning, and everyday use of language to dissolve philosophical puzzles",
+        "o": [
+          "Focusing philosophical investigation on the structure, meaning, and everyday use of language to dissolve philosophical puzzles",
+          "Learning foreign languages",
+          "Translating Latin",
+          "Writing poetry"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is Ludwig Wittgenstein's later concept of 'Language Games' (in 'Philosophical Investigations')?",
+        "a": "The meaning of a word lies in its actual use within diverse social practices and contexts ('meaning is use')",
+        "o": [
+          "The meaning of a word lies in its actual use within diverse social practices and contexts ('meaning is use')",
+          "Crossword puzzles",
+          "Secret codes",
+          "Grammar exams"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote 'Beyond Good and Evil' and 'Thus Spoke Zarathustra', proposing the 'Ubermensch' and critique of traditional morality?",
+        "a": "Friedrich Nietzsche",
+        "o": [
+          "Friedrich Nietzsche",
+          "Arthur Schopenhauer",
+          "Immanuel Kant",
+          "G. W. F. Hegel"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1333,6 +1608,61 @@
           "Daydreaming randomly"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Turing Test' (Alan Turing, 1950) relevant to in Philosophy of AI?",
+        "a": "A thought experiment testing whether a machine can exhibit intelligent conversational behavior indistinguishable from a human",
+        "o": [
+          "A thought experiment testing whether a machine can exhibit intelligent conversational behavior indistinguishable from a human",
+          "A speed test for internet",
+          "A math exam for students",
+          "A hardware benchmark"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is John Searle's 'Chinese Room Argument' (1980) arguing against?",
+        "a": "Strong AI — arguing that manipulating symbols by rules (syntax) alone does not produce genuine understanding or consciousness (semantics)",
+        "o": [
+          "Strong AI — arguing that manipulating symbols by rules (syntax) alone does not produce genuine understanding or consciousness (semantics)",
+          "Learning Chinese",
+          "Using translation apps",
+          "Building faster CPUs"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ship of Theseus' paradox about?",
+        "a": "Metaphysics of Identity — if every plank of a ship is gradually replaced over time, is it still the exact same ship?",
+        "o": [
+          "Metaphysics of Identity — if every plank of a ship is gradually replaced over time, is it still the exact same ship?",
+          "Ancient Greek naval warfare",
+          "Shipbuilding costs",
+          "Ocean navigation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Epistemic Humility'?",
+        "a": "Acknowledging that our beliefs and knowledge could be incomplete or mistaken, remaining open to new evidence",
+        "o": [
+          "Acknowledging that our beliefs and knowledge could be incomplete or mistaken, remaining open to new evidence",
+          "Never having any opinion",
+          "Being shy",
+          "Doubting math"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Scientific Realism' vs 'Instrumentalism'?",
+        "a": "Scientific realism says scientific theories describe actual unobservable reality (like electrons); Instrumentalism views them mainly as useful predictive tools",
+        "o": [
+          "Scientific realism says scientific theories describe actual unobservable reality (like electrons); Instrumentalism views them mainly as useful predictive tools",
+          "Both reject science",
+          "Instrumentalism is about music",
+          "There is no difference"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -1557,6 +1887,61 @@
           "Invalid inference"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "In Symbolic Logic, what is 'Exportation' (Exp)?",
+        "a": "[(p • q) ⊃ r] ≡ [p ⊃ (q ⊃ r)]",
+        "o": [
+          "[(p • q) ⊃ r] ≡ [p ⊃ (q ⊃ r)]",
+          "(p • q) ≡ (q • p)",
+          "p ⊃ q ≡ ~q ⊃ ~p",
+          "p v q ≡ q v p"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In Symbolic Logic, what is 'Transposition' (Contraposition)?",
+        "a": "(p ⊃ q) ≡ (~q ⊃ ~p)",
+        "o": [
+          "(p ⊃ q) ≡ (~q ⊃ ~p)",
+          "(p ⊃ q) ≡ (q ⊃ p)",
+          "(p • q) ≡ (~p v ~q)",
+          "p ≡ ~~p"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Symbolic Logic, what is 'Material Implication' rule of replacement (Impl)?",
+        "a": "(p ⊃ q) ≡ (~p v q)",
+        "o": [
+          "(p ⊃ q) ≡ (~p v q)",
+          "(p ⊃ q) ≡ (p • ~q)",
+          "(p ⊃ q) ≡ (p v q)",
+          "(p ⊃ q) ≡ (~p • q)"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Predicate Logic' (Quantificational Logic, pioneered by Gottlob Frege)?",
+        "a": "An extension of propositional logic using quantifiers ('For all' ∀ and 'There exists' ∃) to analyze internal structure of statements",
+        "o": [
+          "An extension of propositional logic using quantifiers ('For all' ∀ and 'There exists' ∃) to analyze internal structure of statements",
+          "Logic using only Yes/No",
+          "Rhetorical persuasion",
+          "Informal fallacies"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does the Universal Quantifier '∀x' mean in Predicate Logic?",
+        "a": "For all x / Every x",
+        "o": [
+          "For all x / Every x",
+          "There exists at least one x",
+          "No x exists",
+          "Some x is false"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1779,6 +2164,61 @@
           "Presenting facts"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does the Existential Quantifier '∃x' mean in Predicate Logic?",
+        "a": "There exists at least one x / Some x",
+        "o": [
+          "There exists at least one x / Some x",
+          "For all x",
+          "No x",
+          "Only x"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Aristotelian Logic, what is 'Contraposition' of an A proposition ('All S is P')?",
+        "a": "All non-P is non-S (logically equivalent to 'All S is P')",
+        "o": [
+          "All non-P is non-S (logically equivalent to 'All S is P')",
+          "All P is S",
+          "No S is P",
+          "Some S is not P"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Fallacy of Composition'?",
+        "a": "Assuming that what is true of the individual parts must also be true of the whole (e.g., every player is great, so the team must be unbeatable)",
+        "o": [
+          "Assuming that what is true of the individual parts must also be true of the whole (e.g., every player is great, so the team must be unbeatable)",
+          "Dividing a whole into parts",
+          "Attacking a person",
+          "Circular reasoning"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fallacy of Division'?",
+        "a": "Assuming that what is true of the whole must automatically be true of every individual part",
+        "o": [
+          "Assuming that what is true of the whole must automatically be true of every individual part",
+          "Math division error",
+          "Grouping parts together",
+          "False dilemma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Mill's Method of Concomitant Variation'?",
+        "a": "Whenever one phenomenon varies consistently in degree whenever another phenomenon varies, there is likely a causal connection between them",
+        "o": [
+          "Whenever one phenomenon varies consistently in degree whenever another phenomenon varies, there is likely a causal connection between them",
+          "Comparing absence only",
+          "Deductive syllogism",
+          "Guessing causes"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2001,6 +2441,61 @@
           "Logical validity"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Circular Reasoning'?",
+        "a": "Using the conclusion itself (often rephrased) as a premise to prove the conclusion",
+        "o": [
+          "Using the conclusion itself (often rephrased) as a premise to prove the conclusion",
+          "Drawing Venn diagrams",
+          "Repeating a valid proof",
+          "Inductive testing"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cherry Picking' (Fallacy of Incomplete Evidence)?",
+        "a": "Selecting only data or examples that support your claim while deliberately ignoring strong contradictory evidence",
+        "o": [
+          "Selecting only data or examples that support your claim while deliberately ignoring strong contradictory evidence",
+          "Harvesting fruit",
+          "Random sampling",
+          "Peer review"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Correlation Does Not Imply Causation'?",
+        "a": "Just because two variables move together does not automatically prove one directly causes the other",
+        "o": [
+          "Just because two variables move together does not automatically prove one directly causes the other",
+          "Two correlated things always cause each other",
+          "Statistics are useless",
+          "Logic cannot use data"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Steelmanning' an argument (opposite of Strawmanning)?",
+        "a": "Addressing the strongest, most charitable version of an opponent's argument before critiquing it",
+        "o": [
+          "Addressing the strongest, most charitable version of an opponent's argument before critiquing it",
+          "Attacking a weak caricature",
+          "Ignoring the opponent",
+          "Shouting louder"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Abductive Reasoning' (Inference to the Best Explanation)?",
+        "a": "Choosing the most plausible, simplest hypothesis that best explains the available observations (used by doctors and detectives)",
+        "o": [
+          "Choosing the most plausible, simplest hypothesis that best explains the available observations (used by doctors and detectives)",
+          "Pure mathematical deduction",
+          "Random guessing",
+          "Memorization"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -2225,6 +2720,61 @@
           "Wealth is the only good"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Moral Realism' vs 'Moral Anti-Realism' in Meta-ethics?",
+        "a": "Moral realism holds that objective, mind-independent moral facts exist; Anti-realism denies objective moral facts",
+        "o": [
+          "Moral realism holds that objective, mind-independent moral facts exist; Anti-realism denies objective moral facts",
+          "Realism means being selfish",
+          "Anti-realism means breaking laws",
+          "Both are identical"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Intuitionism' in Ethics (G. E. Moore, W. D. Ross)?",
+        "a": "Basic moral truths (like 'good') are simple, indefinable properties grasped directly by rational moral intuition",
+        "o": [
+          "Basic moral truths (like 'good') are simple, indefinable properties grasped directly by rational moral intuition",
+          "Following random gut impulses",
+          "Utilitarian math",
+          "Relativism"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Contractarianism' / 'Contractualism' in Ethics (Thomas Hobbes, John Rawls, T. M. Scanlon)?",
+        "a": "Moral rules are justified because rational, free individuals would agree to them under fair conditions",
+        "o": [
+          "Moral rules are justified because rational, free individuals would agree to them under fair conditions",
+          "Signing business contracts",
+          "Following ancient custom",
+          "Divine command"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Aristotelian Virtue Ethics, what is 'Phronesis'?",
+        "a": "Practical wisdom — the intellectual virtue of knowing how to apply moral virtues wisely in concrete real-life situations",
+        "o": [
+          "Practical wisdom — the intellectual virtue of knowing how to apply moral virtues wisely in concrete real-life situations",
+          "Theoretical physics",
+          "Physical courage",
+          "Blind obedience"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is the 'Trolley Problem' (introduced by Philippa Foot) designed to test in Ethics?",
+        "a": "The tension between Utilitarian consequences (saving five lives vs one) and Deontological duties (not actively killing an innocent person)",
+        "o": [
+          "The tension between Utilitarian consequences (saving five lives vs one) and Deontological duties (not actively killing an innocent person)",
+          "Railway engineering",
+          "Traffic laws",
+          "Economic budgeting"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -2447,6 +2997,61 @@
           "Ignoring victims"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Triage' in Medical Ethics during disasters or pandemics?",
+        "a": "Ethically prioritizing limited medical resources/treatment based on urgency and likelihood of saving lives",
+        "o": [
+          "Ethically prioritizing limited medical resources/treatment based on urgency and likelihood of saving lives",
+          "Treating the richest patient first",
+          "Closing hospitals",
+          "Random lottery"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Animal Welfare' vs 'Animal Rights'?",
+        "a": "Animal welfare allows human use of animals while minimizing suffering; Animal rights argues animals have moral rights not to be used as commodities",
+        "o": [
+          "Animal welfare allows human use of animals while minimizing suffering; Animal rights argues animals have moral rights not to be used as commodities",
+          "Both mean the exact same thing",
+          "Animal rights bans pets only",
+          "Animal welfare ignores pain"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Corporate Whistleblower Protection'?",
+        "a": "Legal and ethical safeguards protecting employees who report corruption, fraud, or safety hazards from retaliation",
+        "o": [
+          "Legal and ethical safeguards protecting employees who report corruption, fraud, or safety hazards from retaliation",
+          "Hiding company secrets",
+          "Firing critics",
+          "Marketing campaigns"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Climate Justice'?",
+        "a": "Recognizing that poorer and developing nations often suffer the worst impacts of climate change despite contributing least to historical emissions",
+        "o": [
+          "Recognizing that poorer and developing nations often suffer the worst impacts of climate change despite contributing least to historical emissions",
+          "Weather court trials",
+          "Equal rainfall globally",
+          "Carbon mining"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bioethics: Four Principles' (Beauchamp and Childress)?",
+        "a": "Autonomy, Beneficence, Non-maleficence ('do no harm'), and Justice",
+        "o": [
+          "Autonomy, Beneficence, Non-maleficence ('do no harm'), and Justice",
+          "Profit, Speed, Scale, Tech",
+          "Law, Order, Tax, Trade",
+          "Diet, Sleep, Exercise, Yoga"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -2667,6 +3272,61 @@
           "Walking with a smartwatch",
           "Buying new phones",
           "Deleting browser history only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Golden Rule' found across almost all world philosophies and ethical traditions?",
+        "a": "Treat others the way you would want to be treated yourself",
+        "o": [
+          "Treat others the way you would want to be treated yourself",
+          "Whoever has the gold makes the rules",
+          "Maximize personal profit",
+          "Never trust strangers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Accountability' in ethical leadership?",
+        "a": "Taking full responsibility for one's decisions, actions, mistakes, and their impact on others",
+        "o": [
+          "Taking full responsibility for one's decisions, actions, mistakes, and their impact on others",
+          "Blaming juniors for errors",
+          "Hiding mistakes",
+          "Avoiding decisions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fairness' in everyday ethics?",
+        "a": "Impartial, unbiased treatment without favoritism or discrimination",
+        "o": [
+          "Impartial, unbiased treatment without favoritism or discrimination",
+          "Giving friends extra advantages",
+          "Treating everyone harshly",
+          "Ignoring rules"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ethical Dilemma'?",
+        "a": "A difficult situation where a person must choose between two conflicting moral duties or values, neither of which is completely painless",
+        "o": [
+          "A difficult situation where a person must choose between two conflicting moral duties or values, neither of which is completely painless",
+          "Choosing between two ice-cream flavors",
+          "Breaking an obvious law",
+          "Solving a math problem"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Compassion' (Karuna in Indian philosophy)?",
+        "a": "Deep awareness of others' suffering combined with an active desire to relieve it",
+        "o": [
+          "Deep awareness of others' suffering combined with an active desire to relieve it",
+          "Passive pity only",
+          "Indifference",
+          "Anger"
         ],
         "diff": "easy"
       }
