@@ -1,0 +1,695 @@
+{
+  "subject": "Botany",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who is known as the 'Father of Botany'?",
+        "a": "Theophrastus",
+        "o": [
+          "Theophrastus",
+          "Carl Linnaeus",
+          "Gregor Mendel",
+          "Aristotle"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which pigment is the primary photosynthetic pigment in green algae and higher plants?",
+        "a": "Chlorophyll a",
+        "o": [
+          "Chlorophyll a",
+          "Xanthophyll",
+          "Carotene",
+          "Anthocyanin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which algal group is commonly known as 'Brown Algae' (e.g., Sargassum, Laminaria)?",
+        "a": "Phaeophyceae",
+        "o": [
+          "Phaeophyceae",
+          "Chlorophyceae",
+          "Rhodophyceae",
+          "Cyanophyceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the cell wall of most true Fungi primarily composed of?",
+        "a": "Chitin",
+        "o": [
+          "Chitin",
+          "Cellulose",
+          "Peptidoglycan",
+          "Lignin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which symbiotic association consists of a fungus (mycobiont) and an alga/cyanobacterium (phycobiont)?",
+        "a": "Lichen",
+        "o": [
+          "Lichen",
+          "Mycorrhiza",
+          "Root Nodule",
+          "Epiphyte"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which kingdom includes prokaryotic, unicellular organisms like Cyanobacteria (Blue-Green Algae)?",
+        "a": "Monera",
+        "o": [
+          "Monera",
+          "Protista",
+          "Fungi",
+          "Plantae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the reserve food material in Red Algae (Rhodophyceae)?",
+        "a": "Floridean starch",
+        "o": [
+          "Floridean starch",
+          "Mannitol",
+          "Glycogen",
+          "True starch"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungus is famously known as 'Baker's Yeast'?",
+        "a": "Saccharomyces cerevisiae",
+        "o": [
+          "Saccharomyces cerevisiae",
+          "Aspergillus niger",
+          "Penicillium notatum",
+          "Rhizopus stolonifer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant disease is caused by the oomycete 'Phytophthora infestans' (famous for the Irish Potato Famine)?",
+        "a": "Late Blight of Potato",
+        "o": [
+          "Late Blight of Potato",
+          "Black Rust of Wheat",
+          "Red Rot of Sugarcane",
+          "Tikka Disease of Groundnut"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Mycorrhiza'?",
+        "a": "A mutually beneficial symbiotic association between fungal hyphae and the roots of higher plants",
+        "o": [
+          "A mutually beneficial symbiotic association between fungal hyphae and the roots of higher plants",
+          "A viral infection of leaves",
+          "An algal bloom",
+          "A parasitic weed"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "From which fungus was the world's first antibiotic 'Penicillin' discovered by Alexander Fleming (1928)?",
+        "a": "Penicillium notatum",
+        "o": [
+          "Penicillium notatum",
+          "Agaricus bisporus",
+          "Neurospora crassa",
+          "Puccinia graminis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which blue-green alga (cyanobacterium) is widely cultivated as a protein-rich 'Superfood' (Single Cell Protein)?",
+        "a": "Spirulina",
+        "o": [
+          "Spirulina",
+          "Spirogyra",
+          "Volvox",
+          "Chara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Agar-Agar' (used in microbiology culture media) extracted from?",
+        "a": "Red Algae (Gelidium and Gracilaria)",
+        "o": [
+          "Red Algae (Gelidium and Gracilaria)",
+          "Green Algae",
+          "Mushrooms",
+          "Mosses"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which organisms are called the 'Bio-indicators of Air Pollution' (especially sensitive to SO2)?",
+        "a": "Lichens",
+        "o": [
+          "Lichens",
+          "Ferns",
+          "Cacti",
+          "Grasses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which edible mushroom is most commonly cultivated commercially in India?",
+        "a": "Agaricus bisporus (Button Mushroom) / Pleurotus (Oyster)",
+        "o": [
+          "Agaricus bisporus (Button Mushroom) / Pleurotus (Oyster)",
+          "Amanita phalloides",
+          "Puccinia",
+          "Ustilago"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "Which plant group is called the 'Amphibians of the Plant Kingdom' because they need water for fertilization?",
+        "a": "Bryophytes",
+        "o": [
+          "Bryophytes",
+          "Pteridophytes",
+          "Gymnosperms",
+          "Angiosperms"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the first group of terrestrial plants to possess true vascular tissues (xylem and phloem)?",
+        "a": "Pteridophytes",
+        "o": [
+          "Pteridophytes",
+          "Bryophytes",
+          "Algae",
+          "Fungi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which plant group are seeds 'naked' (not enclosed within an ovary/fruit)?",
+        "a": "Gymnosperms",
+        "o": [
+          "Gymnosperms",
+          "Angiosperms",
+          "Pteridophytes",
+          "Bryophytes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm is known as a 'Living Fossil' (e.g., Cycas and Ginkgo biloba)?",
+        "a": "Ginkgo biloba (Maidenhair tree)",
+        "o": [
+          "Ginkgo biloba (Maidenhair tree)",
+          "Pinus",
+          "Eucalyptus",
+          "Ficus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the dominant, independent phase in the life cycle of Bryophytes (like Marchantia and Funaria)?",
+        "a": "Gametophyte (haploid)",
+        "o": [
+          "Gametophyte (haploid)",
+          "Sporophyte (diploid)",
+          "Endosperm",
+          "Zygote"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which Bryophyte is commonly called 'Peat Moss' and has high water-holding capacity?",
+        "a": "Sphagnum",
+        "o": [
+          "Sphagnum",
+          "Riccia",
+          "Marchantia",
+          "Anthoceros"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which aquatic fern (Pteridophyte) forms a symbiotic association with Anabaena and is used as a biofertilizer in rice fields?",
+        "a": "Azolla",
+        "o": [
+          "Azolla",
+          "Selaginella",
+          "Equisetum",
+          "Dryopteris"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the specialized coralloid roots of 'Cycas' inhabited by for nitrogen fixation?",
+        "a": "Cyanobacteria (Anabaena / Nostoc)",
+        "o": [
+          "Cyanobacteria (Anabaena / Nostoc)",
+          "Rhizobium",
+          "Earthworms",
+          "Viruses"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which vascular tissue conducts water and dissolved minerals upward from roots to leaves?",
+        "a": "Xylem",
+        "o": [
+          "Xylem",
+          "Phloem",
+          "Parenchyma",
+          "Collenchyma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vascular tissue transports synthesized food (sugars) from leaves to other parts of the plant?",
+        "a": "Phloem",
+        "o": [
+          "Phloem",
+          "Xylem",
+          "Sclerenchyma",
+          "Epidermis"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which is the tallest living tree species in the world (a Gymnosperm)?",
+        "a": "Sequoia sempervirens (Coast Redwood)",
+        "o": [
+          "Sequoia sempervirens (Coast Redwood)",
+          "Banyan tree",
+          "Neem tree",
+          "Sal tree"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm yields 'Ephedrine', a medicine used for respiratory ailments?",
+        "a": "Ephedra",
+        "o": [
+          "Ephedra",
+          "Cycas",
+          "Pinus",
+          "Thuja"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sago' (Sabudana) traditionally obtained from the stem pith of?",
+        "a": "Cycas revoluta (and Metroxylon sagu)",
+        "o": [
+          "Cycas revoluta (and Metroxylon sagu)",
+          "Pinus",
+          "Ferns",
+          "Mosses"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which tissue provides mechanical flexibility to young stems and petioles?",
+        "a": "Collenchyma",
+        "o": [
+          "Collenchyma",
+          "Sclerenchyma",
+          "Xylem vessels",
+          "Cork"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What are the tiny pores on leaf surfaces responsible for gas exchange and transpiration called?",
+        "a": "Stomata",
+        "o": [
+          "Stomata",
+          "Lenticels",
+          "Hydathodes",
+          "Trichomes"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Who proposed the 'Binomial Nomenclature' system of naming plants and animals in 'Species Plantarum' (1753)?",
+        "a": "Carl Linnaeus",
+        "o": [
+          "Carl Linnaeus",
+          "George Bentham",
+          "Joseph Hooker",
+          "Adolf Engler"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which natural system of Angiosperm classification was published in 'Genera Plantarum' (1862–1883)?",
+        "a": "Bentham and Hooker's System",
+        "o": [
+          "Bentham and Hooker's System",
+          "Linnaeus's Sexual System",
+          "Engler and Prantl System",
+          "APG IV System"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Double Fertilization', a unique hallmark of Angiosperms?",
+        "a": "One male gamete fuses with the egg (syngamy -> zygote) and the second fuses with polar nuclei (triple fusion -> endosperm)",
+        "o": [
+          "One male gamete fuses with the egg (syngamy -> zygote) and the second fuses with polar nuclei (triple fusion -> endosperm)",
+          "Two pollen grains fertilizing one egg",
+          "Fertilization in water",
+          "Self-pollination only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Angiosperms, what is the ploidy level of the primary endosperm nucleus (typically)?",
+        "a": "Triploid (3n)",
+        "o": [
+          "Triploid (3n)",
+          "Haploid (n)",
+          "Diploid (2n)",
+          "Tetraploid (4n)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant family is characterized by papilionaceous corolla, diadelphous stamens, and legume/pod fruits?",
+        "a": "Fabaceae (Leguminosae)",
+        "o": [
+          "Fabaceae (Leguminosae)",
+          "Poaceae",
+          "Solanaceae",
+          "Asteraceae"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Where is the 'Central National Herbarium (CNH)' and Acharya Jagadish Chandra Bose Indian Botanic Garden located?",
+        "a": "Shibpur, Howrah (West Bengal)",
+        "o": [
+          "Shibpur, Howrah (West Bengal)",
+          "New Delhi",
+          "Dehradun",
+          "Bengaluru"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant family includes Rice (Oryza sativa), Wheat (Triticum aestivum), and Bamboo?",
+        "a": "Poaceae (Gramineae)",
+        "o": [
+          "Poaceae (Gramineae)",
+          "Fabaceae",
+          "Malvaceae",
+          "Liliaceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant family includes Potato, Tomato, Brinjal, and Chilli?",
+        "a": "Solanaceae",
+        "o": [
+          "Solanaceae",
+          "Brassicaceae",
+          "Asteraceae",
+          "Rutaceae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the scientific name of the 'Great Banyan Tree' (India's national tree)?",
+        "a": "Ficus benghalensis",
+        "o": [
+          "Ficus benghalensis",
+          "Mangifera indica",
+          "Azadirachta indica",
+          "Tectona grandis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Herbarium' in Plant Taxonomy?",
+        "a": "A systematically arranged collection of dried, pressed, and preserved plant specimens mounted on sheets for study",
+        "o": [
+          "A systematically arranged collection of dried, pressed, and preserved plant specimens mounted on sheets for study",
+          "A greenhouse for herbs",
+          "A medicine shop",
+          "A seed bank"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is the botanical name of 'Neem', widely used in Indian traditional medicine?",
+        "a": "Azadirachta indica",
+        "o": [
+          "Azadirachta indica",
+          "Ocimum tenuiflorum",
+          "Curcuma longa",
+          "Aloe vera"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Tulsi' (Holy Basil)?",
+        "a": "Ocimum tenuiflorum (Ocimum sanctum)",
+        "o": [
+          "Ocimum tenuiflorum (Ocimum sanctum)",
+          "Azadirachta indica",
+          "Withania somnifera",
+          "Ficus religiosa"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which spice is obtained from the dried underground rhizome of 'Curcuma longa'?",
+        "a": "Turmeric (Halud)",
+        "o": [
+          "Turmeric (Halud)",
+          "Ginger",
+          "Cinnamon",
+          "Clove"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which beverage crop's botanical name is 'Camellia sinensis' (famous in Darjeeling and Assam)?",
+        "a": "Tea",
+        "o": [
+          "Tea",
+          "Coffee",
+          "Cocoa",
+          "Sugarcane"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fiber crop of Bengal has the botanical name 'Corchorus capsularis / olitorius'?",
+        "a": "Jute",
+        "o": [
+          "Jute",
+          "Cotton",
+          "Flax",
+          "Hemp"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "In which cell organelle do the Light and Dark (Calvin Cycle) reactions of Photosynthesis occur?",
+        "a": "Chloroplast",
+        "o": [
+          "Chloroplast",
+          "Mitochondria",
+          "Ribosome",
+          "Golgi Apparatus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which enzyme is the most abundant protein on Earth and catalyzes carbon fixation in the Calvin Cycle ($C_3$ pathway)?",
+        "a": "RuBisCO",
+        "o": [
+          "RuBisCO",
+          "ATP Synthase",
+          "Amylase",
+          "Catalase"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant hormone is known as the 'Stress Hormone' because it triggers stomatal closure during drought?",
+        "a": "Abscisic Acid (ABA)",
+        "o": [
+          "Abscisic Acid (ABA)",
+          "Auxin",
+          "Gibberellin",
+          "Cytokinin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gaseous plant hormone is primarily responsible for fruit ripening?",
+        "a": "Ethylene",
+        "o": [
+          "Ethylene",
+          "Auxin (IAA)",
+          "Cytokinin",
+          "Gibberellic Acid"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of Genetics' for his experiments on garden pea (Pisum sativum)?",
+        "a": "Gregor Johann Mendel",
+        "o": [
+          "Gregor Johann Mendel",
+          "Charles Darwin",
+          "Hugo de Vries",
+          "Thomas Hunt Morgan"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the phenotypic ratio of a classic Mendelian Monohybrid Cross in the $F_2$ generation?",
+        "a": "3 : 1",
+        "o": [
+          "3 : 1",
+          "9 : 3 : 3 : 1",
+          "1 : 2 : 1",
+          "1 : 1"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the phenotypic ratio of a Mendelian Dihybrid Cross in the $F_2$ generation?",
+        "a": "9 : 3 : 3 : 1",
+        "o": [
+          "9 : 3 : 3 : 1",
+          "3 : 1",
+          "1 : 2 : 1",
+          "9 : 7"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant hormone promotes cell elongation and apical dominance?",
+        "a": "Auxin (IAA)",
+        "o": [
+          "Auxin (IAA)",
+          "Abscisic Acid",
+          "Ethylene",
+          "Jasmonic Acid"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant hormone promotes cell division (cytokinesis) and delays leaf senescence?",
+        "a": "Cytokinin",
+        "o": [
+          "Cytokinin",
+          "Ethylene",
+          "Abscisic Acid",
+          "Salicylic Acid"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Transpiration' in plants?",
+        "a": "Loss of water in the form of water vapour from aerial parts (mainly through stomata)",
+        "o": [
+          "Loss of water in the form of water vapour from aerial parts (mainly through stomata)",
+          "Absorption of water by roots",
+          "Photosynthesis",
+          "Seed germination"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Plant Tissue Culture' (Micropropagation) based on?",
+        "a": "Totipotency — the ability of a single plant cell to regenerate into a complete plant",
+        "o": [
+          "Totipotency — the ability of a single plant cell to regenerate into a complete plant",
+          "Seed sowing only",
+          "Grafting branches",
+          "Hydroponics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hydroponics'?",
+        "a": "Growing plants in nutrient-rich water solutions without soil",
+        "o": [
+          "Growing plants in nutrient-rich water solutions without soil",
+          "Growing plants in desert sand",
+          "Watering crops by canal",
+          "Studying aquatic algae"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Organic Farming'?",
+        "a": "Agricultural practice avoiding synthetic chemical fertilizers and pesticides, relying on compost, biofertilizers, and crop rotation",
+        "o": [
+          "Agricultural practice avoiding synthetic chemical fertilizers and pesticides, relying on compost, biofertilizers, and crop rotation",
+          "Using maximum chemical urea",
+          "Genetically modified crops only",
+          "Indoor plastic farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian botanist proved that plants have life and respond to stimuli using the 'Crescograph'?",
+        "a": "Sir Jagadish Chandra Bose",
+        "o": [
+          "Sir Jagadish Chandra Bose",
+          "Birbal Sahni",
+          "M. S. Swaminathan",
+          "Panchanan Maheshwari"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of Indian Palaeobotany'?",
+        "a": "Birbal Sahni",
+        "o": [
+          "Birbal Sahni",
+          "J. C. Bose",
+          "M. S. Swaminathan",
+          "B. P. Pal"
+        ],
+        "diff": "medium"
+      }
+    ]
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "subject": "Zoology",
+  "sem1": {
+    "major": [
+      {
+        "q": "Who is regarded as the 'Father of Zoology'?",
+        "a": "Aristotle",
+        "o": [
+          "Aristotle",
+          "Charles Darwin",
+          "Carl Linnaeus",
+          "Robert Hooke"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which phylum of Non-Chordates consists of pore-bearing sponges (e.g., Sycon, Spongilla)?",
+        "a": "Porifera",
+        "o": [
+          "Porifera",
+          "Cnidaria",
+          "Platyhelminthes",
+          "Mollusca"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest phylum in the Animal Kingdom (including insects, spiders, and crustaceans)?",
+        "a": "Arthropoda",
+        "o": [
+          "Arthropoda",
+          "Mollusca",
+          "Chordata",
+          "Annelida"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which phylum is characterized by stinging cells called 'Cnidoblasts / Nematocysts' (e.g., Hydra, Jellyfish)?",
+        "a": "Cnidaria (Coelenterata)",
+        "o": [
+          "Cnidaria (Coelenterata)",
+          "Porifera",
+          "Echinodermata",
+          "Nematoda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the excretory organ of Annelids (like Earthworm)?",
+        "a": "Nephridia",
+        "o": [
+          "Nephridia",
+          "Flame cells",
+          "Malpighian tubules",
+          "Green glands"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which protozoan parasite causes Malaria in humans (transmitted by female Anopheles mosquito)?",
+        "a": "Plasmodium (e.g., P. vivax, P. falciparum)",
+        "o": [
+          "Plasmodium (e.g., P. vivax, P. falciparum)",
+          "Entamoeba histolytica",
+          "Leishmania donovani",
+          "Trypanosoma"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which parasite causes 'Kala-azar' (Visceral Leishmaniasis), transmitted by Sandfly?",
+        "a": "Leishmania donovani",
+        "o": [
+          "Leishmania donovani",
+          "Plasmodium",
+          "Wuchereria bancrofti",
+          "Ascaris"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which phylum exhibits 'Water Vascular System' and radial symmetry in adults (e.g., Starfish)?",
+        "a": "Echinodermata",
+        "o": [
+          "Echinodermata",
+          "Mollusca",
+          "Arthropoda",
+          "Porifera"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the excretory organ of Platyhelminthes (Flatworms like Taenia, Fasciola)?",
+        "a": "Flame cells (Protonephridia)",
+        "o": [
+          "Flame cells (Protonephridia)",
+          "Nephridia",
+          "Kidneys",
+          "Malpighian tubules"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which phylum has a soft, unsegmented body usually protected by a calcareous shell and a muscular foot (e.g., Pila, Octopus)?",
+        "a": "Mollusca",
+        "o": [
+          "Mollusca",
+          "Annelida",
+          "Arthropoda",
+          "Echinodermata"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Apiculture'?",
+        "a": "Scientific rearing and management of honeybees for honey and beeswax",
+        "o": [
+          "Scientific rearing and management of honeybees for honey and beeswax",
+          "Silkworm farming",
+          "Fish farming",
+          "Poultry farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sericulture'?",
+        "a": "Rearing of silkworms (e.g., Bombyx mori) for the production of raw silk",
+        "o": [
+          "Rearing of silkworms (e.g., Bombyx mori) for the production of raw silk",
+          "Bee keeping",
+          "Lac cultivation",
+          "Pearl farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vermiculture'?",
+        "a": "Cultivation of earthworms (e.g., Eisenia fetida) to produce nutrient-rich vermicompost",
+        "o": [
+          "Cultivation of earthworms (e.g., Eisenia fetida) to produce nutrient-rich vermicompost",
+          "Fish breeding",
+          "Mushroom growing",
+          "Dairy farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mosquito transmits Dengue and Chikungunya viruses?",
+        "a": "Aedes aegypti",
+        "o": [
+          "Aedes aegypti",
+          "Female Anopheles",
+          "Culex",
+          "Tsetse fly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest living invertebrate in the world?",
+        "a": "Colossal Squid (Giant Squid)",
+        "o": [
+          "Colossal Squid (Giant Squid)",
+          "King Crab",
+          "Earthworm",
+          "Starfish"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "What are the three fundamental diagnostic characters of Phylum Chordata?",
+        "a": "Notochord, Dorsal hollow nerve cord, and Pharyngeal gill slits",
+        "o": [
+          "Notochord, Dorsal hollow nerve cord, and Pharyngeal gill slits",
+          "Exoskeleton, jointed legs, antennae",
+          "Water vascular system, tube feet, spines",
+          "Flame cells, flat body, suckers"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many chambers does a typical Amphibian heart (e.g., Frog) have?",
+        "a": "Three (2 atria, 1 ventricle)",
+        "o": [
+          "Three (2 atria, 1 ventricle)",
+          "Two",
+          "Four",
+          "One"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many chambers does a Bird (Aves) and Mammal heart have?",
+        "a": "Four (2 atria, 2 ventricles)",
+        "o": [
+          "Four (2 atria, 2 ventricles)",
+          "Two",
+          "Three",
+          "Five"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which class of Vertebrates has pneumatic (hollow, air-filled) bones to aid in flight?",
+        "a": "Aves (Birds)",
+        "o": [
+          "Aves (Birds)",
+          "Mammalia",
+          "Reptilia",
+          "Amphibia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mammal is an egg-laying mammal (Monotreme)?",
+        "a": "Platypus (Ornithorhynchus) and Echidna",
+        "o": [
+          "Platypus (Ornithorhynchus) and Echidna",
+          "Kangaroo",
+          "Bat",
+          "Dolphin"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Which class of Fishes has a cartilaginous endoskeleton (e.g., Shark, Ray)?",
+        "a": "Chondrichthyes",
+        "o": [
+          "Chondrichthyes",
+          "Osteichthyes",
+          "Agnatha",
+          "Amphibia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian carp species are known as the 'Indian Major Carps (IMC)' in Pisciculture?",
+        "a": "Catla, Rohu (Labeo rohita), and Mrigal",
+        "o": [
+          "Catla, Rohu (Labeo rohita), and Mrigal",
+          "Shark, Ray, Eel",
+          "Tuna, Salmon, Cod",
+          "Goldfish, Guppy, Molly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which reptile has a four-chambered heart (unlike most other reptiles)?",
+        "a": "Crocodile",
+        "o": [
+          "Crocodile",
+          "Lizard",
+          "Snake",
+          "Turtle"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Echolocation' used by bats and dolphins for?",
+        "a": "Navigating and locating prey using reflected high-frequency sound waves",
+        "o": [
+          "Navigating and locating prey using reflected high-frequency sound waves",
+          "Seeing in infrared",
+          "Sensing magnetic fields",
+          "Breathing underwater"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the State Animal of West Bengal?",
+        "a": "Fishing Cat (Prionailurus viverrinus)",
+        "o": [
+          "Fishing Cat (Prionailurus viverrinus)",
+          "Royal Bengal Tiger",
+          "One-horned Rhino",
+          "Red Panda"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Pisciculture'?",
+        "a": "Controlled breeding, rearing, and harvesting of fish in ponds or tanks",
+        "o": [
+          "Controlled breeding, rearing, and harvesting of fish in ponds or tanks",
+          "Bee keeping",
+          "Silkworm rearing",
+          "Poultry farming"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which famous tiger reserve in West Bengal is home to the Royal Bengal Tiger in mangrove swamps?",
+        "a": "Sundarbans Tiger Reserve",
+        "o": [
+          "Sundarbans Tiger Reserve",
+          "Jaldapara",
+          "Singalila",
+          "Gorumara"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest mammal on Earth?",
+        "a": "Blue Whale",
+        "o": [
+          "Blue Whale",
+          "African Elephant",
+          "Giraffe",
+          "Hippopotamus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which bird is the State Bird of West Bengal?",
+        "a": "White-throated Kingfisher",
+        "o": [
+          "White-throated Kingfisher",
+          "Indian Peacock",
+          "House Sparrow",
+          "Hornbill"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Migration' in birds (e.g., Siberian Crane, Amur Falcon)?",
+        "a": "Seasonal long-distance movement between breeding and wintering grounds for food and climate",
+        "o": [
+          "Seasonal long-distance movement between breeding and wintering grounds for food and climate",
+          "Hibernation in caves",
+          "Building nests",
+          "Molting feathers"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "Which cell organelle is known as the 'Powerhouse of the Cell' because it generates ATP?",
+        "a": "Mitochondria",
+        "o": [
+          "Mitochondria",
+          "Ribosome",
+          "Lysosome",
+          "Nucleolus"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which cell organelle is called the 'Suicidal Bag of the Cell' because it contains hydrolytic digestive enzymes?",
+        "a": "Lysosome",
+        "o": [
+          "Lysosome",
+          "Golgi Body",
+          "Endoplasmic Reticulum",
+          "Peroxisome"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Fluid Mosaic Model' of the Plasma Membrane (1972)?",
+        "a": "S. J. Singer and G. L. Nicolson",
+        "o": [
+          "S. J. Singer and G. L. Nicolson",
+          "Watson and Crick",
+          "Robert Hooke",
+          "Schleiden and Schwann"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who discovered the double-helix structure of DNA in 1953 (using Rosalind Franklin's X-ray data)?",
+        "a": "James Watson and Francis Crick",
+        "o": [
+          "James Watson and Francis Crick",
+          "Gregor Mendel",
+          "Charles Darwin",
+          "Louis Pasteur"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "During which phase of Meiosis does 'Crossing Over' (genetic recombination) occur?",
+        "a": "Pachytene of Prophase I",
+        "o": [
+          "Pachytene of Prophase I",
+          "Metaphase II",
+          "Anaphase I",
+          "Telophase I"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "How many pairs of chromosomes are present in a normal human somatic cell?",
+        "a": "23 pairs (46 chromosomes)",
+        "o": [
+          "23 pairs (46 chromosomes)",
+          "22 pairs",
+          "24 pairs",
+          "46 pairs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which nitrogenous base is present in RNA instead of Thymine (T) in DNA?",
+        "a": "Uracil (U)",
+        "o": [
+          "Uracil (U)",
+          "Adenine (A)",
+          "Guanine (G)",
+          "Cytosine (C)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Central Dogma of Molecular Biology' (Francis Crick)?",
+        "a": "DNA -> (Transcription) -> RNA -> (Translation) -> Protein",
+        "o": [
+          "DNA -> (Transcription) -> RNA -> (Translation) -> Protein",
+          "Protein -> RNA -> DNA",
+          "RNA -> Lipid -> DNA",
+          "DNA -> Carbohydrate -> Protein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which cell organelle is the site of Protein Synthesis?",
+        "a": "Ribosome",
+        "o": [
+          "Ribosome",
+          "Lysosome",
+          "Vacuole",
+          "Centrosome"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Down Syndrome' (Trisomy 21) caused by?",
+        "a": "Presence of an extra copy of chromosome 21",
+        "o": [
+          "Presence of an extra copy of chromosome 21",
+          "Missing X chromosome",
+          "Bacterial infection",
+          "Vitamin deficiency"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What does 'PCR' stand for in Molecular Biology and Diagnostics?",
+        "a": "Polymerase Chain Reaction (amplifies DNA segments)",
+        "o": [
+          "Polymerase Chain Reaction (amplifies DNA segments)",
+          "Protein Cell Ratio",
+          "Primary Cell Repair",
+          "Plasma Count Rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'DNA Fingerprinting' (pioneered by Alec Jeffreys; in India by Lalji Singh) used for?",
+        "a": "Forensic identification, paternity testing, and biodiversity studies",
+        "o": [
+          "Forensic identification, paternity testing, and biodiversity studies",
+          "Taking ink thumbprints",
+          "Measuring height",
+          "Blood pressure check"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stem Cell'?",
+        "a": "An undifferentiated cell capable of dividing and developing into specialized cell types (muscle, nerve, blood)",
+        "o": [
+          "An undifferentiated cell capable of dividing and developing into specialized cell types (muscle, nerve, blood)",
+          "A plant stem cell only",
+          "A dead skin cell",
+          "A red blood cell"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'CRISPR-Cas9'?",
+        "a": "A revolutionary precision gene-editing technology",
+        "o": [
+          "A revolutionary precision gene-editing technology",
+          "A type of microscope",
+          "A vaccine brand",
+          "An antibiotic"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which blood group is known as the 'Universal Donor' (RBCs)?",
+        "a": "O Negative (O-)",
+        "o": [
+          "O Negative (O-)",
+          "AB Positive",
+          "A Positive",
+          "B Negative"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "What is the structural and functional unit of the human Kidney?",
+        "a": "Nephron",
+        "o": [
+          "Nephron",
+          "Neuron",
+          "Alveolus",
+          "Sarcomere"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the structural and functional unit of the Nervous System?",
+        "a": "Neuron",
+        "o": [
+          "Neuron",
+          "Nephron",
+          "Hepatocyte",
+          "Osteocyte"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which hormone secreted by beta cells of the Pancreas lowers blood glucose levels?",
+        "a": "Insulin",
+        "o": [
+          "Insulin",
+          "Glucagon",
+          "Adrenaline",
+          "Thyroxine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which gland is known as the 'Master Gland' of the human endocrine system?",
+        "a": "Pituitary Gland",
+        "o": [
+          "Pituitary Gland",
+          "Thyroid Gland",
+          "Adrenal Gland",
+          "Pineal Gland"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who proposed the 'Theory of Evolution by Natural Selection' in 'On the Origin of Species' (1859)?",
+        "a": "Charles Darwin",
+        "o": [
+          "Charles Darwin",
+          "Jean-Baptiste Lamarck",
+          "Gregor Mendel",
+          "Hugo de Vries"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is the normal resting blood pressure of a healthy human adult?",
+        "a": "120 / 80 mmHg",
+        "o": [
+          "120 / 80 mmHg",
+          "80 / 120 mmHg",
+          "160 / 100 mmHg",
+          "90 / 50 mmHg"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which respiratory pigment in human Red Blood Cells (RBCs) binds and transports oxygen?",
+        "a": "Haemoglobin",
+        "o": [
+          "Haemoglobin",
+          "Chlorophyll",
+          "Haemocyanin",
+          "Melanin"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which enzyme in human saliva begins the digestion of starch in the mouth?",
+        "a": "Salivary Amylase (Ptyalin)",
+        "o": [
+          "Salivary Amylase (Ptyalin)",
+          "Pepsin",
+          "Trypsin",
+          "Lipase"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Homeostasis' in Animal Physiology?",
+        "a": "The maintenance of a stable internal environment (temperature, pH, glucose) despite external changes",
+        "o": [
+          "The maintenance of a stable internal environment (temperature, pH, glucose) despite external changes",
+          "Cell division",
+          "Hibernation only",
+          "Blood clotting"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the '10% Law of Energy Transfer' in an ecosystem (proposed by Raymond Lindeman)?",
+        "a": "Only about 10% of energy is transferred from one trophic level to the next; 90% is lost as heat/metabolism",
+        "o": [
+          "Only about 10% of energy is transferred from one trophic level to the next; 90% is lost as heat/metabolism",
+          "90% energy moves up",
+          "100% energy moves up",
+          "Only plants use energy"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which organ in the human body produces Bile (stored in the gallbladder) to emulsify fats?",
+        "a": "Liver",
+        "o": [
+          "Liver",
+          "Pancreas",
+          "Stomach",
+          "Kidney"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Immunity: Active vs Passive'?",
+        "a": "Active immunity is produced by one's own immune system (infection/vaccine); Passive immunity is received ready-made antibodies (e.g., mother's milk)",
+        "o": [
+          "Active immunity is produced by one's own immune system (infection/vaccine); Passive immunity is received ready-made antibodies (e.g., mother's milk)",
+          "Both are identical",
+          "Vaccines give passive immunity",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamin is essential for normal blood clotting?",
+        "a": "Vitamin K",
+        "o": [
+          "Vitamin K",
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Zoonotic Disease' (e.g., Rabies, COVID-19, Nipah)?",
+        "a": "An infectious disease naturally transmitted from vertebrate animals to humans",
+        "o": [
+          "An infectious disease naturally transmitted from vertebrate animals to humans",
+          "A disease of zoo animals only",
+          "A genetic disorder",
+          "A plant disease"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Endangered Species'?",
+        "a": "A species facing a very high risk of extinction in the wild in the near future",
+        "o": [
+          "A species facing a very high risk of extinction in the wild in the near future",
+          "A common domestic animal",
+          "An extinct dinosaur",
+          "A newly discovered insect"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

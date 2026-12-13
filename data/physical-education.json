@@ -1,0 +1,695 @@
+{
+  "subject": "Physical Education",
+  "sem1": {
+    "major": [
+      {
+        "q": "In which year and city were the first Modern Olympic Games held?",
+        "a": "1896, Athens (Greece)",
+        "o": [
+          "1896, Athens (Greece)",
+          "1900, Paris",
+          "1892, London",
+          "1904, St. Louis"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Father of the Modern Olympic Games'?",
+        "a": "Baron Pierre de Coubertin",
+        "o": [
+          "Baron Pierre de Coubertin",
+          "J. F. Williams",
+          "C. A. Bucher",
+          "Juan Antonio Samaranch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What do the five interlocking rings on the Olympic Flag represent?",
+        "a": "The union of the five inhabited continents of the world",
+        "o": [
+          "The union of the five inhabited continents of the world",
+          "Five ancient Greek gods",
+          "Five sports",
+          "Five medals"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the updated Olympic Motto (adopted in 2021)?",
+        "a": "Citius, Altius, Fortius — Communiter (Faster, Higher, Stronger — Together)",
+        "o": [
+          "Citius, Altius, Fortius — Communiter (Faster, Higher, Stronger — Together)",
+          "Play to Win",
+          "Peace and Sports",
+          "Stronger Every Day"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian sports institution in Gwalior (established 1957) is the premier national university for Physical Education?",
+        "a": "LNIPE (Lakshmibai National Institute of Physical Education)",
+        "o": [
+          "LNIPE (Lakshmibai National Institute of Physical Education)",
+          "SAI Kolkata",
+          "NIS Patiala",
+          "BCCI Academy"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Where is the 'Netaji Subhas National Institute of Sports (NSNIS)' located?",
+        "a": "Patiala, Punjab",
+        "o": [
+          "Patiala, Punjab",
+          "New Delhi",
+          "Kolkata",
+          "Gwalior"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date is 'National Sports Day' celebrated in India (birth anniversary of Major Dhyan Chand)?",
+        "a": "29 August",
+        "o": [
+          "29 August",
+          "15 August",
+          "21 June",
+          "5 September"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is India's highest sporting honor (formerly Rajiv Gandhi Khel Ratna Award)?",
+        "a": "Major Dhyan Chand Khel Ratna Award",
+        "o": [
+          "Major Dhyan Chand Khel Ratna Award",
+          "Arjuna Award",
+          "Dronacharya Award",
+          "Padma Shri"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which award in India is given specifically to outstanding sports coaches?",
+        "a": "Dronacharya Award",
+        "o": [
+          "Dronacharya Award",
+          "Arjuna Award",
+          "Dhyan Chand Award",
+          "Maulana Abul Kalam Azad Trophy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'SAI' stand for in Indian sports administration?",
+        "a": "Sports Authority of India",
+        "o": [
+          "Sports Authority of India",
+          "Sports Academy of India",
+          "State Athletics Institute",
+          "South Asian Sports Initiative"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Physical Fitness'?",
+        "a": "The ability to carry out daily tasks with vigor and alertness, without undue fatigue, and with energy for leisure and emergencies",
+        "o": [
+          "The ability to carry out daily tasks with vigor and alertness, without undue fatigue, and with energy for leisure and emergencies",
+          "Having huge biceps only",
+          "Running a marathon daily",
+          "Being very tall"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the 5 Health-Related Components of Physical Fitness?",
+        "a": "Cardiorespiratory endurance, Muscular strength, Muscular endurance, Flexibility, and Body composition",
+        "o": [
+          "Cardiorespiratory endurance, Muscular strength, Muscular endurance, Flexibility, and Body composition",
+          "Speed, Height, Weight, Age, Diet",
+          "Jumping, Throwing, Kicking, Swimming, Cycling",
+          "None of these"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'BMI' (Body Mass Index) formula?",
+        "a": "Weight (kg) / [Height (m)]²",
+        "o": [
+          "Weight (kg) / [Height (m)]²",
+          "Height / Weight",
+          "Weight × Height",
+          "Weight / Age"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'International Day of Yoga'?",
+        "a": "21 June",
+        "o": [
+          "21 June",
+          "29 August",
+          "7 April",
+          "5 June"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Warm-up' before exercise?",
+        "a": "Light aerobic activity and dynamic stretching to gradually raise heart rate, muscle temperature, and prevent injury",
+        "o": [
+          "Light aerobic activity and dynamic stretching to gradually raise heart rate, muscle temperature, and prevent injury",
+          "Lifting maximum weight immediately",
+          "Sitting still",
+          "Drinking cold water"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "How many bones are present in a normal adult human skeleton?",
+        "a": "206",
+        "o": [
+          "206",
+          "300",
+          "180",
+          "250"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the longest and strongest bone in the human body?",
+        "a": "Femur (Thigh bone)",
+        "o": [
+          "Femur (Thigh bone)",
+          "Humerus",
+          "Tibia",
+          "Radius"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'VO2 Max' in Exercise Physiology?",
+        "a": "The maximum rate of oxygen consumption measurable during intense incremental exercise (gold standard of aerobic fitness)",
+        "o": [
+          "The maximum rate of oxygen consumption measurable during intense incremental exercise (gold standard of aerobic fitness)",
+          "Maximum heart rate",
+          "Lung volume at rest",
+          "Blood sugar level"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Cardiac Output'?",
+        "a": "The volume of blood pumped by the heart per minute (Heart Rate × Stroke Volume)",
+        "o": [
+          "The volume of blood pumped by the heart per minute (Heart Rate × Stroke Volume)",
+          "Blood pressure",
+          "Oxygen in lungs",
+          "Number of red blood cells"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which type of muscle fiber (Slow-Twitch Type I vs Fast-Twitch Type II) is dominant in marathon runners?",
+        "a": "Slow-Twitch (Type I / Red fibers — high endurance)",
+        "o": [
+          "Slow-Twitch (Type I / Red fibers — high endurance)",
+          "Fast-Twitch (Type IIb / White fibers)",
+          "Smooth muscle",
+          "Cardiac muscle only"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Oxygen Debt' (EPOC — Excess Post-exercise Oxygen Consumption)?",
+        "a": "The extra oxygen required after strenuous exercise to restore ATP, clear lactate, and return the body to resting state",
+        "o": [
+          "The extra oxygen required after strenuous exercise to restore ATP, clear lactate, and return the body to resting state",
+          "Holding breath underwater",
+          "Asthma",
+          "Sleeping after sports"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which substance accumulates in muscles during intense anaerobic exercise causing fatigue/burning sensation?",
+        "a": "Lactic Acid (Lactate)",
+        "o": [
+          "Lactic Acid (Lactate)",
+          "Glucose",
+          "Insulin",
+          "Calcium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Ball and Socket Joint' in the human body (allowing movement in all planes)?",
+        "a": "Shoulder joint and Hip joint",
+        "o": [
+          "Shoulder joint and Hip joint",
+          "Knee joint",
+          "Elbow joint",
+          "Skull sutures"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vital Capacity' of the lungs?",
+        "a": "The maximum amount of air a person can expel from the lungs after a maximum inhalation",
+        "o": [
+          "The maximum amount of air a person can expel from the lungs after a maximum inhalation",
+          "Air left in lungs after death",
+          "Normal quiet breath (Tidal volume)",
+          "Heart rate"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Hypertrophy' of muscles due to resistance training?",
+        "a": "Increase in the size/cross-sectional area of muscle fibers",
+        "o": [
+          "Increase in the size/cross-sectional area of muscle fibers",
+          "Shrinking of muscles",
+          "Muscle tear",
+          "Bone fracture"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Aerobic Exercise' vs 'Anaerobic Exercise'?",
+        "a": "Aerobic uses oxygen for sustained moderate activity (jogging, swimming); Anaerobic is short, high-intensity bursts (sprinting, heavy lifting)",
+        "o": [
+          "Aerobic uses oxygen for sustained moderate activity (jogging, swimming); Anaerobic is short, high-intensity bursts (sprinting, heavy lifting)",
+          "Aerobic needs no breathing",
+          "Anaerobic is walking slowly",
+          "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cool-Down' after a workout?",
+        "a": "Gradual slowing of activity and static stretching to lower heart rate safely and reduce muscle soreness",
+        "o": [
+          "Gradual slowing of activity and static stretching to lower heart rate safely and reduce muscle soreness",
+          "Taking an ice bath immediately",
+          "Stopping abruptly and lying down",
+          "Sprinting faster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'RICE' (or PRICE) protocol in Sports First Aid for sprains and strains?",
+        "a": "Rest, Ice, Compression, Elevation",
+        "o": [
+          "Rest, Ice, Compression, Elevation",
+          "Run, Jump, Climb, Exercise",
+          "Rub, Inhale, Cool, Eat",
+          "None of these"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Sprain' vs a 'Strain'?",
+        "a": "Sprain is an injury to a Ligament (bone-to-bone); Strain is an injury to a Muscle or Tendon (muscle-to-bone)",
+        "o": [
+          "Sprain is an injury to a Ligament (bone-to-bone); Strain is an injury to a Muscle or Tendon (muscle-to-bone)",
+          "Both are bone fractures",
+          "Sprain is a skin cut",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dehydration' during sports?",
+        "a": "Excessive loss of body water and electrolytes through sweat, impairing performance and causing heat cramps/exhaustion",
+        "o": [
+          "Excessive loss of body water and electrolytes through sweat, impairing performance and causing heat cramps/exhaustion",
+          "Drinking too much water",
+          "Muscle growth",
+          "Deep breathing"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "What is 'Kinesiology'?",
+        "a": "The scientific study of human body movement",
+        "o": [
+          "The scientific study of human body movement",
+          "The study of sports history",
+          "The study of nutrition",
+          "The study of sports law"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Sports Biomechanics, which Newton's Law of Motion is known as the 'Law of Inertia'?",
+        "a": "Newton's First Law",
+        "o": [
+          "Newton's First Law",
+          "Newton's Second Law",
+          "Newton's Third Law",
+          "Law of Gravitation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Newton's Law explains why a sprinter pushes backward against starting blocks to accelerate forward?",
+        "a": "Newton's Third Law (Action and Reaction)",
+        "o": [
+          "Newton's Third Law (Action and Reaction)",
+          "Newton's First Law",
+          "Law of Conservation of Mass",
+          "Ohm's Law"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fartlek Training' (Swedish for 'Speed Play')?",
+        "a": "Continuous endurance training with unstructured variations of fast sprinting and slower recovery jogging over varied terrain",
+        "o": [
+          "Continuous endurance training with unstructured variations of fast sprinting and slower recovery jogging over varied terrain",
+          "Heavy weightlifting",
+          "Yoga meditation",
+          "Static stretching"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Circuit Training' (developed by Morgan and Adamson)?",
+        "a": "Performing a series of different exercise stations in sequence with minimal rest to build strength and endurance",
+        "o": [
+          "Performing a series of different exercise stations in sequence with minimal rest to build strength and endurance",
+          "Running on a circular track only",
+          "Swimming laps",
+          "Cycling"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Isometric Exercise'?",
+        "a": "Muscle contraction where muscle length and joint angle do NOT change (e.g., plank, pushing against a wall)",
+        "o": [
+          "Muscle contraction where muscle length and joint angle do NOT change (e.g., plank, pushing against a wall)",
+          "Running 100m",
+          "Bicep curls",
+          "Jumping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Isotonic Exercise'?",
+        "a": "Exercise where muscles shorten/lengthen with visible joint movement against resistance (e.g., push-ups, squats, dumbbells)",
+        "o": [
+          "Exercise where muscles shorten/lengthen with visible joint movement against resistance (e.g., push-ups, squats, dumbbells)",
+          "Holding a plank still",
+          "Sitting motionless",
+          "Sleeping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Periodization' in Sports Training?",
+        "a": "Systematic planning of athletic training into structured cycles (Macrocycle, Mesocycle, Microcycle) to peak for major competitions",
+        "o": [
+          "Systematic planning of athletic training into structured cycles (Macrocycle, Mesocycle, Microcycle) to peak for major competitions",
+          "Taking breaks during a match",
+          "Measuring heart rate",
+          "Diet planning only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Overload Principle' in Sports Training?",
+        "a": "To improve fitness, the body must be gradually subjected to greater stress/workload than it is accustomed to",
+        "o": [
+          "To improve fitness, the body must be gradually subjected to greater stress/workload than it is accustomed to",
+          "Lifting dangerous weights on day 1",
+          "Never resting",
+          "Eating too much"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Center of Gravity (COG)' in Biomechanics?",
+        "a": "The theoretical point where the entire weight of the body is concentrated and balanced (lower COG = greater stability)",
+        "o": [
+          "The theoretical point where the entire weight of the body is concentrated and balanced (lower COG = greater stability)",
+          "The top of the head",
+          "The feet only",
+          "The heart"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Sports Psychology'?",
+        "a": "The study of how psychological factors (motivation, focus, anxiety, confidence) affect athletic performance and well-being",
+        "o": [
+          "The study of how psychological factors (motivation, focus, anxiety, confidence) affect athletic performance and well-being",
+          "Treating broken bones",
+          "Measuring track length",
+          "Designing jerseys"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'WADA' and 'NADA' in Sports?",
+        "a": "World Anti-Doping Agency and National Anti-Doping Agency (India) — fighting banned performance-enhancing drugs",
+        "o": [
+          "World Anti-Doping Agency and National Anti-Doping Agency (India) — fighting banned performance-enhancing drugs",
+          "World Athletics Development Association",
+          "Women's Athletics Division",
+          "World Archery Association"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Doping' in Sports?",
+        "a": "The illegal and unethical use of banned performance-enhancing substances or methods by athletes",
+        "o": [
+          "The illegal and unethical use of banned performance-enhancing substances or methods by athletes",
+          "Drinking sports electrolyte drinks",
+          "Taking protein food",
+          "Warming up"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sportsmanship'?",
+        "a": "Fair play, respect for rules, opponents, referees, and graciousness in both victory and defeat",
+        "o": [
+          "Fair play, respect for rules, opponents, referees, and graciousness in both victory and defeat",
+          "Winning by any trick",
+          "Arguing with referees",
+          "Celebrating alone"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the field for one team in a standard Football (Soccer) match?",
+        "a": "11",
+        "o": [
+          "11",
+          "9",
+          "7",
+          "15"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "What is a 'Knock-Out Tournament'?",
+        "a": "A tournament format where a team/player is immediately eliminated upon losing a single match",
+        "o": [
+          "A tournament format where a team/player is immediately eliminated upon losing a single match",
+          "Every team plays every other team",
+          "Points-based league",
+          "Friendly exhibition"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In a Knock-Out Tournament with $N$ teams, how many total matches are played to decide the winner?",
+        "a": "$N - 1$",
+        "o": [
+          "$N - 1$",
+          "$N + 1$",
+          "$N / 2$",
+          "$N \\times 2$"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Round-Robin (League) Tournament'?",
+        "a": "A format where every team plays against every other team at least once, and the winner is decided by total points",
+        "o": [
+          "A format where every team plays against every other team at least once, and the winner is decided by total points",
+          "Elimination after 1 loss",
+          "Only 2 matches total",
+          "Random draw winner"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bye' in a Knock-Out Tournament fixture?",
+        "a": "An advantage given to a team (usually seeded) allowing it to skip the first round and advance directly to the second round",
+        "o": [
+          "An advantage given to a team (usually seeded) allowing it to skip the first round and advance directly to the second round",
+          "A penalty",
+          "A tie-breaker",
+          "A timeout"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the formula for total matches in a Single League Tournament with $N$ teams?",
+        "a": "$N(N - 1) / 2$",
+        "o": [
+          "$N(N - 1) / 2$",
+          "$N - 1$",
+          "$N(N + 1)$",
+          "$2N$"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Cooper's 12-Minute Run/Walk Test' used to measure?",
+        "a": "Cardiorespiratory (aerobic) endurance",
+        "o": [
+          "Cardiorespiratory (aerobic) endurance",
+          "Maximum bench press",
+          "Flexibility",
+          "Reaction time"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Sit and Reach Test' used to measure?",
+        "a": "Lower back and hamstring flexibility",
+        "o": [
+          "Lower back and hamstring flexibility",
+          "Running speed",
+          "Arm strength",
+          "Lung capacity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the standard length of a single lap on an international outdoor Athletics Track?",
+        "a": "400 meters",
+        "o": [
+          "400 meters",
+          "200 meters",
+          "500 meters",
+          "1,000 meters"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the official distance of a full Olympic Marathon?",
+        "a": "42.195 km (26 miles 385 yards)",
+        "o": [
+          "42.195 km (26 miles 385 yards)",
+          "21 km",
+          "40 km",
+          "50 km"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Intramural' vs 'Extramural' sports competition?",
+        "a": "Intramural is within the walls of one institution (inter-department); Extramural is between different colleges/institutions",
+        "o": [
+          "Intramural is within the walls of one institution (inter-department); Extramural is between different colleges/institutions",
+          "Intramural is international",
+          "Extramural is indoor only",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Surya Namaskar' (Sun Salutation) in Yoga?",
+        "a": "A dynamic sequence of 12 linked yogic postures (asanas) synchronized with breathing for full-body flexibility and vitality",
+        "o": [
+          "A dynamic sequence of 12 linked yogic postures (asanas) synchronized with breathing for full-body flexibility and vitality",
+          "A breathing-only exercise",
+          "A meditation chant",
+          "A weightlifting move"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic posture is known as 'Corpse Pose' used for deep relaxation at the end of practice?",
+        "a": "Shavasana",
+        "o": [
+          "Shavasana",
+          "Tadasana",
+          "Bhujangasana",
+          "Padmasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sedentary Lifestyle'?",
+        "a": "A lifestyle with very little physical activity and prolonged sitting, increasing risks of obesity, diabetes, and heart disease",
+        "o": [
+          "A lifestyle with very little physical activity and prolonged sitting, increasing risks of obesity, diabetes, and heart disease",
+          "Daily jogging",
+          "Active farming",
+          "Playing football"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many minutes of moderate aerobic physical activity per week does WHO recommend for adults?",
+        "a": "At least 150–300 minutes per week",
+        "o": [
+          "At least 150–300 minutes per week",
+          "10 minutes per week",
+          "1,000 minutes per day",
+          "Zero minutes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian athlete won India's first-ever Olympic Gold Medal in Athletics (Javelin Throw, Tokyo 2020)?",
+        "a": "Neeraj Chopra",
+        "o": [
+          "Neeraj Chopra",
+          "Abhinav Bindra",
+          "Milkha Singh",
+          "P. V. Sindhu"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}

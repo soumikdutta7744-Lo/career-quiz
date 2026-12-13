@@ -1,0 +1,695 @@
+{
+  "subject": "Food & Nutrition",
+  "sem1": {
+    "major": [
+      {
+        "q": "Which three nutrients are classified as 'Macronutrients' providing energy (calories) to the body?",
+        "a": "Carbohydrates, Proteins, and Fats (Lipids)",
+        "o": [
+          "Carbohydrates, Proteins, and Fats (Lipids)",
+          "Vitamins, Minerals, and Water",
+          "Iron, Calcium, and Zinc",
+          "Fiber, Water, and Salt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How much energy (kilocalories) does 1 gram of Carbohydrate or 1 gram of Protein yield approximately?",
+        "a": "4 kcal",
+        "o": [
+          "4 kcal",
+          "9 kcal",
+          "7 kcal",
+          "2 kcal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How much energy does 1 gram of Fat (Lipid) yield approximately?",
+        "a": "9 kcal",
+        "o": [
+          "9 kcal",
+          "4 kcal",
+          "2 kcal",
+          "15 kcal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamins are 'Fat-Soluble Vitamins'?",
+        "a": "Vitamins A, D, E, and K",
+        "o": [
+          "Vitamins A, D, E, and K",
+          "Vitamin B-complex and Vitamin C",
+          "Vitamin C and Folate",
+          "Only Vitamin D"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamins are 'Water-Soluble Vitamins'?",
+        "a": "Vitamin B-complex and Vitamin C",
+        "o": [
+          "Vitamin B-complex and Vitamin C",
+          "Vitamins A, D, E, and K",
+          "Only Vitamin A",
+          "Vitamin D and E"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "Deficiency of Vitamin A primarily causes which eye condition?",
+        "a": "Night Blindness (Nyctalopia) and Xerophthalmia",
+        "o": [
+          "Night Blindness (Nyctalopia) and Xerophthalmia",
+          "Scurvy",
+          "Rickets",
+          "Beriberi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Deficiency of Vitamin C (Ascorbic Acid) causes which disease?",
+        "a": "Scurvy (bleeding gums, poor wound healing)",
+        "o": [
+          "Scurvy (bleeding gums, poor wound healing)",
+          "Rickets",
+          "Pellagra",
+          "Goitre"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Deficiency of Vitamin D in children causes which bone disorder?",
+        "a": "Rickets (and Osteomalacia in adults)",
+        "o": [
+          "Rickets (and Osteomalacia in adults)",
+          "Scurvy",
+          "Beriberi",
+          "Anaemia"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Deficiency of Vitamin B1 (Thiamine) causes which disease?",
+        "a": "Beriberi",
+        "o": [
+          "Beriberi",
+          "Pellagra",
+          "Scurvy",
+          "Goitre"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Deficiency of Vitamin B3 (Niacin) causes which '3 Ds' disease (Dermatitis, Diarrhoea, Dementia)?",
+        "a": "Pellagra",
+        "o": [
+          "Pellagra",
+          "Beriberi",
+          "Rickets",
+          "Kwashiorkor"
+        ],
+        "diff": "medium"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Deficiency of Iodine causes which thyroid gland enlargement?",
+        "a": "Goitre",
+        "o": [
+          "Goitre",
+          "Anaemia",
+          "Scurvy",
+          "Diabetes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Deficiency of Iron is the most common cause of which condition in India?",
+        "a": "Iron-Deficiency Anaemia (low haemoglobin)",
+        "o": [
+          "Iron-Deficiency Anaemia (low haemoglobin)",
+          "Goitre",
+          "Rickets",
+          "Hypertension"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is a 'Balanced Diet'?",
+        "a": "A diet containing all essential nutrients (carbs, proteins, fats, vitamins, minerals, water, fiber) in proper proportions for health",
+        "o": [
+          "A diet containing all essential nutrients (carbs, proteins, fats, vitamins, minerals, water, fiber) in proper proportions for health",
+          "Eating only fruits",
+          "Eating zero fats",
+          "Eating expensive food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian research institute in Hyderabad publishes the 'Dietary Guidelines for Indians' and RDA tables?",
+        "a": "ICMR-NIN (National Institute of Nutrition)",
+        "o": [
+          "ICMR-NIN (National Institute of Nutrition)",
+          "ISRO",
+          "UGC",
+          "RBI"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dietary Fiber' (Roughage) mainly beneficial for?",
+        "a": "Healthy digestion, preventing constipation, and regulating blood sugar and cholesterol",
+        "o": [
+          "Healthy digestion, preventing constipation, and regulating blood sugar and cholesterol",
+          "Building muscle mass",
+          "Providing 9 kcal/g",
+          "Causing dehydration"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem2": {
+    "major": [
+      {
+        "q": "What is 'BMR' (Basal Metabolic Rate)?",
+        "a": "The minimum amount of energy expended by the body at complete physical and mental rest to maintain vital functions (breathing, heartbeat)",
+        "o": [
+          "The minimum amount of energy expended by the body at complete physical and mental rest to maintain vital functions (breathing, heartbeat)",
+          "Energy used during sprinting",
+          "Total daily calories eaten",
+          "Body Mass Index"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are 'Essential Amino Acids'?",
+        "a": "Amino acids that the human body cannot synthesize on its own and must obtain from dietary proteins (9 essential amino acids)",
+        "o": [
+          "Amino acids that the human body cannot synthesize on its own and must obtain from dietary proteins (9 essential amino acids)",
+          "Amino acids made by the liver",
+          "Sugars in fruits",
+          "Fatty acids"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Glycemic Index (GI)' of a food?",
+        "a": "A measure of how quickly a carbohydrate-containing food raises blood glucose levels after eating",
+        "o": [
+          "A measure of how quickly a carbohydrate-containing food raises blood glucose levels after eating",
+          "The fat content of food",
+          "The protein quality",
+          "The shelf life of food"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fatty acids are 'Essential Fatty Acids (EFAs)' for humans?",
+        "a": "Omega-3 (Alpha-linolenic acid) and Omega-6 (Linoleic acid)",
+        "o": [
+          "Omega-3 (Alpha-linolenic acid) and Omega-6 (Linoleic acid)",
+          "Trans fats",
+          "Saturated fats",
+          "Cholesterol"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Protein-Energy Malnutrition (PEM)' in children classically manifested as?",
+        "a": "Kwashiorkor (protein deficiency with oedema) and Marasmus (severe calorie + protein deficiency with wasting)",
+        "o": [
+          "Kwashiorkor (protein deficiency with oedema) and Marasmus (severe calorie + protein deficiency with wasting)",
+          "Obesity and Diabetes",
+          "Goitre and Fluorosis",
+          "Scurvy and Rickets"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Exclusive Breastfeeding' recommended by WHO for infants up to what age?",
+        "a": "First 6 months of life",
+        "o": [
+          "First 6 months of life",
+          "First 1 month",
+          "First 2 months",
+          "First 2 years exclusively"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Colostrum'?",
+        "a": "The nutrient- and antibody-rich first milk produced immediately after childbirth, vital for newborn immunity",
+        "o": [
+          "The nutrient- and antibody-rich first milk produced immediately after childbirth, vital for newborn immunity",
+          "Formula milk",
+          "Cow's milk",
+          "A vitamin tablet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which micronutrient is especially critical during early pregnancy to prevent Neural Tube Defects in the fetus?",
+        "a": "Folic Acid (Vitamin B9)",
+        "o": [
+          "Folic Acid (Vitamin B9)",
+          "Vitamin E",
+          "Sodium",
+          "Potassium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'RDA' in Human Nutrition?",
+        "a": "Recommended Dietary Allowance (daily intake level of a nutrient sufficient to meet the needs of nearly all healthy people)",
+        "o": [
+          "Recommended Dietary Allowance (daily intake level of a nutrient sufficient to meet the needs of nearly all healthy people)",
+          "Rapid Diet Action",
+          "Regional Dairy Association",
+          "Required Daily Activity"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Supplementary Feeding' (Complementary Feeding) started at 6 months of age?",
+        "a": "Gradually introducing soft, nutrient-dense family foods alongside continued breastfeeding",
+        "o": [
+          "Gradually introducing soft, nutrient-dense family foods alongside continued breastfeeding",
+          "Stopping milk completely",
+          "Giving adult spicy food",
+          "Giving only water"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "Which vitamin enhances the absorption of non-heme Iron from plant foods (like spinach and dal)?",
+        "a": "Vitamin C (e.g., lemon juice)",
+        "o": [
+          "Vitamin C (e.g., lemon juice)",
+          "Vitamin K",
+          "Vitamin E",
+          "Calcium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which cooking method best preserves water-soluble vitamins (B and C) in vegetables?",
+        "a": "Steaming or quick stir-frying (rather than boiling and discarding water)",
+        "o": [
+          "Steaming or quick stir-frying (rather than boiling and discarding water)",
+          "Deep-frying for long time",
+          "Boiling and throwing away the water",
+          "Charring on flame"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Trans Fat' (found in partially hydrogenated vegetable oils / vanaspati and reused frying oil)?",
+        "a": "An unhealthy artificial fat that raises bad LDL cholesterol and heart disease risk",
+        "o": [
+          "An unhealthy artificial fat that raises bad LDL cholesterol and heart disease risk",
+          "A healthy omega-3 fat",
+          "A natural fruit sugar",
+          "A plant protein"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hydration'?",
+        "a": "Maintaining adequate fluid/water balance in the body for temperature regulation, digestion, and circulation",
+        "o": [
+          "Maintaining adequate fluid/water balance in the body for temperature regulation, digestion, and circulation",
+          "Eating dry snacks",
+          "Skipping water",
+          "Drinking soda only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mineral is essential for strong bones and teeth along with Vitamin D?",
+        "a": "Calcium (and Phosphorus)",
+        "o": [
+          "Calcium (and Phosphorus)",
+          "Iron",
+          "Iodine",
+          "Sodium"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem3": {
+    "major": [
+      {
+        "q": "What is 'Pasteurization' (discovered by Louis Pasteur) used for in milk processing?",
+        "a": "Heating milk to a specific temperature (e.g., 72°C for 15 sec — HTST) to destroy pathogenic microbes while preserving nutrition",
+        "o": [
+          "Heating milk to a specific temperature (e.g., 72°C for 15 sec — HTST) to destroy pathogenic microbes while preserving nutrition",
+          "Boiling milk for 2 hours",
+          "Freezing milk solid",
+          "Adding chemical preservatives"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Adulteration'?",
+        "a": "Intentional addition of inferior, cheaper, or harmful substances (e.g., metanil yellow in turmeric, argemone oil in mustard oil) to food",
+        "o": [
+          "Intentional addition of inferior, cheaper, or harmful substances (e.g., metanil yellow in turmeric, argemone oil in mustard oil) to food",
+          "Fortifying salt with iodine",
+          "Washing vegetables",
+          "Refrigerating milk"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'FSSAI' stand for in India?",
+        "a": "Food Safety and Standards Authority of India",
+        "o": [
+          "Food Safety and Standards Authority of India",
+          "Food Storage and Supply Agency of India",
+          "Federal Science Standards Association",
+          "Farmers Safety and Support Institute"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'HACCP' in Food Safety Management?",
+        "a": "Hazard Analysis and Critical Control Points (preventive system for food safety)",
+        "o": [
+          "Hazard Analysis and Critical Control Points (preventive system for food safety)",
+          "Health And Calorie Control Plan",
+          "Hospital Assessment of Clinical Care",
+          "Home Agriculture Crop Program"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Food Fortification' (indicated by the '+F' logo by FSSAI)?",
+        "a": "Deliberately adding essential micronutrients (like Iron, Folic acid, Vitamin A/D, Iodine) to staple foods like salt, oil, milk, and rice",
+        "o": [
+          "Deliberately adding essential micronutrients (like Iron, Folic acid, Vitamin A/D, Iodine) to staple foods like salt, oil, milk, and rice",
+          "Adding artificial colors",
+          "Increasing sugar",
+          "Deep frying"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What is 'Botulism', a severe foodborne poisoning, caused by?",
+        "a": "Clostridium botulinum (toxin produced in improperly canned/anaerobic foods)",
+        "o": [
+          "Clostridium botulinum (toxin produced in improperly canned/anaerobic foods)",
+          "Lactobacillus",
+          "Yeast",
+          "Penicillium"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which beneficial bacteria ferment milk into Curd (Dahi / Yogurt)?",
+        "a": "Lactobacillus (Lactic Acid Bacteria)",
+        "o": [
+          "Lactobacillus (Lactic Acid Bacteria)",
+          "Salmonella",
+          "E. coli",
+          "Clostridium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Blanching' in food preservation?",
+        "a": "Briefly immersing vegetables in boiling water or steam followed by rapid cooling to inactivate enzymes before freezing/canning",
+        "o": [
+          "Briefly immersing vegetables in boiling water or steam followed by rapid cooling to inactivate enzymes before freezing/canning",
+          "Deep frying",
+          "Sun drying for a month",
+          "Adding salt only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Temperature Danger Zone' for rapid bacterial growth in perishable foods?",
+        "a": "5°C to 60°C (41°F to 140°F)",
+        "o": [
+          "5°C to 60°C (41°F to 140°F)",
+          "-18°C to 0°C",
+          "80°C to 100°C",
+          "100°C to 120°C"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'AGMARK' certification in India used for?",
+        "a": "Quality certification mark for agricultural products (spices, ghee, honey, oils, pulses)",
+        "o": [
+          "Quality certification mark for agricultural products (spices, ghee, honey, oils, pulses)",
+          "Electronic gadgets",
+          "Gold jewelry",
+          "Clothing"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What does a 'Green Dot' inside a green square on Indian packaged food labels indicate?",
+        "a": "Vegetarian food product",
+        "o": [
+          "Vegetarian food product",
+          "Organic food only",
+          "Non-vegetarian food",
+          "Sugar-free food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does a 'Brown Triangle' inside a brown square on Indian packaged food labels indicate?",
+        "a": "Non-vegetarian food product",
+        "o": [
+          "Non-vegetarian food product",
+          "Vegetarian food",
+          "Gluten-free food",
+          "Spicy food"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Preservation: Pickling (Achar)' based on?",
+        "a": "Using high salt, oil, vinegar/acid, and spices to inhibit microbial growth",
+        "o": [
+          "Using high salt, oil, vinegar/acid, and spices to inhibit microbial growth",
+          "Freezing",
+          "Pasteurization",
+          "Irradiation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Probiotics' (found in curd, buttermilk, fermented foods)?",
+        "a": "Live beneficial microorganisms that support healthy gut microbiota and digestion",
+        "o": [
+          "Live beneficial microorganisms that support healthy gut microbiota and digestion",
+          "Antibiotic pills",
+          "Artificial sweeteners",
+          "Food colors"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cross-Contamination' in kitchen hygiene?",
+        "a": "Transfer of harmful bacteria from raw foods (like raw meat) to ready-to-eat foods via hands, knives, or chopping boards",
+        "o": [
+          "Transfer of harmful bacteria from raw foods (like raw meat) to ready-to-eat foods via hands, knives, or chopping boards",
+          "Cooking two dishes together",
+          "Mixing spices",
+          "Washing hands"
+        ],
+        "diff": "easy"
+      }
+    ]
+  },
+  "sem4": {
+    "major": [
+      {
+        "q": "What is 'Therapeutic Nutrition' (Clinical Dietetics)?",
+        "a": "Modifying a normal diet in nutrients, texture, or calories to help manage or treat specific medical conditions (e.g., diabetes, hypertension, kidney disease)",
+        "o": [
+          "Modifying a normal diet in nutrients, texture, or calories to help manage or treat specific medical conditions (e.g., diabetes, hypertension, kidney disease)",
+          "Weightlifting diet only",
+          "Fast food menu",
+          "Starvation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which dietary approach is specifically recommended for managing 'Hypertension' (High Blood Pressure)?",
+        "a": "DASH Diet (low sodium, rich in fruits, vegetables, whole grains, and potassium)",
+        "o": [
+          "DASH Diet (low sodium, rich in fruits, vegetables, whole grains, and potassium)",
+          "High-salt fried diet",
+          "Zero-water diet",
+          "High-sugar diet"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In 'Diabetes Mellitus' medical nutrition therapy, what is emphasized?",
+        "a": "Complex low-GI carbohydrates, high fiber, portion control, regular meal timing, and limiting refined sugars",
+        "o": [
+          "Complex low-GI carbohydrates, high fiber, portion control, regular meal timing, and limiting refined sugars",
+          "Eating lots of sweets",
+          "Skipping all meals",
+          "High saturated fats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Celiac Disease' triggered by in the diet?",
+        "a": "Gluten (a protein found in wheat, barley, and rye)",
+        "o": [
+          "Gluten (a protein found in wheat, barley, and rye)",
+          "Lactose in milk",
+          "Vitamin C",
+          "Iron"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Anthropometry' in Community Nutritional Assessment?",
+        "a": "Measuring physical body dimensions (weight, height, BMI, MUAC — Mid-Upper Arm Circumference) to assess nutritional status",
+        "o": [
+          "Measuring physical body dimensions (weight, height, BMI, MUAC — Mid-Upper Arm Circumference) to assess nutritional status",
+          "Blood sugar lab test",
+          "X-ray scan",
+          "Diet recall interview"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "minor": [
+      {
+        "q": "What does 'ICDS' (launched 1975, Anganwadi centers) stand for in Indian Public Health Nutrition?",
+        "a": "Integrated Child Development Services",
+        "o": [
+          "Integrated Child Development Services",
+          "Indian Council of Dietary Science",
+          "International Calorie Data System",
+          "Institute of Clinical Dietetics"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'POSHAN Abhiyaan' (National Nutrition Mission, 2018) aimed at?",
+        "a": "Reducing stunting, undernutrition, anaemia, and low birth weight among children, adolescent girls, and pregnant/lactating women in India",
+        "o": [
+          "Reducing stunting, undernutrition, anaemia, and low birth weight among children, adolescent girls, and pregnant/lactating women in India",
+          "Promoting fast food",
+          "Exporting wheat",
+          "Building gyms"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'MUAC Tape' used for in community nutrition surveys?",
+        "a": "Quickly screening acute malnutrition in children (6–59 months) by measuring Mid-Upper Arm Circumference",
+        "o": [
+          "Quickly screening acute malnutrition in children (6–59 months) by measuring Mid-Upper Arm Circumference",
+          "Measuring height",
+          "Measuring waist",
+          "Measuring blood pressure"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Bland Diet' prescribed for?",
+        "a": "Patients with peptic ulcers, gastritis, or digestive tract inflammation (soft, low-fiber, non-spicy, easily digestible foods)",
+        "o": [
+          "Patients with peptic ulcers, gastritis, or digestive tract inflammation (soft, low-fiber, non-spicy, easily digestible foods)",
+          "Athletes",
+          "High-altitude climbers",
+          "Bodybuilders"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Oral Rehydration Solution (ORS)' used to treat?",
+        "a": "Dehydration and electrolyte loss caused by acute diarrhoea",
+        "o": [
+          "Dehydration and electrolyte loss caused by acute diarrhoea",
+          "Hypertension",
+          "Diabetes",
+          "Rickets"
+        ],
+        "diff": "easy"
+      }
+    ],
+    "mdc": [
+      {
+        "q": "What is 'Double Burden of Malnutrition' in modern India?",
+        "a": "The simultaneous coexistence of undernutrition/anaemia alongside rising overweight, obesity, and diet-related non-communicable diseases",
+        "o": [
+          "The simultaneous coexistence of undernutrition/anaemia alongside rising overweight, obesity, and diet-related non-communicable diseases",
+          "Eating twice a day",
+          "Two different vitamins",
+          "High food prices"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ultra-Processed Food (UPF)' (e.g., chips, sugary sodas, instant noodles)?",
+        "a": "Industrially formulated foods high in refined sugar, salt, unhealthy fats, and additives with very low nutritional value",
+        "o": [
+          "Industrially formulated foods high in refined sugar, salt, unhealthy fats, and additives with very low nutritional value",
+          "Fresh fruits and dal",
+          "Home-cooked rice",
+          "Boiled eggs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Antioxidant' (found in berries, green tea, turmeric, colorful vegetables)?",
+        "a": "Compounds (like Vitamin C, E, polyphenols) that neutralize harmful free radicals and reduce oxidative cell damage",
+        "o": [
+          "Compounds (like Vitamin C, E, polyphenols) that neutralize harmful free radicals and reduce oxidative cell damage",
+          "A chemical preservative",
+          "A type of sugar",
+          "A saturated fat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'World Food Day' (founding of FAO)?",
+        "a": "16 October",
+        "o": [
+          "16 October",
+          "7 April",
+          "5 June",
+          "1 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Eat Right India' movement launched by FSSAI?",
+        "a": "A nationwide campaign promoting safe, healthy, and sustainable eating habits ('Sahi Bhojan, Behtar Jeevan')",
+        "o": [
+          "A nationwide campaign promoting safe, healthy, and sustainable eating habits ('Sahi Bhojan, Behtar Jeevan')",
+          "A restaurant chain",
+          "A cooking reality show",
+          "A food delivery app"
+        ],
+        "diff": "easy"
+      }
+    ]
+  }
+}
