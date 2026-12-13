@@ -166,6 +166,61 @@
           "Football officially"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who composed the music for India's National Anthem 'Jana Gana Mana' (written by Rabindranath Tagore)?",
+        "a": "Rabindranath Tagore",
+        "o": [
+          "Rabindranath Tagore",
+          "Kazi Nazrul Islam",
+          "A. R. Rahman",
+          "Bankim Chandra Chattopadhyay"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year was 'Jana Gana Mana' adopted by the Constituent Assembly as the National Anthem of India?",
+        "a": "1950 (24 January)",
+        "o": [
+          "1950 (24 January)",
+          "1947",
+          "1949",
+          "1952"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who wrote the famous patriotic song 'Sare Jahan Se Achha'?",
+        "a": "Muhammad Iqbal",
+        "o": [
+          "Muhammad Iqbal",
+          "Rabindranath Tagore",
+          "Bankim Chandra Chattopadhyay",
+          "Kazi Nazrul Islam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the largest state in India by population (Census 2011)?",
+        "a": "Uttar Pradesh",
+        "o": [
+          "Uttar Pradesh",
+          "Maharashtra",
+          "Bihar",
+          "West Bengal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the least populous state in India (Census 2011)?",
+        "a": "Sikkim",
+        "o": [
+          "Sikkim",
+          "Goa",
+          "Arunachal Pradesh",
+          "Tripura"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Quartz"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which gas is essential for human respiration and combustion?",
+        "a": "Oxygen ($O_2$)",
+        "o": [
+          "Oxygen ($O_2$)",
+          "Nitrogen",
+          "Carbon Dioxide",
+          "Argon"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which instrument is used to measure body temperature?",
+        "a": "Thermometer",
+        "o": [
+          "Thermometer",
+          "Barometer",
+          "Stethoscope",
+          "Odometer"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many days are in a Leap Year?",
+        "a": "366 days",
+        "o": [
+          "366 days",
+          "365 days",
+          "364 days",
+          "360 days"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which direction does the Sun rise from?",
+        "a": "East",
+        "o": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many hours are in one full day?",
+        "a": "24 hours",
+        "o": [
+          "24 hours",
+          "12 hours",
+          "36 hours",
+          "48 hours"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -497,6 +607,61 @@
           "Goa",
           "Sikkim",
           "Tripura",
+          "Mizoram"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the longest river in India by length (~2,525 km)?",
+        "a": "Ganga",
+        "o": [
+          "Ganga",
+          "Godavari",
+          "Yamuna",
+          "Narmada"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which is the deepest ocean in the world?",
+        "a": "Pacific Ocean (Mariana Trench)",
+        "o": [
+          "Pacific Ocean (Mariana Trench)",
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Southern Ocean"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which continent is completely covered by ice and has no permanent human residents?",
+        "a": "Antarctica",
+        "o": [
+          "Antarctica",
+          "Australia",
+          "Europe",
+          "South America"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is known as 'God's Own Country'?",
+        "a": "Kerala",
+        "o": [
+          "Kerala",
+          "Goa",
+          "Himachal Pradesh",
+          "Uttarakhand"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian state is known as the 'Land of Rising Sun' in India (easternmost state)?",
+        "a": "Arunachal Pradesh",
+        "o": [
+          "Arunachal Pradesh",
+          "Assam",
+          "Nagaland",
           "Mizoram"
         ],
         "diff": "easy"
@@ -669,6 +834,61 @@
           "Justice B. V. Nagarathna"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Who was the first Indian to win an individual Olympic Silver Medal (Shooting, London 2012)?",
+        "a": "Vijay Kumar (Sushil Kumar won Bronze in 2008 and Silver in 2012)",
+        "o": [
+          "Vijay Kumar (Sushil Kumar won Bronze in 2008 and Silver in 2012)",
+          "Abhinav Bindra",
+          "Neeraj Chopra",
+          "Leander Paes"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who was the first Indian woman to win an Olympic Silver Medal (Badminton, Rio 2016)?",
+        "a": "P. V. Sindhu",
+        "o": [
+          "P. V. Sindhu",
+          "Saina Nehwal",
+          "Mary Kom",
+          "Sakshi Malik"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian woman wrestler to win an Olympic Medal (Bronze, Rio 2016)?",
+        "a": "Sakshi Malik",
+        "o": [
+          "Sakshi Malik",
+          "Vinesh Phogat",
+          "Babita Phogat",
+          "Geeta Phogat"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Who was the first Indian to win an Oscar Award (Best Costume Design for 'Gandhi', 1983)?",
+        "a": "Bhanu Athaiya",
+        "o": [
+          "Bhanu Athaiya",
+          "Satyajit Ray",
+          "A. R. Rahman",
+          "Resul Pookutty"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Indian musician won two Academy Awards (Oscars) in 2009 for 'Slumdog Millionaire'?",
+        "a": "A. R. Rahman",
+        "o": [
+          "A. R. Rahman",
+          "R. D. Burman",
+          "Ravi Shankar",
+          "Zakir Hussain"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Peso"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is the capital of China?",
+        "a": "Beijing",
+        "o": [
+          "Beijing",
+          "Shanghai",
+          "Hong Kong",
+          "Shenzhen"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Russia?",
+        "a": "Moscow",
+        "o": [
+          "Moscow",
+          "Saint Petersburg",
+          "Kazan",
+          "Sochi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Germany?",
+        "a": "Berlin",
+        "o": [
+          "Berlin",
+          "Munich",
+          "Frankfurt",
+          "Hamburg"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "a": "Rome",
+        "o": [
+          "Rome",
+          "Milan",
+          "Venice",
+          "Florence"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the currency of South Korea?",
+        "a": "South Korean Won",
+        "o": [
+          "South Korean Won",
+          "Yen",
+          "Yuan",
+          "Baht"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Howrah",
           "Nadia",
           "Murshidabad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Qutb Minar' located?",
+        "a": "New Delhi",
+        "o": [
+          "New Delhi",
+          "Agra",
+          "Jaipur",
+          "Hyderabad"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Sanchi Stupa' located?",
+        "a": "Madhya Pradesh",
+        "o": [
+          "Madhya Pradesh",
+          "Bihar",
+          "Uttar Pradesh",
+          "Odisha"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Ajanta and Ellora Caves' located?",
+        "a": "Maharashtra",
+        "o": [
+          "Maharashtra",
+          "Rajasthan",
+          "Gujarat",
+          "Karnataka"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where is the 'Mysore Palace' located?",
+        "a": "Karnataka",
+        "o": [
+          "Karnataka",
+          "Tamil Nadu",
+          "Kerala",
+          "Telangana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which city is known as the 'Cultural Capital of West Bengal' / 'City of Palaces'?",
+        "a": "Kolkata",
+        "o": [
+          "Kolkata",
+          "Siliguri",
+          "Asansol",
+          "Kharagpur"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "INSAT-1A"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'ISRO's' 'Mangalyaan' (MOM) stand for?",
+        "a": "Mars Orbiter Mission",
+        "o": [
+          "Mars Orbiter Mission",
+          "Moon Orbit Module",
+          "Meteor Analysis Mission",
+          "Magnetic Ocean Monitor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian scientist is famous for his statistical work in quantum mechanics ('Bose-Einstein Statistics' and 'Bosons')?",
+        "a": "Satyendra Nath Bose",
+        "o": [
+          "Satyendra Nath Bose",
+          "C. V. Raman",
+          "Meghnad Saha",
+          "Subrahmanyan Chandrasekhar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian astrophysicist won the Nobel Prize in Physics (1983) for the 'Chandrasekhar Limit' on white dwarf stars?",
+        "a": "Subrahmanyan Chandrasekhar",
+        "o": [
+          "Subrahmanyan Chandrasekhar",
+          "Homi Bhabha",
+          "Vikram Sarabhai",
+          "Meghnad Saha"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who formulated the 'Saha Ionization Equation' in astrophysics?",
+        "a": "Meghnad Saha",
+        "o": [
+          "Meghnad Saha",
+          "S. N. Bose",
+          "J. C. Bose",
+          "P. C. Ray"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Who is known as the 'Father of Indian Chemistry' (founder of Bengal Chemicals & Pharmaceuticals)?",
+        "a": "Acharya Prafulla Chandra Ray",
+        "o": [
+          "Acharya Prafulla Chandra Ray",
+          "C. V. Raman",
+          "Homi Bhabha",
+          "A. P. J. Abdul Kalam"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Trial-only apps"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What does 'CPU' stand for?",
+        "a": "Central Processing Unit",
+        "o": [
+          "Central Processing Unit",
+          "Computer Power Unit",
+          "Core Program Utility",
+          "Central Printer Unit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What does 'OS' stand for in computing (e.g., Android, Windows, Linux, iOS)?",
+        "a": "Operating System",
+        "o": [
+          "Operating System",
+          "Open Software",
+          "Optical Sensor",
+          "Output Service"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cloud Storage' (e.g., Google Drive)?",
+        "a": "Storing and accessing data and files over the internet on remote servers rather than only on local device storage",
+        "o": [
+          "Storing and accessing data and files over the internet on remote servers rather than only on local device storage",
+          "Storing data inside rain clouds",
+          "A paper notebook",
+          "A USB cable"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bluetooth' used for?",
+        "a": "Short-range wireless data transfer between nearby devices (like earphones, speakers, smartwatches)",
+        "o": [
+          "Short-range wireless data transfer between nearby devices (like earphones, speakers, smartwatches)",
+          "Long-distance satellite TV",
+          "Broadband fiber internet",
+          "Printing money"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'IP Address' on a computer network?",
+        "a": "A unique numerical/alphanumeric label assigned to a device connected to a network using the Internet Protocol",
+        "o": [
+          "A unique numerical/alphanumeric label assigned to a device connected to a network using the Internet Protocol",
+          "A password",
+          "A screen resolution",
+          "A battery percentage"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Bharatanatyam",
           "Kathak",
           "Odissi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in Andhra Pradesh?",
+        "a": "Kuchipudi",
+        "o": [
+          "Kuchipudi",
+          "Bharatanatyam",
+          "Kathak",
+          "Odissi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in Manipur?",
+        "a": "Manipuri",
+        "o": [
+          "Manipuri",
+          "Kathakali",
+          "Kuchipudi",
+          "Mohiniyattam"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which classical dance form originated in Assam (introduced by Srimanta Sankardev)?",
+        "a": "Sattriya",
+        "o": [
+          "Sattriya",
+          "Bihu",
+          "Chhau",
+          "Kathak"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "On which date is 'Constitution Day' (Samvidhan Divas) celebrated in India?",
+        "a": "26 November",
+        "o": [
+          "26 November",
+          "15 August",
+          "26 January",
+          "2 October"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "On which date is 'National Youth Day' celebrated in India (birth anniversary of Swami Vivekananda)?",
+        "a": "12 January",
+        "o": [
+          "12 January",
+          "12 August",
+          "5 September",
+          "14 November"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "LIC"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Deflation' in Economics?",
+        "a": "A general decrease in the overall price level of goods and services over time (often linked to weak demand)",
+        "o": [
+          "A general decrease in the overall price level of goods and services over time (often linked to weak demand)",
+          "Rapid price rise",
+          "High tax collection",
+          "Currency printing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What does 'ATM' stand for in banking?",
+        "a": "Automated Teller Machine",
+        "o": [
+          "Automated Teller Machine",
+          "Any Time Money",
+          "Auto Transfer Module",
+          "Account Transaction Machine"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Diversification' in investing?",
+        "a": "Spreading investments across different assets/sectors/instruments to reduce overall risk",
+        "o": [
+          "Spreading investments across different assets/sectors/instruments to reduce overall risk",
+          "Putting all money in one risky stock",
+          "Never saving",
+          "Borrowing blindly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Credit Score' (like CIBIL score in India)?",
+        "a": "A numerical summary (typically 300–900) reflecting creditworthiness and repayment history on loans/credit",
+        "o": [
+          "A numerical summary (typically 300–900) reflecting creditworthiness and repayment history on loans/credit",
+          "Exam percentage",
+          "Bank account balance",
+          "Aadhaar number"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Insurance' primarily designed to provide?",
+        "a": "Financial protection/risk transfer against unexpected losses (health, life, property, vehicle) in exchange for a premium",
+        "o": [
+          "Financial protection/risk transfer against unexpected losses (health, life, property, vehicle) in exchange for a premium",
+          "Guaranteed high stock profit",
+          "Free shopping",
+          "Tax evasion"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1840,6 +2390,61 @@
           "Private Online Savings Bank",
           "Public Overseas State Bank",
           "Primary Official Security Bureau"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Two-Factor Authentication (2FA)' best practice for important accounts?",
+        "a": "Enable authenticator app or SMS/email OTP in addition to a strong, unique password",
+        "o": [
+          "Enable authenticator app or SMS/email OTP in addition to a strong, unique password",
+          "Use '123456' everywhere",
+          "Share OTP with callers",
+          "Turn off security alerts"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Social Engineering' in cyber scams?",
+        "a": "Manipulating people psychologically (urgency, fear, fake authority/bank/store calls) to trick them into giving away sensitive info or money",
+        "o": [
+          "Manipulating people psychologically (urgency, fear, fake authority/bank/store calls) to trick them into giving away sensitive info or money",
+          "Building bridges",
+          "Software coding",
+          "Hardware assembly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'UMANG' app in India?",
+        "a": "Unified Mobile Application for New-age Governance — single app for multiple central and state citizen services",
+        "o": [
+          "Unified Mobile Application for New-age Governance — single app for multiple central and state citizen services",
+          "A video game",
+          "A music player",
+          "A photo editor"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'DigiLocker' legally recognized as under the IT Act in India?",
+        "a": "Digital documents issued via DigiLocker are deemed at par with original physical documents",
+        "o": [
+          "Digital documents issued via DigiLocker are deemed at par with original physical documents",
+          "Unofficial rough copies",
+          "Expired tickets",
+          "Fake IDs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Backup' of important files/data?",
+        "a": "Keeping a secondary copy of important files/data so nothing is permanently lost if a device is damaged or lost",
+        "o": [
+          "Keeping a secondary copy of important files/data so nothing is permanently lost if a device is damaged or lost",
+          "Deleting old files",
+          "Renaming folders",
+          "Changing wallpaper"
         ],
         "diff": "easy"
       }
@@ -2009,6 +2614,61 @@
           "10 December"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Decision Making' in life skills?",
+        "a": "Evaluating options, weighing pros and cons and consequences carefully, and choosing a well-reasoned course of action",
+        "o": [
+          "Evaluating options, weighing pros and cons and consequences carefully, and choosing a well-reasoned course of action",
+          "Impulsive guessing",
+          "Ignoring consequences",
+          "Blaming others"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stress Management'?",
+        "a": "Healthy techniques (exercise, proper sleep, planning, talking to trusted people, mindfulness) to cope with pressure effectively",
+        "o": [
+          "Healthy techniques (exercise, proper sleep, planning, talking to trusted people, mindfulness) to cope with pressure effectively",
+          "Ignoring all stress until burnout",
+          "Skipping sleep",
+          "Isolation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Growth Mindset' in everyday learning?",
+        "a": "Viewing challenges and mistakes as opportunities to learn and improve rather than proof of fixed inability",
+        "o": [
+          "Viewing challenges and mistakes as opportunities to learn and improve rather than proof of fixed inability",
+          "Giving up easily",
+          "Fearing new topics",
+          "Comparing unhealthily"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which day is celebrated globally as 'World Teachers' Day' (UNESCO)?",
+        "a": "5 October (5 September is National Teachers' Day in India)",
+        "o": [
+          "5 October (5 September is National Teachers' Day in India)",
+          "5 September",
+          "11 November",
+          "21 June"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which day is observed globally as 'International Day of Persons with Disabilities'?",
+        "a": "3 December",
+        "o": [
+          "3 December",
+          "10 December",
+          "8 March",
+          "1 May"
+        ],
+        "diff": "medium"
       }
     ]
   }

@@ -166,6 +166,61 @@
           "Silverfish"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Choanocyte' (Collar Cell) in Sponges (Porifera)?",
+        "a": "Flagellated cells lining the spongocoel/canals that create water currents and capture food particles",
+        "o": [
+          "Flagellated cells lining the spongocoel/canals that create water currents and capture food particles",
+          "Stinging cells",
+          "Excretory cells",
+          "Muscle cells"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Spicule' or 'Spongin' in Porifera?",
+        "a": "Skeletal supporting elements of sponges",
+        "o": [
+          "Skeletal supporting elements of sponges",
+          "Locomotory legs",
+          "Respiratory gills",
+          "Digestive enzymes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which parasitic flatworm (Platyhelminthes) is commonly known as the 'Pork Tapeworm'?",
+        "a": "Taenia solium",
+        "o": [
+          "Taenia solium",
+          "Fasciola hepatica (Liver fluke)",
+          "Planaria",
+          "Ascaris"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Trochophore Larva' characteristic of?",
+        "a": "Many marine Annelids (like Nereis) and Molluscs",
+        "o": [
+          "Many marine Annelids (like Nereis) and Molluscs",
+          "Insects",
+          "Frogs",
+          "Birds"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which class of Arthropoda includes Spiders, Scorpions, Ticks, and Mites (having 4 pairs of walking legs and no antennae)?",
+        "a": "Arachnida",
+        "o": [
+          "Arachnida",
+          "Insecta",
+          "Crustacea",
+          "Diplopoda"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "An outer shell"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which protozoan causes 'Giardiasis' (traveller's diarrhoea)?",
+        "a": "Giardia intestinalis (Giardia lamblia)",
+        "o": [
+          "Giardia intestinalis (Giardia lamblia)",
+          "Plasmodium",
+          "Leishmania",
+          "Balantidium"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Autotomy' (self-amputation of tail) famously seen in?",
+        "a": "Many Lizards (e.g., wall lizard / garden lizard) as an escape defense from predators",
+        "o": [
+          "Many Lizards (e.g., wall lizard / garden lizard) as an escape defense from predators",
+          "Earthworms",
+          "Jellyfish",
+          "Starfish only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mollusc is known as the 'Devilfish' and has eight arms with suckers and ink sac (no external shell)?",
+        "a": "Octopus",
+        "o": [
+          "Octopus",
+          "Pila",
+          "Unio",
+          "Dentalium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Malpighian Tubule' function in insects?",
+        "a": "Removing nitrogenous waste (mostly as uric acid — uricotelism) from haemolymph into the hindgut",
+        "o": [
+          "Removing nitrogenous waste (mostly as uric acid — uricotelism) from haemolymph into the hindgut",
+          "Pumping blood",
+          "Vision",
+          "Hearing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Ecdysis' (Moulting) in Arthropods?",
+        "a": "Periodic shedding of the rigid chitinous exoskeleton to allow body growth",
+        "o": [
+          "Periodic shedding of the rigid chitinous exoskeleton to allow body growth",
+          "Laying eggs",
+          "Hibernation",
+          "Respiration"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Sponges",
           "Mollusc shells only",
           "Seaweed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which silkworm species produces 'Tussar Silk' / 'Muga Silk' in India?",
+        "a": "Antheraea mylitta (Tussar) and Antheraea assamensis (Muga in Assam)",
+        "o": [
+          "Antheraea mylitta (Tussar) and Antheraea assamensis (Muga in Assam)",
+          "Bombyx mori only",
+          "Apis mellifera",
+          "Kerria lacca"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which vector mosquito transmits 'Malaria'?",
+        "a": "Female Anopheles mosquito",
+        "o": [
+          "Female Anopheles mosquito",
+          "Male Anopheles",
+          "Aedes mosquito",
+          "Housefly"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vermicomposting' earthworm 'Eisenia fetida' commonly called?",
+        "a": "Red Wiggler",
+        "o": [
+          "Red Wiggler",
+          "Tapeworm",
+          "Hookworm",
+          "Ringworm"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which bird is the smallest bird in the world?",
+        "a": "Bee Hummingbird",
+        "o": [
+          "Bee Hummingbird",
+          "Sparrow",
+          "Kingfisher",
+          "Sunbird"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Camouflage' (Cryptic coloration, e.g., Chameleon, Leaf insect)?",
+        "a": "Blending into the surroundings to avoid predators or ambush prey",
+        "o": [
+          "Blending into the surroundings to avoid predators or ambush prey",
+          "Flying at night",
+          "Building nests",
+          "Migrating"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Open circulation"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Operculum' in Bony Fishes?",
+        "a": "A bony gill cover protecting the gills on each side of the head (absent in most sharks/cartilaginous fishes)",
+        "o": [
+          "A bony gill cover protecting the gills on each side of the head (absent in most sharks/cartilaginous fishes)",
+          "The tail fin",
+          "The swim bladder",
+          "A tooth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aestivation' vs 'Hibernation' in Amphibians (like Frogs)?",
+        "a": "Frogs undergo both winter dormancy (hibernation) and hot/dry summer dormancy (aestivation) in burrows/mud",
+        "o": [
+          "Frogs undergo both winter dormancy (hibernation) and hot/dry summer dormancy (aestivation) in burrows/mud",
+          "Only flying",
+          "Only swimming",
+          "Changing color"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which group of vertebrates is known as 'Amniotes' (having an amniotic egg/membrane system)?",
+        "a": "Reptiles, Birds, and Mammals",
+        "o": [
+          "Reptiles, Birds, and Mammals",
+          "Fishes and Amphibians",
+          "Only Mammals",
+          "Only Birds"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Preen Gland' (Uropygial gland) at the base of a bird's tail used for?",
+        "a": "Secreting oil that the bird spreads over its feathers with its beak for waterproofing and conditioning",
+        "o": [
+          "Secreting oil that the bird spreads over its feathers with its beak for waterproofing and conditioning",
+          "Digestion",
+          "Flight steering",
+          "Hearing"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mammal is the only mammal capable of true flight?",
+        "a": "Bat",
+        "o": [
+          "Bat",
+          "Flying lemur",
+          "Sugar glider",
+          "Squirrel"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -834,6 +1054,61 @@
           "A single small stomach",
           "No stomach",
           "Gizzard only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Placoid Scale' found on the skin of cartilaginous fishes (Sharks)?",
+        "a": "Tiny tooth-like scales structurally similar to vertebrate teeth",
+        "o": [
+          "Tiny tooth-like scales structurally similar to vertebrate teeth",
+          "Large overlapping bony plates",
+          "Feathers",
+          "Hair"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Diaphragm' in Mammals?",
+        "a": "A dome-shaped muscular partition separating the thoracic (chest) and abdominal cavities, key to breathing",
+        "o": [
+          "A dome-shaped muscular partition separating the thoracic (chest) and abdominal cavities, key to breathing",
+          "A heart valve",
+          "A kidney tube",
+          "A brain lobe"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which marine mammal is known as the 'Sea Cow' (herbivorous marine mammal protected in Gulf of Mannar)?",
+        "a": "Dugong (Dugong dugon)",
+        "o": [
+          "Dugong (Dugong dugon)",
+          "Shark",
+          "Seal",
+          "Penguin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Endothermic' (Warm-blooded) thermoregulation?",
+        "a": "Maintaining a relatively constant internal body temperature metabolically regardless of ambient temperature (Birds and Mammals)",
+        "o": [
+          "Maintaining a relatively constant internal body temperature metabolically regardless of ambient temperature (Birds and Mammals)",
+          "Body temperature matching air/water",
+          "Hibernating in winter",
+          "Having cold blood"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian National Park is famous as the last wild home of the 'Asiatic Lion'?",
+        "a": "Gir National Park (Gujarat)",
+        "o": [
+          "Gir National Park (Gujarat)",
+          "Kaziranga",
+          "Sundarbans",
+          "Bandipur"
         ],
         "diff": "easy"
       }
@@ -1003,6 +1278,61 @@
           "Dehradun"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Ornithology'?",
+        "a": "The scientific branch of Zoology dedicated to the study of birds",
+        "o": [
+          "The scientific branch of Zoology dedicated to the study of birds",
+          "Study of insects",
+          "Study of reptiles",
+          "Study of fishes"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ichthyology'?",
+        "a": "The scientific branch of Zoology dedicated to the study of fishes",
+        "o": [
+          "The scientific branch of Zoology dedicated to the study of fishes",
+          "Study of birds",
+          "Study of mammals",
+          "Study of amphibians"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Herpetology'?",
+        "a": "The scientific branch of Zoology dedicated to the study of amphibians and reptiles",
+        "o": [
+          "The scientific branch of Zoology dedicated to the study of amphibians and reptiles",
+          "Study of insects",
+          "Study of worms",
+          "Study of sponges"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Entomology'?",
+        "a": "The scientific branch of Zoology dedicated to the study of insects",
+        "o": [
+          "The scientific branch of Zoology dedicated to the study of insects",
+          "Study of birds",
+          "Study of fish",
+          "Study of shells"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian wildlife conservation project was launched in 2023 to protect big cats globally (launched by India)?",
+        "a": "International Big Cat Alliance (IBCA)",
+        "o": [
+          "International Big Cat Alliance (IBCA)",
+          "Project Tiger 1973",
+          "Project Elephant 1992",
+          "Operation Flood"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1172,6 +1502,61 @@
           "Mitosis"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Semi-Conservative DNA Replication' (proved by Meselson and Stahl, 1958)?",
+        "a": "Each new DNA double helix consists of one original parental strand and one newly synthesized complementary strand",
+        "o": [
+          "Each new DNA double helix consists of one original parental strand and one newly synthesized complementary strand",
+          "Both strands are brand new",
+          "Old DNA breaks into pieces",
+          "RNA becomes DNA"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'RNA Splicing' in Eukaryotes?",
+        "a": "Removing non-coding Introns and joining coding Exons together to form mature mRNA",
+        "o": [
+          "Removing non-coding Introns and joining coding Exons together to form mature mRNA",
+          "Copying DNA",
+          "Making ribosomes",
+          "Cell wall formation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Point Mutation' (e.g., substitution of a single nucleotide base)?",
+        "a": "A change in a single base pair in the DNA sequence",
+        "o": [
+          "A change in a single base pair in the DNA sequence",
+          "Loss of an entire chromosome",
+          "Crossing over",
+          "Cell division"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Karyotype'?",
+        "a": "The complete arranged chromosomal profile (number, size, shape) of an individual's cells",
+        "o": [
+          "The complete arranged chromosomal profile (number, size, shape) of an individual's cells",
+          "Blood sugar chart",
+          "DNA sequence of one gene",
+          "Protein structure"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which cell organelle contains oxidative enzymes like Catalase (breaking down toxic hydrogen peroxide $H_2O_2$ into water and $O_2$)?",
+        "a": "Peroxisome",
+        "o": [
+          "Peroxisome",
+          "Lysosome",
+          "Ribosome",
+          "Golgi"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Lysosome"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Pleiotropic' vs 'Polygenic'?",
+        "a": "Pleiotropy is 1 gene affecting multiple traits; Polygenic inheritance is multiple genes affecting 1 trait",
+        "o": [
+          "Pleiotropy is 1 gene affecting multiple traits; Polygenic inheritance is multiple genes affecting 1 trait",
+          "Both are identical",
+          "Polygenic is 1 gene",
+          "Pleiotropy is in viruses only"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Amniocentesis'?",
+        "a": "A prenatal medical procedure sampling amniotic fluid around the fetus to check chromosomal/genetic conditions (misuse for sex determination is banned in India under PCPNDT Act)",
+        "o": [
+          "A prenatal medical procedure sampling amniotic fluid around the fetus to check chromosomal/genetic conditions (misuse for sex determination is banned in India under PCPNDT Act)",
+          "A blood test in adults",
+          "An eye checkup",
+          "A vaccine"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'SNP' (Single Nucleotide Polymorphism) in Genomics?",
+        "a": "A variation at a single nucleotide position in DNA occurring commonly across a population",
+        "o": [
+          "A variation at a single nucleotide position in DNA occurring commonly across a population",
+          "A type of RNA",
+          "A protein enzyme",
+          "A hormone"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Mitochondrial DNA (mtDNA)' inheritance pattern in humans?",
+        "a": "Maternally inherited (passed almost exclusively from mother to offspring via the egg cytoplasm)",
+        "o": [
+          "Maternally inherited (passed almost exclusively from mother to offspring via the egg cytoplasm)",
+          "Paternally inherited",
+          "50% mother and 50% father",
+          "Not present in humans"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Centrosome' (containing Centrioles in animal cells) involved in?",
+        "a": "Organizing microtubules and forming the spindle apparatus during animal cell division",
+        "o": [
+          "Organizing microtubules and forming the spindle apparatus during animal cell division",
+          "Photosynthesis",
+          "ATP synthesis",
+          "Protein digestion"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "A financial bank",
           "A DNA vault",
           "A pharmacy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vaccination' based on?",
+        "a": "Training the adaptive immune system using a weakened/inactivated pathogen, subunit, or genetic code so it builds memory cells without causing severe disease",
+        "o": [
+          "Training the adaptive immune system using a weakened/inactivated pathogen, subunit, or genetic code so it builds memory cells without causing severe disease",
+          "Curing a broken bone",
+          "Replacing blood",
+          "Lowering blood pressure"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Stem Cell Therapy' promising for?",
+        "a": "Regenerating or repairing damaged tissues and organs in certain blood disorders, injuries, or degenerative conditions",
+        "o": [
+          "Regenerating or repairing damaged tissues and organs in certain blood disorders, injuries, or degenerative conditions",
+          "Cosmetic hair dye",
+          "Dental cleaning",
+          "Vaccination"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which blood group has NO A or B antigens on RBCs, but has both anti-A and anti-B antibodies in plasma?",
+        "a": "Blood Group O",
+        "o": [
+          "Blood Group O",
+          "Blood Group AB",
+          "Blood Group A",
+          "Blood Group B"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which blood group has BOTH A and B antigens on RBCs, and NO anti-A or anti-B antibodies in plasma?",
+        "a": "Blood Group AB",
+        "o": [
+          "Blood Group AB",
+          "Blood Group O",
+          "Blood Group A",
+          "Blood Group B"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Genetic Counseling'?",
+        "a": "Providing families and individuals information and support regarding genetic conditions, inheritance risks, and testing options",
+        "o": [
+          "Providing families and individuals information and support regarding genetic conditions, inheritance risks, and testing options",
+          "Legal divorce advice",
+          "Financial loans",
+          "Career coaching"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Nerve conduction"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "Which part of the human brain is the largest part, responsible for conscious thought, memory, language, and voluntary action?",
+        "a": "Cerebrum (Cerebral Cortex)",
+        "o": [
+          "Cerebrum (Cerebral Cortex)",
+          "Cerebellum",
+          "Medulla Oblongata",
+          "Pons"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Myelin Sheath' around many axons in the nervous system used for?",
+        "a": "Insulating nerve fibers and speeding up nerve impulse conduction via saltatory conduction",
+        "o": [
+          "Insulating nerve fibers and speeding up nerve impulse conduction via saltatory conduction",
+          "Storing fat only",
+          "Producing red blood cells",
+          "Digesting food"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which hormone secreted by the Pancreas (alpha cells) RAISES blood glucose levels by breaking down liver glycogen?",
+        "a": "Glucagon",
+        "o": [
+          "Glucagon",
+          "Insulin",
+          "Thyroxine",
+          "Melatonin"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which hormone secreted by the Adrenal Cortex regulates water and sodium balance in the body?",
+        "a": "Aldosterone (a mineralocorticoid)",
+        "o": [
+          "Aldosterone (a mineralocorticoid)",
+          "Insulin",
+          "Melatonin",
+          "Oxytocin"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Adaptive Radiation' (e.g., Darwin's Finches in Galapagos Islands)?",
+        "a": "Evolution of diverse species from a single ancestral species to occupy different ecological niches",
+        "o": [
+          "Evolution of diverse species from a single ancestral species to occupy different ecological niches",
+          "Mass extinction",
+          "Cloning",
+          "Hibernation"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Artificial implants"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which blood vessel carries oxygenated blood from the lungs to the left atrium of the heart?",
+        "a": "Pulmonary Vein",
+        "o": [
+          "Pulmonary Vein",
+          "Pulmonary Artery",
+          "Vena Cava",
+          "Renal Vein"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which blood vessel carries deoxygenated blood from the right ventricle of the heart to the lungs?",
+        "a": "Pulmonary Artery",
+        "o": [
+          "Pulmonary Artery",
+          "Aorta",
+          "Pulmonary Vein",
+          "Carotid Artery"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Villi' in the human small intestine?",
+        "a": "Finger-like projections that vastly increase surface area for absorption of digested nutrients",
+        "o": [
+          "Finger-like projections that vastly increase surface area for absorption of digested nutrients",
+          "Acid-secreting cells",
+          "Heart valves",
+          "Lung air sacs"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Alveoli' in the human lungs?",
+        "a": "Tiny balloon-like air sacs where gas exchange ($O_2$ and $CO_2$) occurs with pulmonary capillaries",
+        "o": [
+          "Tiny balloon-like air sacs where gas exchange ($O_2$ and $CO_2$) occurs with pulmonary capillaries",
+          "Sound box",
+          "Windpipe",
+          "Diaphragm"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Chain' vs 'Food Web'?",
+        "a": "A Food Chain is a single linear energy path; a Food Web is a complex interconnected network of multiple food chains in an ecosystem",
+        "o": [
+          "A Food Chain is a single linear energy path; a Food Web is a complex interconnected network of multiple food chains in an ecosystem",
+          "Both are identical",
+          "Food web has only plants",
+          "Food chain has no animals"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "5 June",
           "22 April",
           "16 September"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'CT Scan' (Computed Tomography) in medical imaging?",
+        "a": "Combining multiple X-ray measurements taken from different angles using computer processing to create cross-sectional images of the body",
+        "o": [
+          "Combining multiple X-ray measurements taken from different angles using computer processing to create cross-sectional images of the body",
+          "A blood sugar strip",
+          "An ultrasound gel only",
+          "An ECG trace"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'First Aid' for a minor burn?",
+        "a": "Cool the burn under cool running water for 10–20 minutes, cover loosely with a clean non-stick cloth, and avoid putting butter/ice directly on it",
+        "o": [
+          "Cool the burn under cool running water for 10–20 minutes, cover loosely with a clean non-stick cloth, and avoid putting butter/ice directly on it",
+          "Apply hot oil",
+          "Pop blisters immediately",
+          "Wrap tightly with dirty cloth"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vector-Borne Disease'?",
+        "a": "An illness transmitted to humans by vectors like mosquitoes, ticks, or sandflies (e.g., Malaria, Dengue, Kala-azar)",
+        "o": [
+          "An illness transmitted to humans by vectors like mosquitoes, ticks, or sandflies (e.g., Malaria, Dengue, Kala-azar)",
+          "Genetic disease from parents",
+          "Vitamin deficiency",
+          "Injury"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Red List' (IUCN) category 'Extinct (EX)' vs 'Critically Endangered (CR)'?",
+        "a": "'Extinct' means no known individuals remain alive anywhere; 'Critically Endangered' means facing an extremely high risk of extinction in the wild",
+        "o": [
+          "'Extinct' means no known individuals remain alive anywhere; 'Critically Endangered' means facing an extremely high risk of extinction in the wild",
+          "Both mean safe species",
+          "CR means already extinct",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biosphere Reserve' under UNESCO's MAB programme?",
+        "a": "Protected areas promoting sustainable balance between conserving biodiversity and supporting local human communities",
+        "o": [
+          "Protected areas promoting sustainable balance between conserving biodiversity and supporting local human communities",
+          "A military base",
+          "A nuclear plant",
+          "A private resort"
         ],
         "diff": "easy"
       }

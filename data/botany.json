@@ -166,6 +166,61 @@
           "Mosses from Ferns"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which group of algae is known as 'Golden-Brown Algae' or 'Yellow-Green Algae' (Xanthophyceae)?",
+        "a": "Xanthophyceae (Yellow-Green Algae)",
+        "o": [
+          "Xanthophyceae (Yellow-Green Algae)",
+          "Rhodophyceae",
+          "Phaeophyceae",
+          "Chlorophyceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Fucoxanthin', the brown carotenoid pigment dominant in Brown Algae?",
+        "a": "Gives brown color to Phaeophyceae and masks chlorophyll",
+        "o": [
+          "Gives brown color to Phaeophyceae and masks chlorophyll",
+          "Makes leaves red",
+          "Fixes nitrogen in roots",
+          "Synthesizes starch"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which fungal disease causes 'White Rust' (White Blister) of mustard and crucifers?",
+        "a": "Albugo candida (Cystopus candidus)",
+        "o": [
+          "Albugo candida (Cystopus candidus)",
+          "Puccinia graminis",
+          "Ustilago tritici",
+          "Fusarium oxysporum"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Karyogamy' vs 'Plasmogamy' in fungal sexual reproduction?",
+        "a": "Plasmogamy is fusion of protoplasm/cells; Karyogamy is fusion of nuclei",
+        "o": [
+          "Plasmogamy is fusion of protoplasm/cells; Karyogamy is fusion of nuclei",
+          "Karyogamy happens first",
+          "Plasmogamy is spore dispersal",
+          "Both are identical"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In fungi like Ascomycetes and Basidiomycetes, what is the 'Dikaryophase' ($n + n$)?",
+        "a": "An intervening stage where two compatible nuclei coexist in a cell before fusing into a diploid nucleus",
+        "o": [
+          "An intervening stage where two compatible nuclei coexist in a cell before fusing into a diploid nucleus",
+          "Haploid spore stage",
+          "Diploid zygote",
+          "Asexual budding"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Rapid coral growth"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Endospore' formation in bacteria like Bacillus and Clostridium?",
+        "a": "A tough, dormant survival structure formed inside the bacterium under harsh environmental conditions",
+        "o": [
+          "A tough, dormant survival structure formed inside the bacterium under harsh environmental conditions",
+          "A sexual flower",
+          "A viral coat",
+          "A photosynthetic pigment"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which bacterium is a free-living aerobic nitrogen fixer in soil?",
+        "a": "Azotobacter (and Beijerinckia)",
+        "o": [
+          "Azotobacter (and Beijerinckia)",
+          "Lactobacillus",
+          "Streptococcus",
+          "Salmonella"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which fungus is used to produce 'Cyclosporin A' (an immunosuppressant drug used in organ transplants)?",
+        "a": "Tolypocladium inflatum",
+        "o": [
+          "Tolypocladium inflatum",
+          "Penicillium notatum",
+          "Rhizopus",
+          "Agaricus"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which fungus is used to produce 'Statins' (blood-cholesterol lowering agents)?",
+        "a": "Monascus purpureus",
+        "o": [
+          "Monascus purpureus",
+          "Aspergillus niger",
+          "Saccharomyces",
+          "Claviceps"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Crustose', 'Foliose', and 'Fruticose' the classification of?",
+        "a": "Growth forms of Lichens (crust-like, leaf-like, shrubby/branched)",
+        "o": [
+          "Growth forms of Lichens (crust-like, leaf-like, shrubby/branched)",
+          "Types of roots",
+          "Types of flowers",
+          "Types of bacteria"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -500,6 +610,61 @@
           "Spraying herbicides"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Azolla-Anabaena' association widely used for in paddy fields?",
+        "a": "Biological nitrogen fixation to boost rice yield naturally",
+        "o": [
+          "Biological nitrogen fixation to boost rice yield naturally",
+          "Killing weeds",
+          "Ripening mangoes",
+          "Making paper"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which edible fungus is commonly called 'Paddy Straw Mushroom'?",
+        "a": "Volvariella volvacea",
+        "o": [
+          "Volvariella volvacea",
+          "Amanita muscaria",
+          "Puccinia",
+          "Mucor"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Antibiotic' (as a general concept)?",
+        "a": "A substance produced by a microorganism (like fungi or bacteria) that kills or inhibits the growth of other harmful bacteria",
+        "o": [
+          "A substance produced by a microorganism (like fungi or bacteria) that kills or inhibits the growth of other harmful bacteria",
+          "A painkiller tablet",
+          "A vitamin supplement",
+          "A sugar syrup"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Bio-composting' helpful for in farming?",
+        "a": "Recycling organic waste into rich manure while reducing chemical fertilizer cost and soil pollution",
+        "o": [
+          "Recycling organic waste into rich manure while reducing chemical fertilizer cost and soil pollution",
+          "Increasing soil salinity",
+          "Killing earthworms",
+          "Depleting groundwater"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Ergot' (associated with Claviceps purpurea on rye/cereals)?",
+        "a": "A fungal sclerotium/disease that can contaminate grain and produce toxic alkaloids",
+        "o": [
+          "A fungal sclerotium/disease that can contaminate grain and produce toxic alkaloids",
+          "A type of moss",
+          "A green alga",
+          "A legume pod"
+        ],
+        "diff": "hard"
       }
     ]
   },
@@ -669,6 +834,61 @@
           "A spore coat"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Bryophyte group is known as 'True Mosses' (e.g., Funaria, Polytrichum)?",
+        "a": "Bryopsida (Musci)",
+        "o": [
+          "Bryopsida (Musci)",
+          "Hepaticopsida",
+          "Anthocerotopsida",
+          "Psilopsida"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Protonema' in Mosses like Funaria?",
+        "a": "A juvenile, branched, filamentous (or leafy) haploid stage formed upon spore germination",
+        "o": [
+          "A juvenile, branched, filamentous (or leafy) haploid stage formed upon spore germination",
+          "The mature capsule",
+          "The root hair",
+          "The xylem vessel"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which Pteridophyte is famous as an 'Aquatic Fern' forming floating mats in ponds?",
+        "a": "Salvinia (and Azolla / Marsilea)",
+        "o": [
+          "Salvinia (and Azolla / Marsilea)",
+          "Pteris",
+          "Dryopteris",
+          "Selaginella"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In Gymnosperms, what is 'Pollination' carried out by?",
+        "a": "Primarily Wind (Anemophily)",
+        "o": [
+          "Primarily Wind (Anemophily)",
+          "Insects mostly",
+          "Water currents",
+          "Birds"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Gymnosperm is known as the 'Chile Pine' or 'Monkey Puzzle Tree'?",
+        "a": "Araucaria araucana",
+        "o": [
+          "Araucaria araucana",
+          "Cycas",
+          "Ephedra",
+          "Gnetum"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "A pollen tube"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Tracheid' vs 'Vessel' in Xylem?",
+        "a": "Both conduct water, but Vessels are perforated tube-like cells characteristic of Angiosperms (mostly absent in Gymnosperms and Pteridophytes)",
+        "o": [
+          "Both conduct water, but Vessels are perforated tube-like cells characteristic of Angiosperms (mostly absent in Gymnosperms and Pteridophytes)",
+          "Vessels are in fungi",
+          "Tracheids carry food",
+          "Both are only in roots"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sieve Tube Element' accompanied by in Angiosperm Phloem?",
+        "a": "Companion Cell (which helps control metabolic functions of the enucleate sieve tube)",
+        "o": [
+          "Companion Cell (which helps control metabolic functions of the enucleate sieve tube)",
+          "Tracheid",
+          "Guard cell",
+          "Root cap"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Periderm' in secondary growth of woody stems?",
+        "a": "Protective outer tissue replacing epidermis, composed of Phellogen (cork cambium), Phellem (cork), and Phelloderm (secondary cortex)",
+        "o": [
+          "Protective outer tissue replacing epidermis, composed of Phellogen (cork cambium), Phellem (cork), and Phelloderm (secondary cortex)",
+          "Inner pith",
+          "Primary xylem",
+          "Stomata"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Dicot Stem' vascular bundle arrangement typically like?",
+        "a": "Arranged in a ring ('eustele'), open (with cambium), and conjoint/collateral",
+        "o": [
+          "Arranged in a ring ('eustele'), open (with cambium), and conjoint/collateral",
+          "Scattered in ground tissue",
+          "Single central strand only",
+          "No vascular bundles"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Monocot Stem' vascular bundle arrangement typically like?",
+        "a": "Numerous and scattered throughout the ground tissue, closed (no cambium), with bundle sheath",
+        "o": [
+          "Numerous and scattered throughout the ground tissue, closed (no cambium), with bundle sheath",
+          "In a neat single ring",
+          "With vascular cambium",
+          "Only in the pith"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Xylem",
           "Pith",
           "Cortex"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which plant gives 'Cedarwood Oil' / 'Deodar' timber in the Himalayas?",
+        "a": "Cedrus deodara",
+        "o": [
+          "Cedrus deodara",
+          "Riccia",
+          "Spirogyra",
+          "Volvox"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Timber' from Sal tree (Shorea robusta, common in Bankura/Purulia/Midnapore/North Bengal)?",
+        "a": "Hard, durable construction and railway sleeper wood from family Dipterocarpaceae",
+        "o": [
+          "Hard, durable construction and railway sleeper wood from family Dipterocarpaceae",
+          "A soft aquatic moss",
+          "A medicinal herb",
+          "A fruit"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cork Cambium' (Phellogen) function?",
+        "a": "Produces cork (phellem) outward and secondary cortex (phelloderm) inward",
+        "o": [
+          "Produces cork (phellem) outward and secondary cortex (phelloderm) inward",
+          "Produces pollen",
+          "Fixes nitrogen",
+          "Absorbs sunlight"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the protective cap at the tip of a growing root called?",
+        "a": "Root Cap (Calyptra)",
+        "o": [
+          "Root Cap (Calyptra)",
+          "Bud scale",
+          "Stigma",
+          "Sepal"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which ground tissue makes up the bulk of soft plant organs like pith, cortex, and mesophyll, storing food and water?",
+        "a": "Parenchyma",
+        "o": [
+          "Parenchyma",
+          "Sclerenchyma fibers",
+          "Vessel elements",
+          "Cuticle"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Seed weight"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Basionym' in Botanical Nomenclature?",
+        "a": "The original validly published name/epithet from which a new name or new combination is derived",
+        "o": [
+          "The original validly published name/epithet from which a new name or new combination is derived",
+          "A synonym to be ignored",
+          "A fossil name",
+          "A family name"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which plant family is characterized by 'Syngenesious' stamens (anthers fused into a tube around the style, filaments free) and ray/disc florets?",
+        "a": "Asteraceae (Sunflower family)",
+        "o": [
+          "Asteraceae (Sunflower family)",
+          "Fabaceae",
+          "Poaceae",
+          "Solanaceae"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which plant family is characterized by 'Epipetalous' stamens (stamens attached to petals) and oblique ovary with swollen placenta (e.g., Potato, Brinjal, Datura)?",
+        "a": "Solanaceae",
+        "o": [
+          "Solanaceae",
+          "Poaceae",
+          "Malvaceae",
+          "Arecaceae"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In Poaceae (Grass family), what is the characteristic fruit type (grain where seed coat and fruit wall are fused)?",
+        "a": "Caryopsis",
+        "o": [
+          "Caryopsis",
+          "Drupe",
+          "Berry",
+          "Capsule"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Embryo Sac' in an Angiosperm ovule (Polygonum type, 7-celled, 8-nucleate)?",
+        "a": "The mature female gametophyte containing the egg apparatus, polar nuclei/central cell, and antipodals",
+        "o": [
+          "The mature female gametophyte containing the egg apparatus, polar nuclei/central cell, and antipodals",
+          "The pollen grain",
+          "The fruit wall",
+          "The sepal"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Seed dispersal"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Self-Incompatibility' (Outbreeding device in plants)?",
+        "a": "A genetic mechanism preventing self-pollination or self-fertilization even when pollen lands on the stigma of the same flower",
+        "o": [
+          "A genetic mechanism preventing self-pollination or self-fertilization even when pollen lands on the stigma of the same flower",
+          "Insect attraction",
+          "Fruit ripening",
+          "Leaf fall"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Double Fertilization' discovered by?",
+        "a": "Sergei Nawaschin (1898)",
+        "o": [
+          "Sergei Nawaschin (1898)",
+          "Gregor Mendel",
+          "Charles Darwin",
+          "Robert Hooke"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Endospermic (Albuminous) Seed' vs 'Non-Endospermic (Exalbuminous) Seed'?",
+        "a": "Endospermic retains endosperm at maturity (e.g., Castor, Maize, Wheat); Non-endospermic uses endosperm during embryo development and stores food in cotyledons (e.g., Pea, Bean, Groundnut)",
+        "o": [
+          "Endospermic retains endosperm at maturity (e.g., Castor, Maize, Wheat); Non-endospermic uses endosperm during embryo development and stores food in cotyledons (e.g., Pea, Bean, Groundnut)",
+          "Both have no cotyledons",
+          "Endospermic has no seed coat",
+          "There is no difference"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Aestivation' in a flower bud?",
+        "a": "The mode of arrangement of sepals or petals in a floral bud relative to other members of the same whorl (valvate, twisted, imbricate, vexillary)",
+        "o": [
+          "The mode of arrangement of sepals or petals in a floral bud relative to other members of the same whorl (valvate, twisted, imbricate, vexillary)",
+          "Root growth",
+          "Leaf venation",
+          "Seed dormancy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Placentation' in an ovary?",
+        "a": "The arrangement of ovules within the ovary cavity (marginal, axile, parietal, basal, free-central)",
+        "o": [
+          "The arrangement of ovules within the ovary cavity (marginal, axile, parietal, basal, free-central)",
+          "Pollen shape",
+          "Petal color",
+          "Stem branching"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "Shorea robusta (Sal)",
           "Dalbergia sissoo",
           "Mangifera indica"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Maize' (Corn)?",
+        "a": "Zea mays",
+        "o": [
+          "Zea mays",
+          "Oryza sativa",
+          "Triticum aestivum",
+          "Sorghum bicolor"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the botanical name of 'Cotton'?",
+        "a": "Gossypium hirsutum / arboreum",
+        "o": [
+          "Gossypium hirsutum / arboreum",
+          "Corchorus",
+          "Musa",
+          "Mangifera"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which medicinal plant ('Queen of Herbs' / 'Kalmegh', used for liver & fever) is botanically named?",
+        "a": "Andrographis paniculata",
+        "o": [
+          "Andrographis paniculata",
+          "Rose",
+          "Sunflower",
+          "Cactus"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant is the source of 'Opium' and 'Morphine' (medicinal analgesic)?",
+        "a": "Papaver somniferum (Opium Poppy)",
+        "o": [
+          "Papaver somniferum (Opium Poppy)",
+          "Camellia sinensis",
+          "Coffea arabica",
+          "Theobroma cacao"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which plant yields 'Cocoa' (used for chocolate)?",
+        "a": "Theobroma cacao",
+        "o": [
+          "Theobroma cacao",
+          "Coffea arabica",
+          "Camellia sinensis",
+          "Mentha piperita"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Evaporation from leaves"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Z-Scheme' (Non-Cyclic Photophosphorylation) in photosynthesis?",
+        "a": "Electron flow through Photosystem II and Photosystem I generating BOTH ATP and NADPH while splitting water and releasing $O_2$",
+        "o": [
+          "Electron flow through Photosystem II and Photosystem I generating BOTH ATP and NADPH while splitting water and releasing $O_2$",
+          "Making glucose without light",
+          "Respiration in roots",
+          "Protein breakdown"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In the Electron Transport Chain (ETC) of cellular respiration, what is the final electron acceptor in aerobic respiration?",
+        "a": "Oxygen ($O_2$, forming water $H_2O$)",
+        "o": [
+          "Oxygen ($O_2$, forming water $H_2O$)",
+          "Carbon dioxide",
+          "Nitrogen",
+          "Glucose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many net ATP molecules are produced directly by substrate-level phosphorylation during Glycolysis of one glucose molecule?",
+        "a": "2 ATP (gross 4 ATP produced, 2 ATP consumed)",
+        "o": [
+          "2 ATP (gross 4 ATP produced, 2 ATP consumed)",
+          "38 ATP",
+          "10 ATP",
+          "1 ATP"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Codominance' (e.g., Human ABO blood group allele $I^A$ and $I^B$, or roan coat in cattle)?",
+        "a": "Both alleles in a heterozygote are expressed independently and equally in the phenotype",
+        "o": [
+          "Both alleles in a heterozygote are expressed independently and equally in the phenotype",
+          "One allele completely hides the other",
+          "Blending into a third intermediate color",
+          "Mutation"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Pleiotropy' in Genetics?",
+        "a": "A single gene influencing multiple seemingly unrelated phenotypic traits (e.g., sickle-cell gene affecting haemoglobin, RBC shape, and malaria resistance)",
+        "o": [
+          "A single gene influencing multiple seemingly unrelated phenotypic traits (e.g., sickle-cell gene affecting haemoglobin, RBC shape, and malaria resistance)",
+          "Many genes controlling one trait (polygenic)",
+          "Crossing over",
+          "Linkage"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Self-pollination"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Polygenic Inheritance' (e.g., human skin color, height, kernel color in wheat)?",
+        "a": "Multiple genes (additive alleles) each contributing a small effect to a continuous quantitative trait",
+        "o": [
+          "Multiple genes (additive alleles) each contributing a small effect to a continuous quantitative trait",
+          "Controlled by a single gene",
+          "Sex-linked only",
+          "Asexual reproduction"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Imbibition'?",
+        "a": "Absorption of water by hydrophilic colloidal substances (like dry seeds, wood, or clay), causing swelling (e.g., dry seeds swelling in water)",
+        "o": [
+          "Absorption of water by hydrophilic colloidal substances (like dry seeds, wood, or clay), causing swelling (e.g., dry seeds swelling in water)",
+          "Active ion pumping",
+          "Photosynthesis",
+          "Transpiration"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Water Potential ($\\Psi_w$)' of pure water at standard temperature and pressure?",
+        "a": "Zero (0) — the maximum possible water potential; adding solutes makes it negative",
+        "o": [
+          "Zero (0) — the maximum possible water potential; adding solutes makes it negative",
+          "+100",
+          "-100",
+          "50"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which mineral is the central atom of the Chlorophyll molecule?",
+        "a": "Magnesium (Mg)",
+        "o": [
+          "Magnesium (Mg)",
+          "Iron (Fe)",
+          "Calcium (Ca)",
+          "Copper (Cu)"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mineral is essential for photolysis (splitting) of water during the light reaction of photosynthesis?",
+        "a": "Manganese (Mn) and Chloride ($Cl^-$) (with Calcium)",
+        "o": [
+          "Manganese (Mn) and Chloride ($Cl^-$) (with Calcium)",
+          "Sodium",
+          "Potassium",
+          "Zinc"
+        ],
+        "diff": "hard"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Cactus",
           "Rose",
           "Sunflower"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'GM Crop' (Genetically Modified Crop)?",
+        "a": "A crop plant whose DNA has been altered using genetic engineering to introduce desired traits like pest resistance or stress tolerance",
+        "o": [
+          "A crop plant whose DNA has been altered using genetic engineering to introduce desired traits like pest resistance or stress tolerance",
+          "A wild forest weed",
+          "A non-living crystal",
+          "A synthetic chemical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Biofortification'?",
+        "a": "Breeding crops to naturally increase their micronutrient content (e.g., iron-rich pearl millet, zinc-rich rice/wheat)",
+        "o": [
+          "Breeding crops to naturally increase their micronutrient content (e.g., iron-rich pearl millet, zinc-rich rice/wheat)",
+          "Spraying vitamin powder after harvest",
+          "Deep frying",
+          "Adding artificial dye"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Vermicompost' made with?",
+        "a": "Earthworms breaking down organic waste into nutrient-rich manure",
+        "o": [
+          "Earthworms breaking down organic waste into nutrient-rich manure",
+          "Chemical salts",
+          "Plastic granules",
+          "Diesel"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which botanist is known as the 'Father of Indian Plant Embryology'?",
+        "a": "Panchanan Maheshwari",
+        "o": [
+          "Panchanan Maheshwari",
+          "Birbal Sahni",
+          "J. C. Bose",
+          "M. S. Swaminathan"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sacred Grove' (Devrai / Oran) in Indian plant conservation?",
+        "a": "Patches of forest protected traditionally by local communities due to religious/cultural beliefs, preserving rare native plants",
+        "o": [
+          "Patches of forest protected traditionally by local communities due to religious/cultural beliefs, preserving rare native plants",
+          "A commercial timber farm",
+          "A golf course",
+          "A theme park"
         ],
         "diff": "easy"
       }

@@ -166,6 +166,61 @@
           "Rome, Italy"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In which year were the first 'Winter Olympic Games' held (Chamonix, France)?",
+        "a": "1924",
+        "o": [
+          "1924",
+          "1896",
+          "1936",
+          "1948"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is the 'Olympic Creed' (originally stated by Bishop Ethelbert Talbot, popularized by Coubertin)?",
+        "a": "The most important thing in the Olympic Games is not to win but to take part...",
+        "o": [
+          "The most important thing in the Olympic Games is not to win but to take part...",
+          "Win at any cost",
+          "Faster than light",
+          "Gold is everything"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "In which year did the Indian Men's Hockey Team win its most recent Olympic medal (Bronze, Tokyo 2020 and Bronze, Paris 2024)?",
+        "a": "Won Bronze in both Tokyo 2020 and Paris 2024",
+        "o": [
+          "Won Bronze in both Tokyo 2020 and Paris 2024",
+          "1980 only",
+          "1964 only",
+          "Never after 1972"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the 'Commonwealth Games'?",
+        "a": "An international multi-sport event held every four years among athletes from Commonwealth nations (mostly former British Empire territories)",
+        "o": [
+          "An international multi-sport event held every four years among athletes from Commonwealth nations (mostly former British Empire territories)",
+          "Only Asian countries",
+          "Only European countries",
+          "Only winter sports"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Where were the 2022 Commonwealth Games held?",
+        "a": "Birmingham, England",
+        "o": [
+          "Birmingham, England",
+          "Gold Coast, Australia",
+          "New Delhi, India",
+          "Glasgow, Scotland"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Neeraj Chopra"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Who is known as the 'Wizard of Hockey' (Hockey Legend of India)?",
+        "a": "Major Dhyan Chand",
+        "o": [
+          "Major Dhyan Chand",
+          "Balbir Singh Sr.",
+          "Leslie Claudius",
+          "Udham Singh"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian athlete is known as the 'Payyoli Express' / 'Queen of Indian Track and Field'?",
+        "a": "P. T. Usha",
+        "o": [
+          "P. T. Usha",
+          "Hima Das",
+          "Dutee Chand",
+          "Anju Bobby George"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian boxer won an Olympic Bronze Medal (London 2012) and is a 6-time World Champion?",
+        "a": "Mary Kom",
+        "o": [
+          "Mary Kom",
+          "Lovlina Borgohain",
+          "Nikhat Zareen",
+          "Sarita Devi"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dhyan Chand Award' (instituted 2002) given for in India?",
+        "a": "Lifetime achievement in sports and development of sports",
+        "o": [
+          "Lifetime achievement in sports and development of sports",
+          "Best cricket batsman",
+          "Youngest junior player",
+          "Best stadium"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'FIT India School Week' / 'School Health & Wellness Programme' aimed at?",
+        "a": "Building lifelong healthy habits, fitness, and mental well-being among school students",
+        "o": [
+          "Building lifelong healthy habits, fitness, and mental well-being among school students",
+          "Only inter-school football",
+          "Exam grading",
+          "Homework checking"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -498,6 +608,61 @@
           "Static is best before sprinting",
           "Dynamic is done while sleeping",
           "Both are identical"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Speed' in Skill-Related Fitness?",
+        "a": "The ability to move the body or a body part rapidly from one point to another",
+        "o": [
+          "The ability to move the body or a body part rapidly from one point to another",
+          "Lifting maximum weight",
+          "Holding a stretch",
+          "Balancing on one foot"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Power' in Sports Fitness?",
+        "a": "The ability to exert maximum muscular force as quickly as possible (Strength × Speed, e.g., vertical jump, shot put)",
+        "o": [
+          "The ability to exert maximum muscular force as quickly as possible (Strength × Speed, e.g., vertical jump, shot put)",
+          "Slow walking",
+          "Long-distance sleeping",
+          "Static flexibility"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Balance' (Static and Dynamic)?",
+        "a": "The ability to maintain the body's center of gravity over its base of support while still or moving",
+        "o": [
+          "The ability to maintain the body's center of gravity over its base of support while still or moving",
+          "Muscle size",
+          "Heart rate",
+          "Body temperature"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'BMI' range generally considered 'Normal / Healthy Weight' for adults in standard international classification?",
+        "a": "18.5 to 24.9 kg/m²",
+        "o": [
+          "18.5 to 24.9 kg/m²",
+          "Below 15.0",
+          "30.0 to 35.0",
+          "Above 40.0"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Sleep' essential for athletic recovery and performance?",
+        "a": "Supports muscle repair, growth hormone release, memory consolidation, reaction speed, and injury prevention",
+        "o": [
+          "Supports muscle repair, growth hormone release, memory consolidation, reaction speed, and injury prevention",
+          "Wastes energy",
+          "Increases lactic acid",
+          "Reduces immunity"
         ],
         "diff": "easy"
       }
@@ -669,6 +834,61 @@
           "Oxygen in blood"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which is the smallest bone in the human body (located in the middle ear)?",
+        "a": "Stapes (Stirrup)",
+        "o": [
+          "Stapes (Stirrup)",
+          "Femur",
+          "Patella",
+          "Clavicle"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which bone is commonly known as the 'Collarbone'?",
+        "a": "Clavicle",
+        "o": [
+          "Clavicle",
+          "Scapula",
+          "Ulna",
+          "Fibula"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which bone is commonly known as the 'Kneecap'?",
+        "a": "Patella",
+        "o": [
+          "Patella",
+          "Tibia",
+          "Fibula",
+          "Radius"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Aerobic Capacity' primarily dependent on?",
+        "a": "Oxygen delivery to muscles (cardiac output, haemoglobin) and oxygen utilization by muscles (mitochondria, capillaries)",
+        "o": [
+          "Oxygen delivery to muscles (cardiac output, haemoglobin) and oxygen utilization by muscles (mitochondria, capillaries)",
+          "Bone length only",
+          "Hair color",
+          "Finger size"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Anaerobic Threshold' (Lactate Threshold)?",
+        "a": "The exercise intensity above which lactate starts accumulating in the blood faster than the body can clear it",
+        "o": [
+          "The exercise intensity above which lactate starts accumulating in the blood faster than the body can clear it",
+          "Resting heart rate",
+          "Maximum height",
+          "Body weight"
+        ],
+        "diff": "hard"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "Neither moves"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which joint is the 'Knee Joint' primarily classified as?",
+        "a": "Hinge Joint (modified hinge allowing slight rotation when flexed)",
+        "o": [
+          "Hinge Joint (modified hinge allowing slight rotation when flexed)",
+          "Ball and Socket Joint",
+          "Pivot Joint",
+          "Saddle Joint"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Cartilage' in joints?",
+        "a": "Smooth, resilient connective tissue covering bone ends to reduce friction and absorb shock",
+        "o": [
+          "Smooth, resilient connective tissue covering bone ends to reduce friction and absorb shock",
+          "Hard bone marrow",
+          "A muscle",
+          "A nerve"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Synovial Fluid' inside a synovial joint?",
+        "a": "Lubricating fluid that reduces friction, nourishes articular cartilage, and cushions joint movement",
+        "o": [
+          "Lubricating fluid that reduces friction, nourishes articular cartilage, and cushions joint movement",
+          "Digestive juice",
+          "Sweat",
+          "Blood plasma only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Flexion' vs 'Extension' at a joint?",
+        "a": "Flexion decreases the angle between two bones (bending elbow); Extension increases the angle (straightening arm)",
+        "o": [
+          "Flexion decreases the angle between two bones (bending elbow); Extension increases the angle (straightening arm)",
+          "Both mean bending",
+          "Extension means twisting",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Abduction' vs 'Adduction'?",
+        "a": "Abduction moves a limb AWAY from the body's midline; Adduction brings a limb TOWARD/ACROSS the midline",
+        "o": [
+          "Abduction moves a limb AWAY from the body's midline; Adduction brings a limb TOWARD/ACROSS the midline",
+          "Both mean moving up",
+          "Adduction means moving away",
+          "There is no difference"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Healing broken bones",
           "Replacing warm-up",
           "Weight loss"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Laceration' in sports injuries?",
+        "a": "A jagged or irregular cut/tear in the skin and underlying soft tissue caused by a sharp or rough object",
+        "o": [
+          "A jagged or irregular cut/tear in the skin and underlying soft tissue caused by a sharp or rough object",
+          "A sprained ankle",
+          "A muscle cramp",
+          "A bone bruise"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Incision'?",
+        "a": "A clean, smooth cut made by a sharp edge (like a blade or broken glass)",
+        "o": [
+          "A clean, smooth cut made by a sharp edge (like a blade or broken glass)",
+          "A blunt bruise",
+          "A twisted ligament",
+          "A dislocation"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Why should you NEVER move a person suspected of a 'Neck or Spinal Injury' carelessly unless in immediate danger?",
+        "a": "Improper movement can worsen spinal cord damage and cause permanent paralysis",
+        "o": [
+          "Improper movement can worsen spinal cord damage and cause permanent paralysis",
+          "It makes them tired",
+          "It increases pulse",
+          "It heals faster"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hydration Strategy' during hot-weather sports?",
+        "a": "Drink fluids before, during (small regular sips), and after exercise — plain water for short sessions, electrolyte/carb drinks for prolonged intense activity (>60 min)",
+        "o": [
+          "Drink fluids before, during (small regular sips), and after exercise — plain water for short sessions, electrolyte/carb drinks for prolonged intense activity (>60 min)",
+          "Drink nothing until finished",
+          "Drink 5 liters all at once",
+          "Drink only caffeinated soda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Heat Exhaustion'?",
+        "a": "A heat-related illness marked by heavy sweating, weakness, dizziness, nausea, and headache — requires cooling and rehydration promptly before it progresses to Heat Stroke",
+        "o": [
+          "A heat-related illness marked by heavy sweating, weakness, dizziness, nausea, and headache — requires cooling and rehydration promptly before it progresses to Heat Stroke",
+          "Low body temperature",
+          "Frostbite",
+          "Broken rib"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Skipping rest days"
         ],
         "diff": "hard"
+      },
+      {
+        "q": "What is 'Center of Mass / Gravity' shift when a high jumper uses the 'Fosbury Flop' technique?",
+        "a": "The jumper's body arches over the bar while the center of gravity passes beneath the bar, allowing greater bar clearance for the same jump height",
+        "o": [
+          "The jumper's body arches over the bar while the center of gravity passes beneath the bar, allowing greater bar clearance for the same jump height",
+          "Jumping with straight legs",
+          "Running backward",
+          "Using a pole"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Force' ($F = ma$) in sports?",
+        "a": "A push or pull that changes (or tends to change) a body's state of rest, motion, speed, or direction",
+        "o": [
+          "A push or pull that changes (or tends to change) a body's state of rest, motion, speed, or direction",
+          "Body mass only",
+          "Distance covered",
+          "Heart rate"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'HIIT' (High-Intensity Interval Training)?",
+        "a": "Short bursts of near-maximal effort alternated with brief active/passive recovery periods, improving both aerobic and anaerobic fitness efficiently",
+        "o": [
+          "Short bursts of near-maximal effort alternated with brief active/passive recovery periods, improving both aerobic and anaerobic fitness efficiently",
+          "Slow walking",
+          "Long stretching",
+          "Sleeping"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Flexibility Training: PNF Stretching' (Proprioceptive Neuromuscular Facilitation)?",
+        "a": "Advanced stretching combining contraction and relaxation (hold-relax) of muscles to achieve significant gains in range of motion",
+        "o": [
+          "Advanced stretching combining contraction and relaxation (hold-relax) of muscles to achieve significant gains in range of motion",
+          "Jumping rope",
+          "Sprinting",
+          "Cycling"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Adaptation' in Sports Training?",
+        "a": "Long-term structural and functional changes in the body (stronger heart, denser bones, better enzyme activity) in response to regular training",
+        "o": [
+          "Long-term structural and functional changes in the body (stronger heart, denser bones, better enzyme activity) in response to regular training",
+          "Short-term sweat",
+          "Match result",
+          "Team uniform"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Running uphill"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Rotation' in body movement?",
+        "a": "Turning or revolving a body segment around its longitudinal axis (e.g., turning head 'no', twisting torso)",
+        "o": [
+          "Turning or revolving a body segment around its longitudinal axis (e.g., turning head 'no', twisting torso)",
+          "Bending forward",
+          "Moving sideways",
+          "Jumping up"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Circumduction' (e.g., making big arm circles at the shoulder)?",
+        "a": "A circular movement combining flexion, extension, abduction, and adduction so the limb traces a cone shape",
+        "o": [
+          "A circular movement combining flexion, extension, abduction, and adduction so the limb traces a cone shape",
+          "Straightening a finger",
+          "Shrugging shoulders",
+          "Blinking"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Taper' before a major championship?",
+        "a": "Gradually reducing training volume while maintaining some intensity in the final 1–2 weeks so athletes arrive fresh, recovered, and at peak performance",
+        "o": [
+          "Gradually reducing training volume while maintaining some intensity in the final 1–2 weeks so athletes arrive fresh, recovered, and at peak performance",
+          "Training harder with zero sleep",
+          "Quitting sports forever",
+          "Gaining excess weight"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Individualization Principle' in Sports Training?",
+        "a": "Tailoring training programs to each athlete's unique age, fitness level, genetics, recovery capacity, and sport role",
+        "o": [
+          "Tailoring training programs to each athlete's unique age, fitness level, genetics, recovery capacity, and sport role",
+          "Giving the exact same workout to everyone",
+          "Ignoring injuries",
+          "Random drills"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Leverage' in human movement?",
+        "a": "Using bones as levers and joints as fulcrums with muscle force to move loads efficiently or gain speed/range of motion",
+        "o": [
+          "Using bones as levers and joints as fulcrums with muscle force to move loads efficiently or gain speed/range of motion",
+          "Body temperature",
+          "Lung air",
+          "Blood pressure"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1504,6 +1944,61 @@
           "21 points",
           "15 points",
           "25 points"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Self-Confidence' in Sports Psychology?",
+        "a": "An athlete's belief in their ability to perform skills successfully, especially under competitive pressure",
+        "o": [
+          "An athlete's belief in their ability to perform skills successfully, especially under competitive pressure",
+          "Arrogance toward teammates",
+          "Fear of playing",
+          "Ignoring coaches"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Team Cohesion'?",
+        "a": "The unity, trust, communication, and shared commitment among teammates working toward common goals",
+        "o": [
+          "The unity, trust, communication, and shared commitment among teammates working toward common goals",
+          "Playing selfishly",
+          "Argue with captains",
+          "Individual solo practice only"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Badminton singles match?",
+        "a": "1 (2 in doubles)",
+        "o": [
+          "1 (2 in doubles)",
+          "2",
+          "4",
+          "6"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "How many players are on the court for one team in a standard Kabaddi match on the mat?",
+        "a": "7",
+        "o": [
+          "7",
+          "5",
+          "9",
+          "11"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fair Play'?",
+        "a": "Following both the written rules and the unwritten ethical spirit of a sport with honesty and respect",
+        "o": [
+          "Following both the written rules and the unwritten ethical spirit of a sport with honesty and respect",
+          "Cheating secretly",
+          "Arguing with umpires",
+          "Time-wasting"
         ],
         "diff": "easy"
       }
@@ -1675,6 +2170,61 @@
           "Vertical jump"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "How do you calculate the number of matches in a 'Double League (Round-Robin)' tournament with $N$ teams (each team plays every other team twice)?",
+        "a": "$N(N - 1)$",
+        "o": [
+          "$N(N - 1)$",
+          "$N(N - 1) / 2$",
+          "$N - 1$",
+          "$2N$"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "In a Knock-Out Tournament, if there are 16 teams, how many total matches are played?",
+        "a": "15 ($N - 1$)",
+        "o": [
+          "15 ($N - 1$)",
+          "16",
+          "8",
+          "30"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Fixture' in Tournament Organization?",
+        "a": "The scheduled timetable/chart showing match pairings, dates, times, and venues/courts",
+        "o": [
+          "The scheduled timetable/chart showing match pairings, dates, times, and venues/courts",
+          "A broken goalpost",
+          "A referee's whistle",
+          "A trophy"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Rockport 1-Mile Walk Test' used to estimate?",
+        "a": "Cardiorespiratory fitness / estimated $VO_2$ Max (especially suitable for general adults/beginners)",
+        "o": [
+          "Cardiorespiratory fitness / estimated $VO_2$ Max (especially suitable for general adults/beginners)",
+          "Vertical jump",
+          "Grip strength",
+          "Flexibility"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Sit-Up Test' (1-minute sit-ups) commonly used to measure?",
+        "a": "Abdominal / core muscular strength and endurance",
+        "o": [
+          "Abdominal / core muscular strength and endurance",
+          "Leg flexibility",
+          "Neck rotation",
+          "Vision"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "1 meter"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Pull-Up / Flexed-Arm Hang Test' used to measure?",
+        "a": "Upper body muscular strength and endurance (arms, shoulders, back)",
+        "o": [
+          "Upper body muscular strength and endurance (arms, shoulders, back)",
+          "Ankle flexibility",
+          "Balance",
+          "Speed"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is the '30m / 50m Dash' used to measure?",
+        "a": "Linear running speed and acceleration",
+        "o": [
+          "Linear running speed and acceleration",
+          "Endurance",
+          "Flexibility",
+          "Balance"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Sports Budgeting'?",
+        "a": "Estimating and allocating financial resources (equipment, ground maintenance, travel, medical kit, tournament prizes) responsibly",
+        "o": [
+          "Estimating and allocating financial resources (equipment, ground maintenance, travel, medical kit, tournament prizes) responsibly",
+          "Counting medals",
+          "Selecting team captain",
+          "Warm-up drills"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Safety Audit' of a playground/sports facility?",
+        "a": "Checking surfaces, goalposts, nets, lighting, hydration, and first-aid availability to prevent accidents",
+        "o": [
+          "Checking surfaces, goalposts, nets, lighting, hydration, and first-aid availability to prevent accidents",
+          "Printing tickets",
+          "Hiring a DJ",
+          "Selling snacks"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Evaluation' in Physical Education?",
+        "a": "Making a value judgment about a student's or athlete's progress, readiness, or program effectiveness based on measurements and criteria",
+        "o": [
+          "Making a value judgment about a student's or athlete's progress, readiness, or program effectiveness based on measurements and criteria",
+          "Measuring height only",
+          "Blowing a whistle",
+          "Counting balls"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "Watching sports on TV at home",
           "Building gyms",
           "Sports journalism"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic pranayama involves producing a soft humming bee sound during exhalation to calm the mind?",
+        "a": "Bhramari Pranayama",
+        "o": [
+          "Bhramari Pranayama",
+          "Kapalabhati",
+          "Surya Namaskar",
+          "Shavasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic posture is known as 'Bow Pose'?",
+        "a": "Dhanurasana",
+        "o": [
+          "Dhanurasana",
+          "Tadasana",
+          "Vrikshasana",
+          "Padmasana"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which yogic posture is known as 'Plough Pose'?",
+        "a": "Halasana",
+        "o": [
+          "Halasana",
+          "Bhujangasana",
+          "Shavasana",
+          "Tadasana"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Active Lifestyle'?",
+        "a": "Incorporating regular movement — walking, cycling, sports, household activity, and stretching — throughout daily life",
+        "o": [
+          "Incorporating regular movement — walking, cycling, sports, household activity, and stretching — throughout daily life",
+          "Sitting all day",
+          "Watching screens for 10 hours",
+          "Skipping all movement"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which Indian badminton player won an Olympic Bronze Medal in London 2012 (first Indian medal in badminton)?",
+        "a": "Saina Nehwal",
+        "o": [
+          "Saina Nehwal",
+          "P. V. Sindhu",
+          "Jwala Gutta",
+          "Ashwini Ponnappa"
         ],
         "diff": "easy"
       }

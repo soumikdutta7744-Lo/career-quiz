@@ -166,6 +166,61 @@
           "Biotin"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which complex carbohydrate (polysaccharide) is the main storage form of energy in plants (potatoes, grains, tubers)?",
+        "a": "Starch (Amylose + Amylopectin)",
+        "o": [
+          "Starch (Amylose + Amylopectin)",
+          "Glycogen",
+          "Lactose",
+          "Sucrose"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What are the building blocks (monomers) of Proteins?",
+        "a": "Amino Acids (20 standard amino acids)",
+        "o": [
+          "Amino Acids (20 standard amino acids)",
+          "Monosaccharides",
+          "Fatty acids",
+          "Nucleotides"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamin is essential for synthesis of blood clotting factors (like Prothrombin) in the liver?",
+        "a": "Vitamin K",
+        "o": [
+          "Vitamin K",
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which vitamin of the B-complex is known as 'Folate' / 'Folic Acid' (Vitamin B9)?",
+        "a": "Vitamin B9",
+        "o": [
+          "Vitamin B9",
+          "Vitamin B1",
+          "Vitamin B2",
+          "Vitamin B12"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which mineral is required for synthesis of Thyroid Hormones ($T_3$ and $T_4$)?",
+        "a": "Iodine",
+        "o": [
+          "Iodine",
+          "Iron",
+          "Calcium",
+          "Zinc"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -333,6 +388,61 @@
           "Low haemoglobin"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Marasmus' in childhood Protein-Energy Malnutrition?",
+        "a": "Severe deficiency of BOTH energy (calories) and protein, leading to extreme muscle wasting and underweight without typical pitting oedema",
+        "o": [
+          "Severe deficiency of BOTH energy (calories) and protein, leading to extreme muscle wasting and underweight without typical pitting oedema",
+          "Only excess fat",
+          "High blood sugar",
+          "Vitamin C excess"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Kwashiorkor' in childhood malnutrition?",
+        "a": "Predominantly protein deficiency (often with adequate or low calories), marked by oedema (swelling), enlarged fatty liver, and hair/skin changes",
+        "o": [
+          "Predominantly protein deficiency (often with adequate or low calories), marked by oedema (swelling), enlarged fatty liver, and hair/skin changes",
+          "High iron",
+          "Excess vitamin D",
+          "Healthy growth"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mineral is a key part of bones, teeth, muscle contraction, nerve signaling, and blood clotting?",
+        "a": "Calcium",
+        "o": [
+          "Calcium",
+          "Iodine",
+          "Cobalt",
+          "Chromium"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Vitamin B1' (Thiamine) rich in?",
+        "a": "Whole grains, legumes/pulses, nuts, seeds, and unpolished/parboiled rice",
+        "o": [
+          "Whole grains, legumes/pulses, nuts, seeds, and unpolished/parboiled rice",
+          "White sugar",
+          "Refined oil",
+          "Salt"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Night Blindness' linked to in Vitamin A deficiency?",
+        "a": "Inadequate Rhodopsin (visual purple) pigment in the retina for low-light vision",
+        "o": [
+          "Inadequate Rhodopsin (visual purple) pigment in the retina for low-light vision",
+          "Damage to eardrum",
+          "Weak leg bones",
+          "Low blood pressure"
+        ],
+        "diff": "medium"
       }
     ],
     "mdc": [
@@ -500,6 +610,61 @@
           "There is no difference"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "Which Indian staple pulse is rich in protein and dietary fiber?",
+        "a": "Lentils / Dal (e.g., Masoor, Moong, Arhar/Toor, Chana)",
+        "o": [
+          "Lentils / Dal (e.g., Masoor, Moong, Arhar/Toor, Chana)",
+          "Refined sugar",
+          "Pure oil",
+          "Plain water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Balanced Meal' example in a typical Indian/Bengali diet?",
+        "a": "Rice or Roti + Dal/Pulses + Seasonal Vegetables/Shak + Curd/Milk/Egg/Fish + moderate healthy oil",
+        "o": [
+          "Rice or Roti + Dal/Pulses + Seasonal Vegetables/Shak + Curd/Milk/Egg/Fish + moderate healthy oil",
+          "Only deep-fried snacks",
+          "Only white rice and salt",
+          "Only sugary tea"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Iodized Salt' important in public health?",
+        "a": "Provides a simple, affordable daily source of iodine to prevent goitre and support brain/thyroid health",
+        "o": [
+          "Provides a simple, affordable daily source of iodine to prevent goitre and support brain/thyroid health",
+          "Adds extra calories",
+          "Cures diabetes",
+          "Replaces water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which vitamin is abundant in citrus fruits (lemon, orange), guava, amla, and bell peppers?",
+        "a": "Vitamin C",
+        "o": [
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin B12",
+          "Vitamin K"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Water's' role in human nutrition?",
+        "a": "Essential for temperature regulation (sweating), nutrient transport, digestion, waste elimination, and joint lubrication (0 kcal)",
+        "o": [
+          "Essential for temperature regulation (sweating), nutrient transport, digestion, waste elimination, and joint lubrication (0 kcal)",
+          "Provides 9 kcal/g",
+          "Is a fat-soluble vitamin",
+          "Is a protein"
+        ],
+        "diff": "easy"
       }
     ]
   },
@@ -669,6 +834,61 @@
           "Allergy"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'Total Daily Energy Expenditure (TDEE)'?",
+        "a": "Total calories burned in a day, combining BMR, Thermic Effect of Food (TEF), and Physical Activity expenditure",
+        "o": [
+          "Total calories burned in a day, combining BMR, Thermic Effect of Food (TEF), and Physical Activity expenditure",
+          "Only BMR",
+          "Only calories in breakfast",
+          "Water weight"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Limiting Amino Acid' in a protein source (e.g., Lysine in cereals; Methionine/Cysteine in pulses)?",
+        "a": "The essential amino acid present in the lowest proportion relative to body needs, limiting protein synthesis unless complemented by another food",
+        "o": [
+          "The essential amino acid present in the lowest proportion relative to body needs, limiting protein synthesis unless complemented by another food",
+          "An amino acid that causes toxicity",
+          "A non-essential fat",
+          "A sugar molecule"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "Which type of unsaturated fat is found in fatty fish (like Hilsa/Ilish, mackerel, sardines), walnuts, and flaxseeds?",
+        "a": "Omega-3 Fatty Acids (EPA and DHA / ALA)",
+        "o": [
+          "Omega-3 Fatty Acids (EPA and DHA / ALA)",
+          "Trans fats",
+          "Palmitic acid in palm oil only",
+          "Cholesterol"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Energy Density' of a food?",
+        "a": "The number of calories (kcal) per gram of food (high-fat/low-water foods like nuts/oils have high energy density; fruits/vegetables/broths have low energy density)",
+        "o": [
+          "The number of calories (kcal) per gram of food (high-fat/low-water foods like nuts/oils have high energy density; fruits/vegetables/broths have low energy density)",
+          "Weight of packaging",
+          "Vitamin count",
+          "Cooking time"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Why do pregnant women need extra Iron and Folic Acid?",
+        "a": "Increased blood volume, placenta and fetal growth, and preventing maternal anaemia and neural tube defects",
+        "o": [
+          "Increased blood volume, placenta and fetal growth, and preventing maternal anaemia and neural tube defects",
+          "To lose weight",
+          "To lower body temperature",
+          "To skip meals"
+        ],
+        "diff": "easy"
       }
     ],
     "minor": [
@@ -836,6 +1056,61 @@
           "It has no calories"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'Complementary Feeding' (Semi-solid foods like mashed banana, khichdi, dal-suji) recommended to start around?",
+        "a": "6 months of age (around 180 days)",
+        "o": [
+          "6 months of age (around 180 days)",
+          "At birth (day 1)",
+          "At 2 years",
+          "At 5 years"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Adolescent Nutrition' crucial for?",
+        "a": "Supporting rapid physical growth spurt, bone peak mass accumulation, brain development, and reproductive health",
+        "o": [
+          "Supporting rapid physical growth spurt, bone peak mass accumulation, brain development, and reproductive health",
+          "Stopping growth",
+          "Reducing immunity",
+          "Skipping breakfast"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Osteomalacia' in adults?",
+        "a": "Softening of bones due to severe Vitamin D deficiency and impaired calcium mineralization",
+        "o": [
+          "Softening of bones due to severe Vitamin D deficiency and impaired calcium mineralization",
+          "High blood sugar",
+          "Eye infection",
+          "Skin allergy"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Scurvy' symptom?",
+        "a": "Swollen, bleeding gums, delayed wound healing, fatigue, and petechiae due to Vitamin C deficiency (needed for collagen synthesis)",
+        "o": [
+          "Swollen, bleeding gums, delayed wound healing, fatigue, and petechiae due to Vitamin C deficiency (needed for collagen synthesis)",
+          "Brittle bones in kids",
+          "Night blindness",
+          "Enlarged neck gland"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dehydration' sign in infants/children?",
+        "a": "Dry mouth/tongue, crying without tears, sunken eyes, lethargy, or fewer wet diapers",
+        "o": [
+          "Dry mouth/tongue, crying without tears, sunken eyes, lethargy, or fewer wet diapers",
+          "Excessive crying with tears",
+          "High energy",
+          "Cool dry skin only"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1001,6 +1276,61 @@
           "Never eating again",
           "Eating 10 meals a day",
           "Only drinking soda"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Soaking' pulses and grains before cooking helpful for?",
+        "a": "Reduces cooking time, improves digestibility, and lowers anti-nutrients like phytic acid",
+        "o": [
+          "Reduces cooking time, improves digestibility, and lowers anti-nutrients like phytic acid",
+          "Adding calories",
+          "Making grains hard",
+          "Causing spoilage"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nutrient Density'?",
+        "a": "High amount of beneficial nutrients (vitamins, minerals, protein, fiber) relative to the calorie content of a food",
+        "o": [
+          "High amount of beneficial nutrients (vitamins, minerals, protein, fiber) relative to the calorie content of a food",
+          "High sugar and fat",
+          "Heavy metal content",
+          "Package size"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Which cooking oil is traditionally widely used in West Bengal and is rich in monounsaturated and omega-3 ALA fatty acids?",
+        "a": "Mustard Oil (Kachchi Ghani / Mustard oil)",
+        "o": [
+          "Mustard Oil (Kachchi Ghani / Mustard oil)",
+          "Refined sugar syrup",
+          "Vinegar",
+          "Soy sauce"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Whole Fruit' generally better for blood sugar and fullness than 'Fruit Juice'?",
+        "a": "Whole fruit retains intact dietary fiber, slowing sugar absorption and increasing satiety",
+        "o": [
+          "Whole fruit retains intact dietary fiber, slowing sugar absorption and increasing satiety",
+          "Juice has more fiber",
+          "Whole fruit has zero sugar",
+          "Juice has no water"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Portion Control' in healthy eating?",
+        "a": "Managing serving sizes appropriately so you enjoy diverse foods without excessive calorie surplus",
+        "o": [
+          "Managing serving sizes appropriately so you enjoy diverse foods without excessive calorie surplus",
+          "Eating until uncomfortably full",
+          "Never eating carbs",
+          "Skipping dinner every day"
         ],
         "diff": "easy"
       }
@@ -1172,6 +1502,61 @@
           "Boiling of water"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Which adulterant is commonly tested for in Milk using a drop of Tincture of Iodine (turning blue-black if present)?",
+        "a": "Starch (or flour)",
+        "o": [
+          "Starch (or flour)",
+          "Water",
+          "Fat",
+          "Lactose"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Food Spoilage'?",
+        "a": "Undesirable changes in a food's appearance, texture, odor, taste, or safety caused by microorganisms, enzymes, or chemical reactions",
+        "o": [
+          "Undesirable changes in a food's appearance, texture, odor, taste, or safety caused by microorganisms, enzymes, or chemical reactions",
+          "Cooking food properly",
+          "Washing fruits",
+          "Storing dry grains safely"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Deep Freezing' temperature typically used for long-term food preservation?",
+        "a": "-18°C (0°F) or lower",
+        "o": [
+          "-18°C (0°F) or lower",
+          "+15°C",
+          "+37°C",
+          "+60°C"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Drying / Dehydration' preservation principle?",
+        "a": "Removing moisture/water so spoilage bacteria, yeasts, and molds cannot grow",
+        "o": [
+          "Removing moisture/water so spoilage bacteria, yeasts, and molds cannot grow",
+          "Adding excess water",
+          "Heating to 200°C",
+          "Adding artificial color"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Chalk Powder' or 'Washing Soda' sometimes illegally mixed into?",
+        "a": "Adulterated food powders (like atta/spices/sugar/milk) as a harmful inorganic filler",
+        "o": [
+          "Adulterated food powders (like atta/spices/sugar/milk) as a harmful inorganic filler",
+          "Organic honey",
+          "Fresh vegetables",
+          "Pure water"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1339,6 +1724,61 @@
           "Sun drying"
         ],
         "diff": "medium"
+      },
+      {
+        "q": "What is 'E. coli' (e.g., pathogenic strains) food safety concern typically linked to?",
+        "a": "Undercooked meat, unpasteurized juice/milk, or fecal contamination of water/raw produce",
+        "o": [
+          "Undercooked meat, unpasteurized juice/milk, or fecal contamination of water/raw produce",
+          "Curd fermentation",
+          "Vitamin A synthesis",
+          "Sunlight"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Clostridium botulinum' toxin known as?",
+        "a": "Botulinum toxin (one of the most potent biological neurotoxins, associated with improperly canned/fermented low-acid foods)",
+        "o": [
+          "Botulinum toxin (one of the most potent biological neurotoxins, associated with improperly canned/fermented low-acid foods)",
+          "A probiotic",
+          "A vitamin",
+          "A sugar"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "What is 'Preservative: Sodium Benzoate' commonly used in?",
+        "a": "Acidic foods and beverages (jams, squashes, pickles, fruit juices, sauces)",
+        "o": [
+          "Acidic foods and beverages (jams, squashes, pickles, fruit juices, sauces)",
+          "Fresh raw fish",
+          "Ice cubes",
+          "Plain salt"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Vacuum Packaging' in food preservation?",
+        "a": "Removing air (oxygen) from packaging before sealing to slow oxidation and aerobic bacterial growth",
+        "o": [
+          "Removing air (oxygen) from packaging before sealing to slow oxidation and aerobic bacterial growth",
+          "Pumping extra air in",
+          "Using open cloth bags",
+          "Adding sugar"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Recall'?",
+        "a": "Removing a food batch from the market/consumers when a safety hazard (contamination, undeclared allergen, mislabeling) is discovered",
+        "o": [
+          "Removing a food batch from the market/consumers when a safety hazard (contamination, undeclared allergen, mislabeling) is discovered",
+          "Advertising a new snack",
+          "Printing a menu",
+          "Harvesting crops"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -1506,6 +1946,61 @@
           "Online delivery only"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "Why should you check 'Ingredient Lists' on packaged foods?",
+        "a": "Ingredients are listed in descending order by weight — if sugar or refined palm oil is first, the product is mostly sugar or oil",
+        "o": [
+          "Ingredients are listed in descending order by weight — if sugar or refined palm oil is first, the product is mostly sugar or oil",
+          "To see the company logo",
+          "To check delivery time",
+          "To find the phone number"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Homemade Fresh Food' advantage over frequent ultra-processed snacks?",
+        "a": "Better control over salt, sugar, oil quality, freshness, and portion size",
+        "o": [
+          "Better control over salt, sugar, oil quality, freshness, and portion size",
+          "Longer chemical shelf life",
+          "Higher artificial colors",
+          "More trans fats"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Handwashing with Soap and Water for at least 20 seconds' before handling food?",
+        "a": "One of the simplest, most effective defenses against foodborne illness and diarrhoea",
+        "o": [
+          "One of the simplest, most effective defenses against foodborne illness and diarrhoea",
+          "Optional decoration",
+          "Only needed once a month",
+          "Less effective than ignoring hygiene"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Salting / Curing' preservation (e.g., salted fish/shutki or pickles)?",
+        "a": "Draws out moisture via osmosis and creates a high-salt environment inhibiting many spoilage microbes",
+        "o": [
+          "Draws out moisture via osmosis and creates a high-salt environment inhibiting many spoilage microbes",
+          "Adding vitamins",
+          "Freezing food",
+          "Boiling"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'FSSAI's FoSTaC' programme?",
+        "a": "Food Safety Training and Certification programme for food handlers and supervisors across India",
+        "o": [
+          "Food Safety Training and Certification programme for food handlers and supervisors across India",
+          "A cooking competition",
+          "A fertilizer brand",
+          "A farm loan"
+        ],
+        "diff": "medium"
       }
     ]
   },
@@ -1675,6 +2170,61 @@
           "Lab blood test only"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "In 'Celiac Disease', which grains must be strictly avoided for life?",
+        "a": "Wheat, Barley, and Rye (gluten-containing grains — Rice, Millets, Maize, Quinoa are naturally gluten-free)",
+        "o": [
+          "Wheat, Barley, and Rye (gluten-containing grains — Rice, Millets, Maize, Quinoa are naturally gluten-free)",
+          "Rice and Maize",
+          "Potatoes and Bananas",
+          "Lentils and Eggs"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Dysphagia' in clinical nutrition?",
+        "a": "Difficulty or discomfort in swallowing foods or liquids, requiring modified food textures/consistencies",
+        "o": [
+          "Difficulty or discomfort in swallowing foods or liquids, requiring modified food textures/consistencies",
+          "High blood pressure",
+          "Strong eyesight",
+          "Fast running"
+        ],
+        "diff": "hard"
+      },
+      {
+        "q": "In 'Hyperlipidemia / Cardiovascular Disease' diet therapy, which fats should be reduced?",
+        "a": "Saturated fats and Trans fats (replaced by unsaturated fats and soluble fiber)",
+        "o": [
+          "Saturated fats and Trans fats (replaced by unsaturated fats and soluble fiber)",
+          "Omega-3 fatty acids",
+          "Dietary fiber",
+          "Vegetables"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Underweight' in adults defined as in standard BMI?",
+        "a": "BMI < 18.5 kg/m²",
+        "o": [
+          "BMI < 18.5 kg/m²",
+          "BMI 18.5–24.9",
+          "BMI 25.0–29.9",
+          "BMI > 30.0"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Nutritional Surveillance' in Public Health?",
+        "a": "Continuous collection, analysis, and interpretation of nutrition data to detect trends, early warnings, and evaluate programmes",
+        "o": [
+          "Continuous collection, analysis, and interpretation of nutrition data to detect trends, early warnings, and evaluate programmes",
+          "Inspecting restaurant kitchens only",
+          "Counting calories on a menu",
+          "Selling diet plans"
+        ],
+        "diff": "medium"
       }
     ],
     "minor": [
@@ -1842,6 +2392,61 @@
           "Checking skin"
         ],
         "diff": "easy"
+      },
+      {
+        "q": "What is 'ICDS' primary grassroots center in Indian villages?",
+        "a": "Anganwadi Centre (AWC)",
+        "o": [
+          "Anganwadi Centre (AWC)",
+          "Primary Health Centre lab",
+          "District court",
+          "Post office"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Anaemia' defined by in terms of Haemoglobin (general adult benchmarks)?",
+        "a": "Low haemoglobin concentration reducing oxygen-carrying capacity of blood (e.g., <12 g/dL in non-pregnant women, <13 g/dL in men per WHO)",
+        "o": [
+          "Low haemoglobin concentration reducing oxygen-carrying capacity of blood (e.g., <12 g/dL in non-pregnant women, <13 g/dL in men per WHO)",
+          "High blood sugar",
+          "High calcium",
+          "Fast pulse"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "Which mineral deficiency causes 'Goitre' and developmental/cognitive issues if severe in pregnancy/childhood?",
+        "a": "Iodine deficiency",
+        "o": [
+          "Iodine deficiency",
+          "Vitamin K excess",
+          "High sodium",
+          "High fiber"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Dietary Diversity Score (DDS)'?",
+        "a": "A measure of how many different food groups a person or household consumes over a reference period (higher diversity generally indicates better micronutrient adequacy)",
+        "o": [
+          "A measure of how many different food groups a person or household consumes over a reference period (higher diversity generally indicates better micronutrient adequacy)",
+          "Number of plates used",
+          "Price of food",
+          "Cooking time"
+        ],
+        "diff": "medium"
+      },
+      {
+        "q": "What is 'Food Security' (FAO definition)?",
+        "a": "When all people, at all times, have physical, social, and economic access to sufficient, safe, and nutritious food meeting dietary needs and preferences for an active and healthy life",
+        "o": [
+          "When all people, at all times, have physical, social, and economic access to sufficient, safe, and nutritious food meeting dietary needs and preferences for an active and healthy life",
+          "Having only rice",
+          "Storing food for 100 years",
+          "Exporting all food"
+        ],
+        "diff": "easy"
       }
     ],
     "mdc": [
@@ -2007,6 +2612,61 @@
           "16 October",
           "5 June",
           "1 December"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "Why is 'Breakfast' considered helpful for students?",
+        "a": "Replenishes overnight glucose/energy stores, supporting attention, concentration, and learning performance in morning classes",
+        "o": [
+          "Replenishes overnight glucose/energy stores, supporting attention, concentration, and learning performance in morning classes",
+          "Guarantees 100% exam marks automatically",
+          "Replaces lunch and dinner",
+          "Adds zero calories"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Artificial Sweetener' vs 'Natural Sugar'?",
+        "a": "Artificial/non-nutritive sweeteners provide sweetness with minimal/no calories, while natural sugars provide calories and sometimes nutrients (like in whole fruits)",
+        "o": [
+          "Artificial/non-nutritive sweeteners provide sweetness with minimal/no calories, while natural sugars provide calories and sometimes nutrients (like in whole fruits)",
+          "Both have 9 kcal/g",
+          "Artificial sweeteners are vitamins",
+          "There is no difference"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Hydrating Food' (high water content)?",
+        "a": "Cucumber, watermelon, tomatoes, gourds (lau/jhinga), oranges, and soups",
+        "o": [
+          "Cucumber, watermelon, tomatoes, gourds (lau/jhinga), oranges, and soups",
+          "Dry biscuits",
+          "Roasted nuts",
+          "Uncooked rice"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Food Hygiene'?",
+        "a": "Conditions and practices necessary to ensure food is safe and suitable for human consumption at every stage (production, storage, preparation, serving)",
+        "o": [
+          "Conditions and practices necessary to ensure food is safe and suitable for human consumption at every stage (production, storage, preparation, serving)",
+          "Cooking fancy dishes",
+          "Using expensive spices",
+          "Serving large portions"
+        ],
+        "diff": "easy"
+      },
+      {
+        "q": "What is 'Healthy Weight Management' based on?",
+        "a": "Sustainable balanced nutrition, regular physical activity, adequate sleep, and stress management — not starvation pills",
+        "o": [
+          "Sustainable balanced nutrition, regular physical activity, adequate sleep, and stress management — not starvation pills",
+          "Skipping all meals",
+          "Extreme crash diets",
+          "Ignoring health"
         ],
         "diff": "easy"
       }
