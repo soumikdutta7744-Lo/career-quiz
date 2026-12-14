@@ -249,8 +249,18 @@
         </div>
 
         <div style="margin-top:14px;">
-          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Message</label>
-          <input type="text" id="maintMsgInput" class="input" placeholder="e.g., Upgrading Sem 5–8 questions. Back in 10 minutes!" />
+          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Reason / Message</label>
+          <input type="text" id="maintMsgInput" class="input" placeholder="e.g., নতুন প্রশ্নব্যাংক আপডেট চলছে। খুব শীঘ্রই ফিরে আসছি!" />
+
+          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Duration (সময়সীমা)</label>
+          <select id="maintDurationSelect" class="input" style="cursor:pointer;">
+            <option value="0">♾️ Indefinite (অনির্দিষ্টকালের জন্য — No Timer)</option>
+            <option value="15">⏱️ 15 Minutes (Auto-Resume)</option>
+            <option value="30">⏱️ 30 Minutes (Auto-Resume)</option>
+            <option value="60">⏱️ 1 Hour (Auto-Resume)</option>
+            <option value="120">⏱️ 2 Hours (Auto-Resume)</option>
+            <option value="240">⏱️ 4 Hours (Auto-Resume)</option>
+          </select>
 
           <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Announcement Banner Text</label>
           <input type="text" id="bannerTextInput" class="input" placeholder="e.g., New NEP 2020 Sem 1–4 Bengali Translate is now live!" />
@@ -308,6 +318,7 @@
     const actionMsg = document.getElementById("actionMsg");
 
     const toggleMaintenance = document.getElementById("toggleMaintenance");
+    const maintDurationSelect = document.getElementById("maintDurationSelect");
     const toggleBypass = document.getElementById("toggleBypass");
     const toggleDisableBattle = document.getElementById("toggleDisableBattle");
     const toggleDisableAI = document.getElementById("toggleDisableAI");
@@ -368,9 +379,12 @@
         }
       }
       existingNotices = noticesList;
+      const durMins = maintDurationSelect ? Number(maintDurationSelect.value) || 0 : 0;
+      const maintUntilVal = (toggleMaintenance.checked && durMins > 0) ? (Date.now() + durMins * 60 * 1000) : 0;
       const payload = {
         maintenance: toggleMaintenance.checked,
         maintenanceMsg: maintMsgInput.value.trim() || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
+        maintenanceUntil: maintUntilVal,
         disableBattle: toggleDisableBattle.checked,
         disableAI: toggleDisableAI.checked,
         bannerOn: toggleBanner.checked,

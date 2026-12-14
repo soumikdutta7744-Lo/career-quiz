@@ -780,42 +780,124 @@
     }
   }
 
-  // ---------- 6. MAINTENANCE OVERLAY ----------
-  function showMaintenanceScreen(msg) {
-    let ov = document.getElementById("bqMaintenanceOverlay");
-    const safeMsg = escHtml(msg || "BongoQuiz-Gk is currently being upgraded. Please check back in a few minutes.");
-    if (ov) {
-      const p = ov.querySelector("p");
-      if (p) p.textContent = safeMsg;
+  // ---------- 6. PREMIUM FULL-PAGE ROBOT MAINTENANCE OVERLAY (V74) ----------
+  let maintTimerInterval = null;
+
+  function getRobotSvgHtml(size) {
+    const w = size || 132;
+    return `
+      <svg width="${w}" height="${w}" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:0 auto;">
+        <style>
+          @keyframes bqBotFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+          @keyframes bqBotArm { 0%,100%{transform:rotate(-8deg)} 50%{transform:rotate(14deg)} }
+          @keyframes bqBotSpark { 0%,100%{opacity:0.2;transform:scale(0.8)} 50%{opacity:1;transform:scale(1.15)} }
+          .bq-bot-body { animation: bqBotFloat 2.6s ease-in-out infinite; }
+          .bq-bot-arm { transform-origin: 108px 92px; animation: bqBotArm 1.1s ease-in-out infinite; }
+          .bq-bot-spark { transform-origin: 136px 68px; animation: bqBotSpark 0.9s ease-in-out infinite; }
+        </style>
+        <ellipse cx="80" cy="144" rx="44" ry="8" fill="rgba(16,185,129,0.16)"/>
+        <g class="bq-bot-body">
+          <line x1="80" y1="22" x2="80" y2="38" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="80" cy="18" r="6" fill="#F59E0B"/>
+          <rect x="44" y="38" width="72" height="46" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="3"/>
+          <rect x="54" y="49" width="52" height="24" rx="8" fill="#0F172A"/>
+          <circle cx="68" cy="61" r="5" fill="#38BDF8"/>
+          <circle cx="92" cy="61" r="5" fill="#38BDF8"/>
+          <rect x="52" y="88" width="56" height="40" rx="12" fill="#1E293B" stroke="#334155" stroke-width="3"/>
+          <rect x="64" y="99" width="32" height="16" rx="5" fill="#0F172A"/>
+          <circle cx="72" cy="107" r="3" fill="#10B981"/>
+          <circle cx="80" cy="107" r="3" fill="#F59E0B"/>
+          <circle cx="88" cy="107" r="3" fill="#38BDF8"/>
+          <path d="M52 96 L36 108" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
+          <g class="bq-bot-arm">
+            <path d="M108 94 L126 82" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
+            <line x1="124" y1="83" x2="136" y2="71" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="135" y1="72" x2="142" y2="65" stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <g class="bq-bot-spark">
+            <path d="M142 54 L145 60 L151 62 L145 65 L142 71 L140 65 L134 62 L140 60 Z" fill="#FBBF24"/>
+          </g>
+        </g>
+      </svg>
+    `;
+  }
+
+  function formatCountdown(ms) {
+    const totalSec = Math.max(0, Math.floor(ms / 1000));
+    const h = String(Math.floor(totalSec / 3600)).padStart(2, "0");
+    const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
+    const s = String(totalSec % 60).padStart(2, "0");
+    return `${h} : ${m} : ${s}`;
+  }
+
+  function showMaintenanceScreen(msg, untilTs) {
+    const endTs = Number(untilTs) || 0;
+    // If timed maintenance has already expired, auto-clear immediately
+    if (endTs > 0 && Date.now() >= endTs) {
+      hideMaintenanceScreen();
       return;
     }
-    ov = document.createElement("div");
-    ov.id = "bqMaintenanceOverlay";
-    ov.style.cssText = [
-      "position:fixed", "inset:0", "z-index:999999",
-      "background:#0B1120", "color:#F8FAFC",
-      "display:flex", "flex-direction:column", "align-items:center", "justify-content:center",
-      "padding:24px", "text-align:center",
-      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
-    ].join(";");
+
+    let ov = document.getElementById("bqMaintenanceOverlay");
+    const safeMsg = escHtml(msg || "BongoQuiz-Gk-এর সিস্টেম ও প্রশ্নব্যাংক আপডেট চলছে। খুব শীঘ্রই ফিরে আসছি!");
+    const isTimed = endTs > Date.now();
+
+    if (!ov) {
+      ov = document.createElement("div");
+      ov.id = "bqMaintenanceOverlay";
+      ov.style.cssText = [
+        "position:fixed", "inset:0", "z-index:999999",
+        "background:radial-gradient(circle at top, #0F172A 0%, #09090B 72%)",
+        "color:#F8FAFC", "overflow-y:auto",
+        "display:flex", "flex-direction:column", "align-items:center", "justify-content:center",
+        "padding:24px 18px", "text-align:center",
+        "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      ].join(";");
+      document.body.appendChild(ov);
+      document.body.style.overflow = "hidden";
+    }
+
     ov.innerHTML = `
-      <div style="max-width:420px;width:100%;background:#111827;border:1px solid #1F2937;border-top:4px solid #D97706;border-radius:16px;padding:28px 22px;box-shadow:0 16px 40px rgba(0,0,0,0.45);">
-        <div style="width:52px;height:52px;margin:0 auto 14px;border-radius:14px;background:#1F2937;border:1px solid #374151;display:flex;align-items:center;justify-content:center;">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2">
-            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-          </svg>
+      <div style="max-width:460px;width:100%;background:rgba(17,24,39,0.92);border:1px solid rgba(51,65,85,0.85);border-top:4px solid #10B981;border-radius:22px;padding:28px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.55);">
+        <div style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.4);color:#FBBF24;font-size:0.74rem;font-weight:800;letter-spacing:0.04em;margin-bottom:14px;">
+          🛠️ SYSTEM MAINTENANCE
         </div>
-        <h2 style="font-size:1.25rem;color:#F8FAFC;margin-bottom:8px;">Under Maintenance</h2>
-        <p style="color:#CBD5E1;font-size:0.92rem;line-height:1.58;margin-bottom:20px;">${safeMsg}</p>
-        <button type="button" onclick="window.location.reload()" style="padding:10px 20px;border-radius:10px;border:none;background:#0F766E;color:#FFFFFF;font-weight:700;cursor:pointer;font-size:0.88rem;">Refresh Page</button>
+        ${getRobotSvgHtml(128)}
+        <h2 style="font-size:1.32rem;font-weight:800;color:#F8FAFC;margin:10px 0 8px;">ওয়েবসাইট মেইনটেনেন্স চলছে</h2>
+        <div style="background:rgba(15,23,42,0.85);border:1px solid #1E293B;border-radius:12px;padding:12px 14px;margin:12px 0 16px;text-align:left;">
+          <div style="font-size:0.72rem;font-weight:700;color:#10B981;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:4px;">কারণ (Reason)</div>
+          <p id="bqMaintReasonText" style="margin:0;color:#E2E8F0;font-size:0.9rem;line-height:1.58;">${safeMsg}</p>
+        </div>
+        <div id="bqMaintTimerWrap" style="margin-bottom:18px;">
+          ${isTimed
+            ? `<div style="font-size:0.76rem;color:#94A3B8;margin-bottom:6px;">আনুমানিক চালু হতে বাকি সময়:</div>
+               <div id="bqMaintCountdown" style="display:inline-block;padding:10px 20px;border-radius:12px;background:#0F172A;border:1px solid #10B981;color:#34D399;font-size:1.35rem;font-weight:900;letter-spacing:0.08em;font-variant-numeric:tabular-nums;">${formatCountdown(endTs - Date.now())}</div>`
+            : `<div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.35);color:#7DD3FC;font-size:0.84rem;font-weight:700;">⏳ অনির্দিষ্টকালের জন্য (পরবর্তী ঘোষণা না দেওয়া পর্যন্ত)</div>`
+          }
+        </div>
+        <button type="button" onclick="window.location.reload()" style="width:100%;padding:12px 18px;border-radius:12px;border:none;background:linear-gradient(135deg,#059669,#10B981);color:#FFFFFF;font-weight:800;cursor:pointer;font-size:0.9rem;box-shadow:0 8px 20px rgba(16,185,129,0.28);">🔄 পেজ রিফ্রেশ করে চেক করুন</button>
       </div>
-      <a href="admin.html" style="margin-top:20px;color:#64748B;font-size:0.75rem;text-decoration:none;">Admin</a>
+      <a href="admin.html" style="margin-top:18px;color:#64748B;font-size:0.75rem;text-decoration:none;">Admin Access</a>
     `;
-    document.body.appendChild(ov);
-    document.body.style.overflow = "hidden";
+
+    if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
+    if (isTimed) {
+      maintTimerInterval = setInterval(() => {
+        const rem = endTs - Date.now();
+        if (rem <= 0) {
+          clearInterval(maintTimerInterval);
+          maintTimerInterval = null;
+          hideMaintenanceScreen();
+          return;
+        }
+        const el = document.getElementById("bqMaintCountdown");
+        if (el) el.textContent = formatCountdown(rem);
+      }, 1000);
+    }
   }
 
   function hideMaintenanceScreen() {
+    if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
     const ov = document.getElementById("bqMaintenanceOverlay");
     if (ov) { ov.remove(); document.body.style.overflow = ""; }
   }
@@ -886,7 +968,7 @@
         setAdminPreviewPill(true);
       } else {
         setAdminPreviewPill(false);
-        showMaintenanceScreen(cfg.maintenanceMsg);
+        showMaintenanceScreen(cfg.maintenanceMsg, cfg.maintenanceUntil);
       }
     } else {
       hideMaintenanceScreen();
@@ -1684,5 +1766,96 @@
     document.addEventListener("DOMContentLoaded", initShield);
   } else {
     initShield();
+  }
+})();
+
+
+/* ==================== V74: OFFLINE SERVICE WORKER, CLICK GUARD & ROBOT BUG GUARD ==================== */
+(function () {
+  const path = window.location.pathname.toLowerCase();
+  const isAdmin = path.includes("admin.html");
+
+  // 1. Register Offline Service Worker so Solo Quiz & Dashboard work without internet
+  if (!isAdmin && "serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  // 2. Offline Click Guard: Prevent WebIntoApp "Web page not available" crash on online-only links
+  function showOfflineToast(msg) {
+    let t = document.getElementById("bqOfflineGuardToast");
+    if (!t) {
+      t = document.createElement("div");
+      t.id = "bqOfflineGuardToast";
+      t.style.cssText = [
+        "position:fixed", "bottom:22px", "left:50%", "transform:translateX(-50%)",
+        "z-index:999995", "max-width:90vw", "padding:11px 18px", "border-radius:12px",
+        "background:#111827", "color:#F8FAFC", "border:1px solid #F59E0B",
+        "font-size:0.84rem", "font-weight:700", "box-shadow:0 12px 30px rgba(0,0,0,0.45)",
+        "text-align:center", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      ].join(";");
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.display = "block";
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => { t.style.display = "none"; }, 3200);
+  }
+
+  document.addEventListener("click", (e) => {
+    if (navigator.onLine) return;
+    const link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!link) return;
+    const href = (link.getAttribute("href") || "").trim();
+    if (!href || href.startsWith("#") || href.startsWith("javascript:")) return;
+    const lower = href.toLowerCase();
+    // Allow cached offline Solo Quiz & main pages; block external or online-only portals
+    const isExternal = lower.startsWith("http://") || lower.startsWith("https://");
+    const isOnlineOnly = lower.includes("teacher.html") || lower.includes("admin.html") || lower.endsWith(".apk");
+    if (isExternal || isOnlineOnly) {
+      e.preventDefault();
+      showOfflineToast("📵 ইন্টারনেট বন্ধ আছে! অফলাইনে শুধু Solo কুইজ চালু রয়েছে।");
+    }
+  }, true);
+
+  // 3. Automatic Bug / Runtime Error Robot Guard (Never show raw broken code to users)
+  if (!isAdmin) {
+    let bugOverlayShown = false;
+    function showRobotBugGuard() {
+      if (bugOverlayShown || document.getElementById("bqRobotBugCard")) return;
+      bugOverlayShown = true;
+      const box = document.createElement("div");
+      box.id = "bqRobotBugCard";
+      box.style.cssText = [
+        "position:fixed", "bottom:18px", "right:16px", "z-index:999990",
+        "max-width:300px", "width:calc(100vw - 32px)",
+        "background:#111827", "color:#F8FAFC", "border:1px solid #334155",
+        "border-left:4px solid #F59E0B", "border-radius:14px", "padding:14px",
+        "box-shadow:0 16px 36px rgba(0,0,0,0.45)", "display:flex", "align-items:center", "gap:12px",
+        "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      ].join(";");
+      box.innerHTML = `
+        <svg width="46" height="46" viewBox="0 0 160 160" fill="none" style="flex-shrink:0;">
+          <rect x="44" y="38" width="72" height="46" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="5"/>
+          <circle cx="68" cy="61" r="6" fill="#38BDF8"/><circle cx="92" cy="61" r="6" fill="#38BDF8"/>
+          <rect x="52" y="88" width="56" height="38" rx="12" fill="#1E293B" stroke="#475569" stroke-width="4"/>
+          <line x1="112" y1="90" x2="140" y2="66" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <div style="flex:1;text-align:left;">
+          <div style="font-size:0.82rem;font-weight:800;color:#FBBF24;margin-bottom:3px;">🛠️ মেরামত চলছে...</div>
+          <div style="font-size:0.75rem;color:#CBD5E1;line-height:1.4;margin-bottom:8px;">এই অংশে সাময়িক ত্রুটি দেখা দিয়েছে। রিলোড করে আবার চেষ্টা করুন।</div>
+          <button type="button" onclick="window.location.reload()" style="padding:5px 10px;border-radius:7px;border:none;background:#10B981;color:#052E16;font-size:0.74rem;font-weight:800;cursor:pointer;">রিফ্রেশ করুন</button>
+        </div>
+      `;
+      if (document.body) document.body.appendChild(box);
+    }
+
+    window.addEventListener("error", (ev) => {
+      // Only trigger on actual script crashes from our own origin, ignore minor image/3rd-party errors
+      if (ev && ev.filename && ev.filename.includes(window.location.origin) && ev.error) {
+        showRobotBugGuard();
+      }
+    });
   }
 })();
