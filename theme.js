@@ -1019,3 +1019,144 @@
     startAll();
   }
 })();
+
+
+/* ==================== V66: STUDENT, TEACHER & SECURITY FAILED-ATTEMPT LOGGER ==================== */
+(function () {
+  const path = window.location.pathname.toLowerCase();
+  if (path.includes("admin.html")) return;
+
+  const LOGS_BASE = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs";
+
+  function postLog(bucket, data) {
+    if (!navigator.onLine) return;
+    try {
+      fetch(`${LOGS_BASE}/${bucket}.json`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(Object.assign({ time: Date.now() }, data))
+      }).catch(() => {});
+    } catch (e) {}
+  }
+
+  function getStudentProfile() {
+    const keys = ["bq_student_profile", "bq_user", "bongoquiz_user", "studentProfile", "bq_profile"];
+    for (const k of keys) {
+      try {
+        const raw = localStorage.getItem(k);
+        if (!raw) continue;
+        const obj = JSON.parse(raw);
+        if (obj && (obj.name || obj.studentName || obj.uid)) {
+          return {
+            name: obj.name || obj.studentName || "Unknown Student",
+            department: obj.department || obj.dept || obj.subject || "General",
+            uid: obj.uid || obj.specialUid || obj.id || "N/A"
+          };
+        }
+      } catch (e) {}
+    }
+    return null;
+  }
+
+  // 1. Log Student Login immediately (even if they never play a match!)
+  function trackStudentLogin() {
+    if (path.includes("login.html")) {
+      document.addEventListener("submit", (e) => {
+        const form = e.target;
+        if (!form) return;
+        const nameInput = form.querySelector("input[type='text'], #studentName, #nameInput, input[name*='name']");
+        const deptInput = form.querySelector("select, #deptSelect, #department");
+        const name = nameInput ? nameInput.value.trim() : "";
+        const dept = deptInput ? deptInput.value : "General";
+        if (name) {
+          try { sessionStorage.setItem("bq_logged_student_session", "1"); } catch (err) {}
+          postLog("student_logins", {
+            name,
+            department: dept || "General",
+            uid: "Login Page",
+            action: "Student Logged In"
+          });
+        }
+      }, true);
+    }
+
+    if (path.includes("main.html") || path.includes("quiz.html")) {
+      try {
+        if (sessionStorage.getItem("bq_logged_student_session") === "1") return;
+      } catch (e) {}
+      const prof = getStudentProfile();
+      if (prof) {
+        try { sessionStorage.setItem("bq_logged_student_session", "1"); } catch (e) {}
+        postLog("student_logins", {
+          name: prof.name,
+          department: prof.department,
+          uid: prof.uid,
+          action: "Student Entered App"
+        });
+      }
+    }
+  }
+
+  // 2. Log Teacher Login, Exam Creation & Failed Teacher Login Attempts (5+ Alert)
+  function trackTeacherPortal() {
+    if (!path.includes("teacher.html")) return;
+
+    let failCount = 0;
+    try { failCount = parseInt(sessionStorage.getItem("bq_teacher_fail_count") || "0", 10) || 0; } catch (e) {}
+
+    document.addEventListener("submit", (e) => {
+      const form = e.target;
+      if (!form) return;
+      const textInput = form.querySelector("input[type='text']");
+      const passInput = form.querySelector("input[type='password']");
+
+      // Teacher Sign-In Form
+      if (passInput) {
+        const triedName = textInput ? (textInput.value.trim() || "Unnamed") : "Unnamed";
+        setTimeout(() => {
+          // Check if login panel is still visible (meaning login failed) or hidden (meaning success)
+          const stillVisible = passInput.offsetParent !== null;
+          if (stillVisible) {
+            failCount += 1;
+            try { sessionStorage.setItem("bq_teacher_fail_count", String(failCount)); } catch (err) {}
+            postLog("security_alerts", {
+              portal: "Teacher Portal",
+              triedName: triedName,
+              attemptCount: failCount,
+              status: failCount >= 5 ? "5+ Failed Attempts" : "Failed Login Attempt"
+            });
+          } else {
+            failCount = 0;
+            try { sessionStorage.setItem("bq_teacher_fail_count", "0"); } catch (err) {}
+            postLog("teacher_activity", {
+              name: triedName,
+              action: "Teacher Logged In"
+            });
+          }
+        }, 1200);
+        return;
+      }
+
+      // Teacher Create Exam Form
+      const formText = (form.textContent || "").toLowerCase();
+      if (formText.includes("exam") || formText.includes("question") || formText.includes("publish")) {
+        const titleInput = form.querySelector("input[type='text']");
+        const examTitle = titleInput ? titleInput.value.trim() : "Custom Exam";
+        postLog("teacher_activity", {
+          name: sessionStorage.getItem("bq_teacher_name") || "Teacher",
+          action: "Created Exam: " + (examTitle || "Custom Exam")
+        });
+      }
+    }, true);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      trackStudentLogin();
+      trackTeacherPortal();
+    });
+  } else {
+    trackStudentLogin();
+    trackTeacherPortal();
+  }
+})();

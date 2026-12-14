@@ -271,6 +271,26 @@
         </div>
         <p id="actionMsg" class="msg"></p>
       </div>
+      <!-- Live Activity & Security Logs -->
+      <div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
+          <div>
+            <h2>Live Activity &amp; Security Logs</h2>
+            <p class="sub" style="margin-bottom:0;">Student logins, Teacher activity &amp; Failed login alerts (5+ tries).</p>
+          </div>
+          <button type="button" id="refreshLogsBtn" class="btn" style="padding:7px 12px;font-size:0.8rem;">↻ Refresh</button>
+        </div>
+
+        <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary log-tab-btn" data-tab="student_logins" style="padding:7px 12px;font-size:0.8rem;">Student Logins</button>
+          <button type="button" class="btn log-tab-btn" data-tab="teacher_activity" style="padding:7px 12px;font-size:0.8rem;">Teacher Activity</button>
+          <button type="button" class="btn log-tab-btn" data-tab="security_alerts" style="padding:7px 12px;font-size:0.8rem;border-color:var(--danger);color:var(--danger);">Security Alerts</button>
+        </div>
+
+        <div id="logsContainer" style="max-height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          <p class="sub">Loading logs...</p>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -390,11 +410,102 @@
       el.addEventListener("change", saveLiveConfig);
     });
 
+
+    const LOGS_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs.json";
+    let activeLogTab = "student_logins";
+    let cachedLogs = {};
+
+    function fmtLogTime(ts) {
+      if (!ts) return "";
+      try {
+        return new Date(ts).toLocaleString("en-IN", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+      } catch (e) { return ""; }
+    }
+
+    function escLog(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function renderActiveLogTab() {
+      const box = document.getElementById("logsContainer");
+      if (!box) return;
+      const rawObj = cachedLogs[activeLogTab] || {};
+      const items = Object.values(rawObj).sort((a, b) => (b.time || 0) - (a.time || 0)).slice(0, 40);
+
+      if (!items.length) {
+        box.innerHTML = `<p class="sub" style="margin:8px 0;">No records yet in this tab.</p>`;
+        return;
+      }
+
+      box.innerHTML = items.map((it) => {
+        if (activeLogTab === "security_alerts") {
+          const isHigh = (it.attemptCount || 0) >= 5;
+          return `
+            <div style="padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid ${isHigh ? "#EF4444" : "#27272A"};">
+              <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;">
+                <strong style="color:${isHigh ? "#EF4444" : "#F59E0B"};">${escLog(it.portal)} • Try #${it.attemptCount || 1}</strong>
+                <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+              </div>
+              <div style="font-size:0.84rem;color:#FAFAFA;">Tried Name: <strong>${escLog(it.triedName)}</strong> — ${escLog(it.status)}</div>
+            </div>
+          `;
+        }
+        if (activeLogTab === "teacher_activity") {
+          return `
+            <div style="padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
+              <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;">
+                <strong style="color:#38BDF8;">${escLog(it.name)}</strong>
+                <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+              </div>
+              <div style="font-size:0.84rem;color:#E4E4E7;">${escLog(it.action)}</div>
+            </div>
+          `;
+        }
+        return `
+          <div style="padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
+            <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;">
+              <strong style="color:#10B981;">${escLog(it.name)}</strong>
+              <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+            </div>
+            <div style="font-size:0.82rem;color:#D4D4D8;">Dept: ${escLog(it.department)} • UID: ${escLog(it.uid)}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function loadActivityLogs() {
+      const box = document.getElementById("logsContainer");
+      if (box) box.innerHTML = `<p class="sub" style="margin:8px 0;">Loading logs...</p>`;
+      try {
+        const r = await fetch(LOGS_URL + "?t=" + Date.now());
+        if (!r.ok) {
+          if (box) box.innerHTML = `<p class="msg err">Check Firebase Rules for activity_logs.</p>`;
+          return;
+        }
+        cachedLogs = (await r.json()) || {};
+        renderActiveLogTab();
+      } catch (e) {
+        if (box) box.innerHTML = `<p class="msg err">Network error loading logs.</p>`;
+      }
+    }
+
+    document.querySelectorAll(".log-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeLogTab = btn.dataset.tab;
+        document.querySelectorAll(".log-tab-btn").forEach((b) => b.classList.remove("btn-primary"));
+        btn.classList.add("btn-primary");
+        renderActiveLogTab();
+      });
+    });
+    const refreshLogsBtn = document.getElementById("refreshLogsBtn");
+    if (refreshLogsBtn) refreshLogsBtn.addEventListener("click", loadActivityLogs);
+
     function showDash() {
       loginPanel.classList.add("hidden");
       dashView.classList.remove("hidden");
       logoutBtn.classList.remove("hidden");
       loadLiveConfig();
+      loadActivityLogs();
     }
     function showLogin() {
       dashView.classList.add("hidden");
@@ -435,6 +546,21 @@
         } else {
           loginMsg.className = "msg err";
           loginMsg.textContent = d.error || "Authentication failed.";
+          try {
+            const fc = (parseInt(sessionStorage.getItem("bq_admin_fail_count") || "0", 10) || 0) + 1;
+            sessionStorage.setItem("bq_admin_fail_count", String(fc));
+            fetch("https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs/security_alerts.json", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                portal: "Admin Panel",
+                triedName: "Admin Login",
+                attemptCount: fc,
+                status: fc >= 5 ? "5+ Failed Attempts (Rate Limited)" : "Failed Password",
+                time: Date.now()
+              })
+            }).catch(() => {});
+          } catch (e) {}
         }
       } catch (err) {
         loginMsg.className = "msg err";
