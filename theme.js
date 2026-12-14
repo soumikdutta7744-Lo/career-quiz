@@ -1578,3 +1578,111 @@
     runWhenReady();
   }
 })();
+
+
+/* ==================== V73: DOMAIN LOCK, BRAND OWNERSHIP GUARD, ANTI-INSPECT & FAINT WATERMARK ==================== */
+(function () {
+  // Base64-encoded ownership constants (prevents casual find-and-replace cloning)
+  const _d = (s) => { try { return atob(s); } catch (e) { return ""; } };
+  const ALLOWED_HOSTS = [
+    _d("Ym9uZ29xdWl6LWdrLnZlcmNlbC5hcHA="), // bongoquiz-gk.vercel.app
+    _d("bG9jYWxob3N0"),                     // localhost
+    _d("MTI3LjAuMC4x")                      // 127.0.0.1
+  ];
+  const BRAND_NAME = _d("Qm9uZ29RdWl6LUdr"); // BongoQuiz-Gk
+  const BRAND_KEY = _d("Ym9uZ29xdWl6");      // bongoquiz
+
+  // A. Inject AI-scraper meta tags without affecting Google SEO
+  function injectNoAiMeta() {
+    if (!document.head || document.getElementById("bqNoAiMeta")) return;
+    const m = document.createElement("meta");
+    m.id = "bqNoAiMeta";
+    m.name = "robots";
+    m.content = "noai, noimageai";
+    document.head.appendChild(m);
+  }
+
+  // B. Domain Lock & Brand Integrity Check
+  function enforceOwnership() {
+    const host = (window.location.hostname || "").toLowerCase();
+    const proto = (window.location.protocol || "").toLowerCase();
+    const isLocalFile = proto === "file:" || host === "";
+    const isAllowedHost = isLocalFile || ALLOWED_HOSTS.some((h) => host === h || host.endsWith("." + h));
+
+    const titleText = (document.title || "").toLowerCase();
+    const bodyText = (document.body ? document.body.innerText || "" : "").toLowerCase();
+    const brandTampered = !isLocalFile && !titleText.includes(BRAND_KEY) && !bodyText.includes(BRAND_KEY);
+
+    if (!isAllowedHost || brandTampered) {
+      document.documentElement.innerHTML = `
+        <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unauthorized Copy — ${BRAND_NAME}</title></head>
+        <body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#09090B;color:#FAFAFA;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:24px;text-align:center;">
+          <div style="max-width:440px;width:100%;background:#111827;border:1px solid #374151;border-top:4px solid #EF4444;border-radius:16px;padding:28px 22px;box-shadow:0 20px 50px rgba(0,0,0,0.5);">
+            <div style="font-size:2rem;margin-bottom:10px;">🛡️</div>
+            <h2 style="margin:0 0 10px;font-size:1.25rem;color:#F8FAFC;">Unauthorized Copy Detected</h2>
+            <p style="margin:0 0 16px;font-size:0.9rem;line-height:1.6;color:#CBD5E1;">
+              This platform is officially registered to <strong>${BRAND_NAME}</strong>. Cloning, rebranding, or hosting this application on an unauthorized domain is strictly prohibited.
+            </p>
+            <a href="https://${ALLOWED_HOSTS[0]}" style="display:inline-block;padding:10px 20px;border-radius:10px;background:#10B981;color:#052E16;font-weight:800;text-decoration:none;font-size:0.88rem;">
+              Visit Official ${BRAND_NAME} →
+            </a>
+          </div>
+        </body>
+      `;
+      return false;
+    }
+    return true;
+  }
+
+  // C. Anti-Inspect & Right-Click Protection (Allows typing/pasting inside inputs & textareas)
+  function enableAntiInspect() {
+    document.addEventListener("contextmenu", (e) => {
+      if (e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable='true']")) return;
+      e.preventDefault();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      const k = (e.key || "").toUpperCase();
+      const ctrl = e.ctrlKey || e.metaKey;
+      if (
+        k === "F12" ||
+        (ctrl && e.shiftKey && (k === "I" || k === "J" || k === "C")) ||
+        (ctrl && (k === "U" || k === "S"))
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    });
+  }
+
+  // D. Ultra-Faint Background Watermark (3% opacity — invisible while reading, stays in screenshots)
+  function injectFaintWatermark() {
+    if (document.getElementById("bqFaintWatermark") || !document.body) return;
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const fill = isDark ? "rgba(255,255,255,0.035)" : "rgba(15,23,42,0.032)";
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160"><text x="120" y="85" text-anchor="middle" fill="${fill}" font-family="system-ui,sans-serif" font-size="16" font-weight="700" transform="rotate(-24 120 80)">${BRAND_NAME}</text></svg>`;
+    const wm = document.createElement("div");
+    wm.id = "bqFaintWatermark";
+    wm.setAttribute("aria-hidden", "true");
+    wm.style.cssText = [
+      "position:fixed", "inset:0", "z-index:99980",
+      "pointer-events:none", "user-select:none",
+      `background-image:url("data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}")`,
+      "background-repeat:repeat"
+    ].join(";");
+    document.body.appendChild(wm);
+  }
+
+  function initShield() {
+    injectNoAiMeta();
+    if (!enforceOwnership()) return;
+    enableAntiInspect();
+    injectFaintWatermark();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initShield);
+  } else {
+    initShield();
+  }
+})();
