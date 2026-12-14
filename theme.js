@@ -893,53 +893,72 @@
             100%{transform:rotate(-6deg)}
           }
           @keyframes bqArcFlash {
-            0%, 18%, 42%, 68%, 100% { opacity: 0.08; transform: scale(0.6); }
-            8%, 48% { opacity: 1; transform: scale(1.25); }
-            26%, 76% { opacity: 0.85; transform: scale(1.05); }
+            0%, 24%, 44%, 72%, 100% { opacity: 0; transform: scale(0.5); }
+            10% { opacity: 0.92; transform: scale(1.1); }
+            16% { opacity: 0.25; transform: scale(0.75); }
+            54% { opacity: 0.85; transform: scale(1.05); }
+            61% { opacity: 0; transform: scale(0.6); }
           }
           @keyframes bqZigZapA {
-            0%, 15%, 45%, 70%, 100% { opacity: 0; }
-            6%, 12%, 50%, 56% { opacity: 1; }
-          }
-          @keyframes bqZigZapB {
-            0%, 22%, 60%, 88%, 100% { opacity: 0; }
-            28%, 35%, 74%, 81% { opacity: 1; }
+            0%, 18%, 48%, 64%, 100% { opacity: 0; }
+            9%, 14%, 53%, 58% { opacity: 0.9; }
           }
           @keyframes bqFlySpark1 {
-            0% { opacity: 0; transform: translate(0, 0) scale(0.7); }
-            15% { opacity: 1; }
-            75% { opacity: 0; transform: translate(-12px, -13px) scale(1); }
+            0%, 6% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            14% { opacity: 0.95; }
+            42% { opacity: 0; transform: translate(-15px, -11px) scale(0.95); }
             100% { opacity: 0; }
           }
           @keyframes bqFlySpark2 {
-            0%, 20% { opacity: 0; transform: translate(0, 0) scale(0.7); }
-            35% { opacity: 1; }
-            90% { opacity: 0; transform: translate(11px, -14px) scale(1); }
+            0%, 8% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            16% { opacity: 0.95; }
+            46% { opacity: 0; transform: translate(14px, -13px) scale(0.95); }
             100% { opacity: 0; }
           }
           @keyframes bqFlySpark3 {
-            0%, 10% { opacity: 0; transform: translate(0, 0) scale(0.7); }
-            25% { opacity: 1; }
-            85% { opacity: 0; transform: translate(-10px, 11px) scale(1); }
+            0%, 10% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            18% { opacity: 0.9; }
+            50% { opacity: 0; transform: translate(-13px, 14px) scale(0.9); }
             100% { opacity: 0; }
           }
           @keyframes bqFlySpark4 {
-            0%, 30% { opacity: 0; transform: translate(0, 0) scale(0.7); }
-            45% { opacity: 1; }
-            100% { opacity: 0; transform: translate(12px, 9px) scale(1); }
+            0%, 50% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            58% { opacity: 0.95; }
+            88% { opacity: 0; transform: translate(15px, 12px) scale(0.95); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark5 {
+            0%, 52% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            60% { opacity: 0.9; }
+            92% { opacity: 0; transform: translate(-6px, 18px) scale(0.9); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark6 {
+            0%, 54% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            62% { opacity: 0.88; }
+            94% { opacity: 0; transform: translate(7px, 19px) scale(0.9); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark7 {
+            0%, 12% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+            20% { opacity: 0.85; }
+            48% { opacity: 0; transform: translate(2px, -16px) scale(0.9); }
+            100% { opacity: 0; }
           }
           @keyframes bqLidPop { 0%,100%{transform:rotate(0deg)} 45%{transform:rotate(-28deg)} }
           @keyframes bqLedBlink { 0%,100%{opacity:0.35} 50%{opacity:1} }
           .bq-bot-main { animation: bqBotBob 2.6s ease-in-out infinite; }
           .bq-bot-work-arm { transform-origin: 102px 96px; animation: bqArmFix 1.1s ease-in-out infinite; }
           .bq-bot-work-arm.reaching { animation: bqArmReach 0.72s ease-in-out 1; }
-          .bq-arc-core { transform-origin: 160px 62px; animation: bqArcFlash 0.68s linear infinite; }
-          .bq-arc-zig-a { animation: bqZigZapA 0.68s linear infinite; }
-          .bq-arc-zig-b { animation: bqZigZapB 0.68s linear infinite; }
-          .bq-fly-1 { animation: bqFlySpark1 0.68s ease-out infinite; }
-          .bq-fly-2 { animation: bqFlySpark2 0.68s ease-out infinite; }
-          .bq-fly-3 { animation: bqFlySpark3 0.68s ease-out infinite; }
-          .bq-fly-4 { animation: bqFlySpark4 0.68s ease-out infinite; }
+          .bq-arc-core { transform-origin: 160px 62px; animation: bqArcFlash 1.35s ease-out infinite; }
+          .bq-arc-zig-a { animation: bqZigZapA 1.35s linear infinite; }
+          .bq-fly-1 { animation: bqFlySpark1 1.35s ease-out infinite; }
+          .bq-fly-2 { animation: bqFlySpark2 1.35s ease-out infinite; }
+          .bq-fly-3 { animation: bqFlySpark3 1.35s ease-out infinite; }
+          .bq-fly-4 { animation: bqFlySpark4 1.35s ease-out infinite; }
+          .bq-fly-5 { animation: bqFlySpark5 1.35s ease-out infinite; }
+          .bq-fly-6 { animation: bqFlySpark6 1.35s ease-out infinite; }
+          .bq-fly-7 { animation: bqFlySpark7 1.35s ease-out infinite; }
           .bq-box-lid { transform-origin: 120px 124px; }
           .bq-box-lid.open { animation: bqLidPop 0.72s ease-in-out 1; }
           .bq-led-1 { animation: bqLedBlink 1.2s ease-in-out infinite; }
@@ -1033,32 +1052,29 @@
             </g>
           </g>
 
-          <!-- Short-Circuit Two-Wire Electric Arc & Flying Sparks at Panel Contact -->
+          <!-- Medium Realistic Golden-White Wire Spark Burst (Intermittent) -->
           <g id="bqRobotSpark">
-            <!-- Glowing plasma flash core (cyan + amber + white-hot center) -->
+            <!-- Soft pinpoint flash core (medium glow, not overpowering) -->
             <g class="bq-arc-core">
-              <circle cx="160" cy="62" r="9.5" fill="rgba(56,189,248,0.34)"/>
-              <circle cx="160" cy="62" r="5.5" fill="rgba(250,204,21,0.75)"/>
-              <circle cx="160" cy="62" r="2.6" fill="#FFFFFF"/>
+              <circle cx="160" cy="62" r="7" fill="rgba(253,224,71,0.28)"/>
+              <circle cx="160" cy="62" r="3.8" fill="rgba(251,191,36,0.72)"/>
+              <circle cx="160" cy="62" r="1.9" fill="#FFFFFF"/>
             </g>
 
-            <!-- Crackling Zigzag Electric Arc A (Cyan-White) -->
+            <!-- Subtle short-circuit arc at contact point -->
             <g class="bq-arc-zig-a">
-              <polyline points="150,66 155,59 158,63 163,55 168,58" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <polyline points="150,66 155,59 158,63 163,55 168,58" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="154,64 158,60 161,63 165,58" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="154,64 158,60 161,63 165,58" fill="none" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
             </g>
 
-            <!-- Crackling Zigzag Electric Arc B (Electric Yellow-White) -->
-            <g class="bq-arc-zig-b">
-              <polyline points="152,56 157,62 161,59 166,66 170,63" fill="none" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <polyline points="152,56 157,62 161,59 166,66 170,63" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <!-- Flying Hot Micro-Sparks (like two live wires touching) -->
-            <line x1="158" y1="60" x2="154" y2="56" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" class="bq-fly-1"/>
-            <line x1="162" y1="60" x2="166" y2="55" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" class="bq-fly-2"/>
-            <line x1="158" y1="64" x2="154" y2="68" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" class="bq-fly-3"/>
-            <line x1="162" y1="64" x2="166" y2="68" stroke="#FDE047" stroke-width="1.8" stroke-linecap="round" class="bq-fly-4"/>
+            <!-- Fine Golden-White Radial Spark Streaks (Medium Burst) -->
+            <line x1="158" y1="60" x2="151" y2="55" stroke="#FEF08A" stroke-width="1.35" stroke-linecap="round" class="bq-fly-1"/>
+            <line x1="162" y1="60" x2="169" y2="54" stroke="#FDE047" stroke-width="1.35" stroke-linecap="round" class="bq-fly-2"/>
+            <polyline points="158,64 153,69 151,73" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-linecap="round" class="bq-fly-3"/>
+            <polyline points="162,64 168,69 170,73" fill="none" stroke="#FEF08A" stroke-width="1.3" stroke-linecap="round" class="bq-fly-4"/>
+            <polyline points="159,65 157,72 155,76" fill="none" stroke="#FDBA74" stroke-width="1.2" stroke-linecap="round" class="bq-fly-5"/>
+            <polyline points="161,65 164,72 166,76" fill="none" stroke="#FFFFFF" stroke-width="1.15" stroke-linecap="round" class="bq-fly-6"/>
+            <line x1="160" y1="59" x2="161" y2="51" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" class="bq-fly-7"/>
           </g>
         </g>
       </svg>
