@@ -1023,6 +1023,9 @@
       applyDynamicFeatureStyles();
       updateMenuRedDot(cfg);
       syncTeacherNoticePermission(cfg);
+      if (typeof window.__bqEnforceModeration === "function") {
+        try { window.__bqEnforceModeration(cfg); } catch (e) {}
+      }
       return;
     }
     lastConfigStr = serialized;
@@ -1042,6 +1045,9 @@
 
     handleNoticeDisplay(cfg);
     syncTeacherNoticePermission(cfg);
+    if (typeof window.__bqEnforceModeration === "function") {
+      try { window.__bqEnforceModeration(cfg); } catch (e) {}
+    }
     applyDynamicFeatureStyles();
   }
 
@@ -1182,13 +1188,26 @@
 
   const LOGS_BASE = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs";
 
+  function getBqDeviceId() {
+    try {
+      let id = localStorage.getItem("bq_device_id_v1");
+      if (!id) {
+        id = "DEV-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Date.now().toString(36).slice(-4).toUpperCase();
+        localStorage.setItem("bq_device_id_v1", id);
+      }
+      return id;
+    } catch (e) {
+      return "DEV-UNKNOWN";
+    }
+  }
+
   function postLog(bucket, data) {
     if (!navigator.onLine) return;
     try {
       fetch(`${LOGS_BASE}/${bucket}.json`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.assign({ time: Date.now() }, data))
+        body: JSON.stringify(Object.assign({ time: Date.now(), deviceId: getBqDeviceId() }, data))
       }).catch(() => {});
     } catch (e) {}
   }
@@ -1223,7 +1242,10 @@
         const name = nameInput ? nameInput.value.trim() : "";
         const dept = deptInput ? deptInput.value : "General";
         if (name) {
-          try { sessionStorage.setItem("bq_logged_student_session", "1"); } catch (err) {}
+          try {
+            sessionStorage.setItem("bq_logged_student_session", "1");
+            localStorage.setItem("bq_last_student_name_v1", name);
+          } catch (err) {}
           postLog("student_logins", {
             name,
             department: dept || "General",
@@ -1281,7 +1303,11 @@
             });
           } else {
             failCount = 0;
-            try { sessionStorage.setItem("bq_teacher_fail_count", "0"); } catch (err) {}
+            try {
+              sessionStorage.setItem("bq_teacher_fail_count", "0");
+              sessionStorage.setItem("bq_teacher_name", triedName);
+              localStorage.setItem("bq_teacher_name_v1", triedName);
+            } catch (err) {}
             postLog("teacher_activity", {
               name: triedName,
               action: "Teacher Logged In"
@@ -1960,4 +1986,252 @@
       e.preventDefault();
     }
   }, { passive: false });
+})();
+
+
+/* ==================== V79: LIVE USER MODERATION (KICK / SUSPEND / PERMANENT BLOCK) ==================== */
+(function () {
+  const path = window.location.pathname.toLowerCase();
+  if (path.includes("admin.html")) return;
+
+  const isTeacherPage = path.includes("teacher");
+  const isLoginPage = path.includes("login");
+  let modCountdownTimer = null;
+
+  function norm(s) {
+    return String(s || "").trim().toLowerCase().replace(/\s+/g, " ");
+  }
+
+  function escM(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function getMyDeviceId() {
+    try { return localStorage.getItem("bq_device_id_v1") || ""; } catch (e) { return ""; }
+  }
+
+  function getActiveIdentity() {
+    if (isTeacherPage) {
+      let tName = "";
+      try {
+        tName = sessionStorage.getItem("bq_teacher_name") || localStorage.getItem("bq_teacher_name_v1") || "";
+      } catch (e) {}
+      return { role: "teacher", name: tName, deviceId: getMyDeviceId() };
+    }
+    let sName = "";
+    const keys = ["bq_student_profile", "bq_user", "bongoquiz_user", "studentProfile", "bq_profile"];
+    for (const k of keys) {
+      try {
+        const raw = localStorage.getItem(k);
+        if (!raw) continue;
+        const obj = JSON.parse(raw);
+        if (obj && (obj.name || obj.studentName)) {
+          sName = obj.name || obj.studentName;
+          break;
+        }
+      } catch (e) {}
+    }
+    if (!sName) {
+      try { sName = localStorage.getItem("bq_last_student_name_v1") || ""; } catch (e) {}
+    }
+    return { role: "student", name: sName, deviceId: getMyDeviceId() };
+  }
+
+  function fmtModTime(ms) {
+    const sec = Math.max(0, Math.floor(ms / 1000));
+    const h = String(Math.floor(sec / 3600)).padStart(2, "0");
+    const m = String(Math.floor((sec % 3600) / 60)).padStart(2, "0");
+    const s = String(sec % 60).padStart(2, "0");
+    return `${h} : ${m} : ${s}`;
+  }
+
+  function clearModOverlay() {
+    if (modCountdownTimer) { clearInterval(modCountdownTimer); modCountdownTimer = null; }
+    const ov = document.getElementById("bqUserModOverlay");
+    if (ov) {
+      ov.remove();
+      if (!document.getElementById("bqMaintenanceOverlay") && !document.getElementById("bqOfflineOverlay")) {
+        document.body.style.overflow = "";
+      }
+    }
+  }
+
+  function showModOverlay(rule) {
+    const isPerm = rule.status === "blocked";
+    const untilTs = Number(rule.until) || 0;
+    if (!isPerm && untilTs > 0 && Date.now() >= untilTs) {
+      clearModOverlay();
+      return;
+    }
+
+    let ov = document.getElementById("bqUserModOverlay");
+    if (!ov) {
+      ov = document.createElement("div");
+      ov.id = "bqUserModOverlay";
+      ov.style.cssText = [
+        "position:fixed", "inset:0", "z-index:999999",
+        "background:radial-gradient(circle at top, #1F1215 0%, #09090B 72%)",
+        "color:#F8FAFC", "overflow-y:auto",
+        "display:flex", "flex-direction:column", "align-items:center", "justify-content:center",
+        "padding:24px 18px", "text-align:center",
+        "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      ].join(";");
+      document.body.appendChild(ov);
+      document.body.style.overflow = "hidden";
+    }
+
+    const reasonText = escM(rule.reason || (isPerm
+      ? "Your access to BongoQuiz-Gk has been permanently restricted by the Administrator."
+      : "Your account is temporarily suspended by the Administrator."));
+
+    ov.innerHTML = `
+      <div style="max-width:440px;width:100%;background:rgba(17,24,39,0.95);border:1px solid ${isPerm ? "#991B1B" : "#92400E"};border-top:4px solid ${isPerm ? "#EF4444" : "#F59E0B"};border-radius:20px;padding:28px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.6);">
+        <div style="width:58px;height:58px;margin:0 auto 14px;border-radius:16px;background:${isPerm ? "rgba(239,68,68,0.14)" : "rgba(245,158,11,0.14)"};border:1px solid ${isPerm ? "rgba(239,68,68,0.4)" : "rgba(245,158,11,0.4)"};display:flex;align-items:center;justify-content:center;font-size:1.7rem;">
+          ${isPerm ? "🚫" : "⏳"}
+        </div>
+        <h2 style="margin:0 0 8px;font-size:1.28rem;font-weight:800;color:#F8FAFC;">
+          ${isPerm ? "Account Permanently Blocked" : "Account Temporarily Suspended"}
+        </h2>
+        <div style="font-size:0.8rem;color:#94A3B8;margin-bottom:14px;">
+          User: <strong style="color:#E2E8F0;">${escM(rule.name || "Account")}</strong> (${rule.role === "teacher" ? "Teacher" : "Student"})
+        </div>
+        <div style="background:rgba(15,23,42,0.9);border:1px solid #1E293B;border-radius:12px;padding:12px 14px;margin-bottom:16px;text-align:left;">
+          <div style="font-size:0.7rem;font-weight:700;color:${isPerm ? "#F87171" : "#FBBF24"};text-transform:uppercase;letter-spacing:0.05em;margin-bottom:4px;">Admin Note / Reason</div>
+          <p style="margin:0;color:#E2E8F0;font-size:0.88rem;line-height:1.55;">${reasonText}</p>
+        </div>
+        ${!isPerm && untilTs > Date.now()
+          ? `<div style="margin-bottom:18px;">
+               <div style="font-size:0.76rem;color:#94A3B8;margin-bottom:6px;">Suspension ends in:</div>
+               <div id="bqModCountdown" style="display:inline-block;padding:10px 20px;border-radius:12px;background:#0F172A;border:1px solid #F59E0B;color:#FBBF24;font-size:1.3rem;font-weight:900;letter-spacing:0.08em;font-variant-numeric:tabular-nums;">${fmtModTime(untilTs - Date.now())}</div>
+             </div>`
+          : `<p style="font-size:0.8rem;color:#94A3B8;margin:0 0 14px;">If you believe this is a mistake, please contact the Administrator.</p>`
+        }
+        <button type="button" onclick="window.location.reload()" style="width:100%;padding:11px 16px;border-radius:12px;border:1px solid #334155;background:#1E293B;color:#F8FAFC;font-weight:700;font-size:0.86rem;cursor:pointer;">Check Status</button>
+      </div>
+    `;
+
+    if (modCountdownTimer) { clearInterval(modCountdownTimer); modCountdownTimer = null; }
+    if (!isPerm && untilTs > Date.now()) {
+      modCountdownTimer = setInterval(() => {
+        const rem = untilTs - Date.now();
+        if (rem <= 0) {
+          clearModOverlay();
+          window.location.reload();
+          return;
+        }
+        const el = document.getElementById("bqModCountdown");
+        if (el) el.textContent = fmtModTime(rem);
+      }, 1000);
+    }
+  }
+
+  function performKickOut(rule) {
+    const kickTs = Number(rule.kickedAt) || 0;
+    if (!kickTs) return;
+    let lastAck = 0;
+    try { lastAck = Number(localStorage.getItem("bq_last_kick_ack_v1") || "0"); } catch (e) {}
+    if (kickTs <= lastAck) return;
+
+    try {
+      localStorage.setItem("bq_last_kick_ack_v1", String(kickTs));
+      if (isTeacherPage) {
+        localStorage.removeItem("bq_teacher_name_v1");
+        localStorage.removeItem("bq_teacher_session");
+        localStorage.removeItem("teacher_auth");
+        sessionStorage.clear();
+      } else {
+        ["bq_student_profile", "bq_user", "bongoquiz_user", "studentProfile", "bq_profile", "bq_last_student_name_v1"].forEach((k) => {
+          localStorage.removeItem(k);
+        });
+        sessionStorage.clear();
+      }
+      sessionStorage.setItem("bq_kicked_notice_v1", rule.reason || "You were logged out by the Administrator.");
+    } catch (e) {}
+
+    if (isTeacherPage) {
+      window.location.reload();
+    } else if (!isLoginPage) {
+      window.location.replace("login.html");
+    } else {
+      window.location.reload();
+    }
+  }
+
+  function showKickedBannerIfAny() {
+    let msg = "";
+    try {
+      msg = sessionStorage.getItem("bq_kicked_notice_v1") || "";
+      if (msg) sessionStorage.removeItem("bq_kicked_notice_v1");
+    } catch (e) {}
+    if (!msg) return;
+    const banner = document.createElement("div");
+    banner.style.cssText = [
+      "position:fixed", "top:16px", "left:50%", "transform:translateX(-50%)",
+      "z-index:999998", "max-width:92vw", "width:380px",
+      "background:#1F1215", "color:#FECACA", "border:1px solid #EF4444",
+      "border-radius:14px", "padding:12px 16px", "font-size:0.84rem", "font-weight:700",
+      "box-shadow:0 12px 30px rgba(0,0,0,0.5)", "text-align:center",
+      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+    ].join(";");
+    banner.innerHTML = `🚪 ${escM(msg)}`;
+    document.body.appendChild(banner);
+    setTimeout(() => banner.remove(), 6500);
+  }
+
+  window.__bqEnforceModeration = function (cfg) {
+    try {
+      if (localStorage.getItem("bq_admin_bypass_v1") === "1") {
+        clearModOverlay();
+        return;
+      }
+    } catch (e) {}
+
+    const modMap = cfg && cfg.moderation && typeof cfg.moderation === "object" ? cfg.moderation : null;
+    if (!modMap) {
+      clearModOverlay();
+      return;
+    }
+
+    const me = getActiveIdentity();
+    const myNormName = norm(me.name);
+    const myDev = me.deviceId;
+    const rules = Object.values(modMap);
+
+    let matched = null;
+    for (const r of rules) {
+      if (!r || !r.status || r.status === "active") continue;
+      const roleOk = !r.role || r.role === "any" || r.role === me.role;
+      if (!roleOk) continue;
+      const devMatch = !!(r.deviceId && myDev && r.deviceId === myDev);
+      const nameMatch = !!(r.name && myNormName && norm(r.name) === myNormName);
+      if (devMatch || nameMatch) {
+        matched = r;
+        break;
+      }
+    }
+
+    if (!matched) {
+      clearModOverlay();
+      return;
+    }
+
+    if (matched.status === "blocked") {
+      showModOverlay(matched);
+    } else if (matched.status === "suspended") {
+      if (Number(matched.until) > Date.now()) {
+        showModOverlay(matched);
+      } else {
+        clearModOverlay();
+      }
+    } else if (matched.status === "kicked") {
+      clearModOverlay();
+      performKickOut(matched);
+    }
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", showKickedBannerIfAny);
+  } else {
+    showKickedBannerIfAny();
+  }
 })();

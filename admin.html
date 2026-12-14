@@ -290,7 +290,7 @@
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
           <div>
             <h2>Live Activity &amp; Security Logs</h2>
-            <p class="sub" style="margin-bottom:0;">Student logins, Teacher activity &amp; Failed login alerts (5+ tries).</p>
+            <p class="sub" style="margin-bottom:0;">Tap any Student or Teacher to Kick, Suspend, or Block.</p>
           </div>
           <button type="button" id="refreshLogsBtn" class="btn" style="padding:7px 12px;font-size:0.8rem;">↻ Refresh</button>
         </div>
@@ -299,12 +299,46 @@
           <button type="button" class="btn btn-primary log-tab-btn" data-tab="student_logins" style="padding:7px 12px;font-size:0.8rem;">Student Logins</button>
           <button type="button" class="btn log-tab-btn" data-tab="teacher_activity" style="padding:7px 12px;font-size:0.8rem;">Teacher Activity</button>
           <button type="button" class="btn log-tab-btn" data-tab="security_alerts" style="padding:7px 12px;font-size:0.8rem;border-color:var(--danger);color:var(--danger);">Security Alerts</button>
+          <button type="button" class="btn log-tab-btn" data-tab="blocked_users" style="padding:7px 12px;font-size:0.8rem;border-color:var(--warn);color:var(--warn);">Blocked / Suspended</button>
         </div>
 
         <div id="logsContainer" style="max-height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
           <p class="sub">Loading logs...</p>
         </div>
       </div>
+    </div>
+  </div>
+
+
+  <!-- User Moderation Action Modal (Kick / Suspend / Block / Unblock) -->
+  <div id="userModModal" class="hidden" style="position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,0.78);display:flex;align-items:center;justify-content:center;padding:16px;">
+    <div style="max-width:420px;width:100%;background:#111114;border:1px solid #27272A;border-radius:16px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.65);">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px;">
+        <div>
+          <h3 id="modUserTitle" style="margin:0;font-size:1.05rem;color:#FAFAFA;">Manage User</h3>
+          <p id="modUserMeta" style="margin:4px 0 0;font-size:0.78rem;color:#A1A1AA;"></p>
+        </div>
+        <button type="button" id="closeModModalBtn" class="btn" style="padding:4px 10px;font-size:0.85rem;">✕</button>
+      </div>
+
+      <div id="modUserStatusBadge" style="margin-bottom:12px;font-size:0.78rem;font-weight:700;"></div>
+
+      <label style="display:block;font-size:0.78rem;color:#A1A1AA;margin-bottom:5px;">Reason / Note (Optional)</label>
+      <input type="text" id="modReasonInput" class="input" placeholder="e.g., Rule violation / Spam / Temporary review" style="margin-bottom:10px;" />
+
+      <label style="display:block;font-size:0.78rem;color:#A1A1AA;margin-bottom:5px;">Suspend Duration (শুধু Temporary Suspend-এর জন্য)</label>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;">
+        <input type="number" id="modSuspHours" class="input" min="0" max="720" value="1" placeholder="Hours (ঘণ্টা)" style="margin-bottom:0;" />
+        <input type="number" id="modSuspMins" class="input" min="0" max="59" value="0" placeholder="Minutes (মিনিট)" style="margin-bottom:0;" />
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button type="button" id="btnKickUser" class="btn" style="border-color:#38BDF8;color:#38BDF8;font-size:0.82rem;">🚪 Kick / Logout</button>
+        <button type="button" id="btnSuspendUser" class="btn" style="border-color:#F59E0B;color:#F59E0B;font-size:0.82rem;">⏳ Suspend</button>
+        <button type="button" id="btnBlockUser" class="btn" style="border-color:#EF4444;color:#EF4444;font-size:0.82rem;">🚫 Permanent Block</button>
+        <button type="button" id="btnUnblockUser" class="btn" style="border-color:#10B981;color:#10B981;font-size:0.82rem;">✅ Unblock / Restore</button>
+      </div>
+      <p id="modActionMsg" class="msg" style="margin-top:10px;"></p>
     </div>
   </div>
 
@@ -348,6 +382,7 @@
     }
 
     let existingNotices = [];
+    let existingModeration = {};
 
     async function loadLiveConfig() {
       syncBypassUI();
@@ -363,6 +398,8 @@
         maintMsgInput.value = cfg.maintenanceMsg || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!";
         bannerTextInput.value = cfg.bannerText || "";
         existingNotices = Array.isArray(cfg.notices) ? cfg.notices : [];
+        existingModeration = (cfg.moderation && typeof cfg.moderation === "object") ? cfg.moderation : {};
+        renderActiveLogTab();
         syncSiteStatusUI(!!cfg.maintenance);
       } catch (e) {}
     }
@@ -400,6 +437,7 @@
         allowTeacherNotices: toggleTeacherNotices.checked,
         bannerText: newText,
         notices: noticesList,
+        moderation: existingModeration,
         updatedAt: Date.now()
       };
       try {
@@ -449,9 +487,194 @@
       return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     }
 
+    function modKeyFor(role, name, deviceId) {
+      const cleanName = String(name || "unknown").trim().toLowerCase().replace(/[^a-z0-9]+/g, "_");
+      const cleanDev = deviceId ? "_" + String(deviceId).replace(/[^a-zA-Z0-9]+/g, "") : "";
+      return (role || "student") + "_" + cleanName + cleanDev;
+    }
+
+    function findModRule(role, name, deviceId) {
+      const normName = String(name || "").trim().toLowerCase();
+      for (const [k, r] of Object.entries(existingModeration || {})) {
+        if (!r) continue;
+        if (r.role !== role) continue;
+        if (deviceId && r.deviceId && r.deviceId === deviceId) return { key: k, rule: r };
+        if (normName && r.name && String(r.name).trim().toLowerCase() === normName) return { key: k, rule: r };
+      }
+      return null;
+    }
+
+    function getStatusTagHtml(found) {
+      if (!found || !found.rule) return `<span style="font-size:0.7rem;color:#71717A;border:1px solid #27272A;padding:2px 7px;border-radius:999px;">Manage ›</span>`;
+      const r = found.rule;
+      if (r.status === "blocked") {
+        return `<span style="font-size:0.7rem;color:#FCA5A5;background:rgba(239,68,68,0.16);border:1px solid #EF4444;padding:2px 7px;border-radius:999px;font-weight:700;">BLOCKED</span>`;
+      }
+      if (r.status === "suspended" && Number(r.until) > Date.now()) {
+        return `<span style="font-size:0.7rem;color:#FDE68A;background:rgba(245,158,11,0.16);border:1px solid #F59E0B;padding:2px 7px;border-radius:999px;font-weight:700;">SUSPENDED</span>`;
+      }
+      if (r.status === "kicked") {
+        return `<span style="font-size:0.7rem;color:#7DD3FC;background:rgba(56,189,248,0.14);border:1px solid #38BDF8;padding:2px 7px;border-radius:999px;font-weight:700;">KICKED</span>`;
+      }
+      return `<span style="font-size:0.7rem;color:#71717A;border:1px solid #27272A;padding:2px 7px;border-radius:999px;">Manage ›</span>`;
+    }
+
+    let selectedModTarget = null;
+    const userModModal = document.getElementById("userModModal");
+    const modUserTitle = document.getElementById("modUserTitle");
+    const modUserMeta = document.getElementById("modUserMeta");
+    const modUserStatusBadge = document.getElementById("modUserStatusBadge");
+    const modReasonInput = document.getElementById("modReasonInput");
+    const modSuspHours = document.getElementById("modSuspHours");
+    const modSuspMins = document.getElementById("modSuspMins");
+    const modActionMsg = document.getElementById("modActionMsg");
+
+    function openUserModModal(target) {
+      selectedModTarget = target;
+      const found = findModRule(target.role, target.name, target.deviceId);
+      modUserTitle.textContent = `${target.name} (${target.role === "teacher" ? "Teacher" : "Student"})`;
+      const metaParts = [];
+      if (target.department) metaParts.push("Dept: " + target.department);
+      if (target.deviceId) metaParts.push("Device: " + target.deviceId);
+      else metaParts.push("Match: By Name (Old log)");
+      modUserMeta.textContent = metaParts.join(" • ");
+
+      if (found && found.rule && found.rule.status === "blocked") {
+        modUserStatusBadge.innerHTML = `<span style="color:#EF4444;">● Status: Permanently Blocked</span>`;
+      } else if (found && found.rule && found.rule.status === "suspended" && Number(found.rule.until) > Date.now()) {
+        modUserStatusBadge.innerHTML = `<span style="color:#F59E0B;">● Status: Suspended until ${escLog(fmtLogTime(found.rule.until))}</span>`;
+      } else {
+        modUserStatusBadge.innerHTML = `<span style="color:#10B981;">● Status: Active</span>`;
+      }
+
+      modReasonInput.value = (found && found.rule && found.rule.reason) ? found.rule.reason : "";
+      modActionMsg.className = "msg";
+      modActionMsg.textContent = "";
+      userModModal.classList.remove("hidden");
+    }
+
+    document.getElementById("closeModModalBtn").addEventListener("click", () => {
+      userModModal.classList.add("hidden");
+    });
+    userModModal.addEventListener("click", (e) => {
+      if (e.target === userModModal) userModModal.classList.add("hidden");
+    });
+
+    async function applyUserModeration(actionType) {
+      if (!selectedModTarget) return;
+      modActionMsg.className = "msg";
+      modActionMsg.textContent = "Applying action...";
+
+      const existing = findModRule(selectedModTarget.role, selectedModTarget.name, selectedModTarget.deviceId);
+      const key = existing ? existing.key : modKeyFor(selectedModTarget.role, selectedModTarget.name, selectedModTarget.deviceId);
+      const reason = modReasonInput.value.trim();
+
+      if (actionType === "unblock") {
+        delete existingModeration[key];
+      } else if (actionType === "kick") {
+        existingModeration[key] = {
+          name: selectedModTarget.name,
+          role: selectedModTarget.role,
+          deviceId: selectedModTarget.deviceId || "",
+          status: "kicked",
+          kickedAt: Date.now(),
+          reason: reason || "You were logged out by the Administrator.",
+          updatedAt: Date.now()
+        };
+      } else if (actionType === "suspend") {
+        const hrs = Math.max(0, parseInt(modSuspHours.value, 10) || 0);
+        const mins = Math.max(0, parseInt(modSuspMins.value, 10) || 0);
+        const durMs = ((hrs * 60) + mins) * 60 * 1000;
+        if (durMs <= 0) {
+          modActionMsg.className = "msg err";
+          modActionMsg.textContent = "Please enter Hours or Minutes greater than 0.";
+          return;
+        }
+        existingModeration[key] = {
+          name: selectedModTarget.name,
+          role: selectedModTarget.role,
+          deviceId: selectedModTarget.deviceId || "",
+          status: "suspended",
+          until: Date.now() + durMs,
+          reason: reason || "Temporarily suspended by Administrator.",
+          updatedAt: Date.now()
+        };
+      } else if (actionType === "block") {
+        existingModeration[key] = {
+          name: selectedModTarget.name,
+          role: selectedModTarget.role,
+          deviceId: selectedModTarget.deviceId || "",
+          status: "blocked",
+          until: 0,
+          reason: reason || "Permanently blocked by Administrator.",
+          updatedAt: Date.now()
+        };
+      }
+
+      try {
+        const r = await fetch(CONFIG_URL.replace("site_config.json", "site_config/moderation.json"), {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(existingModeration)
+        });
+        if (r.ok) {
+          modActionMsg.className = "msg ok";
+          const labels = {
+            kick: "Kicked! User will be logged out within 5 seconds.",
+            suspend: "Suspended! User is blocked until timer ends.",
+            block: "Permanently Blocked! Access revoked immediately.",
+            unblock: "Restored! User can access the platform again."
+          };
+          modActionMsg.textContent = labels[actionType] || "Updated!";
+          renderActiveLogTab();
+          setTimeout(() => { openUserModModal(selectedModTarget); modActionMsg.className = "msg ok"; modActionMsg.textContent = labels[actionType]; }, 120);
+        } else {
+          modActionMsg.className = "msg err";
+          modActionMsg.textContent = "Failed to save moderation rule.";
+        }
+      } catch (e) {
+        modActionMsg.className = "msg err";
+        modActionMsg.textContent = "Network error.";
+      }
+    }
+
+    document.getElementById("btnKickUser").addEventListener("click", () => applyUserModeration("kick"));
+    document.getElementById("btnSuspendUser").addEventListener("click", () => applyUserModeration("suspend"));
+    document.getElementById("btnBlockUser").addEventListener("click", () => applyUserModeration("block"));
+    document.getElementById("btnUnblockUser").addEventListener("click", () => applyUserModeration("unblock"));
+
     function renderActiveLogTab() {
       const box = document.getElementById("logsContainer");
       if (!box) return;
+
+      if (activeLogTab === "blocked_users") {
+        const entries = Object.values(existingModeration || {}).filter((r) =>
+          r && (r.status === "blocked" || (r.status === "suspended" && Number(r.until) > Date.now()))
+        ).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+
+        if (!entries.length) {
+          box.innerHTML = `<p class="sub" style="margin:8px 0;">No users are currently blocked or suspended.</p>`;
+          return;
+        }
+        box.innerHTML = entries.map((r, idx) => `
+          <div class="bq-mod-row" data-mod-idx="${idx}" style="cursor:pointer;padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid ${r.status === "blocked" ? "#EF4444" : "#F59E0B"};">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:4px;">
+              <strong style="color:${r.role === "teacher" ? "#38BDF8" : "#10B981"};">${escLog(r.name)} (${r.role === "teacher" ? "Teacher" : "Student"})</strong>
+              ${getStatusTagHtml({ rule: r })}
+            </div>
+            <div style="font-size:0.8rem;color:#D4D4D8;">${escLog(r.reason || "")}${r.status === "suspended" ? " • Until " + escLog(fmtLogTime(r.until)) : ""}</div>
+          </div>
+        `).join("");
+
+        box.querySelectorAll(".bq-mod-row").forEach((el) => {
+          el.addEventListener("click", () => {
+            const r = entries[Number(el.dataset.modIdx)];
+            if (r) openUserModModal({ name: r.name, role: r.role, deviceId: r.deviceId || "" });
+          });
+        });
+        return;
+      }
+
       const rawObj = cachedLogs[activeLogTab] || {};
       const items = Object.values(rawObj).sort((a, b) => (b.time || 0) - (a.time || 0)).slice(0, 40);
 
@@ -460,7 +683,7 @@
         return;
       }
 
-      box.innerHTML = items.map((it) => {
+      box.innerHTML = items.map((it, idx) => {
         if (activeLogTab === "security_alerts") {
           const isHigh = (it.attemptCount || 0) >= 5;
           return `
@@ -474,26 +697,47 @@
           `;
         }
         if (activeLogTab === "teacher_activity") {
+          const found = findModRule("teacher", it.name, it.deviceId);
           return `
-            <div style="padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
-              <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;">
+            <div class="bq-log-tap" data-idx="${idx}" data-role="teacher" style="cursor:pointer;padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:3px;gap:6px;">
                 <strong style="color:#38BDF8;">${escLog(it.name)}</strong>
-                <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+                  ${getStatusTagHtml(found)}
+                </div>
               </div>
-              <div style="font-size:0.84rem;color:#E4E4E7;">${escLog(it.action)}</div>
+              <div style="font-size:0.84rem;color:#E4E4E7;">${escLog(it.action)}${it.deviceId ? ' • <span style="color:#71717A;font-size:0.74rem;">' + escLog(it.deviceId) + '</span>' : ''}</div>
             </div>
           `;
         }
+        const found = findModRule("student", it.name, it.deviceId);
         return `
-          <div style="padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
-            <div style="display:flex;justify-content:space-between;font-size:0.78rem;margin-bottom:3px;">
+          <div class="bq-log-tap" data-idx="${idx}" data-role="student" style="cursor:pointer;padding:10px 12px;border-radius:10px;background:#09090B;border:1px solid #27272A;">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:3px;gap:6px;">
               <strong style="color:#10B981;">${escLog(it.name)}</strong>
-              <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+              <div style="display:flex;align-items:center;gap:6px;">
+                <span style="color:#A1A1AA;">${escLog(fmtLogTime(it.time))}</span>
+                ${getStatusTagHtml(found)}
+              </div>
             </div>
-            <div style="font-size:0.82rem;color:#D4D4D8;">Dept: ${escLog(it.department)} • UID: ${escLog(it.uid)}</div>
+            <div style="font-size:0.82rem;color:#D4D4D8;">Dept: ${escLog(it.department)} • UID: ${escLog(it.uid)}${it.deviceId ? ' • <span style="color:#71717A;font-size:0.74rem;">' + escLog(it.deviceId) + '</span>' : ''}</div>
           </div>
         `;
       }).join("");
+
+      box.querySelectorAll(".bq-log-tap").forEach((el) => {
+        el.addEventListener("click", () => {
+          const it = items[Number(el.dataset.idx)];
+          if (!it) return;
+          openUserModModal({
+            name: it.name || "Unknown",
+            role: el.dataset.role,
+            department: it.department || "",
+            deviceId: it.deviceId || ""
+          });
+        });
+      });
     }
 
     async function loadActivityLogs() {
