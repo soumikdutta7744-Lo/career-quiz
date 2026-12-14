@@ -400,6 +400,47 @@
 
     let existingNotices = [];
     let existingModeration = {};
+    let adminMaintAutoOffTimer = null;
+    let adminBannerAutoOffTimer = null;
+
+    function scheduleMaintAutoOff(untilTs) {
+      if (adminMaintAutoOffTimer) { clearTimeout(adminMaintAutoOffTimer); adminMaintAutoOffTimer = null; }
+      const endTs = Number(untilTs) || 0;
+      if (!toggleMaintenance.checked || endTs <= 0) return;
+      const rem = endTs - Date.now();
+      if (rem <= 0) {
+        toggleMaintenance.checked = false;
+        if (maintHoursInput) maintHoursInput.value = "";
+        if (maintMinsInput) maintMinsInput.value = "";
+        if (maintSecsInput) maintSecsInput.value = "";
+        syncSiteStatusUI(false);
+        saveLiveConfig(true);
+        return;
+      }
+      adminMaintAutoOffTimer = setTimeout(() => {
+        adminMaintAutoOffTimer = null;
+        if (toggleMaintenance.checked) {
+          toggleMaintenance.checked = false;
+          if (maintHoursInput) maintHoursInput.value = "";
+          if (maintMinsInput) maintMinsInput.value = "";
+          if (maintSecsInput) maintSecsInput.value = "";
+          syncSiteStatusUI(false);
+          saveLiveConfig(true);
+        }
+      }, rem + 300);
+    }
+
+    function scheduleBannerAutoOff() {
+      if (adminBannerAutoOffTimer) { clearTimeout(adminBannerAutoOffTimer); adminBannerAutoOffTimer = null; }
+      if (!toggleBanner.checked) return;
+      adminBannerAutoOffTimer = setTimeout(() => {
+        adminBannerAutoOffTimer = null;
+        if (toggleBanner.checked) {
+          toggleBanner.checked = false;
+          saveLiveConfig(true);
+        }
+      }, 5000);
+    }
 
     async function loadLiveConfig() {
       syncBypassUI();
@@ -407,7 +448,10 @@
         const r = await fetch(CONFIG_URL + "?t=" + Date.now());
         if (!r.ok) return;
         const cfg = (await r.json()) || {};
-        toggleMaintenance.checked = !!cfg.maintenance;
+        const endTs = Number(cfg.maintenanceUntil) || 0;
+        const isExpiredMaint = !!(cfg.maintenance && endTs > 0 && Date.now() >= endTs);
+
+        toggleMaintenance.checked = isExpiredMaint ? false : !!cfg.maintenance;
         toggleDisableBattle.checked = !!cfg.disableBattle;
         toggleDisableAI.checked = !!cfg.disableAI;
         toggleBanner.checked = !!cfg.bannerOn;
@@ -417,11 +461,20 @@
         existingNotices = Array.isArray(cfg.notices) ? cfg.notices : [];
         existingModeration = (cfg.moderation && typeof cfg.moderation === "object") ? cfg.moderation : {};
         renderActiveLogTab();
-        syncSiteStatusUI(!!cfg.maintenance);
+        syncSiteStatusUI(toggleMaintenance.checked);
+
+        if (isExpiredMaint) {
+          saveLiveConfig(true);
+        } else if (toggleMaintenance.checked && endTs > Date.now()) {
+          scheduleMaintAutoOff(endTs);
+        }
+        if (toggleBanner.checked) {
+          scheduleBannerAutoOff();
+        }
       } catch (e) {}
     }
 
-    async function saveLiveConfig() {
+    async function saveLiveConfig(isAutoOff) {
       configMsg.className = "msg";
       configMsg.textContent = "Saving to server...";
       const newText = bannerTextInput.value.trim();
@@ -466,7 +519,21 @@
         if (r.ok) {
           syncSiteStatusUI(payload.maintenance);
           configMsg.className = "msg ok";
-          configMsg.textContent = "Saved! Live website updated immediately.";
+          configMsg.textContent = isAutoOff
+            ? "Auto-disabled after timer completed! Live website updated."
+            : "Saved! Live website updated immediately.";
+          if (payload.maintenance && payload.maintenanceUntil > Date.now()) {
+            scheduleMaintAutoOff(payload.maintenanceUntil);
+          } else if (adminMaintAutoOffTimer) {
+            clearTimeout(adminMaintAutoOffTimer);
+            adminMaintAutoOffTimer = null;
+          }
+          if (payload.bannerOn) {
+            scheduleBannerAutoOff();
+          } else if (adminBannerAutoOffTimer) {
+            clearTimeout(adminBannerAutoOffTimer);
+            adminBannerAutoOffTimer = null;
+          }
         } else {
           configMsg.className = "msg err";
           configMsg.textContent = "Failed to save (check Firebase Rules for site_config).";
@@ -483,9 +550,9 @@
       syncBypassUI();
     });
 
-    document.getElementById("saveConfigBtn").addEventListener("click", saveLiveConfig);
+    document.getElementById("saveConfigBtn").addEventListener("click", () => saveLiveConfig(false));
     [toggleMaintenance, toggleDisableBattle, toggleDisableAI, toggleBanner, toggleTeacherNotices].forEach((el) => {
-      el.addEventListener("change", saveLiveConfig);
+      el.addEventListener("change", () => saveLiveConfig(false));
     });
 
 
