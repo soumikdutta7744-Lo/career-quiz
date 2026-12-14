@@ -1160,3 +1160,137 @@
     trackTeacherPortal();
   }
 })();
+
+
+/* ==================== V67: PROMOTIONAL DISCLAIMER, STRICT PRIVACY POLICY & TERMS ==================== */
+(function () {
+  if (window.location.pathname.toLowerCase().includes("admin.html")) return;
+
+  function openLegalModal(type) {
+    const old = document.getElementById("bqLegalModal");
+    if (old) old.remove();
+
+    const titles = {
+      privacy: "🔒 Privacy Policy (Strict)",
+      terms: "📜 Terms & Conditions",
+      disclaimer: "⚠️ Disclaimer & Promotional Notice"
+    };
+
+    const contents = {
+      privacy: `
+        <p style="margin-bottom:10px;"><strong>Effective Date:</strong> December 2026 • <strong>Platform:</strong> BongoQuiz-Gk</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">1. Information We Collect</h4>
+        <p style="margin-bottom:8px;">We only collect minimal educational data required to run the quiz platform: Student Name, Selected Department, Quiz/Exam Scores, Special UID, and basic login/security timestamps.</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">2. How We Use Your Data</h4>
+        <p style="margin-bottom:8px;">Your data is strictly used to display personal score history, generate teacher merit lists, and protect the platform from unauthorized login attempts. <strong>We never sell, rent, or share student data with third-party advertisers.</strong></p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">3. Local Storage &amp; Security</h4>
+        <p style="margin-bottom:8px;">Theme preferences, offline practice cache, and session states are stored locally on your device. Admin &amp; Teacher portals are protected with server-side rate limiting and security logging.</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">4. Data Deletion &amp; Control</h4>
+        <p>Students can clear their local profile anytime from their browser/app storage or request removal of exam records through their Teacher/Admin.</p>
+      `,
+      terms: `
+        <p style="margin-bottom:10px;"><strong>Effective Date:</strong> December 2026 • <strong>Platform:</strong> BongoQuiz-Gk</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">1. Educational Purpose Only</h4>
+        <p style="margin-bottom:8px;">BongoQuiz-Gk is an independent educational practice platform for college students. It is not officially affiliated with any government board or university.</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">2. Promotional &amp; Question Bank Claims</h4>
+        <p style="margin-bottom:8px;">Figures such as <strong>"1,00,000+"</strong> or <strong>"1 Lakh+"</strong> represent the platform's dynamic question-combination engine capacity and are displayed for <strong>promotional &amp; demonstration purposes only</strong>. The verified static question bank is updated periodically.</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">3. Strict Anti-Abuse &amp; Security</h4>
+        <p style="margin-bottom:8px;">Unauthorized attempts to access Teacher or Admin portals, automated scraping, or exam manipulation are strictly prohibited and automatically logged for security review.</p>
+        <h4 style="color:#10B981;margin:12px 0 4px;">4. Availability &amp; Updates</h4>
+        <p>We reserve the right to enable Maintenance Mode, update question sets, or modify features at any time without prior notice.</p>
+      `,
+      disclaimer: `
+        <p style="margin-bottom:10px;"><strong>Important Notice for Students &amp; Visitors:</strong></p>
+        <p style="margin-bottom:10px;">1. <strong>Promotional Representation:</strong> Any mention of <em>"1,00,000+ Questions"</em> or <em>"1 Lakh+ Question Bank"</em> across the website is for <strong>advertisement &amp; promotional representation only</strong> (reflecting dynamic round combinations and ongoing expansion).</p>
+        <p style="margin-bottom:10px;">2. <strong>No Academic Guarantee:</strong> While we strive for accuracy in all NEP 2020 &amp; West Bengal GK questions, BongoQuiz-Gk does not guarantee exact exam questions or university scores.</p>
+        <p>3. <strong>AI &amp; Translation Tools:</strong> Automated Bengali translations and AI explanations are provided as study aids; always verify critical facts with standard textbooks.</p>
+      `
+    };
+
+    const modal = document.createElement("div");
+    modal.id = "bqLegalModal";
+    modal.style.cssText = [
+      "position:fixed", "inset:0", "z-index:99999",
+      "background:rgba(9,9,11,0.68)", "backdrop-filter:blur(4px)",
+      "display:flex", "align-items:center", "justify-content:center",
+      "padding:16px", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+    ].join(";");
+
+    modal.innerHTML = `
+      <div style="max-width:480px;width:100%;max-height:82vh;display:flex;flex-direction:column;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-top:4px solid #10B981;border-radius:16px;padding:18px;box-shadow:0 22px 48px rgba(0,0,0,0.5);">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #1F2937;">
+          <strong style="font-size:1.02rem;">${titles[type] || "Legal Notice"}</strong>
+          <button type="button" id="bqCloseLegalModal" style="background:#1F2937;color:#F8FAFC;border:1px solid #374151;border-radius:8px;padding:5px 11px;font-weight:700;cursor:pointer;">✕</button>
+        </div>
+        <div style="overflow-y:auto;flex:1;font-size:0.86rem;line-height:1.6;color:#CBD5E1;text-align:left;padding-right:4px;">
+          ${contents[type] || ""}
+        </div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+    document.getElementById("bqCloseLegalModal").addEventListener("click", () => modal.remove());
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.remove(); });
+  }
+
+  function tagLakhClaims() {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    const nodes = [];
+    let n;
+    while ((n = walker.nextNode())) {
+      if (!n.parentElement) continue;
+      if (n.parentElement.closest("#bqLegalModal, #bqLegalFooterBar, script, style")) continue;
+      if (/(1,00,000\+|1\s*Lakh\+)/i.test(n.nodeValue) && !n.nodeValue.includes("*")) {
+        nodes.push(n);
+      }
+    }
+    nodes.forEach((node) => {
+      node.nodeValue = node.nodeValue.replace(/(1,00,000\+|1\s*Lakh\+)/gi, "$1*");
+    });
+  }
+
+  function injectLegalFooter() {
+    if (document.getElementById("bqLegalFooterBar")) return;
+    const footer = document.querySelector("footer");
+    const target = footer || document.body;
+
+    const box = document.createElement("div");
+    box.id = "bqLegalFooterBar";
+    box.style.cssText = [
+      "margin-top:16px", "padding:12px 16px",
+      "border-top:1px solid var(--border, #27272A)",
+      "text-align:center", "font-size:0.76rem", "line-height:1.55",
+      "color:var(--muted, #94A3B8)",
+      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+    ].join(";");
+
+    box.innerHTML = `
+      <div style="margin-bottom:8px;">
+        * <em>"1,00,000+" / "1 Lakh+" figures are for promotional &amp; dynamic engine representation only.</em>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+        <a href="#privacy" id="bqOpenPrivacy" style="color:var(--primary, #10B981);font-weight:700;text-decoration:none;">Privacy Policy</a>
+        <span>•</span>
+        <a href="#terms" id="bqOpenTerms" style="color:var(--primary, #10B981);font-weight:700;text-decoration:none;">Terms &amp; Conditions</a>
+        <span>•</span>
+        <a href="#disclaimer" id="bqOpenDisclaimer" style="color:var(--primary, #10B981);font-weight:700;text-decoration:none;">Disclaimer</a>
+      </div>
+    `;
+
+    target.appendChild(box);
+
+    document.getElementById("bqOpenPrivacy").addEventListener("click", (e) => { e.preventDefault(); openLegalModal("privacy"); });
+    document.getElementById("bqOpenTerms").addEventListener("click", (e) => { e.preventDefault(); openLegalModal("terms"); });
+    document.getElementById("bqOpenDisclaimer").addEventListener("click", (e) => { e.preventDefault(); openLegalModal("disclaimer"); });
+  }
+
+  function initLegal() {
+    tagLakhClaims();
+    injectLegalFooter();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initLegal);
+  } else {
+    initLegal();
+  }
+})();
