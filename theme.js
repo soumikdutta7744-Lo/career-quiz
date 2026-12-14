@@ -1438,18 +1438,31 @@
     resize();
     window.addEventListener("resize", resize);
 
-    // Festive Multi-Color Palette
-    const COLORS = [
-      "#EF4444", // Festive Red
-      "#F59E0B", // Golden Amber
-      "#10B981", // Emerald Green
-      "#3B82F6", // Bright Blue
-      "#EC4899", // Magenta Pink
-      "#8B5CF6", // Vivid Violet
-      "#F97316", // Vibrant Orange
-      "#06B6D4", // Aqua Cyan
-      "#EAB308"  // Sunshine Yellow
-    ];
+    // Dual-Mode High-Contrast Festive Palette (crisp & deep in Light Mode, vivid & glowing in Dark Mode)
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const COLORS = isDark
+      ? [
+          "#FF3B5C", // Vivid Crimson
+          "#FFB800", // Bright Gold
+          "#00E5A0", // Neon Emerald
+          "#38BDF8", // Electric Sky
+          "#FF4FD8", // Hot Magenta
+          "#A78BFA", // Bright Violet
+          "#FF7A1A", // Vivid Tangerine
+          "#22D3EE", // Luminous Cyan
+          "#FACC15"  // Bright Yellow
+        ]
+      : [
+          "#C81E1E", // Deep Crimson
+          "#B45309", // Deep Amber Gold
+          "#047857", // Deep Emerald
+          "#1D4ED8", // Deep Royal Blue
+          "#BE185D", // Deep Magenta
+          "#6D28D9", // Deep Violet
+          "#C2410C", // Deep Burnt Orange
+          "#0E7490", // Deep Teal Cyan
+          "#A16207"  // Deep Ochre
+        ];
 
     const TOTAL = 150;
     const HALF = 75;
@@ -1529,12 +1542,16 @@
           ctx.scale(1, Math.cos(p.tilt)); // 3D paper-flip effect
           ctx.fillStyle = p.color;
 
+          ctx.strokeStyle = isDark ? "rgba(255,255,255,0.28)" : "rgba(0,0,0,0.16)";
+          ctx.lineWidth = 0.8;
           if (p.shape === "circle") {
             ctx.beginPath();
-            ctx.arc(0, 0, p.w * 0.45, 0, Math.PI * 2);
+            ctx.arc(0, 0, p.w * 0.52, 0, Math.PI * 2);
             ctx.fill();
+            ctx.stroke();
           } else {
-            ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+            ctx.fillRect(-p.w / 2, -p.h / 2, p.w * 1.12, p.h * 1.12);
+            ctx.strokeRect(-p.w / 2, -p.h / 2, p.w * 1.12, p.h * 1.12);
           }
           ctx.restore();
         }
