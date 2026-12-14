@@ -1,3 +1,27 @@
+/* ==================== V82: ZERO-FLASH MAINTENANCE BLANK CURTAIN ==================== */
+(function () {
+  try {
+    const p = (window.location.pathname || "").toLowerCase();
+    if (p.includes("admin.html")) return;
+    if (localStorage.getItem("bq_admin_bypass_v1") === "1") return;
+    if (localStorage.getItem("bq_maint_active_v1") !== "1") return;
+
+    const mode = localStorage.getItem("bq_theme_mode_v1") || "auto";
+    const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const isDark = mode === "dark" || (mode === "auto" && prefersDark);
+    const bg = isDark ? "#09090B" : "#FFFFFF";
+
+    const st = document.createElement("style");
+    st.id = "bqMaintBlankCurtain";
+    st.textContent = `
+      html, body { background: ${bg} !important; overflow: hidden !important; }
+      body > *:not(#bqMaintenanceOverlay) { visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+      #bqMaintenanceOverlay { visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+    `;
+    (document.head || document.documentElement).appendChild(st);
+  } catch (e) {}
+})();
+
 (function () {
   const THEME_KEY = "bq_theme_mode_v1"; // "auto" | "light" | "dark"
   const mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
@@ -902,6 +926,7 @@
       hideMaintenanceScreen();
       return;
     }
+    try { localStorage.setItem("bq_maint_active_v1", "1"); } catch (e) {}
 
     let ov = document.getElementById("bqMaintenanceOverlay");
     const safeMsg = escHtml(msg || "BongoQuiz-Gk-এর সিস্টেম ও প্রশ্নব্যাংক আপডেট চলছে। খুব শীঘ্রই ফিরে আসছি!");
@@ -963,6 +988,9 @@
 
   function hideMaintenanceScreen() {
     if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
+    try { localStorage.removeItem("bq_maint_active_v1"); } catch (e) {}
+    const curtain = document.getElementById("bqMaintBlankCurtain");
+    if (curtain) curtain.remove();
     const ov = document.getElementById("bqMaintenanceOverlay");
     if (ov) { ov.remove(); document.body.style.overflow = ""; }
   }
