@@ -671,7 +671,7 @@
     if (!navLinks || document.getElementById("bqMenuNoticeBoardLi")) return;
     const li = document.createElement("li");
     li.id = "bqMenuNoticeBoardLi";
-    li.innerHTML = `<a href="#notice-board" id="bqMenuNoticeBoardLink" style="display:inline-flex;align-items:center;gap:6px;">📢 Notice Board <span id="bqNoticeMenuItemDot" style="display:none;width:8px;height:8px;border-radius:50%;background:#EF4444;"></span></a>`;
+    li.innerHTML = `<a href="#notice-board" id="bqMenuNoticeBoardLink" style="display:inline-flex;align-items:center;gap:8px;"><svg class="ui-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notice Board</span><span id="bqNoticeMenuItemDot" style="display:none;width:8px;height:8px;border-radius:50%;background:#EF4444;"></span></a>`;
     navLinks.appendChild(li);
     document.getElementById("bqMenuNoticeBoardLink").addEventListener("click", (e) => {
       e.preventDefault();
@@ -1251,7 +1251,22 @@
   function injectLegalFooter() {
     if (document.getElementById("bqLegalFooterBar")) return;
     const footer = document.querySelector("footer");
-    const target = footer || document.body;
+    const pathLower = window.location.pathname.toLowerCase();
+    const isCardPage = (
+      pathLower === "/" || pathLower.endsWith("/") ||
+      pathLower.includes("index.html") || pathLower.includes("login.html")
+    );
+    let target = footer;
+    if (!target && isCardPage) {
+      target = document.querySelector(".entry-card, .welcome-card, .login-card, .auth-card, .card, main > div, main > section, main");
+      if (!target) {
+        // Fallback: first visible non-script container inside body
+        target = Array.from(document.body.children).find(
+          (el) => !["SCRIPT", "STYLE"].includes(el.tagName) && !el.id.startsWith("bq")
+        );
+      }
+    }
+    if (!target) target = document.body;
 
     const box = document.createElement("div");
     box.id = "bqLegalFooterBar";
@@ -1292,5 +1307,48 @@
     document.addEventListener("DOMContentLoaded", initLegal);
   } else {
     initLegal();
+  }
+})();
+
+
+/* ==================== V68: UNIFY TEACHER MENU ICONS WITH STUDENT OUTLINE SVGS ==================== */
+(function () {
+  function unifyMenuIcons() {
+    const navLinks = document.querySelectorAll(".nav-links a");
+    if (!navLinks.length) return;
+
+    const svgIcons = {
+      home: '<svg class="ui-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+      profile: '<svg class="ui-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+      logout: '<svg class="ui-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>'
+    };
+
+    navLinks.forEach((a) => {
+      if (a.querySelector("svg")) return; // Already has clean SVG icon
+      const raw = (a.textContent || "").trim();
+      const lower = raw.toLowerCase();
+      if (lower.includes("home")) {
+        a.style.display = "inline-flex";
+        a.style.alignItems = "center";
+        a.style.gap = "8px";
+        a.innerHTML = svgIcons.home + "<span>Home</span>";
+      } else if (lower.includes("my profile") || lower.includes("profile")) {
+        a.style.display = "inline-flex";
+        a.style.alignItems = "center";
+        a.style.gap = "8px";
+        a.innerHTML = svgIcons.profile + "<span>My Profile</span>";
+      } else if (lower.includes("logout")) {
+        a.style.display = "inline-flex";
+        a.style.alignItems = "center";
+        a.style.gap = "8px";
+        a.innerHTML = svgIcons.logout + "<span>Logout</span>";
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", unifyMenuIcons);
+  } else {
+    unifyMenuIcons();
   }
 })();
