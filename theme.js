@@ -15,8 +15,8 @@
     st.id = "bqMaintBlankCurtain";
     st.textContent = `
       html, body { background: ${bg} !important; overflow: hidden !important; }
-      body > *:not(#bqMaintenanceOverlay) { visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
-      #bqMaintenanceOverlay { visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+      body > *:not(#bqMaintenanceOverlay) { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+      #bqMaintenanceOverlay { display: flex !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
     `;
     (document.head || document.documentElement).appendChild(st);
   } catch (e) {}
@@ -926,7 +926,7 @@
       hideMaintenanceScreen();
       return;
     }
-    try { localStorage.setItem("bq_maint_active_v1", "1"); } catch (e) {}
+    try { localStorage.setItem("bq_maint_active_v1", "1"); localStorage.setItem("bq_maint_cache_v1", JSON.stringify({ msg: msg || "", until: endTs })); } catch (e) {}
 
     let ov = document.getElementById("bqMaintenanceOverlay");
     const safeMsg = escHtml(msg || "BongoQuiz-Gk-এর সিস্টেম ও প্রশ্নব্যাংক আপডেট চলছে। খুব শীঘ্রই ফিরে আসছি!");
@@ -965,7 +965,7 @@
             : `<div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.35);color:#7DD3FC;font-size:0.84rem;font-weight:700;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>অনির্দিষ্টকালের জন্য</span> (পরবর্তী ঘোষণা না দেওয়া পর্যন্ত)</div>`
           }
         </div>
-        <button type="button" onclick="window.location.reload()" style="width:100%;padding:12px 18px;border-radius:12px;border:none;background:linear-gradient(135deg,#059669,#10B981);color:#FFFFFF;font-weight:800;cursor:pointer;font-size:0.9rem;box-shadow:0 8px 20px rgba(16,185,129,0.28);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;margin-right:6px;"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>পেজ রিফ্রেশ করে চেক করুন</button>
+        <p style="margin:4px 0 0;font-size:0.78rem;color:#94A3B8;">সময় শেষ হলেই ওয়েবসাইট অটোমেটিক চালু হয়ে যাবে।</p>
       </div>
       <a href="admin.html" style="margin-top:18px;color:#64748B;font-size:0.75rem;text-decoration:none;">Admin Access</a>
     `;
@@ -988,7 +988,7 @@
 
   function hideMaintenanceScreen() {
     if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
-    try { localStorage.removeItem("bq_maint_active_v1"); } catch (e) {}
+    try { localStorage.removeItem("bq_maint_active_v1"); localStorage.removeItem("bq_maint_cache_v1"); } catch (e) {}
     const curtain = document.getElementById("bqMaintBlankCurtain");
     if (curtain) curtain.remove();
     const ov = document.getElementById("bqMaintenanceOverlay");
