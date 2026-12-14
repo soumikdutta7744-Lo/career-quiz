@@ -383,27 +383,92 @@
   }
 
   // ---------- 2. OFFLINE TOP BAR ----------
-  function setOfflineBanner(isOffline) {
-    let bar = document.getElementById("bqOfflineBanner");
-    if (!isOffline) {
-      if (bar) bar.remove();
-      document.body.style.paddingTop = "";
-      return;
-    }
-    if (!bar) {
-      bar = document.createElement("div");
-      bar.id = "bqOfflineBanner";
-      bar.style.cssText = [
-        "position:fixed", "top:0", "left:0", "right:0", "width:100%", "z-index:99990",
-        "box-sizing:border-box", "background:#78350F", "color:#FEF3C7",
-        "border-bottom:2px solid #D97706", "padding:7px 14px", "text-align:center",
-        "font-size:0.78rem", "font-weight:700",
+  const bqLoadedOnline = navigator.onLine;
+  const bqIsGameplayPage = /quiz|exam/i.test(window.location.pathname || "");
+  let bqOfflineGraceTimer = null;
+
+  function renderOfflineOverlayNow() {
+    if (navigator.onLine) return;
+    let ov = document.getElementById("bqOfflineOverlay");
+    if (!ov) {
+      ov = document.createElement("div");
+      ov.id = "bqOfflineOverlay";
+      ov.style.cssText = [
+        "position:fixed", "inset:0", "z-index:999997",
+        "background:radial-gradient(circle at top, #0F172A 0%, #09090B 75%)",
+        "color:#F8FAFC", "display:flex", "flex-direction:column",
+        "align-items:center", "justify-content:center",
+        "padding:24px 18px", "text-align:center",
         "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
       ].join(";");
-      bar.textContent = "Offline Mode: শুধু Solo প্র্যাকটিস কুইজ চালু আছে (Translate, AI, 1v1 Battle ও Exam-এর জন্য ইন্টারনেট অন করুন)";
-      document.body.appendChild(bar);
+      ov.innerHTML = `
+        <div style="max-width:400px;width:100%;background:rgba(17,24,39,0.94);border:1px solid rgba(51,65,85,0.85);border-top:4px solid #EF4444;border-radius:20px;padding:28px 22px;box-shadow:0 24px 55px rgba(0,0,0,0.55);">
+          <div style="width:58px;height:58px;margin:0 auto 14px;border-radius:16px;background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.35);display:flex;align-items:center;justify-content:center;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="1" y1="1" x2="23" y2="23"></line>
+              <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path>
+              <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path>
+              <path d="M10.71 5.05A16 16 0 0 1 22.58 9"></path>
+              <path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+          </div>
+          <h2 style="margin:0 0 8px;font-size:1.22rem;font-weight:800;color:#F8FAFC;">No Internet Connection</h2>
+          <p style="margin:0 0 18px;font-size:0.9rem;line-height:1.6;color:#CBD5E1;">
+            This service cannot be provided without a network connection. Please turn on your internet to continue using <strong>BongoQuiz-Gk</strong>.
+          </p>
+          <button type="button" id="bqOfflineRetryBtn" style="width:100%;padding:11px 16px;border-radius:12px;border:none;background:linear-gradient(135deg,#059669,#10B981);color:#FFFFFF;font-weight:800;font-size:0.88rem;cursor:pointer;">
+            Check Connection
+          </button>
+        </div>
+      `;
+      document.body.appendChild(ov);
+      document.body.style.overflow = "hidden";
+      const btn = document.getElementById("bqOfflineRetryBtn");
+      if (btn) {
+        btn.addEventListener("click", () => {
+          if (navigator.onLine) {
+            setOfflineBanner(false);
+          } else {
+            btn.textContent = "Still Offline — Turn ON Internet";
+            setTimeout(() => { btn.textContent = "Check Connection"; }, 1800);
+          }
+        });
+      }
     }
-    document.body.style.paddingTop = bar.offsetHeight + "px";
+  }
+
+  function setOfflineBanner(isOffline) {
+    const oldBar = document.getElementById("bqOfflineBanner");
+    if (oldBar) { oldBar.remove(); document.body.style.paddingTop = ""; }
+
+    if (!isOffline) {
+      if (bqOfflineGraceTimer) { clearTimeout(bqOfflineGraceTimer); bqOfflineGraceTimer = null; }
+      const ov = document.getElementById("bqOfflineOverlay");
+      if (ov) {
+        ov.remove();
+        if (!document.getElementById("bqMaintenanceOverlay")) {
+          document.body.style.overflow = "";
+        }
+      }
+      return;
+    }
+
+    // If user entered quiz/exam ONLINE and network drops briefly (e.g., 5s fluctuation),
+    // wait 15 seconds before showing the offline overlay so their exam/game is NOT interrupted!
+    if (bqIsGameplayPage && bqLoadedOnline) {
+      if (!bqOfflineGraceTimer && !document.getElementById("bqOfflineOverlay")) {
+        bqOfflineGraceTimer = setTimeout(() => {
+          bqOfflineGraceTimer = null;
+          if (!navigator.onLine) renderOfflineOverlayNow();
+        }, 15000);
+      }
+      return;
+    }
+
+    // Outside entry/dashboard pages (or if opened while already offline): block immediately
+    renderOfflineOverlayNow();
   }
 
   // ---------- 3. STRAIGHT-LEFT GLIDE WATER-DROP + TRIPLE-TAP / LONG-PRESS DISMISS ----------
@@ -1775,11 +1840,11 @@
   const path = window.location.pathname.toLowerCase();
   const isAdmin = path.includes("admin.html");
 
-  // 1. Register Offline Service Worker so Solo Quiz & Dashboard work without internet
-  if (!isAdmin && "serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
-    });
+  // 1. Unregister any old Service Worker to prevent stale offline cache issues
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then((regs) => {
+      regs.forEach((r) => r.unregister().catch(() => {}));
+    }).catch(() => {});
   }
 
   // 2. Offline Click Guard: Prevent WebIntoApp "Web page not available" crash on online-only links
@@ -1811,12 +1876,8 @@
     if (!href || href.startsWith("#") || href.startsWith("javascript:")) return;
     const lower = href.toLowerCase();
     // Allow cached offline Solo Quiz & main pages; block external or online-only portals
-    const isExternal = lower.startsWith("http://") || lower.startsWith("https://");
-    const isOnlineOnly = lower.includes("teacher.html") || lower.includes("admin.html") || lower.endsWith(".apk");
-    if (isExternal || isOnlineOnly) {
-      e.preventDefault();
-      showOfflineToast("📵 ইন্টারনেট বন্ধ আছে! অফলাইনে শুধু Solo কুইজ চালু রয়েছে।");
-    }
+    e.preventDefault();
+    showOfflineToast("No internet connection. Please turn on your internet to continue.");
   }, true);
 
   // 3. Automatic Bug / Runtime Error Robot Guard (Never show raw broken code to users)
@@ -1858,4 +1919,45 @@
       }
     });
   }
+})();
+
+
+/* ==================== V75: OFFLINE PULL-TO-REFRESH LOCK (PREVENTS WEBINTOAPP 500 ERROR) ==================== */
+(function () {
+  let ptrStartY = 0;
+
+  function syncOfflineOverscroll() {
+    const isOff = !navigator.onLine;
+    if (document.documentElement) {
+      document.documentElement.style.overscrollBehaviorY = isOff ? "none" : "contain";
+    }
+    if (document.body) {
+      document.body.style.overscrollBehaviorY = isOff ? "none" : "contain";
+    }
+  }
+
+  window.addEventListener("offline", syncOfflineOverscroll);
+  window.addEventListener("online", syncOfflineOverscroll);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncOfflineOverscroll);
+  } else {
+    syncOfflineOverscroll();
+  }
+
+  document.addEventListener("touchstart", (e) => {
+    if (!navigator.onLine && e.touches && e.touches.length === 1) {
+      ptrStartY = e.touches[0].clientY;
+    }
+  }, { passive: true });
+
+  document.addEventListener("touchmove", (e) => {
+    if (navigator.onLine) return;
+    if (!e.touches || e.touches.length !== 1) return;
+    const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+    const currentY = e.touches[0].clientY;
+    // If user is at the very top and swipes down while offline, block native Pull-to-Refresh
+    if (scrollTop <= 0 && currentY > ptrStartY + 8) {
+      e.preventDefault();
+    }
+  }, { passive: false });
 })();

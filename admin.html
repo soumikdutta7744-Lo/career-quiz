@@ -252,15 +252,19 @@
           <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Reason / Message</label>
           <input type="text" id="maintMsgInput" class="input" placeholder="e.g., নতুন প্রশ্নব্যাংক আপডেট চলছে। খুব শীঘ্রই ফিরে আসছি!" />
 
-          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Duration (সময়সীমা)</label>
-          <select id="maintDurationSelect" class="input" style="cursor:pointer;">
-            <option value="0">♾️ Indefinite (অনির্দিষ্টকালের জন্য — No Timer)</option>
-            <option value="15">⏱️ 15 Minutes (Auto-Resume)</option>
-            <option value="30">⏱️ 30 Minutes (Auto-Resume)</option>
-            <option value="60">⏱️ 1 Hour (Auto-Resume)</option>
-            <option value="120">⏱️ 2 Hours (Auto-Resume)</option>
-            <option value="240">⏱️ 4 Hours (Auto-Resume)</option>
-          </select>
+          <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Maintenance Timer (ঘণ্টা / মিনিট / সেকেন্ড — ফাঁকা রাখলে অনির্দিষ্টকাল)</label>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px;">
+            <div>
+              <input type="number" id="maintHoursInput" class="input" min="0" max="720" placeholder="Hours (ঘণ্টা)" style="margin-bottom:0;" />
+            </div>
+            <div>
+              <input type="number" id="maintMinsInput" class="input" min="0" max="59" placeholder="Min (মিনিট)" style="margin-bottom:0;" />
+            </div>
+            <div>
+              <input type="number" id="maintSecsInput" class="input" min="0" max="59" placeholder="Sec (সেকেন্ড)" style="margin-bottom:0;" />
+            </div>
+          </div>
+          <p style="font-size:0.74rem;color:var(--muted);margin:-4px 0 12px;">সব ঘর 0 বা ফাঁকা রাখলে মেইনটেনেন্স <strong>অনির্দিষ্টকালের জন্য (Indefinite)</strong> চলবে।</p>
 
           <label style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:6px;">Announcement Banner Text</label>
           <input type="text" id="bannerTextInput" class="input" placeholder="e.g., New NEP 2020 Sem 1–4 Bengali Translate is now live!" />
@@ -318,7 +322,9 @@
     const actionMsg = document.getElementById("actionMsg");
 
     const toggleMaintenance = document.getElementById("toggleMaintenance");
-    const maintDurationSelect = document.getElementById("maintDurationSelect");
+    const maintHoursInput = document.getElementById("maintHoursInput");
+    const maintMinsInput = document.getElementById("maintMinsInput");
+    const maintSecsInput = document.getElementById("maintSecsInput");
     const toggleBypass = document.getElementById("toggleBypass");
     const toggleDisableBattle = document.getElementById("toggleDisableBattle");
     const toggleDisableAI = document.getElementById("toggleDisableAI");
@@ -379,8 +385,11 @@
         }
       }
       existingNotices = noticesList;
-      const durMins = maintDurationSelect ? Number(maintDurationSelect.value) || 0 : 0;
-      const maintUntilVal = (toggleMaintenance.checked && durMins > 0) ? (Date.now() + durMins * 60 * 1000) : 0;
+      const h = Math.max(0, parseInt(maintHoursInput && maintHoursInput.value, 10) || 0);
+      const m = Math.max(0, parseInt(maintMinsInput && maintMinsInput.value, 10) || 0);
+      const s = Math.max(0, parseInt(maintSecsInput && maintSecsInput.value, 10) || 0);
+      const totalMs = ((h * 3600) + (m * 60) + s) * 1000;
+      const maintUntilVal = (toggleMaintenance.checked && totalMs > 0) ? (Date.now() + totalMs) : 0;
       const payload = {
         maintenance: toggleMaintenance.checked,
         maintenanceMsg: maintMsgInput.value.trim() || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
