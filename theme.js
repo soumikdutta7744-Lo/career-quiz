@@ -1352,3 +1352,198 @@
     unifyMenuIcons();
   }
 })();
+
+
+/* ==================== V70: ONE-TIME LIFETIME NEW-USER FESTIVE CONFETTI (150 PARTICLES DUAL CANNON) ==================== */
+(function () {
+  const path = window.location.pathname.toLowerCase();
+  if (path.includes("admin.html") || path.includes("teacher.html")) return;
+
+  const DONE_KEY = "bq_welcome_confetti_done_v1";
+  const TRIGGER_KEY = "bq_trigger_new_signup_confetti_v1";
+
+  function hasSeenLifetime() {
+    try { return localStorage.getItem(DONE_KEY) === "1"; } catch (e) { return true; }
+  }
+
+  function markSeenLifetime() {
+    try { localStorage.setItem(DONE_KEY, "1"); } catch (e) {}
+  }
+
+  // 1. On login.html: Arm trigger ONLY if this is a brand-new sign-up (never seen before)
+  if (path.includes("login.html")) {
+    document.addEventListener("submit", () => {
+      if (!hasSeenLifetime()) {
+        try { sessionStorage.setItem(TRIGGER_KEY, "1"); } catch (e) {}
+      }
+    }, true);
+    return;
+  }
+
+  // 2. On main.html: Fire ONLY if armed by a brand-new sign-up; otherwise mark old users permanently
+  if (!path.includes("main.html")) return;
+
+  let shouldFire = false;
+  try {
+    if (sessionStorage.getItem(TRIGGER_KEY) === "1" && !hasSeenLifetime()) {
+      shouldFire = true;
+    }
+    sessionStorage.removeItem(TRIGGER_KEY);
+  } catch (e) {}
+
+  // Permanently mark lifetime flag for both new users (after firing) and existing old users
+  markSeenLifetime();
+
+  if (!shouldFire) return;
+
+  function launchFestiveDualConfetti() {
+    if (document.getElementById("bqFestiveConfettiCanvas")) return;
+
+    const canvas = document.createElement("canvas");
+    canvas.id = "bqFestiveConfettiCanvas";
+    canvas.style.cssText = [
+      "position:fixed", "inset:0", "width:100%", "height:100%",
+      "pointer-events:none", "z-index:999998"
+    ].join(";");
+    document.body.appendChild(canvas);
+
+    const ctx = canvas.getContext("2d");
+    if (!ctx) { canvas.remove(); return; }
+
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let W = window.innerWidth;
+    let H = window.innerHeight;
+
+    function resize() {
+      W = window.innerWidth;
+      H = window.innerHeight;
+      canvas.width = Math.floor(W * dpr);
+      canvas.height = Math.floor(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    // Festive Multi-Color Palette
+    const COLORS = [
+      "#EF4444", // Festive Red
+      "#F59E0B", // Golden Amber
+      "#10B981", // Emerald Green
+      "#3B82F6", // Bright Blue
+      "#EC4899", // Magenta Pink
+      "#8B5CF6", // Vivid Violet
+      "#F97316", // Vibrant Orange
+      "#06B6D4", // Aqua Cyan
+      "#EAB308"  // Sunshine Yellow
+    ];
+
+    const TOTAL = 150;
+    const HALF = 75;
+    const particles = [];
+
+    function spawnSide(isLeft) {
+      const originX = isLeft ? -8 : W + 8;
+      const originY = H - 10;
+      for (let i = 0; i < HALF; i++) {
+        // Angle aimed upward & inward toward upper center
+        const deg = isLeft
+          ? -(42 + Math.random() * 38)    // -42° to -80°
+          : -(100 + Math.random() * 38);  // -100° to -138°
+        const rad = (deg * Math.PI) / 180;
+        const speed = (H * 0.017) + Math.random() * (H * 0.016);
+        const shapeRoll = Math.random();
+        const shape = shapeRoll < 0.62 ? "rect" : (shapeRoll < 0.85 ? "ribbon" : "circle");
+
+        particles.push({
+          x: originX,
+          y: originY,
+          vx: Math.cos(rad) * speed * (0.75 + Math.random() * 0.55),
+          vy: Math.sin(rad) * speed * (0.85 + Math.random() * 0.45),
+          w: shape === "ribbon" ? 5 + Math.random() * 4 : 7 + Math.random() * 5,
+          h: shape === "ribbon" ? 13 + Math.random() * 7 : 5 + Math.random() * 4,
+          color: COLORS[Math.floor(Math.random() * COLORS.length)],
+          shape,
+          rot: Math.random() * Math.PI * 2,
+          rotSpeed: (Math.random() - 0.5) * 0.22,
+          tilt: Math.random() * Math.PI * 2,
+          tiltSpeed: 0.08 + Math.random() * 0.14,
+          swayPhase: Math.random() * Math.PI * 2,
+          swayFreq: 0.04 + Math.random() * 0.04,
+          swayAmp: 0.4 + Math.random() * 0.9,
+          gravity: 0.22 + Math.random() * 0.10, // Medium smooth fall speed
+          drag: 0.986,
+          alpha: 1
+        });
+      }
+    }
+
+    spawnSide(true);
+    spawnSide(false);
+
+    let frame = 0;
+    const MAX_FRAMES = 320; // ~5.3s max safety cleanup
+
+    function tick() {
+      frame++;
+      ctx.clearRect(0, 0, W, H);
+
+      let alive = 0;
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.vx *= p.drag;
+        p.vy = p.vy * 0.992 + p.gravity;
+
+        // Gentle paper flutter as it falls
+        p.swayPhase += p.swayFreq;
+        p.x += p.vx + Math.sin(p.swayPhase) * p.swayAmp;
+        p.y += p.vy;
+        p.rot += p.rotSpeed;
+        p.tilt += p.tiltSpeed;
+
+        // Soft fade out as particles approach the bottom third of screen
+        if (p.y > H * 0.68) {
+          const fadeRatio = Math.max(0, 1 - (p.y - H * 0.68) / (H * 0.36));
+          p.alpha = Math.min(p.alpha, fadeRatio);
+        }
+
+        if (p.y < H + 30 && p.alpha > 0.02) {
+          alive++;
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.scale(1, Math.cos(p.tilt)); // 3D paper-flip effect
+          ctx.fillStyle = p.color;
+
+          if (p.shape === "circle") {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.w * 0.45, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          }
+          ctx.restore();
+        }
+      }
+
+      if (alive > 0 && frame < MAX_FRAMES) {
+        requestAnimationFrame(tick);
+      } else {
+        window.removeEventListener("resize", resize);
+        canvas.remove();
+      }
+    }
+
+    requestAnimationFrame(tick);
+  }
+
+  function runWhenReady() {
+    setTimeout(launchFestiveDualConfetti, 280);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", runWhenReady);
+  } else {
+    runWhenReady();
+  }
+})();
