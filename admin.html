@@ -137,7 +137,7 @@
       transition: 0.2s;
     }
     input:checked + .slider { background: var(--accent); }
-    input:checked + .slider.warn { background: var(--warn); }
+    input:checked + .slider.danger { background: var(--danger); }
     input:checked + .slider:before { transform: translateX(20px); }
     .hidden { display: none !important; }
   </style>
@@ -195,7 +195,7 @@
           </div>
           <label class="switch">
             <input type="checkbox" id="toggleMaintenance" />
-            <span class="slider warn"></span>
+            <span class="slider danger"></span>
           </label>
         </div>
 
@@ -217,7 +217,7 @@
           </div>
           <label class="switch">
             <input type="checkbox" id="toggleDisableBattle" />
-            <span class="slider warn"></span>
+            <span class="slider danger"></span>
           </label>
         </div>
 
@@ -228,7 +228,7 @@
           </div>
           <label class="switch">
             <input type="checkbox" id="toggleDisableAI" />
-            <span class="slider warn"></span>
+            <span class="slider danger"></span>
           </label>
         </div>
 
