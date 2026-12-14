@@ -958,23 +958,30 @@
   }
 
   function healImage(img) {
-    if (!img || img.dataset.bqHealed === "1") return;
-    const isLogo = (img.src || "").includes("icon-") || (img.src || "").includes("favicon") || img.closest(".logo");
+    if (!img) return;
+    const src = img.getAttribute("src") || "";
+    if (src.startsWith("data:image/svg+xml")) return;
+    const isLogo = src.includes("icon-") || src.includes("favicon") || !!img.closest(".logo, .brand, header, nav");
     if (isLogo) return;
     const card = img.closest(".topic-card, .topic-detail-hero, .dept-card, .carousel-card, article, section");
-    const hint = (img.alt || "") + " " + (card ? card.textContent.slice(0, 120) : "");
-    img.dataset.bqHealed = "1";
+    const hint = (img.alt || "") + " " + (card ? card.textContent.slice(0, 140) : "");
     img.src = pickTopicArtwork(hint);
     img.style.objectFit = "cover";
+    img.style.display = "block";
+    img.style.width = "100%";
   }
 
   function scanAndHealImages() {
     document.querySelectorAll("img").forEach((img) => {
+      const src = img.getAttribute("src") || "";
+      if (src.startsWith("data:image/svg+xml")) return;
       if (img.dataset.bqBound !== "1") {
         img.dataset.bqBound = "1";
         img.addEventListener("error", () => healImage(img));
       }
-      if (img.complete && img.naturalWidth === 0) healImage(img);
+      if (!src || (img.complete && img.naturalWidth === 0)) {
+        healImage(img);
+      }
     });
   }
 
@@ -991,7 +998,7 @@
           scanAndHealImages();
         }, 400);
       });
-      obs.observe(document.body, { childList: true, subtree: true });
+      obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["src"] });
     }
 
     if (isAdminPage) return;
@@ -1359,8 +1366,8 @@
   const path = window.location.pathname.toLowerCase();
   if (path.includes("admin.html") || path.includes("teacher.html")) return;
 
-  const DONE_KEY = "bq_welcome_confetti_done_v1";
-  const TRIGGER_KEY = "bq_trigger_new_signup_confetti_v1";
+  const DONE_KEY = "bq_welcome_confetti_done_v2";
+  const TRIGGER_KEY = "bq_trigger_new_signup_confetti_v2";
 
   function hasSeenLifetime() {
     try { return localStorage.getItem(DONE_KEY) === "1"; } catch (e) { return true; }
@@ -1370,28 +1377,35 @@
     try { localStorage.setItem(DONE_KEY, "1"); } catch (e) {}
   }
 
-  // 1. On login.html: Arm trigger ONLY if this is a brand-new sign-up (never seen before)
-  if (path.includes("login.html")) {
-    document.addEventListener("submit", () => {
+  // 1. On login page (/login or login.html): Arm trigger on submit OR Continue button click
+  if (path.includes("login")) {
+    const armTrigger = () => {
       if (!hasSeenLifetime()) {
         try { sessionStorage.setItem(TRIGGER_KEY, "1"); } catch (e) {}
+      }
+    };
+    document.addEventListener("submit", armTrigger, true);
+    document.addEventListener("click", (e) => {
+      if (e.target && e.target.closest && e.target.closest("button[type='submit'], #loginBtn, #continueBtn, .btn-primary")) {
+        armTrigger();
       }
     }, true);
     return;
   }
 
-  // 2. On main.html: Fire ONLY if armed by a brand-new sign-up; otherwise mark old users permanently
-  if (!path.includes("main.html")) return;
+  // 2. On main page (/main or main.html): Fire ONCE in lifetime for brand-new sign-ups
+  if (!path.includes("main")) return;
 
   let shouldFire = false;
   try {
-    if (sessionStorage.getItem(TRIGGER_KEY) === "1" && !hasSeenLifetime()) {
+    const armed = sessionStorage.getItem(TRIGGER_KEY) === "1";
+    sessionStorage.removeItem(TRIGGER_KEY);
+    if (!hasSeenLifetime() && (armed || document.referrer.toLowerCase().includes("login"))) {
       shouldFire = true;
     }
-    sessionStorage.removeItem(TRIGGER_KEY);
   } catch (e) {}
 
-  // Permanently mark lifetime flag for both new users (after firing) and existing old users
+  // Permanently mark lifetime flag so old users & future re-logins never see it again
   markSeenLifetime();
 
   if (!shouldFire) return;
