@@ -494,7 +494,7 @@
     ].join(";");
     modal.innerHTML = `
       <div style="max-width:320px;width:100%;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-radius:16px;padding:20px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,0.45);">
-        <div style="font-size:1.5rem;margin-bottom:8px;">📢</div>
+        <div style="display:flex;justify-content:center;margin-bottom:8px;color:#F59E0B;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
         <h3 style="font-size:1rem;margin-bottom:6px;">নোটিশ বাবলটি কি কাটতে চান?</h3>
         <p style="font-size:0.82rem;color:#94A3B8;margin-bottom:16px;">কেটে দিলেও মেনুর (☰) Notice Board থেকে পরে সব নোটিশ পড়তে পারবেন।</p>
         <div style="display:flex;gap:10px;">
@@ -524,7 +524,7 @@
     const drop = document.createElement("div");
     drop.id = "bqWaterDropNotice";
     drop.title = "Tap to open Notice Board";
-    drop.innerHTML = `<span class="bq-wd-icon">📢</span><span class="bq-wd-text">New Notice</span>`;
+    drop.innerHTML = `<span class="bq-wd-icon" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="bq-wd-text">New Notice</span>`;
     document.body.appendChild(drop);
 
     let glided = false;
@@ -582,7 +582,7 @@
       "box-shadow:0 6px 18px rgba(0,0,0,0.32)"
     ].join(";");
     bubble.innerHTML = `
-      <span style="font-size:1.2rem;line-height:1;">📢</span>
+      <span style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
       <span style="position:absolute;top:-2px;right:-2px;width:12px;height:12px;border-radius:50%;background:#EF4444;border:2px solid #FFFFFF;"></span>
     `;
     document.body.appendChild(bubble);
@@ -717,7 +717,7 @@
       <div style="max-width:440px;width:100%;min-height:56vh;max-height:78vh;display:flex;flex-direction:column;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-top:4px solid #10B981;border-radius:16px;padding:18px;box-shadow:0 22px 48px rgba(0,0,0,0.48);">
         <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #1F2937;">
           <div>
-            <strong style="font-size:1.05rem;display:block;">📢 Notice Board</strong>
+            <strong style="font-size:1.05rem;display:inline-flex;align-items:center;gap:7px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notice Board</span></strong>
             <small style="color:#94A3B8;font-size:0.76rem;">All New &amp; Previous Notices (${list.length})</small>
           </div>
           <button type="button" id="bqCloseNoticeBoard" style="background:#1F2937;color:#F8FAFC;border:1px solid #374151;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer;">✕</button>
@@ -761,7 +761,7 @@
       "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
     ].join(";");
     card.innerHTML = `
-      <h3 style="font-size:1.02rem;margin-bottom:4px;">📢 Publish Student Notice (Teacher)</h3>
+      <h3 style="font-size:1.02rem;margin-bottom:4px;display:inline-flex;align-items:center;gap:7px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Publish Student Notice (Teacher)</span></h3>
       <p id="bqTeacherNoticeStatus" style="font-size:0.82rem;color:var(--muted, #A1A1AA);margin-bottom:12px;">
         Post exam or class notices to the student Notice Board.
       </p>
@@ -925,7 +925,7 @@
     ov.innerHTML = `
       <div style="max-width:460px;width:100%;background:rgba(17,24,39,0.92);border:1px solid rgba(51,65,85,0.85);border-top:4px solid #10B981;border-radius:22px;padding:28px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.55);">
         <div style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.4);color:#FBBF24;font-size:0.74rem;font-weight:800;letter-spacing:0.04em;margin-bottom:14px;">
-          🛠️ SYSTEM MAINTENANCE
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> <span>SYSTEM MAINTENANCE</span>
         </div>
         ${getRobotSvgHtml(128)}
         <h2 style="font-size:1.32rem;font-weight:800;color:#F8FAFC;margin:10px 0 8px;">ওয়েবসাইট মেইনটেনেন্স চলছে</h2>
@@ -937,10 +937,10 @@
           ${isTimed
             ? `<div style="font-size:0.76rem;color:#94A3B8;margin-bottom:6px;">আনুমানিক চালু হতে বাকি সময়:</div>
                <div id="bqMaintCountdown" style="display:inline-block;padding:10px 20px;border-radius:12px;background:#0F172A;border:1px solid #10B981;color:#34D399;font-size:1.35rem;font-weight:900;letter-spacing:0.08em;font-variant-numeric:tabular-nums;">${formatCountdown(endTs - Date.now())}</div>`
-            : `<div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.35);color:#7DD3FC;font-size:0.84rem;font-weight:700;">⏳ অনির্দিষ্টকালের জন্য (পরবর্তী ঘোষণা না দেওয়া পর্যন্ত)</div>`
+            : `<div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.35);color:#7DD3FC;font-size:0.84rem;font-weight:700;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>অনির্দিষ্টকালের জন্য</span> (পরবর্তী ঘোষণা না দেওয়া পর্যন্ত)</div>`
           }
         </div>
-        <button type="button" onclick="window.location.reload()" style="width:100%;padding:12px 18px;border-radius:12px;border:none;background:linear-gradient(135deg,#059669,#10B981);color:#FFFFFF;font-weight:800;cursor:pointer;font-size:0.9rem;box-shadow:0 8px 20px rgba(16,185,129,0.28);">🔄 পেজ রিফ্রেশ করে চেক করুন</button>
+        <button type="button" onclick="window.location.reload()" style="width:100%;padding:12px 18px;border-radius:12px;border:none;background:linear-gradient(135deg,#059669,#10B981);color:#FFFFFF;font-weight:800;cursor:pointer;font-size:0.9rem;box-shadow:0 8px 20px rgba(16,185,129,0.28);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;margin-right:6px;"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>পেজ রিফ্রেশ করে চেক করুন</button>
       </div>
       <a href="admin.html" style="margin-top:18px;color:#64748B;font-size:0.75rem;text-decoration:none;">Admin Access</a>
     `;
@@ -1351,9 +1351,9 @@
     if (old) old.remove();
 
     const titles = {
-      privacy: "🔒 Privacy Policy (Strict)",
-      terms: "📜 Terms & Conditions",
-      disclaimer: "⚠️ Disclaimer & Promotional Notice"
+      privacy: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;margin-right:6px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Privacy Policy (Strict)',
+      terms: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;margin-right:6px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Terms & Conditions',
+      disclaimer: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;margin-right:6px;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>Disclaimer & Promotional Notice'
     };
 
     const contents = {
@@ -1791,7 +1791,7 @@
         <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unauthorized Copy — ${BRAND_NAME}</title></head>
         <body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#09090B;color:#FAFAFA;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:24px;text-align:center;">
           <div style="max-width:440px;width:100%;background:#111827;border:1px solid #374151;border-top:4px solid #EF4444;border-radius:16px;padding:28px 22px;box-shadow:0 20px 50px rgba(0,0,0,0.5);">
-            <div style="font-size:2rem;margin-bottom:10px;">🛡️</div>
+            <div style="display:flex;justify-content:center;margin-bottom:10px;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
             <h2 style="margin:0 0 10px;font-size:1.25rem;color:#F8FAFC;">Unauthorized Copy Detected</h2>
             <p style="margin:0 0 16px;font-size:0.9rem;line-height:1.6;color:#CBD5E1;">
               This platform is officially registered to <strong>${BRAND_NAME}</strong>. Cloning, rebranding, or hosting this application on an unauthorized domain is strictly prohibited.
@@ -1930,7 +1930,7 @@
           <line x1="112" y1="90" x2="140" y2="66" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
         </svg>
         <div style="flex:1;text-align:left;">
-          <div style="font-size:0.82rem;font-weight:800;color:#FBBF24;margin-bottom:3px;">🛠️ মেরামত চলছে...</div>
+          <div style="font-size:0.82rem;font-weight:800;color:#FBBF24;margin-bottom:3px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> মেরামত চলছে...</div>
           <div style="font-size:0.75rem;color:#CBD5E1;line-height:1.4;margin-bottom:8px;">এই অংশে সাময়িক ত্রুটি দেখা দিয়েছে। রিলোড করে আবার চেষ্টা করুন।</div>
           <button type="button" onclick="window.location.reload()" style="padding:5px 10px;border-radius:7px;border:none;background:#10B981;color:#052E16;font-size:0.74rem;font-weight:800;cursor:pointer;">রিফ্রেশ করুন</button>
         </div>
@@ -2087,7 +2087,7 @@
     ov.innerHTML = `
       <div style="max-width:440px;width:100%;background:rgba(17,24,39,0.95);border:1px solid ${isPerm ? "#991B1B" : "#92400E"};border-top:4px solid ${isPerm ? "#EF4444" : "#F59E0B"};border-radius:20px;padding:28px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.6);">
         <div style="width:58px;height:58px;margin:0 auto 14px;border-radius:16px;background:${isPerm ? "rgba(239,68,68,0.14)" : "rgba(245,158,11,0.14)"};border:1px solid ${isPerm ? "rgba(239,68,68,0.4)" : "rgba(245,158,11,0.4)"};display:flex;align-items:center;justify-content:center;font-size:1.7rem;">
-          ${isPerm ? "🚫" : "⏳"}
+          ${isPerm ? '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>' : '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>'}
         </div>
         <h2 style="margin:0 0 8px;font-size:1.28rem;font-weight:800;color:#F8FAFC;">
           ${isPerm ? "Account Permanently Blocked" : "Account Temporarily Suspended"}
@@ -2173,7 +2173,7 @@
       "box-shadow:0 12px 30px rgba(0,0,0,0.5)", "text-align:center",
       "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
     ].join(";");
-    banner.innerHTML = `🚪 ${escM(msg)}`;
+    banner.innerHTML = `<span style="display:inline-flex;align-items:center;gap:8px;justify-content:center;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>${escM(msg)}</span></span>`;
     document.body.appendChild(banner);
     setTimeout(() => banner.remove(), 6500);
   }
@@ -2234,4 +2234,39 @@
   } else {
     showKickedBannerIfAny();
   }
+})();
+
+
+/* ==================== V80: HIDE TEACHER PORTAL LINK FROM STUDENT PORTAL MENU ==================== */
+(function () {
+  const path = (window.location.pathname || "").toLowerCase();
+  const isEntry = path === "/" || path.endsWith("/index.html") || path === "/index";
+  const isAdmin = path.includes("admin");
+  const isTeacher = path.includes("teacher");
+  if (isEntry || isAdmin || isTeacher) return;
+
+  // CSS guard so it never flickers in Student Portal menus
+  const st = document.createElement("style");
+  st.id = "bqHideTeacherInStudentMenu";
+  st.textContent = 'nav a[href*="teacher"], header a[href*="teacher"], .nav-links a[href*="teacher"], .mobile-menu a[href*="teacher"], .drawer a[href*="teacher"], #navMenu a[href*="teacher"], #mobileMenu a[href*="teacher"] { display: none !important; }';
+  (document.head || document.documentElement).appendChild(st);
+
+  function scrubTeacherMenuLinks() {
+    document.querySelectorAll("a, button").forEach((el) => {
+      const href = (el.getAttribute("href") || "").toLowerCase();
+      const txt = (el.textContent || "").trim().toLowerCase();
+      if (href.includes("teacher") || txt === "teacher portal" || txt === "teacher login") {
+        const li = el.closest("li");
+        if (li && li.children.length === 1) li.style.display = "none";
+        else el.style.display = "none";
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", scrubTeacherMenuLinks);
+  } else {
+    scrubTeacherMenuLinks();
+  }
+  setTimeout(scrubTeacherMenuLinks, 500);
 })();
