@@ -93,7 +93,7 @@
     applyTheme(getSavedMode());
   }
 
-  // ---------- 1,00,000+ COUNTER: PLAY ONLY ONCE PER LOGIN (KEEP 3-CARD CAROUSEL RUNNING) ----------
+  // ---------- 1,00,000+ COUNTER: SAFE ONE-TIME LOCK (ZERO INFINITE LOOP / ZERO FREEZE) ----------
   function enforceOneTimeLakhCounter() {
     const KEY = "bq_lakh_counted_once_v1";
     const alreadyPlayed = (() => {
@@ -107,35 +107,10 @@
       return;
     }
 
-    // Lock the top badge & Department-Wise Topics 1,00,000+ counters so they don't recount on scroll/refresh
     const st = document.createElement("style");
     st.id = "bqHeroOnceStyle";
-    st.textContent = ".hero-badge, .hero-badge * { animation: none !important; }";
+    st.textContent = ".hero-badge, .hero-badge * { animation: none !important; transition: none !important; }";
     document.head.appendChild(st);
-
-    function lockLakhText() {
-      const targets = document.querySelectorAll(".hero-badge, .section-kicker, .section-eyebrow, .section-tag, [data-count], [data-target]");
-      targets.forEach((el) => {
-        // Never touch the 3-card stat carousel!
-        if (el.closest(".stats-carousel, .stat-carousel, .stat-card, .bq-stat-slider")) return;
-        const txt = el.textContent || "";
-        if (/Smart GK Questions/i.test(txt) && !txt.includes("1,00,000+")) {
-          el.textContent = txt.replace(/[0-9,]+\+?/, "1,00,000+");
-        } else if (/QUESTION ENGINE/i.test(txt) && !txt.includes("1,00,000+")) {
-          el.textContent = "1,00,000+ QUESTION ENGINE";
-        } else if (el.hasAttribute("data-count") || el.hasAttribute("data-target")) {
-          const v = el.getAttribute("data-count") || el.getAttribute("data-target") || "";
-          if (v.includes("100000")) el.textContent = "1,00,000+";
-        }
-      });
-    }
-
-    document.addEventListener("DOMContentLoaded", () => {
-      lockLakhText();
-      const obs = new MutationObserver(lockLakhText);
-      obs.observe(document.body, { childList: true, subtree: true, characterData: true });
-      setTimeout(() => obs.disconnect(), 6000);
-    });
   }
 
   // ---------- TOP-ONLY PULL-TO-REFRESH (ONLY ABOVE HERO TITLE, NEVER CONFLICTS WITH BUBBLE) ----------
@@ -934,21 +909,8 @@
     } catch (e) {}
   }
 
-  function connectSSE() {
-    if (!navigator.onLine || typeof EventSource === "undefined") return;
-    if (sseSource) { try { sseSource.close(); } catch (e) {} sseSource = null; }
-    try {
-      sseSource = new EventSource(CONFIG_URL);
-      sseSource.addEventListener("put", (ev) => {
-        try {
-          const payload = JSON.parse(ev.data);
-          if (payload && payload.path === "/" && payload.data) renderConfig(payload.data);
-          else fetchConfigNow();
-        } catch (e) {}
-      });
-      sseSource.addEventListener("patch", () => fetchConfigNow());
-    } catch (e) {}
-  }
+  // WebView-safe sync: No open EventSource stream (prevents Android WebIntoApp spinner freeze)
+  function connectSSE() {}
 
   // ---------- 7. TOPIC IMAGE AUTO-HEALER (100% OFFLINE SVG ARTWORK) ----------
   function makeTopicSvgDataUri(title, subtitle, c1, c2, accent, iconPath) {
@@ -1021,7 +983,14 @@
     setTimeout(scanAndHealImages, 800);
     setTimeout(scanAndHealImages, 2500);
     if (typeof MutationObserver !== "undefined") {
-      const obs = new MutationObserver(() => scanAndHealImages());
+      let imgScanTimer = null;
+      const obs = new MutationObserver(() => {
+        if (imgScanTimer) return;
+        imgScanTimer = setTimeout(() => {
+          imgScanTimer = null;
+          scanAndHealImages();
+        }, 400);
+      });
       obs.observe(document.body, { childList: true, subtree: true });
     }
 
