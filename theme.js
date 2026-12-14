@@ -892,13 +892,54 @@
             45%{transform:rotate(58deg) translate(4px, 14px)}
             100%{transform:rotate(-6deg)}
           }
-          @keyframes bqSparkPop { 0%,100%{opacity:0.15;transform:scale(0.75)} 50%{opacity:1;transform:scale(1.25)} }
+          @keyframes bqArcFlash {
+            0%, 18%, 42%, 68%, 100% { opacity: 0.08; transform: scale(0.6); }
+            8%, 48% { opacity: 1; transform: scale(1.25); }
+            26%, 76% { opacity: 0.85; transform: scale(1.05); }
+          }
+          @keyframes bqZigZapA {
+            0%, 15%, 45%, 70%, 100% { opacity: 0; }
+            6%, 12%, 50%, 56% { opacity: 1; }
+          }
+          @keyframes bqZigZapB {
+            0%, 22%, 60%, 88%, 100% { opacity: 0; }
+            28%, 35%, 74%, 81% { opacity: 1; }
+          }
+          @keyframes bqFlySpark1 {
+            0% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+            15% { opacity: 1; }
+            75% { opacity: 0; transform: translate(-12px, -13px) scale(1); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark2 {
+            0%, 20% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+            35% { opacity: 1; }
+            90% { opacity: 0; transform: translate(11px, -14px) scale(1); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark3 {
+            0%, 10% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+            25% { opacity: 1; }
+            85% { opacity: 0; transform: translate(-10px, 11px) scale(1); }
+            100% { opacity: 0; }
+          }
+          @keyframes bqFlySpark4 {
+            0%, 30% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+            45% { opacity: 1; }
+            100% { opacity: 0; transform: translate(12px, 9px) scale(1); }
+          }
           @keyframes bqLidPop { 0%,100%{transform:rotate(0deg)} 45%{transform:rotate(-28deg)} }
           @keyframes bqLedBlink { 0%,100%{opacity:0.35} 50%{opacity:1} }
           .bq-bot-main { animation: bqBotBob 2.6s ease-in-out infinite; }
           .bq-bot-work-arm { transform-origin: 102px 96px; animation: bqArmFix 1.1s ease-in-out infinite; }
           .bq-bot-work-arm.reaching { animation: bqArmReach 0.72s ease-in-out 1; }
-          .bq-bot-spark { transform-origin: 158px 66px; animation: bqSparkPop 0.8s ease-in-out infinite; }
+          .bq-arc-core { transform-origin: 160px 62px; animation: bqArcFlash 0.68s linear infinite; }
+          .bq-arc-zig-a { animation: bqZigZapA 0.68s linear infinite; }
+          .bq-arc-zig-b { animation: bqZigZapB 0.68s linear infinite; }
+          .bq-fly-1 { animation: bqFlySpark1 0.68s ease-out infinite; }
+          .bq-fly-2 { animation: bqFlySpark2 0.68s ease-out infinite; }
+          .bq-fly-3 { animation: bqFlySpark3 0.68s ease-out infinite; }
+          .bq-fly-4 { animation: bqFlySpark4 0.68s ease-out infinite; }
           .bq-box-lid { transform-origin: 120px 124px; }
           .bq-box-lid.open { animation: bqLidPop 0.72s ease-in-out 1; }
           .bq-led-1 { animation: bqLedBlink 1.2s ease-in-out infinite; }
@@ -992,9 +1033,32 @@
             </g>
           </g>
 
-          <!-- Repair Spark right at the panel bolt -->
-          <g id="bqRobotSpark" class="bq-bot-spark">
-            <path d="M161 48 L163.5 53.5 L169 55.5 L163.5 58 L161 63.5 L159 58 L153.5 55.5 L159 53.5 Z" fill="#FBBF24"/>
+          <!-- Short-Circuit Two-Wire Electric Arc & Flying Sparks at Panel Contact -->
+          <g id="bqRobotSpark">
+            <!-- Glowing plasma flash core (cyan + amber + white-hot center) -->
+            <g class="bq-arc-core">
+              <circle cx="160" cy="62" r="9.5" fill="rgba(56,189,248,0.34)"/>
+              <circle cx="160" cy="62" r="5.5" fill="rgba(250,204,21,0.75)"/>
+              <circle cx="160" cy="62" r="2.6" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Crackling Zigzag Electric Arc A (Cyan-White) -->
+            <g class="bq-arc-zig-a">
+              <polyline points="150,66 155,59 158,63 163,55 168,58" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="150,66 155,59 158,63 163,55 168,58" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- Crackling Zigzag Electric Arc B (Electric Yellow-White) -->
+            <g class="bq-arc-zig-b">
+              <polyline points="152,56 157,62 161,59 166,66 170,63" fill="none" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="152,56 157,62 161,59 166,66 170,63" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- Flying Hot Micro-Sparks (like two live wires touching) -->
+            <line x1="158" y1="60" x2="154" y2="56" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" class="bq-fly-1"/>
+            <line x1="162" y1="60" x2="166" y2="55" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" class="bq-fly-2"/>
+            <line x1="158" y1="64" x2="154" y2="68" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" class="bq-fly-3"/>
+            <line x1="162" y1="64" x2="166" y2="68" stroke="#FDE047" stroke-width="1.8" stroke-linecap="round" class="bq-fly-4"/>
           </g>
         </g>
       </svg>
