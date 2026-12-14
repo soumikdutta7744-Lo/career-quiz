@@ -76,7 +76,7 @@
         "background:var(--surface, #F8FAFC)", "color:var(--text, #0F172A)",
         "font-size:0.78rem", "font-weight:700", "cursor:pointer",
         "margin-left:auto", "margin-right:8px", "white-space:nowrap",
-        "box-shadow:0 1px 4px rgba(0,0,0,0.06)"
+        "flex-shrink:0", "box-shadow:0 1px 4px rgba(0,0,0,0.06)"
       ].join(";");
       btn.addEventListener("click", cycleTheme);
     }
@@ -85,6 +85,7 @@
     if (menuBtn && menuBtn.parentNode) {
       menuBtn.style.position = menuBtn.style.position || "relative";
       menuBtn.style.marginLeft = "0";
+      menuBtn.style.flexShrink = "0";
       menuBtn.parentNode.insertBefore(btn, menuBtn);
     } else {
       navContainer.appendChild(btn);
@@ -92,29 +93,52 @@
     applyTheme(getSavedMode());
   }
 
-  // Per-Login 1-Time Hero Badge/Intro Animation (3-card stat carousel stays active!)
-  function applyPerLoginHeroAnimationRule() {
-    const KEY = "bq_hero_intro_played_v1";
-    try {
-      if (sessionStorage.getItem(KEY) === "1") {
-        const st = document.createElement("style");
-        st.id = "bqHeroOnceStyle";
-        st.textContent = [
-          ".hero-badge, .hero-badge *, .hero h1, .hero-title, .hero-sub, .hero-actions {",
-          "  animation: none !important;",
-          "  transition: none !important;",
-          "}"
-        ].join("\n");
-        document.head.appendChild(st);
-      } else {
-        setTimeout(() => {
-          try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
-        }, 2200);
-      }
-    } catch (e) {}
+  // ---------- 1,00,000+ COUNTER: PLAY ONLY ONCE PER LOGIN (KEEP 3-CARD CAROUSEL RUNNING) ----------
+  function enforceOneTimeLakhCounter() {
+    const KEY = "bq_lakh_counted_once_v1";
+    const alreadyPlayed = (() => {
+      try { return sessionStorage.getItem(KEY) === "1"; } catch (e) { return false; }
+    })();
+
+    if (!alreadyPlayed) {
+      setTimeout(() => {
+        try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
+      }, 2800);
+      return;
+    }
+
+    // Lock the top badge & Department-Wise Topics 1,00,000+ counters so they don't recount on scroll/refresh
+    const st = document.createElement("style");
+    st.id = "bqHeroOnceStyle";
+    st.textContent = ".hero-badge, .hero-badge * { animation: none !important; }";
+    document.head.appendChild(st);
+
+    function lockLakhText() {
+      const targets = document.querySelectorAll(".hero-badge, .section-kicker, .section-eyebrow, .section-tag, [data-count], [data-target]");
+      targets.forEach((el) => {
+        // Never touch the 3-card stat carousel!
+        if (el.closest(".stats-carousel, .stat-carousel, .stat-card, .bq-stat-slider")) return;
+        const txt = el.textContent || "";
+        if (/Smart GK Questions/i.test(txt) && !txt.includes("1,00,000+")) {
+          el.textContent = txt.replace(/[0-9,]+\+?/, "1,00,000+");
+        } else if (/QUESTION ENGINE/i.test(txt) && !txt.includes("1,00,000+")) {
+          el.textContent = "1,00,000+ QUESTION ENGINE";
+        } else if (el.hasAttribute("data-count") || el.hasAttribute("data-target")) {
+          const v = el.getAttribute("data-count") || el.getAttribute("data-target") || "";
+          if (v.includes("100000")) el.textContent = "1,00,000+";
+        }
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      lockLakhText();
+      const obs = new MutationObserver(lockLakhText);
+      obs.observe(document.body, { childList: true, subtree: true, characterData: true });
+      setTimeout(() => obs.disconnect(), 6000);
+    });
   }
 
-  // ---------- TOP-ONLY PULL-TO-REFRESH (STOPS ACCIDENTAL MID-PAGE REFRESH) ----------
+  // ---------- TOP-ONLY PULL-TO-REFRESH (ONLY ABOVE HERO TITLE, NEVER CONFLICTS WITH BUBBLE) ----------
   function setupTopOnlyPullToRefresh() {
     const st = document.createElement("style");
     st.id = "bqOverscrollGuard";
@@ -147,9 +171,15 @@
 
     window.addEventListener("touchstart", (e) => {
       if (!e.touches || e.touches.length !== 1) { eligible = false; return; }
+      const target = e.target;
+      // Never trigger refresh if touching notice bubble, buttons, inputs, or modals
+      if (target && target.closest && target.closest("#bqNoticeBubble, #bqWaterDropNotice, #bqNoticeBoardModal, #bqBubbleActionModal, button, a, input, select")) {
+        eligible = false;
+        return;
+      }
       const y = e.touches[0].clientY;
-      // Only allow pull-to-refresh if touch starts in the top 140px zone & page is at top
-      eligible = (window.scrollY <= 2 && y <= 140);
+      // Only allow pull-to-refresh if touch starts ABOVE the hero title (top 125px) & page is at top
+      eligible = (window.scrollY <= 2 && y <= 125);
       startY = y;
       pullDist = 0;
     }, { passive: true });
@@ -157,13 +187,13 @@
     window.addEventListener("touchmove", (e) => {
       if (!eligible || !e.touches || e.touches.length !== 1) return;
       const dy = e.touches[0].clientY - startY;
-      if (dy > 18 && window.scrollY <= 2) {
+      if (dy > 20 && window.scrollY <= 2) {
         pullDist = dy;
         const ind = getIndicator();
         const clamped = Math.min(dy * 0.55, 58);
         ind.style.opacity = "1";
         ind.style.transform = `translate(-50%, ${clamped - 20}px)`;
-        ind.textContent = dy > 82 ? "↻ Release to Refresh" : "↓ Pull to Refresh";
+        ind.textContent = dy > 85 ? "↻ Release to Refresh" : "↓ Pull to Refresh";
       } else {
         pullDist = 0;
         if (indicator) {
@@ -176,7 +206,7 @@
     window.addEventListener("touchend", () => {
       if (!eligible) return;
       eligible = false;
-      if (pullDist > 82) {
+      if (pullDist > 85) {
         if (indicator) indicator.textContent = "↻ Refreshing...";
         setTimeout(() => window.location.reload(), 120);
       } else if (indicator) {
@@ -188,7 +218,7 @@
   }
 
   applyTheme(getSavedMode());
-  applyPerLoginHeroAnimationRule();
+  enforceOneTimeLakhCounter();
 
   if (mq && mq.addEventListener) {
     mq.addEventListener("change", () => {
@@ -206,7 +236,7 @@
   });
 })();
 
-/* ==================== V63: SMOOTH GLIDE WATER-DROP NOTICE, 60FPS BUBBLE, NOTICE BOARD & TEACHER NOTICES ==================== */
+/* ==================== V64: STRAIGHT-LEFT GLIDE WATER-DROP, TRIPLE-TAP / HOLD DISMISS & TEACHER PORTAL FIX ==================== */
 (function () {
   const path = window.location.pathname.toLowerCase();
   const isAdminPage = path.includes("admin.html");
@@ -218,8 +248,10 @@
 
   const CONFIG_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/site_config.json";
   const BYPASS_KEY = "bq_admin_bypass_v1";
-  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v3";
+  const DISMISSED_NOTICE_KEY = "bq_dismissed_notice_v4";
   const SEEN_NOTICE_KEY = "bq_seen_notice_board_id_v1";
+  const NOTICE_TOP_PX = 76; // Same Y position for Water-Drop AND Left Side Bubble (Straight Horizontal Glide!)
+
   let lastConfig = null;
   let lastConfigStr = "";
   let sseSource = null;
@@ -264,7 +296,7 @@
       @keyframes bqDropExpand {
         0% { width: 46px; height: 46px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; padding: 0; }
         45% { width: 54px; height: 42px; border-radius: 26px; padding: 0; }
-        100% { width: 220px; height: 50px; border-radius: 14px; padding: 0 16px; }
+        100% { width: 220px; height: 48px; border-radius: 14px; padding: 0 16px; }
       }
       @keyframes bqLabelFadeIn {
         0%, 55% { opacity: 0; transform: translateX(-6px); }
@@ -272,7 +304,7 @@
       }
       #bqWaterDropNotice {
         position: fixed;
-        top: 76px;
+        top: ${NOTICE_TOP_PX}px;
         left: 50%;
         transform: translate3d(-50%, 0, 0);
         z-index: 99995;
@@ -287,27 +319,26 @@
         cursor: pointer;
         overflow: hidden;
         white-space: nowrap;
-        will-change: transform, width, height, left, top, border-radius;
+        will-change: transform, width, height, left, border-radius;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         animation: bqDropFall 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards,
                    bqDropExpand 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
       }
       #bqWaterDropNotice.bq-gliding {
         animation: none !important;
-        transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-                    top 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-                    width 0.48s cubic-bezier(0.22, 1, 0.36, 1),
-                    height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
-                    border-radius 0.48s ease,
-                    padding 0.4s ease,
-                    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+        transition: left 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+                    width 0.46s cubic-bezier(0.22, 1, 0.36, 1),
+                    height 0.46s cubic-bezier(0.22, 1, 0.36, 1),
+                    border-radius 0.46s ease,
+                    padding 0.38s ease,
+                    transform 0.52s cubic-bezier(0.22, 1, 0.36, 1) !important;
       }
       #bqWaterDropNotice .bq-wd-text {
         font-size: 0.92rem;
         font-weight: 800;
         letter-spacing: 0.01em;
         animation: bqLabelFadeIn 0.75s ease forwards;
-        transition: opacity 0.22s ease;
+        transition: opacity 0.2s ease;
       }
       #bqWaterDropNotice.bq-gliding .bq-wd-text {
         opacity: 0;
@@ -400,13 +431,46 @@
     document.body.style.paddingTop = bar.offsetHeight + "px";
   }
 
-  // ---------- 3. SMOOTH GLIDE WATER-DROP NOTICE -> 60FPS GPU-ACCELERATED SIDE BUBBLE ----------
+  // ---------- 3. STRAIGHT-LEFT GLIDE WATER-DROP + TRIPLE-TAP / LONG-PRESS DISMISS ----------
   function removeNoticeUI() {
     if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
-    ["bqWaterDropNotice", "bqNoticeBubble", "bqBubbleDismissZone"].forEach((id) => {
+    ["bqWaterDropNotice", "bqNoticeBubble", "bqBubbleActionModal"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.remove();
     });
+  }
+
+  function openBubbleDismissPrompt(noticeId) {
+    const old = document.getElementById("bqBubbleActionModal");
+    if (old) old.remove();
+
+    const modal = document.createElement("div");
+    modal.id = "bqBubbleActionModal";
+    modal.style.cssText = [
+      "position:fixed", "inset:0", "z-index:99998",
+      "background:rgba(9,9,11,0.58)", "backdrop-filter:blur(3px)",
+      "display:flex", "align-items:center", "justify-content:center",
+      "padding:20px", "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+    ].join(";");
+    modal.innerHTML = `
+      <div style="max-width:320px;width:100%;background:#111827;color:#F8FAFC;border:1px solid #1F2937;border-radius:16px;padding:20px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,0.45);">
+        <div style="font-size:1.5rem;margin-bottom:8px;">📢</div>
+        <h3 style="font-size:1rem;margin-bottom:6px;">নোটিশ বাবলটি কি কাটতে চান?</h3>
+        <p style="font-size:0.82rem;color:#94A3B8;margin-bottom:16px;">কেটে দিলেও মেনুর (☰) Notice Board থেকে পরে সব নোটিশ পড়তে পারবেন।</p>
+        <div style="display:flex;gap:10px;">
+          <button type="button" id="bqKeepBubbleBtn" style="flex:1;padding:10px;border-radius:10px;border:1px solid #374151;background:#1F2937;color:#F8FAFC;font-weight:700;cursor:pointer;">রাখুন</button>
+          <button type="button" id="bqCutBubbleBtn" style="flex:1;padding:10px;border-radius:10px;border:none;background:#DC2626;color:#FFFFFF;font-weight:700;cursor:pointer;">কাটুন</button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+
+    document.getElementById("bqKeepBubbleBtn").addEventListener("click", () => modal.remove());
+    document.getElementById("bqCutBubbleBtn").addEventListener("click", () => {
+      try { sessionStorage.setItem(DISMISSED_NOTICE_KEY, noticeId); } catch (e) {}
+      removeNoticeUI();
+    });
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.remove(); });
   }
 
   function showWaterDropNotice(noticeId, autoMinimize) {
@@ -424,16 +488,14 @@
     document.body.appendChild(drop);
 
     let glided = false;
-    const glideToSide = () => {
+    const glideStraightLeft = () => {
       if (glided) return;
       glided = true;
       if (autoMinTimer) { clearTimeout(autoMinTimer); autoMinTimer = null; }
-      const targetTop = Math.round(window.innerHeight * 0.42);
       drop.classList.add("bq-gliding");
-      // Force layout before applying target coordinates for smooth glide
       void drop.offsetWidth;
+      // Glide straight horizontally to the LEFT at the exact same height (NOTICE_TOP_PX)
       drop.style.left = "12px";
-      drop.style.top = targetTop + "px";
       drop.style.transform = "translate3d(0, 0, 0)";
       drop.style.width = "48px";
       drop.style.height = "48px";
@@ -443,23 +505,23 @@
 
       setTimeout(() => {
         if (drop.parentNode) drop.remove();
-        showFloatingBubble(noticeId, targetTop);
-      }, 540);
+        showFloatingBubble(noticeId);
+      }, 520);
     };
 
     drop.addEventListener("click", () => {
       if (glided) return;
-      glideToSide();
+      glideStraightLeft();
       openNoticeBoardModal();
     });
 
     if (autoMinimize) {
       if (autoMinTimer) clearTimeout(autoMinTimer);
-      autoMinTimer = setTimeout(glideToSide, 3600);
+      autoMinTimer = setTimeout(glideStraightLeft, 3400);
     }
   }
 
-  function showFloatingBubble(noticeId, initialTop) {
+  function showFloatingBubble(noticeId) {
     if (isEntryOrLoginPage) return;
     let bubble = document.getElementById("bqNoticeBubble");
     if (bubble) {
@@ -467,37 +529,16 @@
       return;
     }
 
-    const startYPos = typeof initialTop === "number" ? initialTop : Math.round(window.innerHeight * 0.42);
-
-    let dismissZone = document.getElementById("bqBubbleDismissZone");
-    if (!dismissZone) {
-      dismissZone = document.createElement("div");
-      dismissZone.id = "bqBubbleDismissZone";
-      dismissZone.style.cssText = [
-        "position:fixed", "bottom:26px", "left:50%", "transform:translate3d(-50%, 20px, 0) scale(0.8)",
-        "width:56px", "height:56px", "border-radius:50%",
-        "background:rgba(24,24,27,0.92)", "color:#FAFAFA",
-        "border:2px solid #EF4444", "z-index:99993",
-        "display:flex", "align-items:center", "justify-content:center",
-        "font-size:1.35rem", "font-weight:800", "opacity:0", "pointer-events:none",
-        "will-change:transform, opacity",
-        "transition:opacity 0.16s ease, transform 0.16s ease, background 0.16s ease",
-        "box-shadow:0 8px 24px rgba(0,0,0,0.4)"
-      ].join(";");
-      dismissZone.textContent = "✕";
-      document.body.appendChild(dismissZone);
-    }
-
-    bubble = document.createElement("div");
+    bubble = document.createElement("button");
     bubble.id = "bqNoticeBubble";
-    bubble.title = "Tap for New Notice • Drag to bottom ✕ to close";
+    bubble.type = "button";
+    bubble.title = "Tap: Open • Hold or 3x Tap: Close";
     bubble.style.cssText = [
-      "position:fixed", "left:0", "top:0", "z-index:99994",
+      "position:fixed", `left:12px`, `top:${NOTICE_TOP_PX}px`, "z-index:99994",
       "width:48px", "height:48px", "border-radius:50%",
       "background:#0F5132", "color:#ECFDF5", "border:2px solid #10B981",
       "display:flex", "align-items:center", "justify-content:center",
-      "cursor:grab", "user-select:none", "touch-action:none",
-      "will-change:transform",
+      "cursor:pointer", "user-select:none", "padding:0",
       "box-shadow:0 6px 18px rgba(0,0,0,0.32)"
     ].join(";");
     bubble.innerHTML = `
@@ -506,99 +547,61 @@
     `;
     document.body.appendChild(bubble);
 
-    let posX = 12;
-    let posY = startYPos;
-    let dragging = false;
-    let moved = false;
-    let startTouchX = 0, startTouchY = 0, baseX = 12, baseY = startYPos;
-    let rafId = null;
+    // Support BOTH: Long-press (hold 550ms) AND Triple-tap (3 taps) to open Keep/Cut prompt!
+    let holdTimer = null;
+    let longPressed = false;
+    let tapCount = 0;
+    let tapResetTimer = null;
+    let singleTapTimer = null;
 
-    function applyTransform(withTransition) {
-      bubble.style.transition = withTransition ? "transform 0.24s cubic-bezier(0.22, 1, 0.36, 1)" : "none";
-      bubble.style.transform = `translate3d(${posX}px, ${posY}px, 0)`;
-    }
-    applyTransform(false);
-
-    function getPoint(e) { return e.touches ? e.touches[0] : e; }
-
-    function isOverDismissZone(cx, cy) {
-      const r = dismissZone.getBoundingClientRect();
-      return Math.hypot(cx - (r.left + r.width / 2), cy - (r.top + r.height / 2)) < 62;
+    function startHold() {
+      longPressed = false;
+      if (holdTimer) clearTimeout(holdTimer);
+      holdTimer = setTimeout(() => {
+        longPressed = true;
+        tapCount = 0;
+        if (singleTapTimer) clearTimeout(singleTapTimer);
+        openBubbleDismissPrompt(noticeId);
+      }, 550);
     }
 
-    function onStart(e) {
-      const pt = getPoint(e);
-      dragging = true;
-      moved = false;
-      startTouchX = pt.clientX;
-      startTouchY = pt.clientY;
-      baseX = posX;
-      baseY = posY;
-      bubble.style.transition = "none";
-      bubble.style.cursor = "grabbing";
+    function cancelHold() {
+      if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
     }
 
-    function onMove(e) {
-      if (!dragging) return;
-      const pt = getPoint(e);
-      const dx = pt.clientX - startTouchX;
-      const dy = pt.clientY - startTouchY;
-      if (!moved && Math.hypot(dx, dy) > 6) {
-        moved = true;
-        dismissZone.style.opacity = "1";
-        dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1)";
+    bubble.addEventListener("touchstart", startHold, { passive: true });
+    bubble.addEventListener("touchend", cancelHold, { passive: true });
+    bubble.addEventListener("touchcancel", cancelHold, { passive: true });
+    bubble.addEventListener("mousedown", startHold);
+    bubble.addEventListener("mouseup", cancelHold);
+    bubble.addEventListener("mouseleave", cancelHold);
+
+    bubble.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (longPressed) {
+        longPressed = false;
+        return;
       }
-      if (!moved) return;
-      if (e.cancelable) e.preventDefault();
+      tapCount += 1;
+      if (tapResetTimer) clearTimeout(tapResetTimer);
+      if (singleTapTimer) clearTimeout(singleTapTimer);
 
-      posX = Math.max(6, Math.min(window.innerWidth - 54, baseX + dx));
-      posY = Math.max(6, Math.min(window.innerHeight - 54, baseY + dy));
+      if (tapCount >= 3) {
+        tapCount = 0;
+        openBubbleDismissPrompt(noticeId);
+        return;
+      }
 
-      if (!rafId) {
-        rafId = requestAnimationFrame(() => {
-          rafId = null;
-          bubble.style.transform = `translate3d(${posX}px, ${posY}px, 0)`;
-          if (isOverDismissZone(posX + 24, posY + 24)) {
-            dismissZone.style.background = "#DC2626";
-            dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1.18)";
-          } else {
-            dismissZone.style.background = "rgba(24,24,27,0.92)";
-            dismissZone.style.transform = "translate3d(-50%, 0, 0) scale(1)";
+      tapResetTimer = setTimeout(() => { tapCount = 0; }, 520);
+      if (tapCount === 1) {
+        singleTapTimer = setTimeout(() => {
+          if (tapCount === 1) {
+            tapCount = 0;
+            showWaterDropNotice(noticeId, true);
           }
-        });
+        }, 320);
       }
-    }
-
-    function onEnd() {
-      if (!dragging) return;
-      dragging = false;
-      bubble.style.cursor = "grab";
-      dismissZone.style.opacity = "0";
-      dismissZone.style.transform = "translate3d(-50%, 20px, 0) scale(0.8)";
-      dismissZone.style.background = "rgba(24,24,27,0.92)";
-
-      if (!moved) {
-        showWaterDropNotice(noticeId, true);
-        return;
-      }
-
-      if (isOverDismissZone(posX + 24, posY + 24)) {
-        try { sessionStorage.setItem(DISMISSED_NOTICE_KEY, noticeId); } catch (e) {}
-        removeNoticeUI();
-        return;
-      }
-
-      // Snap smoothly back to left side
-      posX = 12;
-      applyTransform(true);
-    }
-
-    bubble.addEventListener("mousedown", onStart);
-    window.addEventListener("mousemove", onMove);
-    window.addEventListener("mouseup", onEnd);
-    bubble.addEventListener("touchstart", onStart, { passive: true });
-    window.addEventListener("touchmove", onMove, { passive: false });
-    window.addEventListener("touchend", onEnd);
+    });
   }
 
   function handleNoticeDisplay(cfg) {
@@ -702,16 +705,17 @@
     });
   }
 
-  // ---------- 5. TEACHER PORTAL NOTICE PUBLISHER (CONTROLLED BY ADMIN OVERRIDE) ----------
+  // ---------- 5. TEACHER NOTICE PUBLISHER (PLACED CLEANLY AT BOTTOM OF MAIN, NEVER IN NAVBAR!) ----------
   function injectTeacherNoticeBox() {
     if (!isTeacherPage || document.getElementById("bqTeacherNoticeCard")) return;
-    const main = document.querySelector(".teacher-main, main, .container");
-    if (!main) return;
+    // Strictly target main content or before footer — NEVER header/.nav-container!
+    const mainTarget = document.querySelector("main, .teacher-main");
+    const footer = document.querySelector("footer");
 
     const card = document.createElement("section");
     card.id = "bqTeacherNoticeCard";
     card.style.cssText = [
-      "max-width:760px", "margin:18px auto", "padding:18px",
+      "max-width:760px", "width:calc(100% - 32px)", "margin:18px auto 24px", "padding:18px",
       "border-radius:14px", "border:1px solid var(--border, #27272A)",
       "background:var(--surface, #121215)", "color:var(--text, #FAFAFA)",
       "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
@@ -727,7 +731,14 @@
       </div>
       <p id="bqTeacherNoticeMsg" style="font-size:0.82rem;margin-top:8px;"></p>
     `;
-    main.appendChild(card);
+
+    if (mainTarget) {
+      mainTarget.appendChild(card);
+    } else if (footer && footer.parentNode) {
+      footer.parentNode.insertBefore(card, footer);
+    } else {
+      document.body.appendChild(card);
+    }
 
     document.getElementById("bqTeacherNoticeBtn").addEventListener("click", async () => {
       const cfg = lastConfig || {};
