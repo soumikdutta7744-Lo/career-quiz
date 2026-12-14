@@ -872,43 +872,175 @@
   // ---------- 6. PREMIUM FULL-PAGE ROBOT MAINTENANCE OVERLAY (V74) ----------
   let maintTimerInterval = null;
 
+  let maintToolSwapInterval = null;
+
   function getRobotSvgHtml(size) {
-    const w = size || 132;
+    const h = size || 148;
+    const w = Math.round(h * 1.55);
     return `
-      <svg width="${w}" height="${w}" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:0 auto;">
+      <svg id="bqMaintRobotSvg" width="${w}" height="${h}" viewBox="0 0 250 160" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:0 auto;">
         <style>
-          @keyframes bqBotFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
-          @keyframes bqBotArm { 0%,100%{transform:rotate(-8deg)} 50%{transform:rotate(14deg)} }
-          @keyframes bqBotSpark { 0%,100%{opacity:0.2;transform:scale(0.8)} 50%{opacity:1;transform:scale(1.15)} }
-          .bq-bot-body { animation: bqBotFloat 2.6s ease-in-out infinite; }
-          .bq-bot-arm { transform-origin: 108px 92px; animation: bqBotArm 1.1s ease-in-out infinite; }
-          .bq-bot-spark { transform-origin: 136px 68px; animation: bqBotSpark 0.9s ease-in-out infinite; }
+          @keyframes bqBotBob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+          @keyframes bqArmFix {
+            0%,100%{transform:rotate(-8deg)}
+            25%{transform:rotate(14deg)}
+            50%{transform:rotate(-6deg)}
+            75%{transform:rotate(16deg)}
+          }
+          @keyframes bqArmReach {
+            0%{transform:rotate(0deg)}
+            45%{transform:rotate(58deg) translate(4px, 14px)}
+            100%{transform:rotate(-6deg)}
+          }
+          @keyframes bqSparkPop { 0%,100%{opacity:0.15;transform:scale(0.75)} 50%{opacity:1;transform:scale(1.25)} }
+          @keyframes bqLidPop { 0%,100%{transform:rotate(0deg)} 45%{transform:rotate(-28deg)} }
+          @keyframes bqLedBlink { 0%,100%{opacity:0.35} 50%{opacity:1} }
+          .bq-bot-main { animation: bqBotBob 2.6s ease-in-out infinite; }
+          .bq-bot-work-arm { transform-origin: 102px 96px; animation: bqArmFix 1.1s ease-in-out infinite; }
+          .bq-bot-work-arm.reaching { animation: bqArmReach 0.72s ease-in-out 1; }
+          .bq-bot-spark { transform-origin: 158px 66px; animation: bqSparkPop 0.8s ease-in-out infinite; }
+          .bq-box-lid { transform-origin: 120px 124px; }
+          .bq-box-lid.open { animation: bqLidPop 0.72s ease-in-out 1; }
+          .bq-led-1 { animation: bqLedBlink 1.2s ease-in-out infinite; }
+          .bq-led-2 { animation: bqLedBlink 1.7s ease-in-out 0.4s infinite; }
         </style>
-        <ellipse cx="80" cy="144" rx="44" ry="8" fill="rgba(16,185,129,0.16)"/>
-        <g class="bq-bot-body">
-          <line x1="80" y1="22" x2="80" y2="38" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="80" cy="18" r="6" fill="#F59E0B"/>
-          <rect x="44" y="38" width="72" height="46" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="3"/>
-          <rect x="54" y="49" width="52" height="24" rx="8" fill="#0F172A"/>
-          <circle cx="68" cy="61" r="5" fill="#38BDF8"/>
-          <circle cx="92" cy="61" r="5" fill="#38BDF8"/>
-          <rect x="52" y="88" width="56" height="40" rx="12" fill="#1E293B" stroke="#334155" stroke-width="3"/>
-          <rect x="64" y="99" width="32" height="16" rx="5" fill="#0F172A"/>
-          <circle cx="72" cy="107" r="3" fill="#10B981"/>
-          <circle cx="80" cy="107" r="3" fill="#F59E0B"/>
-          <circle cx="88" cy="107" r="3" fill="#38BDF8"/>
-          <path d="M52 96 L36 108" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
-          <g class="bq-bot-arm">
-            <path d="M108 94 L126 82" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
-            <line x1="124" y1="83" x2="136" y2="71" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round"/>
-            <line x1="135" y1="72" x2="142" y2="65" stroke="#E2E8F0" stroke-width="2.5" stroke-linecap="round"/>
+
+        <!-- Ground shadow -->
+        <ellipse cx="125" cy="148" rx="96" ry="7.5" fill="rgba(16,185,129,0.14)"/>
+
+        <!-- Wall-Mounted Electrical / Server Control Panel on the Right -->
+        <g id="bqElectricalPanel">
+          <!-- Wall mounting plate -->
+          <rect x="148" y="18" width="84" height="114" rx="10" fill="#0F172A" stroke="#334155" stroke-width="2.5"/>
+          <!-- Inner recessed panel -->
+          <rect x="155" y="25" width="70" height="100" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+
+          <!-- Top status header & blinking LEDs -->
+          <rect x="161" y="31" width="58" height="14" rx="3" fill="#09090B" stroke="#334155" stroke-width="1"/>
+          <circle cx="169" cy="38" r="2.8" fill="#EF4444" class="bq-led-1"/>
+          <circle cx="178" cy="38" r="2.8" fill="#F59E0B" class="bq-led-2"/>
+          <circle cx="187" cy="38" r="2.8" fill="#10B981"/>
+          <rect x="197" y="36" width="16" height="4" rx="1.5" fill="#38BDF8" opacity="0.7"/>
+
+          <!-- Circuit breaker switches -->
+          <rect x="162" y="51" width="24" height="28" rx="3.5" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+          <!-- Target Hex Bolt being tightened by Robot -->
+          <circle cx="164" cy="64" r="6.5" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+          <polygon points="164,59.5 168,61.8 168,66.2 164,68.5 160,66.2 160,61.8" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+          <circle cx="164" cy="64" r="1.8" fill="#475569"/>
+
+          <!-- Secondary bolts on panel corners -->
+          <circle cx="160" cy="118" r="2.6" fill="#94A3B8" stroke="#334155" stroke-width="1"/>
+          <circle cx="220" cy="118" r="2.6" fill="#94A3B8" stroke="#334155" stroke-width="1"/>
+          <circle cx="220" cy="54" r="2.6" fill="#94A3B8" stroke="#334155" stroke-width="1"/>
+
+          <!-- Breaker toggles & wires -->
+          <rect x="192" y="51" width="26" height="28" rx="3.5" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+          <rect x="196" y="56" width="7" height="10" rx="1.5" fill="#10B981"/>
+          <rect x="207" y="62" width="7" height="10" rx="1.5" fill="#EF4444"/>
+
+          <!-- Colored electrical wires inside lower bay -->
+          <rect x="162" y="85" width="56" height="26" rx="3.5" fill="#09090B" stroke="#334155" stroke-width="1.2"/>
+          <path d="M167 90 C175 90, 175 104, 185 104 C195 104, 195 92, 212 92" stroke="#38BDF8" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M167 104 C178 104, 180 91, 192 91 C202 91, 202 103, 212 103" stroke="#F59E0B" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M167 97 H212" stroke="#10B981" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+
+          <!-- High-voltage mini icon -->
+          <path d="M189 115 L186 120 H189.5 L188 124 L193 118.5 H189.5 Z" fill="#FBBF24"/>
+        </g>
+
+        <!-- Red Toolbox on the floor between Robot & Wall Panel -->
+        <g id="bqToolbox">
+          <rect x="118" y="124" width="46" height="23" rx="4.5" fill="#B91C1C" stroke="#7F1D1D" stroke-width="2"/>
+          <rect x="123" y="133" width="36" height="4.5" rx="2" fill="#991B1B"/>
+          <rect x="137" y="127" width="8" height="6" rx="1.5" fill="#E2E8F0"/>
+          <g id="bqToolboxLid" class="bq-box-lid">
+            <rect x="116" y="118" width="50" height="7" rx="2.5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.6"/>
+            <path d="M134 118 V113.5 C134 112 135.2 111 136.8 111 H145.2 C146.8 111 148 112 148 113.5 V118" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round"/>
           </g>
-          <g class="bq-bot-spark">
-            <path d="M142 54 L145 60 L151 62 L145 65 L142 71 L140 65 L134 62 L140 60 Z" fill="#FBBF24"/>
+        </g>
+
+        <!-- Robot -->
+        <g class="bq-bot-main">
+          <!-- Antenna -->
+          <line x1="74" y1="22" x2="74" y2="38" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="74" cy="18" r="6" fill="#F59E0B"/>
+          <!-- Head -->
+          <rect x="38" y="38" width="72" height="46" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="3"/>
+          <rect x="48" y="49" width="52" height="24" rx="8" fill="#0F172A"/>
+          <!-- Eyes looking slightly right toward the electrical panel -->
+          <circle cx="65" cy="61" r="5" fill="#38BDF8"/>
+          <circle cx="89" cy="61" r="5" fill="#38BDF8"/>
+          <!-- Torso -->
+          <rect x="46" y="88" width="56" height="42" rx="12" fill="#1E293B" stroke="#334155" stroke-width="3"/>
+          <rect x="58" y="100" width="32" height="16" rx="5" fill="#0F172A"/>
+          <circle cx="66" cy="108" r="3" fill="#10B981"/>
+          <circle cx="74" cy="108" r="3" fill="#F59E0B"/>
+          <circle cx="82" cy="108" r="3" fill="#38BDF8"/>
+          <!-- Left Arm -->
+          <path d="M46 97 L28 110" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="26" cy="111" r="4" fill="#94A3B8"/>
+
+          <!-- Right Working Arm + Dynamic Swappable Spanner Tool reaching the Wall Panel Bolt -->
+          <g id="bqRobotWorkArm" class="bq-bot-work-arm">
+            <path d="M102 95 L132 80" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="133" cy="79" r="4" fill="#94A3B8"/>
+            <g id="bqRobotActiveTool" transform="translate(133,79) rotate(-28)">
+              <rect x="0" y="-2.6" width="24" height="5.2" rx="2" fill="#CBD5E1"/>
+              <path d="M22 -7 A7 7 0 1 1 22 7 L22 3.2 L26 1.8 L26 -1.8 L22 -3.2 Z" fill="#E2E8F0"/>
+              <path d="M2 -6 A6 6 0 1 0 2 6 L2 2.8 L-2 1.5 L-2 -1.5 L2 -2.8 Z" fill="#94A3B8"/>
+            </g>
+          </g>
+
+          <!-- Repair Spark right at the panel bolt -->
+          <g id="bqRobotSpark" class="bq-bot-spark">
+            <path d="M161 48 L163.5 53.5 L169 55.5 L163.5 58 L161 63.5 L159 58 L153.5 55.5 L159 53.5 Z" fill="#FBBF24"/>
           </g>
         </g>
       </svg>
     `;
+  }
+
+  const BQ_SPANNER_TOOLS = [
+    // 1. Open-end / Double-end Spanner
+    '<rect x="0" y="-2.6" width="24" height="5.2" rx="2" fill="#CBD5E1"/><path d="M22 -7 A7 7 0 1 1 22 7 L22 3.2 L26 1.8 L26 -1.8 L22 -3.2 Z" fill="#E2E8F0"/><path d="M2 -6 A6 6 0 1 0 2 6 L2 2.8 L-2 1.5 L-2 -1.5 L2 -2.8 Z" fill="#94A3B8"/>',
+    // 2. Ring Spanner
+    '<rect x="0" y="-2.3" width="24" height="4.6" rx="2" fill="#CBD5E1"/><circle cx="25" cy="0" r="6" fill="none" stroke="#E2E8F0" stroke-width="3"/><circle cx="0" cy="0" r="4.5" fill="none" stroke="#94A3B8" stroke-width="2.5"/>',
+    // 3. Adjustable Spanner
+    '<rect x="-2" y="-3" width="22" height="6" rx="2.5" fill="#94A3B8"/><path d="M19 -8 H27 V-3 H23 V3 H28 V7 H19 Z" fill="#E2E8F0"/><rect x="19" y="-2" width="4" height="4" rx="1" fill="#F59E0B"/>',
+    // 4. "T" Socket Spanner
+    '<rect x="-1" y="-11" width="4.2" height="22" rx="2" fill="#38BDF8"/><rect x="1" y="-2.2" width="24" height="4.4" rx="1.8" fill="#CBD5E1"/><rect x="23" y="-4.5" width="7" height="9" rx="2" fill="#E2E8F0"/>',
+    // 5. Allen Key (L-shaped Hex)
+    '<path d="M0 0 H22 V-10" fill="none" stroke="#E2E8F0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>',
+    // 6. Combination / Socket Spanner
+    '<rect x="0" y="-2.5" width="22" height="5" rx="2" fill="#CBD5E1"/><rect x="20" y="-5" width="9" height="10" rx="2.5" fill="#E2E8F0" stroke="#64748B" stroke-width="1.2"/><circle cx="0" cy="0" r="4.5" fill="none" stroke="#94A3B8" stroke-width="2.4"/>'
+  ];
+
+  function startRobotToolCycle() {
+    if (maintToolSwapInterval) { clearInterval(maintToolSwapInterval); maintToolSwapInterval = null; }
+    let lastIdx = 0;
+    maintToolSwapInterval = setInterval(() => {
+      const arm = document.getElementById("bqRobotWorkArm");
+      const toolSlot = document.getElementById("bqRobotActiveTool");
+      const lid = document.getElementById("bqToolboxLid");
+      if (!arm || !toolSlot) return;
+
+      // Reach into toolbox & pop lid
+      arm.classList.add("reaching");
+      if (lid) lid.classList.add("open");
+
+      setTimeout(() => {
+        let nextIdx = Math.floor(Math.random() * BQ_SPANNER_TOOLS.length);
+        if (nextIdx === lastIdx) nextIdx = (nextIdx + 1) % BQ_SPANNER_TOOLS.length;
+        lastIdx = nextIdx;
+        if (toolSlot) toolSlot.innerHTML = BQ_SPANNER_TOOLS[nextIdx];
+      }, 340);
+
+      setTimeout(() => {
+        arm.classList.remove("reaching");
+        if (lid) lid.classList.remove("open");
+      }, 740);
+    }, 3400);
   }
 
   function formatCountdown(ms) {
@@ -965,11 +1097,12 @@
             : `<div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.35);color:#7DD3FC;font-size:0.84rem;font-weight:700;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>অনির্দিষ্টকালের জন্য</span> (পরবর্তী ঘোষণা না দেওয়া পর্যন্ত)</div>`
           }
         </div>
-        <p style="margin:4px 0 0;font-size:0.78rem;color:#94A3B8;">সময় শেষ হলেই ওয়েবসাইট অটোমেটিক চালু হয়ে যাবে।</p>
+        
       </div>
       <a href="admin.html" style="margin-top:18px;color:#64748B;font-size:0.75rem;text-decoration:none;">Admin Access</a>
     `;
 
+    startRobotToolCycle();
     if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
     if (isTimed) {
       maintTimerInterval = setInterval(() => {
@@ -988,6 +1121,7 @@
 
   function hideMaintenanceScreen() {
     if (maintTimerInterval) { clearInterval(maintTimerInterval); maintTimerInterval = null; }
+    if (maintToolSwapInterval) { clearInterval(maintToolSwapInterval); maintToolSwapInterval = null; }
     try { localStorage.removeItem("bq_maint_active_v1"); localStorage.removeItem("bq_maint_cache_v1"); } catch (e) {}
     const curtain = document.getElementById("bqMaintBlankCurtain");
     if (curtain) curtain.remove();
