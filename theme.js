@@ -3329,23 +3329,17 @@
   }
 })();
 
-
-/* ==================== V96: CLEAN DESKTOP FULL-SCREEN, NAVBAR FIT & ZERO-BUG WELCOME LAYOUT ==================== */
+/* ==================== V97: ORIGINAL DESIGN PRESERVED + DESKTOP HAMBURGER (☰) MENU + SMOOTH SCROLL ==================== */
 (function () {
   const path = (window.location.pathname || "").toLowerCase();
   if (path.includes("admin.html")) return;
 
-  const isWelcomePage = (path === "/" || path.endsWith("/") || path.includes("index.html"));
-  const isLoginPage = path.includes("login.html");
-  const isQuizPage = path.includes("quiz.html");
-  const isTeacherPage = path.includes("teacher.html");
-
-  function injectCleanDesktopCSS() {
-    if (document.getElementById("bqDesktopFullScreenStyle")) return;
+  function injectV97Styles() {
+    if (document.getElementById("bqV97CleanDesktopStyle")) return;
     const st = document.createElement("style");
-    st.id = "bqDesktopFullScreenStyle";
+    st.id = "bqV97CleanDesktopStyle";
     st.textContent = `
-      /* 0. Universal Smooth 1-Finger Scroll Guard (Never trap scroll on Landscape/Desktop) */
+      /* 1. Smooth 1-Finger Scrolling Everywhere (Never lock scroll in Landscape or Desktop Mode) */
       html:not([style*="overflow: hidden"]) {
         height: auto !important;
         min-height: 100% !important;
@@ -3361,592 +3355,180 @@
         touch-action: pan-y pinch-zoom !important;
       }
 
-      /* Desktop, Laptop & Chrome "Desktop site" */
+      /* 2. Desktop & Laptop Enhancements (NEVER touch header.hero .container or reorder elements!) */
       @media (min-width: 820px) {
-        html, body {
-          width: 100% !important;
-          max-width: 100% !important;
-        }
-
-        /* ==================== 1. CLEAN SINGLE-LINE DESKTOP NAVBAR (ZERO CUTOFF!) ==================== */
-        .navbar,
-        header.navbar {
-          width: 100% !important;
-          max-width: 100% !important;
-          box-sizing: border-box !important;
-        }
-
-        .navbar .nav-container,
-        .navbar .container,
-        header .container {
+        /* A. Keep Hamburger (☰) Menu Button ALWAYS visible on Desktop Navbar (just like Mobile) */
+        .navbar .nav-container {
           display: flex !important;
           align-items: center !important;
           justify-content: space-between !important;
+          position: relative !important;
           width: 100% !important;
-          max-width: 1420px !important;
+          max-width: 1320px !important;
           margin: 0 auto !important;
-          padding: 10px 18px !important;
-          gap: 10px !important;
           box-sizing: border-box !important;
         }
 
-        .navbar .logo,
-        .nav-container .logo,
-        header .logo {
-          display: inline-flex !important;
-          align-items: center !important;
-          gap: 8px !important;
+        .navbar .logo {
           flex-shrink: 0 !important;
           white-space: nowrap !important;
-          margin: 0 !important;
-          font-size: clamp(1rem, 1.25vw, 1.18rem) !important;
         }
 
-        .navbar .nav-links,
-        .nav-container .nav-links {
-          display: flex !important;
+        .navbar #bqNavThemeBtn {
+          margin-left: auto !important;
+          margin-right: 10px !important;
+          flex-shrink: 0 !important;
+        }
+
+        .navbar #menuToggle,
+        .navbar .menu-toggle,
+        .navbar #hamburgerBtn,
+        .navbar .hamburger,
+        .navbar .nav-toggle,
+        .navbar #navToggle,
+        .navbar button[aria-label*="Menu"],
+        .navbar button[aria-label*="menu"] {
+          display: inline-flex !important;
           align-items: center !important;
           justify-content: center !important;
-          flex: 1 1 auto !important;
-          min-width: 0 !important;
-          flex-wrap: nowrap !important;
-          gap: clamp(4px, 0.8vw, 14px) !important;
+          visibility: visible !important;
+          opacity: 1 !important;
+          position: relative !important;
+          flex-shrink: 0 !important;
+          cursor: pointer !important;
+        }
+
+        /* Keep desktop .nav-links tucked inside the ☰ menu dropdown instead of cluttering the top bar */
+        .navbar .nav-links {
+          display: none !important;
+        }
+
+        .navbar .nav-links.open,
+        .navbar .nav-links.active,
+        .navbar .nav-links.show {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: stretch !important;
+          position: absolute !important;
+          top: calc(100% + 8px) !important;
+          right: 16px !important;
+          left: auto !important;
+          width: 248px !important;
+          max-width: calc(100vw - 32px) !important;
+          height: auto !important;
+          max-height: 78vh !important;
+          overflow-y: auto !important;
+          padding: 10px !important;
           margin: 0 !important;
-          padding: 0 !important;
-          list-style: none !important;
-          position: static !important;
-          background: transparent !important;
-          box-shadow: none !important;
-          border: none !important;
-        }
-
-        .navbar .nav-links li {
-          flex-shrink: 0 !important;
-          margin: 0 !important;
-          padding: 0 !important;
-        }
-
-        .navbar .nav-links a {
-          display: inline-flex !important;
-          align-items: center !important;
-          gap: 5px !important;
-          white-space: nowrap !important;
-          font-size: clamp(0.74rem, 0.9vw, 0.87rem) !important;
-          padding: 6px clamp(5px, 0.65vw, 10px) !important;
-          line-height: 1.2 !important;
-        }
-
-        .navbar .nav-links a svg {
-          width: 15px !important;
-          height: 15px !important;
-          flex-shrink: 0 !important;
-        }
-
-        #bqNavThemeBtn {
-          margin-left: 0 !important;
-          margin-right: 0 !important;
-          flex-shrink: 0 !important;
-          white-space: nowrap !important;
-          padding: 6px 11px !important;
-          font-size: 0.78rem !important;
-        }
-
-        /* Compact auto-fit class if navbar still gets tight at ~820-960px */
-        .nav-container.bq-nav-compact {
-          padding-left: 12px !important;
-          padding-right: 12px !important;
-          gap: 6px !important;
-        }
-        .nav-container.bq-nav-compact .nav-links {
-          gap: 3px !important;
-        }
-        .nav-container.bq-nav-compact .nav-links a {
-          font-size: 0.72rem !important;
-          padding: 5px 5px !important;
           gap: 4px !important;
-        }
-        .nav-container.bq-nav-compact .logo {
-          font-size: 0.96rem !important;
-        }
-        .nav-container.bq-nav-compact #bqNavThemeBtn {
-          padding: 5px 9px !important;
-          font-size: 0.73rem !important;
+          list-style: none !important;
+          border-radius: 16px !important;
+          background: var(--surface, #FFFFFF) !important;
+          border: 1px solid var(--border, #E2E8F0) !important;
+          box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18) !important;
+          z-index: 9999 !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          transform: none !important;
+          pointer-events: auto !important;
+          box-sizing: border-box !important;
         }
 
-        /* ==================== 2. FRONT PAGE (index.html) FRAMED WIDESCREEN SHOWCASE ==================== */
+        html[data-theme="dark"] .navbar .nav-links.open,
+        html[data-theme="dark"] .navbar .nav-links.active,
+        html[data-theme="dark"] .navbar .nav-links.show {
+          background: #121215 !important;
+          border-color: #27272A !important;
+          box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55) !important;
+        }
+
+        .navbar .nav-links.open li,
+        .navbar .nav-links.active li,
+        .navbar .nav-links.show li {
+          width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+
+        .navbar .nav-links.open a,
+        .navbar .nav-links.active a,
+        .navbar .nav-links.show a {
+          display: flex !important;
+          align-items: center !important;
+          gap: 10px !important;
+          width: 100% !important;
+          padding: 10px 12px !important;
+          border-radius: 10px !important;
+          font-size: 0.9rem !important;
+          white-space: nowrap !important;
+          box-sizing: border-box !important;
+        }
+
+        /* B. Front Page (index.html) & Login Page (login.html) — Preserve 100% Original Design, Just Comfortable Desktop Width & Zero Bottom Cutoff */
         body.welcome-body,
         body.login-body,
         body.auth-body {
-          display: flex !important;
-          flex-direction: column !important;
-          align-items: center !important;
-          justify-content: flex-start !important;
           min-height: 100vh !important;
-          padding: clamp(20px, 3vw, 36px) clamp(20px, 3.5vw, 44px) !important;
-          margin: 0 !important;
+          height: auto !important;
+          max-height: none !important;
+          padding: 28px 32px !important;
           box-sizing: border-box !important;
         }
 
         .welcome-wrapper,
         .login-wrapper,
-        .auth-wrapper,
-        .entry-wrapper {
+        .auth-wrapper {
           width: 100% !important;
-          max-width: 1200px !important;
-          margin: auto !important;
-          padding: 0 !important;
+          max-width: 820px !important;
+          margin: 0 auto !important;
           height: auto !important;
           max-height: none !important;
           overflow: visible !important;
-          box-sizing: border-box !important;
         }
 
         .welcome-card,
         .welcome-card.clean-welcome,
-        .entry-card {
-          width: 100% !important;
-          max-width: 1200px !important;
-          margin: 0 auto !important;
-          padding: clamp(28px, 3.6vw, 44px) clamp(28px, 4vw, 52px) clamp(24px, 3vw, 34px) !important;
-          border-radius: 24px !important;
-          height: auto !important;
-          max-height: none !important;
-          overflow: visible !important;
-          text-align: center !important;
-          box-sizing: border-box !important;
-          box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12) !important;
-        }
-
-        html[data-theme="dark"] .welcome-card,
-        html[data-theme="dark"] .welcome-card.clean-welcome,
-        html[data-theme="dark"] .entry-card {
-          box-shadow: 0 22px 60px rgba(0, 0, 0, 0.48) !important;
-        }
-
-        .welcome-card h1,
-        .welcome-card .welcome-title {
-          font-size: clamp(2rem, 3vw, 2.75rem) !important;
-          line-height: 1.2 !important;
-          max-width: 860px !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          text-align: center !important;
-        }
-
-        .welcome-card > p,
-        .welcome-card .welcome-sub,
-        .welcome-card .subtitle {
-          font-size: clamp(0.96rem, 1.2vw, 1.1rem) !important;
-          max-width: 720px !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          text-align: center !important;
-        }
-
-        /* Protect brand badge/pill so it NEVER stretches into an oval! */
-        .welcome-card .welcome-badge,
-        .welcome-card .hero-badge,
-        .welcome-card .badge,
-        .welcome-card .pill,
-        .welcome-card [class*="badge"],
-        .welcome-card [class*="pill"] {
-          width: auto !important;
-          height: auto !important;
-          min-height: 0 !important;
-          display: inline-flex !important;
-          align-items: center !important;
-          justify-content: center !important;
-          flex: 0 0 auto !important;
-        }
-
-        /* 3-Column Horizontal Feature Cards Grid (ONLY applied to the 3 feature cards!) */
-        .bq-desk-feature-grid {
-          display: grid !important;
-          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-          gap: 18px !important;
-          width: 100% !important;
-          margin: 24px 0 22px !important;
-          align-items: stretch !important;
-          text-align: left !important;
-        }
-        .bq-desk-feature-grid > * {
-          margin: 0 !important;
-          width: 100% !important;
-          height: 100% !important;
-          display: flex !important;
-          flex-direction: row !important;
-          align-items: flex-start !important;
-          gap: 12px !important;
-          padding: 18px 18px !important;
-          text-align: left !important;
-          box-sizing: border-box !important;
-        }
-
-        /* 3-Column Horizontal Action Buttons Bar */
-        .bq-desk-action-grid {
-          display: grid !important;
-          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-          gap: 16px !important;
-          width: 100% !important;
-          margin: 8px 0 18px !important;
-          align-items: stretch !important;
-        }
-        .bq-desk-action-grid > a,
-        .bq-desk-action-grid > button {
-          width: 100% !important;
-          margin: 0 !important;
-          min-height: 52px !important;
-          display: inline-flex !important;
-          align-items: center !important;
-          justify-content: center !important;
-          font-size: 0.96rem !important;
-          box-sizing: border-box !important;
-        }
-
-        /* ==================== 3. STUDENT LOGIN PAGE (login.html) ==================== */
         .login-card,
-        .auth-card,
-        .login-box,
-        .auth-box {
+        .auth-card {
           width: 100% !important;
-          max-width: 960px !important;
+          max-width: 820px !important;
           margin: 0 auto !important;
-          padding: 34px 42px !important;
-          border-radius: 24px !important;
           height: auto !important;
           max-height: none !important;
           overflow: visible !important;
           box-sizing: border-box !important;
         }
 
-        .bq-desk-form-grid {
-          display: grid !important;
-          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-          gap: 16px 22px !important;
-          width: 100% !important;
-        }
-        .bq-desk-form-grid .bq-desk-span-2 {
-          grid-column: 1 / -1 !important;
-        }
-
-        /* ==================== 4. MAIN, QUIZ, TOPIC & TEACHER FULL-WIDTH SHELLS ==================== */
+        /* C. Gentle Full-Screen Width for Main, Quiz, Topic & Teacher Pages (WITHOUT altering display/flex/grid!) */
         main,
-        .main-container,
-        .page-container,
-        .content-wrapper,
         .teacher-main,
-        .teacher-container,
-        .teacher-shell,
-        .wrap {
-          width: 100% !important;
-          max-width: 1380px !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          padding-left: clamp(18px, 2.5vw, 36px) !important;
-          padding-right: clamp(18px, 2.5vw, 36px) !important;
-          box-sizing: border-box !important;
-        }
-
-        main .container,
-        section .container,
-        footer .container {
-          width: 100% !important;
-          max-width: 1380px !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          box-sizing: border-box !important;
-        }
-
-        .dept-grid,
-        .departments-grid,
-        .subjects-grid,
-        .topics-grid,
-        .topic-grid,
-        .cards-grid,
-        .stats-grid,
-        .feature-grid {
-          display: grid !important;
-          grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)) !important;
-          gap: 18px !important;
-          width: 100% !important;
-        }
-
-        /* Quiz Arena Full Desktop Card & 2-Column Options */
         .quiz-container,
-        .quiz-wrapper,
-        .quiz-shell,
-        .quiz-card,
-        .question-card,
-        #quizCard,
-        #quizContainer,
-        #quizArena,
-        #examArena {
-          width: 100% !important;
-          max-width: 1180px !important;
+        .quiz-wrapper {
+          max-width: 1280px !important;
           margin-left: auto !important;
           margin-right: auto !important;
-          box-sizing: border-box !important;
-        }
-
-        .options-grid,
-        .options-list,
-        .quiz-options,
-        #optionsContainer,
-        #optionsGrid,
-        #optionsList {
-          display: grid !important;
-          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-          gap: 14px !important;
-          width: 100% !important;
-        }
-
-        /* Teacher Portal Cards */
-        .teacher-main > .card,
-        .teacher-main > .panel,
-        .teacher-main > section,
-        .teacher-card,
-        .teacher-panel,
-        .exam-builder-card,
-        #teacherLoginCard,
-        #teacherDashboard,
-        #bqTeacherNoticeCard {
-          width: 100% !important;
-          max-width: 1300px !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          box-sizing: border-box !important;
-        }
-
-        [data-bq-desk-widened="1"] {
-          width: 100% !important;
-          max-width: var(--bq-desk-max, 1280px) !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-          max-height: none !important;
-          overflow: visible !important;
-          box-sizing: border-box !important;
-        }
-      }
-
-      /* Compact Landscape Desktop Tuning (Phone in Landscape Desktop Mode) */
-      @media (min-width: 820px) and (max-height: 580px) {
-        body.welcome-body,
-        body.login-body {
-          padding: 14px 20px !important;
-        }
-        .welcome-card,
-        .welcome-card.clean-welcome,
-        .entry-card {
-          padding: 18px 24px 16px !important;
-        }
-        .welcome-card .brand-crest svg {
-          width: 42px !important;
-          height: 42px !important;
-        }
-        .welcome-card h1,
-        .welcome-card .welcome-title {
-          font-size: 1.7rem !important;
-          margin-top: 6px !important;
-          margin-bottom: 6px !important;
-        }
-        .bq-desk-feature-grid {
-          margin: 14px 0 14px !important;
-          gap: 12px !important;
-        }
-        .bq-desk-feature-grid > * {
-          padding: 12px 14px !important;
-        }
-        .bq-desk-action-grid {
-          margin: 6px 0 12px !important;
-          gap: 12px !important;
-        }
-        .bq-desk-action-grid > a,
-        .bq-desk-action-grid > button {
-          min-height: 44px !important;
         }
       }
     `;
     (document.head || document.documentElement).appendChild(st);
   }
 
-  function isAfterElement(refEl, targetEl) {
-    if (!refEl || !targetEl || refEl === targetEl) return false;
-    return !!(refEl.compareDocumentPosition(targetEl) & Node.DOCUMENT_POSITION_FOLLOWING);
-  }
-
-  function isFeatureCardCandidate(el) {
-    if (!el || !["DIV", "LI", "ARTICLE"].includes(el.tagName)) return false;
-    if (el.id === "bqLegalFooterBar") return false;
-    const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
-    if (/crest|logo|brand|badge|pill|footer|legal|action|btn|header/.test(cls)) return false;
-    if (el.querySelector("h1, a, button, input, form")) return false;
-    // Must look like a multi-part feature box (title + subtitle/description)
-    const hasTitle = !!el.querySelector("h2, h3, h4, strong, b, [class*='title'], [class*='head']");
-    const txt = (el.textContent || "").trim();
-    return (hasTitle && txt.length >= 25) || /practice|question bank|instant score/i.test(txt);
-  }
-
-  function enhanceWelcomeCardForDesktop() {
-    if (!isWelcomePage) return;
-    const card = document.querySelector(".welcome-card, .entry-card");
-    if (!card || card.dataset.bqDeskEnhanced === "1") return;
-
-    const h1 = card.querySelector("h1");
-
-    // 1. Find the EXACT 3 feature cards strictly AFTER <h1> (NEVER touch header/brand/pill above h1!)
-    if (!card.querySelector(".bq-desk-feature-grid")) {
-      // Case A: A dedicated wrapper container after <h1> holding 2-4 feature cards
-      const allContainers = Array.from(card.querySelectorAll("div, ul, section")).filter(
-        (el) => el.id !== "bqLegalFooterBar" && (!h1 || isAfterElement(h1, el)) && !el.contains(h1)
-      );
-
-      let matched = false;
-      for (const box of allContainers) {
-        const directKids = Array.from(box.children).filter((c) => !["SCRIPT", "STYLE"].includes(c.tagName));
-        if (directKids.length >= 2 && directKids.length <= 4 && directKids.every(isFeatureCardCandidate)) {
-          box.classList.add("bq-desk-feature-grid");
-          matched = true;
-          break;
-        }
-      }
-
-      // Case B: Feature cards are direct children of .welcome-card after <h1>
-      if (!matched) {
-        const directFeatureKids = Array.from(card.children).filter(
-          (c) => (!h1 || isAfterElement(h1, c)) && isFeatureCardCandidate(c)
-        );
-        if (directFeatureKids.length >= 2 && directFeatureKids.length <= 4) {
-          const fGrid = document.createElement("div");
-          fGrid.className = "bq-desk-feature-grid";
-          directFeatureKids[0].parentNode.insertBefore(fGrid, directFeatureKids[0]);
-          directFeatureKids.forEach((item) => fGrid.appendChild(item));
-        }
-      }
-    }
-
-    // 2. Find the 3 primary CTA buttons strictly AFTER <h1> (excluding footer/Admin Panel links!)
-    if (!card.querySelector(".bq-desk-action-grid")) {
-      const isMainActionBtn = (el) => {
-        if (!el || (el.tagName !== "A" && el.tagName !== "BUTTON")) return false;
-        if (el.closest("footer, .welcome-footer, .card-footer, #bqLegalFooterBar")) return false;
-        const txt = (el.textContent || "").trim().toLowerCase();
-        if (!txt || txt.includes("admin panel") || txt.includes("privacy") || txt.includes("terms") || txt.includes("disclaimer")) {
-          return false;
-        }
-        return true;
-      };
-
-      const searchParents = [
-        card,
-        ...Array.from(card.querySelectorAll("div, section")).filter(
-          (el) => el.id !== "bqLegalFooterBar" && (!h1 || isAfterElement(h1, el)) && !el.contains(h1)
-        )
-      ];
-
-      for (const parent of searchParents) {
-        if (parent.classList.contains("bq-desk-feature-grid")) continue;
-        const cls = (typeof parent.className === "string" ? parent.className : "").toLowerCase();
-        if (/footer|legal/.test(cls)) continue;
-        const btns = Array.from(parent.children).filter((c) => (!h1 || isAfterElement(h1, c)) && isMainActionBtn(c));
-        if (btns.length >= 2 && btns.length <= 4) {
-          if (parent !== card && btns.length === parent.children.length) {
-            parent.classList.add("bq-desk-action-grid");
-          } else {
-            const aGrid = document.createElement("div");
-            aGrid.className = "bq-desk-action-grid";
-            btns[0].parentNode.insertBefore(aGrid, btns[0]);
-            btns.forEach((b) => aGrid.appendChild(b));
-          }
-          break;
-        }
-      }
-    }
-
-    card.dataset.bqDeskEnhanced = "1";
-  }
-
-  function enhanceLoginFormForDesktop() {
-    if (!isLoginPage && !isTeacherPage) return;
-    const forms = document.querySelectorAll(".login-card form, .auth-card form, .login-box form, main form");
-    forms.forEach((form) => {
-      if (form.dataset.bqDeskFormEnhanced === "1") return;
-      if (form.closest("[role='dialog'], .modal, [id^='bq']")) return;
-      const groups = Array.from(form.children).filter(
-        (el) => el.tagName === "DIV" && (el.querySelector("input, select") || el.querySelector("button[type='submit']"))
-      );
-      if (groups.length >= 4 && !form.querySelector(".bq-desk-form-grid")) {
-        const grid = document.createElement("div");
-        grid.className = "bq-desk-form-grid";
-        groups[0].parentNode.insertBefore(grid, groups[0]);
-        groups.forEach((g) => {
-          if (g.querySelector("button[type='submit'], textarea")) {
-            g.classList.add("bq-desk-span-2");
-          }
-          grid.appendChild(g);
-        });
-        form.dataset.bqDeskFormEnhanced = "1";
-      }
+  function setupDesktopHamburgerOutsideClose() {
+    document.addEventListener("click", (e) => {
+      if (window.innerWidth < 820) return;
+      const navLinks = document.querySelector(".navbar .nav-links");
+      if (!navLinks) return;
+      const isOpen = navLinks.classList.contains("open") || navLinks.classList.contains("active") || navLinks.classList.contains("show");
+      if (!isOpen) return;
+      const nav = document.querySelector(".navbar");
+      if (nav && nav.contains(e.target)) return;
+      navLinks.classList.remove("open", "active", "show");
     });
   }
 
-  function fitDesktopNavbar() {
-    const navContainer = document.querySelector(".nav-container, .navbar .container, header .container");
-    if (!navContainer) return;
-    if (window.innerWidth < 820) {
-      navContainer.classList.remove("bq-nav-compact");
-      return;
-    }
-    navContainer.classList.remove("bq-nav-compact");
-    if (navContainer.scrollWidth > navContainer.clientWidth + 2) {
-      navContainer.classList.add("bq-nav-compact");
-    }
-  }
-
-  function autoWidenNarrowPageShells() {
-    if (window.innerWidth < 820) return;
-    if (isWelcomePage) return; // Welcome card is explicitly handled above
-    const targetMax = isLoginPage ? "960px" : (isQuizPage ? "1180px" : "1340px");
-    const candidates = document.querySelectorAll(
-      "body > main, body > section, main > section, main > div"
-    );
-    candidates.forEach((el) => {
-      if (!el || el.dataset.bqDeskWidened === "1") return;
-      const id = (el.id || "").toLowerCase();
-      const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
-      if (
-        id.startsWith("bq") ||
-        el.getAttribute("role") === "dialog" ||
-        /modal|popup|toast|splash|overlay|backdrop|drawer|dropdown|tooltip|floating|fab|bubble|carousel|slider|stat|badge|pill/.test(id + " " + cls)
-      ) {
-        return;
-      }
-      const cs = window.getComputedStyle(el);
-      if (cs.position === "fixed" || cs.position === "absolute" || cs.display === "none") return;
-      const mw = parseFloat(cs.maxWidth);
-      if (!isNaN(mw) && mw >= 360 && mw <= 860) {
-        el.style.setProperty("--bq-desk-max", targetMax);
-        el.dataset.bqDeskWidened = "1";
-      }
-    });
-  }
-
-  injectCleanDesktopCSS();
-
+  injectV97Styles();
   document.addEventListener("DOMContentLoaded", () => {
-    injectCleanDesktopCSS();
-    enhanceWelcomeCardForDesktop();
-    enhanceLoginFormForDesktop();
-    autoWidenNarrowPageShells();
-    fitDesktopNavbar();
-    setTimeout(() => {
-      enhanceWelcomeCardForDesktop();
-      fitDesktopNavbar();
-      autoWidenNarrowPageShells();
-    }, 350);
-  });
-
-  window.addEventListener("resize", () => {
-    fitDesktopNavbar();
-    autoWidenNarrowPageShells();
+    injectV97Styles();
+    setupDesktopHamburgerOutsideClose();
   });
 })();
