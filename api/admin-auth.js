@@ -3,7 +3,34 @@ import crypto from "crypto";
 // Server-side Token Bucket Rate Limiter (5 tokens max, 1 token refilled every 6 mins = 30 min full cooldown)
 const MAX_TOKENS = 5;
 const REFILL_MS = 6 * 60 * 1000;
+const ALLOWED_ORIGINS = new Set([
+  "https://bongoquiz-gk.vercel.app",
+  "http://localhost:3000",
+  "http://127.0.0.1:3000",
+  "http://localhost:5500",
+  "http://127.0.0.1:5500"
+]);
 const buckets = new Map();
+
+function applyCorsAndSecurityHeaders(req, res) {
+  const origin = req.headers.origin || "";
+  if (ALLOWED_ORIGINS.has(origin)) {
+    res.setHeader("Access-Control-Allow-Origin", origin);
+    res.setHeader("Vary", "Origin");
+  }
+  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("Cache-Control", "no-store");
+}
+
+function sha256Buf(str) {
+  return crypto.createHash("sha256").update(String(str || ""), "utf8").digest();
+}
+
+function timingSafeStrEqual(a, b) {
+  return crypto.timingSafeEqual(sha256Buf(a), sha256Buf(b));
+}
 
 function consumeToken(key) {
   const now = Date.now();
@@ -26,43 +53,51 @@ function consumeToken(key) {
   b.tokens -= 1;
   b.last = now;
   buckets.set(key, b);
+  if (buckets.size > 2000) buckets.clear();
   return { allowed: true, remaining: b.tokens };
 }
 
 function signToken(payload, secret) {
-  const data = Buffer.from(JSON.stringify(payload)).toString("base64url");
+  const data = Buffer.from(JSON.stringify(payload), "utf8").toString("base64url");
   const sig = crypto.createHmac("sha256", secret).update(data).digest("base64url");
   return `${data}.${sig}`;
 }
 
 function verifyToken(token, secret) {
-  if (!token || !token.includes(".")) return null;
-  const [data, sig] = token.split(".");
+  if (!token || typeof token !== "string" || !token.includes(".")) return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const [data, sig] = parts;
   const expected = crypto.createHmac("sha256", secret).update(data).digest("base64url");
-  if (sig !== expected) return null;
+  if (!timingSafeStrEqual(sig, expected)) return null;
   try {
-    const parsed = JSON.parse(Buffer.from(data, "base64url").toString("utf-8"));
-    if (parsed.exp && Date.now() < parsed.exp && parsed.role === "admin") return parsed;
+    const parsed = JSON.parse(Buffer.from(data, "base64url").toString("utf8"));
+    if (parsed && parsed.exp && Date.now() < parsed.exp && parsed.role === "admin") return parsed;
   } catch (e) {}
   return null;
 }
 
 export default async function handler(req, res) {
-  res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
+  applyCorsAndSecurityHeaders(req, res);
 
   if (req.method === "OPTIONS") return res.status(200).end();
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
 
-  const secret = process.env.ADMIN_PASSWORD || process.env.TEACHER_PASSWORD || "";
+  // Strictly use ADMIN_PASSWORD only (no cross-role fallback)
+  const secret = (process.env.ADMIN_PASSWORD || "").trim();
   if (!secret) {
     return res.status(503).json({
       error: "ADMIN_PASSWORD not set in Vercel Environment Variables."
     });
   }
 
-  const body = typeof req.body === "string" ? JSON.parse(req.body) : (req.body || {});
+  let body = {};
+  try {
+    body = typeof req.body === "string" ? JSON.parse(req.body) : (req.body || {});
+  } catch (e) {
+    return res.status(400).json({ error: "Invalid JSON payload" });
+  }
+
   const action = String(body.action || "login");
 
   if (action === "verify") {
@@ -72,7 +107,8 @@ export default async function handler(req, res) {
   }
 
   // Strict server-side IP rate limiting (Token Bucket)
-  const ip = (req.headers["x-forwarded-for"] || "unknown").split(",")[0].trim();
+  const fwd = req.headers["x-forwarded-for"];
+  const ip = typeof fwd === "string" && fwd.length > 0 ? fwd.split(",")[0].trim() : (req.socket?.remoteAddress || "unknown");
   const limit = consumeToken(ip);
   if (!limit.allowed) {
     return res.status(429).json({
@@ -80,9 +116,9 @@ export default async function handler(req, res) {
     });
   }
 
-  // Whitelist ONLY password (prevents Mass Assignment!)
+  // Whitelist ONLY password + constant-time SHA-256 comparison
   const password = String(body.password || "");
-  if (!password || password !== secret) {
+  if (!password || !timingSafeStrEqual(password, secret)) {
     return res.status(401).json({
       error: `Wrong password. Remaining attempts: ${limit.remaining}`
     });
