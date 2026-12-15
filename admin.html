@@ -1230,6 +1230,24 @@
   setTimeout(syncLivePresence, 900);
 })();
 </script>
-
+<!-- ==================== ADMIN ZOOM HORIZONTAL PAN FIX ==================== -->
+<script>
+(function () {
+  function enableAdminZoomPanXY() {
+    if (document.getElementById("bqAdminZoomPanXY")) return;
+    const st = document.createElement("style");
+    st.id = "bqAdminZoomPanXY";
+    st.textContent = `
+      html, body {
+        touch-action: pan-x pan-y pinch-zoom !important;
+      }
+    `;
+    (document.head || document.documentElement).appendChild(st);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", enableAdminZoomPanXY);
+  else enableAdminZoomPanXY();
+})();
+</script>
+  
 </body>
 </html>
