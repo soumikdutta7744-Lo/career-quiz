@@ -1123,5 +1123,113 @@
       }
     });
   </script>
+  <!-- ==================== LIVE ONLINE COUNTER & GREEN DOT ==================== -->
+<script>
+(function () {
+  const LIVE_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/rooms/bq_live.json";
+  const STALE_MS = 65000;
+  let liveMap = {};
+
+  const st = document.createElement("style");
+  st.textContent = `
+    .bq-live-dot {
+      display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+      margin-right: 7px; vertical-align: middle; flex-shrink: 0;
+      border: 1.5px solid #3F3F46; background: transparent;
+      transition: background 0.25s, box-shadow 0.25s, border-color 0.25s;
+    }
+    .bq-live-dot.is-online {
+      background: #10B981; border-color: #34D399;
+      box-shadow: 0 0 8px #10B981, 0 0 14px rgba(16, 185, 129, 0.65);
+    }
+    @media (min-width: 640px) { .stats { grid-template-columns: repeat(5, 1fr) !important; } }
+  `;
+  document.head.appendChild(st);
+
+  const statsBar = document.querySelector("#dashView .stats");
+  if (statsBar && !document.getElementById("bqLiveTotalStat")) {
+    const card = document.createElement("div");
+    card.className = "stat";
+    card.id = "bqLiveTotalStat";
+    card.style.borderColor = "rgba(16, 185, 129, 0.42)";
+    card.innerHTML = `
+      <small style="display:flex;align-items:center;"><span id="bqLiveCardDot" class="bq-live-dot"></span>Live Online Now</small>
+      <strong id="bqLiveTotalNum" style="color:#10B981;">0</strong>
+      <span id="bqLiveSubText" style="display:block;font-size:0.7rem;color:#A1A1AA;margin-top:2px;">0 Student • 0 Teacher</span>
+    `;
+    statsBar.insertBefore(card, statsBar.firstChild);
+  }
+
+  function getOnlineList() {
+    const now = Date.now();
+    return Object.values(liveMap || {}).filter(
+      (u) => u && u.online === true && Number(u.lastSeen) > 0 && (now - Number(u.lastSeen)) <= STALE_MS
+    );
+  }
+
+  function checkOnline(role, name, rowText) {
+    const active = getOnlineList();
+    const nm = String(name || "").trim().toLowerCase();
+    for (const u of active) {
+      if (role && u.role && u.role !== role) continue;
+      if (u.deviceId && rowText && rowText.includes(u.deviceId)) return true;
+      if (nm && u.name && String(u.name).trim().toLowerCase() === nm) return true;
+    }
+    return false;
+  }
+
+  function paintPresenceUI() {
+    const active = getOnlineList();
+    const total = active.length;
+    const stu = active.filter((u) => u.role === "student").length;
+    const tch = active.filter((u) => u.role === "teacher").length;
+    const gst = Math.max(0, total - stu - tch);
+
+    const numEl = document.getElementById("bqLiveTotalNum");
+    const subEl = document.getElementById("bqLiveSubText");
+    const cDot = document.getElementById("bqLiveCardDot");
+    if (numEl) numEl.textContent = String(total);
+    if (subEl) subEl.textContent = gst > 0 ? `${stu} Student • ${tch} Teacher • ${gst} Guest` : `${stu} Student • ${tch} Teacher`;
+    if (cDot) cDot.classList.toggle("is-online", total > 0);
+
+    document.querySelectorAll("#logsContainer .bq-log-tap, #logsContainer .bq-mod-row").forEach((row) => {
+      const strong = row.querySelector("strong");
+      if (!strong) return;
+      let dot = strong.querySelector(".bq-live-dot");
+      if (!dot) {
+        dot = document.createElement("span");
+        dot.className = "bq-live-dot";
+        strong.insertBefore(dot, strong.firstChild);
+      }
+      const role = row.dataset.role || (strong.textContent.includes("(Teacher)") ? "teacher" : "student");
+      const rawName = strong.textContent.replace(/\((Teacher|Student)\)/gi, "").trim();
+      const online = checkOnline(role, rawName, row.textContent || "");
+      dot.classList.toggle("is-online", online);
+      dot.title = online ? "Online Now" : "Offline";
+    });
+  }
+
+  const logsBox = document.getElementById("logsContainer");
+  if (logsBox) {
+    new MutationObserver(paintPresenceUI).observe(logsBox, { childList: true });
+  }
+
+  async function syncLivePresence() {
+    const dash = document.getElementById("dashView");
+    if (!dash || dash.classList.contains("hidden")) return;
+    try {
+      const r = await fetch(LIVE_URL + "?t=" + Date.now());
+      if (r.ok) {
+        liveMap = (await r.json()) || {};
+        paintPresenceUI();
+      }
+    } catch (e) {}
+  }
+
+  setInterval(syncLivePresence, 6000);
+  setTimeout(syncLivePresence, 900);
+})();
+</script>
+
 </body>
 </html>
