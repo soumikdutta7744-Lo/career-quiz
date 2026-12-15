@@ -3288,3 +3288,379 @@
     };
   }
 })();
+
+
+/* ==================== V94: ALL-PAGES FULL-SCREEN DESKTOP & LAPTOP ENGINE ==================== */
+(function () {
+  const path = (window.location.pathname || "").toLowerCase();
+  if (path.includes("admin.html")) return;
+
+  const isWelcomePage = (path === "/" || path.endsWith("/") || path.includes("index.html"));
+  const isLoginPage = path.includes("login.html");
+  const isQuizPage = path.includes("quiz.html");
+  const isTeacherPage = path.includes("teacher.html");
+
+  function injectAllPagesDesktopCSS() {
+    if (document.getElementById("bqDesktopFullScreenStyle")) return;
+    const st = document.createElement("style");
+    st.id = "bqDesktopFullScreenStyle";
+    st.textContent = `
+      @media (min-width: 860px) {
+        /* Global Full-Width Desktop Canvas */
+        html, body {
+          width: 100% !important;
+          max-width: 100% !important;
+          overflow-x: hidden !important;
+        }
+
+        /* 1. Front Page (index.html) & Login Page (login.html) */
+        body.welcome-body,
+        body.login-body,
+        body.auth-body {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          justify-content: center !important;
+          min-height: 100vh !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow-y: auto !important;
+          padding: 28px 36px !important;
+          box-sizing: border-box !important;
+        }
+
+        .welcome-wrapper,
+        .login-wrapper,
+        .auth-wrapper,
+        .entry-wrapper,
+        .teacher-wrapper {
+          width: 100% !important;
+          max-width: 1260px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          padding-left: 16px !important;
+          padding-right: 16px !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          box-sizing: border-box !important;
+        }
+
+        .welcome-card,
+        .welcome-card.clean-welcome,
+        .entry-card {
+          width: 100% !important;
+          max-width: 1240px !important;
+          margin: 0 auto !important;
+          padding: 38px 46px 32px !important;
+          border-radius: 24px !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          box-sizing: border-box !important;
+        }
+
+        .welcome-card h1,
+        .welcome-card .welcome-title {
+          font-size: clamp(2rem, 2.8vw, 2.7rem) !important;
+          line-height: 1.2 !important;
+          max-width: 860px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+        }
+
+        .welcome-card > p,
+        .welcome-card .welcome-sub,
+        .welcome-card .subtitle {
+          font-size: 1.05rem !important;
+          max-width: 740px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+        }
+
+        /* 3-Column Horizontal Feature Cards Grid on Desktop */
+        .bq-desk-feature-grid {
+          display: grid !important;
+          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+          gap: 18px !important;
+          width: 100% !important;
+          margin: 26px 0 24px !important;
+          align-items: stretch !important;
+        }
+        .bq-desk-feature-grid > * {
+          margin: 0 !important;
+          height: 100% !important;
+          display: flex !important;
+          flex-direction: column !important;
+          justify-content: center !important;
+          padding: 18px 20px !important;
+          text-align: left !important;
+        }
+
+        /* 3-Column Horizontal Action Buttons Bar on Desktop */
+        .bq-desk-action-grid {
+          display: grid !important;
+          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+          gap: 16px !important;
+          width: 100% !important;
+          margin: 10px 0 18px !important;
+          align-items: stretch !important;
+        }
+        .bq-desk-action-grid > a,
+        .bq-desk-action-grid > button {
+          width: 100% !important;
+          margin: 0 !important;
+          min-height: 54px !important;
+          display: inline-flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          font-size: 0.98rem !important;
+        }
+
+        /* 2. Student Login Page (login.html) Widescreen Card & 2-Col Form */
+        .login-card,
+        .auth-card,
+        .login-box,
+        .auth-box {
+          width: 100% !important;
+          max-width: 1020px !important;
+          margin: 0 auto !important;
+          padding: 36px 44px !important;
+          border-radius: 24px !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          box-sizing: border-box !important;
+        }
+
+        .bq-desk-form-grid {
+          display: grid !important;
+          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+          gap: 16px 22px !important;
+          width: 100% !important;
+        }
+        .bq-desk-form-grid .bq-desk-span-2 {
+          grid-column: 1 / -1 !important;
+        }
+
+        /* 3. Home (main.html), Topic (topic.html), Quiz (quiz.html), Teacher (teacher.html) Full-Width Shells */
+        .container,
+        .nav-container,
+        .navbar .container,
+        header .container,
+        main,
+        .main-container,
+        .page-container,
+        .content-wrapper,
+        .teacher-main,
+        .teacher-container,
+        .teacher-shell,
+        .wrap {
+          width: 94% !important;
+          max-width: 1400px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          box-sizing: border-box !important;
+        }
+
+        /* Prevent double-shrinking nested .container inside main */
+        main .container,
+        section .container {
+          width: 100% !important;
+        }
+
+        .hero,
+        .hero-section,
+        .topic-detail-hero {
+          width: 100% !important;
+          max-width: 1400px !important;
+          padding-top: 34px !important;
+          padding-bottom: 34px !important;
+        }
+
+        /* Multi-column Grids for Departments, Subjects, Topics & Stats */
+        .dept-grid,
+        .departments-grid,
+        .subjects-grid,
+        .topics-grid,
+        .topic-grid,
+        .cards-grid,
+        .stats-grid,
+        .feature-grid {
+          display: grid !important;
+          grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+          gap: 18px !important;
+          width: 100% !important;
+        }
+
+        /* 4. Quiz / Question Page (quiz.html) Full Widescreen Arena */
+        .quiz-container,
+        .quiz-wrapper,
+        .quiz-shell,
+        .quiz-card,
+        .question-card,
+        #quizCard,
+        #quizContainer,
+        #quizArena,
+        #examArena {
+          width: 100% !important;
+          max-width: 1180px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          box-sizing: border-box !important;
+        }
+
+        .options-grid,
+        .options-list,
+        .quiz-options,
+        #optionsContainer,
+        #optionsGrid,
+        #optionsList {
+          display: grid !important;
+          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+          gap: 14px !important;
+          width: 100% !important;
+        }
+
+        /* 5. Teacher Login & Teacher Portal (teacher.html) Widescreen Cards */
+        .teacher-main > .card,
+        .teacher-main > .panel,
+        .teacher-main > section,
+        .teacher-card,
+        .teacher-panel,
+        .exam-builder-card,
+        #teacherLoginCard,
+        #teacherDashboard,
+        #bqTeacherNoticeCard {
+          width: 100% !important;
+          max-width: 1320px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          box-sizing: border-box !important;
+        }
+
+        /* Auto-widened containers marked at runtime */
+        [data-bq-desk-widened="1"] {
+          width: 100% !important;
+          max-width: var(--bq-desk-max, 1280px) !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          box-sizing: border-box !important;
+        }
+      }
+    `;
+    (document.head || document.documentElement).appendChild(st);
+  }
+
+  function enhanceWelcomeCardForDesktop() {
+    if (!isWelcomePage) return;
+    const card = document.querySelector(".welcome-card, .entry-card");
+    if (!card || card.dataset.bqDeskEnhanced === "1") return;
+
+    const children = Array.from(card.children).filter(
+      (el) => !["SCRIPT", "STYLE"].includes(el.tagName) && el.id !== "bqLegalFooterBar"
+    );
+
+    const featureItems = children.filter(
+      (el) =>
+        el.tagName === "DIV" &&
+        !el.classList.contains("brand-crest") &&
+        !el.classList.contains("welcome-footer") &&
+        !el.classList.contains("card-footer") &&
+        el.querySelector("h3, h4, strong") &&
+        el.querySelector("p, small, span") &&
+        !el.querySelector("a, button, input")
+    );
+
+    if (featureItems.length >= 2 && !card.querySelector(".bq-desk-feature-grid")) {
+      const fGrid = document.createElement("div");
+      fGrid.className = "bq-desk-feature-grid";
+      featureItems[0].parentNode.insertBefore(fGrid, featureItems[0]);
+      featureItems.forEach((item) => fGrid.appendChild(item));
+    }
+
+    const actionItems = Array.from(card.children).filter(
+      (el) =>
+        (el.tagName === "A" || el.tagName === "BUTTON") &&
+        !el.closest("footer, .welcome-footer, .card-footer")
+    );
+
+    if (actionItems.length >= 2 && !card.querySelector(".bq-desk-action-grid")) {
+      const aGrid = document.createElement("div");
+      aGrid.className = "bq-desk-action-grid";
+      actionItems[0].parentNode.insertBefore(aGrid, actionItems[0]);
+      actionItems.forEach((btn) => aGrid.appendChild(btn));
+    }
+
+    card.dataset.bqDeskEnhanced = "1";
+  }
+
+  function enhanceLoginFormForDesktop() {
+    if (!isLoginPage && !isTeacherPage) return;
+    const forms = document.querySelectorAll(".login-card form, .auth-card form, .login-box form, main form");
+    forms.forEach((form) => {
+      if (form.dataset.bqDeskFormEnhanced === "1") return;
+      if (form.closest("[role='dialog'], .modal, [id^='bq']")) return;
+      const groups = Array.from(form.children).filter(
+        (el) => el.tagName === "DIV" && (el.querySelector("input, select") || el.querySelector("button[type='submit']"))
+      );
+      if (groups.length >= 4 && !form.querySelector(".bq-desk-form-grid")) {
+        const grid = document.createElement("div");
+        grid.className = "bq-desk-form-grid";
+        groups[0].parentNode.insertBefore(grid, groups[0]);
+        groups.forEach((g) => {
+          if (g.querySelector("button[type='submit'], textarea")) {
+            g.classList.add("bq-desk-span-2");
+          }
+          grid.appendChild(g);
+        });
+        form.dataset.bqDeskFormEnhanced = "1";
+      }
+    });
+  }
+
+  // Runtime safety net: catches any narrow mobile-capped main wrapper/card (e.g. max-width: 480px/520px/680px)
+  // on login.html, quiz.html, teacher.html, main.html, topic.html without touching modals/popups/floating widgets
+  function autoWidenNarrowPageShells() {
+    if (window.innerWidth < 860) return;
+    const targetMax = isLoginPage ? "1020px" : (isQuizPage ? "1180px" : "1340px");
+    const candidates = document.querySelectorAll(
+      "body > main, body > section, body > div, main > section, main > div"
+    );
+    candidates.forEach((el) => {
+      if (!el || el.dataset.bqDeskWidened === "1") return;
+      const id = (el.id || "").toLowerCase();
+      const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
+      if (
+        id.startsWith("bq") ||
+        el.getAttribute("role") === "dialog" ||
+        /modal|popup|toast|splash|overlay|backdrop|drawer|dropdown|tooltip|floating|fab|bubble/.test(id + " " + cls)
+      ) {
+        return;
+      }
+      const cs = window.getComputedStyle(el);
+      if (cs.position === "fixed" || cs.position === "absolute" || cs.display === "none") return;
+      const mw = parseFloat(cs.maxWidth);
+      if (!isNaN(mw) && mw >= 300 && mw <= 820) {
+        el.style.setProperty("--bq-desk-max", targetMax);
+        el.dataset.bqDeskWidened = "1";
+      }
+    });
+  }
+
+  injectAllPagesDesktopCSS();
+
+  document.addEventListener("DOMContentLoaded", () => {
+    injectAllPagesDesktopCSS();
+    enhanceWelcomeCardForDesktop();
+    enhanceLoginFormForDesktop();
+    autoWidenNarrowPageShells();
+    setTimeout(autoWidenNarrowPageShells, 450);
+  });
+
+  window.addEventListener("resize", () => {
+    autoWidenNarrowPageShells();
+  });
+})();
