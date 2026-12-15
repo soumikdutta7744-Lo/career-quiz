@@ -769,31 +769,63 @@
     });
   }
 
-  // ---------- 5. TEACHER NOTICE PUBLISHER (PLACED CLEANLY AT BOTTOM OF MAIN, NEVER IN NAVBAR!) ----------
+  // ---------- 5. TEACHER NOTICE PUBLISHER (ONLY VISIBLE WHEN LOGGED IN & ENABLED BY ADMIN, THEME-AWARE) ----------
+  function isTeacherLoggedInUI() {
+    if (!isTeacherPage) return false;
+    const passInputs = document.querySelectorAll("input[type='password']");
+    for (const inp of passInputs) {
+      if (inp && inp.offsetParent !== null) return false;
+    }
+    return true;
+  }
+
+  function styleTeacherNoticeCardTheme() {
+    const card = document.getElementById("bqTeacherNoticeCard");
+    if (!card) return;
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    card.style.background = isDark ? "#121215" : "#FFFFFF";
+    card.style.borderColor = isDark ? "#27272A" : "#E2E8F0";
+    card.style.color = isDark ? "#FAFAFA" : "#0F172A";
+    card.style.boxShadow = isDark ? "0 8px 24px rgba(0,0,0,0.35)" : "0 4px 16px rgba(15,23,42,0.06)";
+
+    const status = document.getElementById("bqTeacherNoticeStatus");
+    if (status) {
+      status.style.color = isDark ? "#A1A1AA" : "#64748B";
+    }
+    const inp = document.getElementById("bqTeacherNoticeInput");
+    if (inp) {
+      inp.style.background = isDark ? "#09090B" : "#F8FAFC";
+      inp.style.borderColor = isDark ? "#27272A" : "#CBD5E1";
+      inp.style.color = isDark ? "#FAFAFA" : "#0F172A";
+    }
+  }
+
   function injectTeacherNoticeBox() {
     if (!isTeacherPage || document.getElementById("bqTeacherNoticeCard")) return;
-    // Strictly target main content or before footer — NEVER header/.nav-container!
     const mainTarget = document.querySelector("main, .teacher-main");
     const footer = document.querySelector("footer");
 
     const card = document.createElement("section");
     card.id = "bqTeacherNoticeCard";
+    // Hidden by default until BOTH teacher is logged in AND Admin has enabled teacher notices!
     card.style.cssText = [
-      "max-width:760px", "width:calc(100% - 32px)", "margin:18px auto 24px", "padding:18px",
-      "border-radius:14px", "border:1px solid var(--border, #27272A)",
-      "background:var(--surface, #121215)", "color:var(--text, #FAFAFA)",
-      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+      "display:none",
+      "max-width:1200px", "width:calc(100% - 32px)", "margin:18px auto 24px", "padding:18px 20px",
+      "border-radius:14px", "border:1px solid #E2E8F0",
+      "background:#FFFFFF", "color:#0F172A",
+      "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif",
+      "box-sizing:border-box"
     ].join(";");
     card.innerHTML = `
-      <h3 style="font-size:1.02rem;margin-bottom:4px;display:inline-flex;align-items:center;gap:7px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-3px;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Publish Student Notice (Teacher)</span></h3>
-      <p id="bqTeacherNoticeStatus" style="font-size:0.82rem;color:var(--muted, #A1A1AA);margin-bottom:12px;">
+      <h3 style="font-size:1.02rem;margin:0 0 6px;display:inline-flex;align-items:center;gap:7px;color:inherit;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Publish Student Notice (Teacher)</span></h3>
+      <p id="bqTeacherNoticeStatus" style="font-size:0.82rem;margin:0 0 12px;">
         Post exam or class notices to the student Notice Board.
       </p>
       <div id="bqTeacherNoticeFormWrap">
-        <input type="text" id="bqTeacherNoticeInput" placeholder="Write a short notice for students..." style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border, #27272A);background:var(--bg, #09090B);color:var(--text, #FAFAFA);font-size:0.88rem;margin-bottom:10px;" />
+        <input type="text" id="bqTeacherNoticeInput" placeholder="Write a short notice for students..." style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #CBD5E1;font-size:0.88rem;margin-bottom:10px;box-sizing:border-box;" />
         <button type="button" id="bqTeacherNoticeBtn" style="padding:9px 16px;border-radius:10px;border:none;background:#0F766E;color:#FFFFFF;font-weight:700;font-size:0.85rem;cursor:pointer;">Publish Notice</button>
       </div>
-      <p id="bqTeacherNoticeMsg" style="font-size:0.82rem;margin-top:8px;"></p>
+      <p id="bqTeacherNoticeMsg" style="font-size:0.82rem;margin:8px 0 0;"></p>
     `;
 
     if (mainTarget) {
@@ -804,25 +836,34 @@
       document.body.appendChild(card);
     }
 
+    styleTeacherNoticeCardTheme();
+
+    // Auto-update theme colors whenever user toggles Light / Dark / Auto
+    if (typeof MutationObserver !== "undefined") {
+      const themeObs = new MutationObserver(() => styleTeacherNoticeCardTheme());
+      themeObs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    }
+
+    // Re-check visibility when teacher logs in / logs out
+    setInterval(() => syncTeacherNoticePermission(lastConfig), 1200);
+
     document.getElementById("bqTeacherNoticeBtn").addEventListener("click", async () => {
       const cfg = lastConfig || {};
       const msgEl = document.getElementById("bqTeacherNoticeMsg");
-      if (cfg.allowTeacherNotices === false) {
-        msgEl.style.color = "#EF4444";
-        msgEl.textContent = "Notice posting is currently paused by Admin.";
+      if (cfg.allowTeacherNotices !== true) {
+        syncTeacherNoticePermission(cfg);
         return;
       }
       const input = document.getElementById("bqTeacherNoticeInput");
       const txt = (input.value || "").trim();
       if (!txt) return;
-      msgEl.style.color = "#94A3B8";
+      msgEl.style.color = "#64748B";
       msgEl.textContent = "Publishing...";
       try {
         const curRes = await fetch(CONFIG_URL + "?t=" + Date.now());
         const cur = (curRes.ok ? await curRes.json() : {}) || {};
-        if (cur.allowTeacherNotices === false) {
-          msgEl.style.color = "#EF4444";
-          msgEl.textContent = "Notice posting is currently paused by Admin.";
+        if (cur.allowTeacherNotices !== true) {
+          syncTeacherNoticePermission(cur);
           return;
         }
         const list = Array.isArray(cur.notices) ? [...cur.notices] : [];
@@ -855,17 +896,16 @@
 
   function syncTeacherNoticePermission(cfg) {
     if (!isTeacherPage) return;
-    const wrap = document.getElementById("bqTeacherNoticeFormWrap");
-    const status = document.getElementById("bqTeacherNoticeStatus");
-    if (!wrap || !status) return;
-    if (cfg && cfg.allowTeacherNotices === false) {
-      wrap.style.display = "none";
-      status.style.color = "#F59E0B";
-      status.textContent = "Notice posting for Teachers is currently paused by Admin.";
+    const card = document.getElementById("bqTeacherNoticeCard");
+    if (!card) return;
+    const allowed = !!(cfg && cfg.allowTeacherNotices === true);
+    const loggedIn = isTeacherLoggedInUI();
+
+    if (!allowed || !loggedIn) {
+      card.style.display = "none";
     } else {
-      wrap.style.display = "block";
-      status.style.color = "var(--muted, #A1A1AA)";
-      status.textContent = "Post exam or class notices to the student Notice Board.";
+      card.style.display = "block";
+      styleTeacherNoticeCardTheme();
     }
   }
 
@@ -3290,7 +3330,7 @@
 })();
 
 
-/* ==================== V95: TRUE EDGE-TO-EDGE FULL-SCREEN DESKTOP & SMOOTH SCROLL ENGINE ==================== */
+/* ==================== V96: CLEAN DESKTOP FULL-SCREEN, NAVBAR FIT & ZERO-BUG WELCOME LAYOUT ==================== */
 (function () {
   const path = (window.location.pathname || "").toLowerCase();
   if (path.includes("admin.html")) return;
@@ -3300,12 +3340,12 @@
   const isQuizPage = path.includes("quiz.html");
   const isTeacherPage = path.includes("teacher.html");
 
-  function injectTrueFullScreenCSS() {
+  function injectCleanDesktopCSS() {
     if (document.getElementById("bqDesktopFullScreenStyle")) return;
     const st = document.createElement("style");
     st.id = "bqDesktopFullScreenStyle";
     st.textContent = `
-      /* 0. Universal Scroll-Lock Fix (Never trap 1-finger scrolling in Landscape or Desktop Mode!) */
+      /* 0. Universal Smooth 1-Finger Scroll Guard (Never trap scroll on Landscape/Desktop) */
       html:not([style*="overflow: hidden"]) {
         height: auto !important;
         min-height: 100% !important;
@@ -3321,23 +3361,128 @@
         touch-action: pan-y pinch-zoom !important;
       }
 
-      /* Desktop, Laptop & Chrome "Desktop site" (Portrait + Landscape) */
+      /* Desktop, Laptop & Chrome "Desktop site" */
       @media (min-width: 820px) {
         html, body {
           width: 100% !important;
           max-width: 100% !important;
         }
 
-        /* 1. Front Page (index.html) & Login Page (login.html) — TRUE FULL-SCREEN EDGE-TO-EDGE */
+        /* ==================== 1. CLEAN SINGLE-LINE DESKTOP NAVBAR (ZERO CUTOFF!) ==================== */
+        .navbar,
+        header.navbar {
+          width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+
+        .navbar .nav-container,
+        .navbar .container,
+        header .container {
+          display: flex !important;
+          align-items: center !important;
+          justify-content: space-between !important;
+          width: 100% !important;
+          max-width: 1420px !important;
+          margin: 0 auto !important;
+          padding: 10px 18px !important;
+          gap: 10px !important;
+          box-sizing: border-box !important;
+        }
+
+        .navbar .logo,
+        .nav-container .logo,
+        header .logo {
+          display: inline-flex !important;
+          align-items: center !important;
+          gap: 8px !important;
+          flex-shrink: 0 !important;
+          white-space: nowrap !important;
+          margin: 0 !important;
+          font-size: clamp(1rem, 1.25vw, 1.18rem) !important;
+        }
+
+        .navbar .nav-links,
+        .nav-container .nav-links {
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          flex: 1 1 auto !important;
+          min-width: 0 !important;
+          flex-wrap: nowrap !important;
+          gap: clamp(4px, 0.8vw, 14px) !important;
+          margin: 0 !important;
+          padding: 0 !important;
+          list-style: none !important;
+          position: static !important;
+          background: transparent !important;
+          box-shadow: none !important;
+          border: none !important;
+        }
+
+        .navbar .nav-links li {
+          flex-shrink: 0 !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+
+        .navbar .nav-links a {
+          display: inline-flex !important;
+          align-items: center !important;
+          gap: 5px !important;
+          white-space: nowrap !important;
+          font-size: clamp(0.74rem, 0.9vw, 0.87rem) !important;
+          padding: 6px clamp(5px, 0.65vw, 10px) !important;
+          line-height: 1.2 !important;
+        }
+
+        .navbar .nav-links a svg {
+          width: 15px !important;
+          height: 15px !important;
+          flex-shrink: 0 !important;
+        }
+
+        #bqNavThemeBtn {
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+          flex-shrink: 0 !important;
+          white-space: nowrap !important;
+          padding: 6px 11px !important;
+          font-size: 0.78rem !important;
+        }
+
+        /* Compact auto-fit class if navbar still gets tight at ~820-960px */
+        .nav-container.bq-nav-compact {
+          padding-left: 12px !important;
+          padding-right: 12px !important;
+          gap: 6px !important;
+        }
+        .nav-container.bq-nav-compact .nav-links {
+          gap: 3px !important;
+        }
+        .nav-container.bq-nav-compact .nav-links a {
+          font-size: 0.72rem !important;
+          padding: 5px 5px !important;
+          gap: 4px !important;
+        }
+        .nav-container.bq-nav-compact .logo {
+          font-size: 0.96rem !important;
+        }
+        .nav-container.bq-nav-compact #bqNavThemeBtn {
+          padding: 5px 9px !important;
+          font-size: 0.73rem !important;
+        }
+
+        /* ==================== 2. FRONT PAGE (index.html) FRAMED WIDESCREEN SHOWCASE ==================== */
         body.welcome-body,
         body.login-body,
         body.auth-body {
           display: flex !important;
           flex-direction: column !important;
-          align-items: stretch !important;
+          align-items: center !important;
           justify-content: flex-start !important;
           min-height: 100vh !important;
-          padding: 0 !important;
+          padding: clamp(20px, 3vw, 36px) clamp(20px, 3.5vw, 44px) !important;
           margin: 0 !important;
           box-sizing: border-box !important;
         }
@@ -3347,12 +3492,9 @@
         .auth-wrapper,
         .entry-wrapper {
           width: 100% !important;
-          max-width: none !important;
-          min-height: 100vh !important;
-          margin: 0 !important;
+          max-width: 1200px !important;
+          margin: auto !important;
           padding: 0 !important;
-          display: flex !important;
-          flex-direction: column !important;
           height: auto !important;
           max-height: none !important;
           overflow: visible !important;
@@ -3361,117 +3503,133 @@
 
         .welcome-card,
         .welcome-card.clean-welcome,
-        .entry-card,
-        .login-card,
-        .auth-card,
-        .login-box,
-        .auth-box {
+        .entry-card {
           width: 100% !important;
-          max-width: none !important;
-          min-height: 100vh !important;
-          margin: 0 !important;
-          padding: clamp(24px, 3.5vw, 48px) clamp(28px, 4.5vw, 64px) !important;
-          border-radius: 0 !important;
-          border: none !important;
-          box-shadow: none !important;
-          display: flex !important;
-          flex-direction: column !important;
-          justify-content: flex-start !important;
+          max-width: 1200px !important;
+          margin: 0 auto !important;
+          padding: clamp(28px, 3.6vw, 44px) clamp(28px, 4vw, 52px) clamp(24px, 3vw, 34px) !important;
+          border-radius: 24px !important;
           height: auto !important;
           max-height: none !important;
           overflow: visible !important;
+          text-align: center !important;
           box-sizing: border-box !important;
+          box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12) !important;
         }
 
-        /* Safe vertical & horizontal centering inside full-screen card (NEVER clips top or locks scroll!) */
-        .bq-desk-inner {
-          width: 100% !important;
-          max-width: 1280px !important;
-          margin: auto !important;
-          display: flex !important;
-          flex-direction: column !important;
-          align-items: stretch !important;
-          box-sizing: border-box !important;
+        html[data-theme="dark"] .welcome-card,
+        html[data-theme="dark"] .welcome-card.clean-welcome,
+        html[data-theme="dark"] .entry-card {
+          box-shadow: 0 22px 60px rgba(0, 0, 0, 0.48) !important;
         }
 
         .welcome-card h1,
         .welcome-card .welcome-title {
-          font-size: clamp(2.1rem, 3.2vw, 3rem) !important;
-          line-height: 1.18 !important;
-          max-width: 960px !important;
+          font-size: clamp(2rem, 3vw, 2.75rem) !important;
+          line-height: 1.2 !important;
+          max-width: 860px !important;
           margin-left: auto !important;
           margin-right: auto !important;
           text-align: center !important;
         }
 
-        .welcome-card .subtitle,
+        .welcome-card > p,
         .welcome-card .welcome-sub,
-        .bq-desk-inner > p {
-          font-size: clamp(1rem, 1.3vw, 1.16rem) !important;
-          max-width: 780px !important;
+        .welcome-card .subtitle {
+          font-size: clamp(0.96rem, 1.2vw, 1.1rem) !important;
+          max-width: 720px !important;
           margin-left: auto !important;
           margin-right: auto !important;
           text-align: center !important;
         }
 
-        /* 3-Column Horizontal Feature Cards Grid on Desktop (Catches both direct & nested wrappers!) */
+        /* Protect brand badge/pill so it NEVER stretches into an oval! */
+        .welcome-card .welcome-badge,
+        .welcome-card .hero-badge,
+        .welcome-card .badge,
+        .welcome-card .pill,
+        .welcome-card [class*="badge"],
+        .welcome-card [class*="pill"] {
+          width: auto !important;
+          height: auto !important;
+          min-height: 0 !important;
+          display: inline-flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          flex: 0 0 auto !important;
+        }
+
+        /* 3-Column Horizontal Feature Cards Grid (ONLY applied to the 3 feature cards!) */
         .bq-desk-feature-grid {
           display: grid !important;
           grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-          gap: 20px !important;
+          gap: 18px !important;
           width: 100% !important;
-          margin: 26px 0 24px !important;
+          margin: 24px 0 22px !important;
           align-items: stretch !important;
+          text-align: left !important;
         }
         .bq-desk-feature-grid > * {
           margin: 0 !important;
           width: 100% !important;
           height: 100% !important;
           display: flex !important;
-          flex-direction: column !important;
-          justify-content: center !important;
-          padding: 20px 22px !important;
+          flex-direction: row !important;
+          align-items: flex-start !important;
+          gap: 12px !important;
+          padding: 18px 18px !important;
           text-align: left !important;
           box-sizing: border-box !important;
         }
 
-        /* 3-Column Horizontal Action Buttons Bar on Desktop */
+        /* 3-Column Horizontal Action Buttons Bar */
         .bq-desk-action-grid {
           display: grid !important;
           grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-          gap: 18px !important;
+          gap: 16px !important;
           width: 100% !important;
-          margin: 8px 0 20px !important;
+          margin: 8px 0 18px !important;
           align-items: stretch !important;
         }
         .bq-desk-action-grid > a,
         .bq-desk-action-grid > button {
           width: 100% !important;
           margin: 0 !important;
-          min-height: 56px !important;
+          min-height: 52px !important;
           display: inline-flex !important;
           align-items: center !important;
           justify-content: center !important;
-          font-size: 1rem !important;
+          font-size: 0.96rem !important;
           box-sizing: border-box !important;
         }
 
-        /* 2-Column Login Form on Desktop */
+        /* ==================== 3. STUDENT LOGIN PAGE (login.html) ==================== */
+        .login-card,
+        .auth-card,
+        .login-box,
+        .auth-box {
+          width: 100% !important;
+          max-width: 960px !important;
+          margin: 0 auto !important;
+          padding: 34px 42px !important;
+          border-radius: 24px !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          box-sizing: border-box !important;
+        }
+
         .bq-desk-form-grid {
           display: grid !important;
           grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-          gap: 18px 24px !important;
+          gap: 16px 22px !important;
           width: 100% !important;
         }
         .bq-desk-form-grid .bq-desk-span-2 {
           grid-column: 1 / -1 !important;
         }
 
-        /* 2. Full-Width Desktop Shells for Home (main.html), Topic (topic.html), Quiz (quiz.html), Teacher (teacher.html) */
-        .container,
-        .nav-container,
-        .navbar .container,
-        header .container,
+        /* ==================== 4. MAIN, QUIZ, TOPIC & TEACHER FULL-WIDTH SHELLS ==================== */
         main,
         .main-container,
         .page-container,
@@ -3479,43 +3637,26 @@
         .teacher-main,
         .teacher-container,
         .teacher-shell,
-        .teacher-wrapper,
         .wrap {
           width: 100% !important;
-          max-width: 100% !important;
-          padding-left: clamp(20px, 3vw, 48px) !important;
-          padding-right: clamp(20px, 3vw, 48px) !important;
+          max-width: 1380px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          padding-left: clamp(18px, 2.5vw, 36px) !important;
+          padding-right: clamp(18px, 2.5vw, 36px) !important;
+          box-sizing: border-box !important;
+        }
+
+        main .container,
+        section .container,
+        footer .container {
+          width: 100% !important;
+          max-width: 1380px !important;
           margin-left: auto !important;
           margin-right: auto !important;
           box-sizing: border-box !important;
         }
 
-        /* Prevent double side-padding on nested containers */
-        main .container,
-        section .container,
-        header .container,
-        .navbar .container,
-        .welcome-wrapper,
-        .login-wrapper {
-          padding-left: 0 !important;
-          padding-right: 0 !important;
-        }
-        .navbar .container,
-        header .container {
-          padding-left: clamp(20px, 3vw, 48px) !important;
-          padding-right: clamp(20px, 3vw, 48px) !important;
-        }
-
-        .hero,
-        .hero-section,
-        .topic-detail-hero {
-          width: 100% !important;
-          max-width: 100% !important;
-          padding-top: 32px !important;
-          padding-bottom: 32px !important;
-        }
-
-        /* Multi-column Grids for Departments, Subjects, Topics & Stats */
         .dept-grid,
         .departments-grid,
         .subjects-grid,
@@ -3525,12 +3666,12 @@
         .stats-grid,
         .feature-grid {
           display: grid !important;
-          grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+          grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)) !important;
           gap: 18px !important;
           width: 100% !important;
         }
 
-        /* 3. Quiz / Question Page (quiz.html) Full-Screen Arena */
+        /* Quiz Arena Full Desktop Card & 2-Column Options */
         .quiz-container,
         .quiz-wrapper,
         .quiz-shell,
@@ -3541,7 +3682,7 @@
         #quizArena,
         #examArena {
           width: 100% !important;
-          max-width: 1280px !important;
+          max-width: 1180px !important;
           margin-left: auto !important;
           margin-right: auto !important;
           box-sizing: border-box !important;
@@ -3555,11 +3696,11 @@
         #optionsList {
           display: grid !important;
           grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-          gap: 16px !important;
+          gap: 14px !important;
           width: 100% !important;
         }
 
-        /* 4. Teacher Portal Full-Screen Cards */
+        /* Teacher Portal Cards */
         .teacher-main > .card,
         .teacher-main > .panel,
         .teacher-main > section,
@@ -3570,14 +3711,15 @@
         #teacherDashboard,
         #bqTeacherNoticeCard {
           width: 100% !important;
-          max-width: 100% !important;
+          max-width: 1300px !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
           box-sizing: border-box !important;
         }
 
-        /* Auto-widened narrow page wrappers caught at runtime */
         [data-bq-desk-widened="1"] {
           width: 100% !important;
-          max-width: var(--bq-desk-max, 100%) !important;
+          max-width: var(--bq-desk-max, 1280px) !important;
           margin-left: auto !important;
           margin-right: auto !important;
           max-height: none !important;
@@ -3586,22 +3728,24 @@
         }
       }
 
-      /* 5. Compact Landscape Desktop Optimization (e.g. Phone in Desktop Mode rotated sideways) */
+      /* Compact Landscape Desktop Tuning (Phone in Landscape Desktop Mode) */
       @media (min-width: 820px) and (max-height: 580px) {
+        body.welcome-body,
+        body.login-body {
+          padding: 14px 20px !important;
+        }
         .welcome-card,
         .welcome-card.clean-welcome,
-        .entry-card,
-        .login-card,
-        .auth-card {
-          padding: 16px 28px 20px !important;
+        .entry-card {
+          padding: 18px 24px 16px !important;
         }
         .welcome-card .brand-crest svg {
-          width: 44px !important;
-          height: 44px !important;
+          width: 42px !important;
+          height: 42px !important;
         }
         .welcome-card h1,
         .welcome-card .welcome-title {
-          font-size: 1.75rem !important;
+          font-size: 1.7rem !important;
           margin-top: 6px !important;
           margin-bottom: 6px !important;
         }
@@ -3618,95 +3762,28 @@
         }
         .bq-desk-action-grid > a,
         .bq-desk-action-grid > button {
-          min-height: 46px !important;
-          padding-top: 10px !important;
-          padding-bottom: 10px !important;
+          min-height: 44px !important;
         }
       }
     `;
     (document.head || document.documentElement).appendChild(st);
   }
 
-  function wrapInnerContentSafely(card) {
-    if (!card || card.querySelector(":scope > .bq-desk-inner")) return card.querySelector(":scope > .bq-desk-inner");
-    const inner = document.createElement("div");
-    inner.className = "bq-desk-inner";
-    const nodes = Array.from(card.childNodes);
-    nodes.forEach((node) => {
-      if (node.nodeType === 1 && ["SCRIPT", "STYLE"].includes(node.tagName)) return;
-      inner.appendChild(node);
-    });
-    card.appendChild(inner);
-    return inner;
+  function isAfterElement(refEl, targetEl) {
+    if (!refEl || !targetEl || refEl === targetEl) return false;
+    return !!(refEl.compareDocumentPosition(targetEl) & Node.DOCUMENT_POSITION_FOLLOWING);
   }
 
-  function findAndGridFeatureCards(root) {
-    if (!root || root.querySelector(".bq-desk-feature-grid")) return;
-    // Search both direct children AND 1-level-deep wrapper containers (like .welcome-features / ul)
-    const containers = [
-      root,
-      ...Array.from(root.children).filter(
-        (el) => ["DIV", "UL", "SECTION"].includes(el.tagName) && el.id !== "bqLegalFooterBar"
-      )
-    ];
-
-    for (const parent of containers) {
-      if (parent.classList.contains("bq-desk-action-grid") || parent.classList.contains("bq-desk-feature-grid")) continue;
-      const kids = Array.from(parent.children).filter((el) => {
-        if (!["DIV", "LI", "ARTICLE"].includes(el.tagName)) return false;
-        if (el.id === "bqLegalFooterBar") return false;
-        const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
-        if (/crest|logo|footer|legal|badge|action|btn/.test(cls)) return false;
-        if (el.querySelector("a, button, input, form")) return false;
-        const text = (el.textContent || "").trim();
-        return text.length >= 20;
-      });
-
-      if (kids.length >= 2 && kids.length <= 6) {
-        if (parent !== root && kids.length === parent.children.length) {
-          parent.classList.add("bq-desk-feature-grid");
-        } else {
-          const fGrid = document.createElement("div");
-          fGrid.className = "bq-desk-feature-grid";
-          kids[0].parentNode.insertBefore(fGrid, kids[0]);
-          kids.forEach((item) => fGrid.appendChild(item));
-        }
-        return;
-      }
-    }
-  }
-
-  function findAndGridActionButtons(root) {
-    if (!root || root.querySelector(".bq-desk-action-grid")) return;
-    const containers = [
-      root,
-      ...Array.from(root.children).filter(
-        (el) => ["DIV", "SECTION"].includes(el.tagName) && el.id !== "bqLegalFooterBar"
-      )
-    ];
-
-    for (const parent of containers) {
-      if (parent.classList.contains("bq-desk-feature-grid") || parent.classList.contains("bq-desk-action-grid")) continue;
-      const cls = (typeof parent.className === "string" ? parent.className : "").toLowerCase();
-      if (/footer|legal/.test(cls)) continue;
-
-      const btns = Array.from(parent.children).filter(
-        (el) =>
-          (el.tagName === "A" || el.tagName === "BUTTON") &&
-          !el.closest("footer, .welcome-footer, .card-footer, #bqLegalFooterBar")
-      );
-      if (btns.length >= 2 && btns.length <= 4) {
-        if (parent !== root && btns.length === parent.children.length) {
-          parent.classList.add("bq-desk-action-grid");
-        } else {
-          const aGrid = document.createElement("div");
-          aGrid.className = "bq-desk-action-grid";
-          btns[0].parentNode.insertBefore(aGrid, btns[0]);
-          btns.forEach((b) => aGrid.appendChild(b));
-        }
-        return;
-      }
-    }
+  function isFeatureCardCandidate(el) {
+    if (!el || !["DIV", "LI", "ARTICLE"].includes(el.tagName)) return false;
+    if (el.id === "bqLegalFooterBar") return false;
+    const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
+    if (/crest|logo|brand|badge|pill|footer|legal|action|btn|header/.test(cls)) return false;
+    if (el.querySelector("h1, a, button, input, form")) return false;
+    // Must look like a multi-part feature box (title + subtitle/description)
+    const hasTitle = !!el.querySelector("h2, h3, h4, strong, b, [class*='title'], [class*='head']");
+    const txt = (el.textContent || "").trim();
+    return (hasTitle && txt.length >= 25) || /practice|question bank|instant score/i.test(txt);
   }
 
   function enhanceWelcomeCardForDesktop() {
@@ -3714,18 +3791,82 @@
     const card = document.querySelector(".welcome-card, .entry-card");
     if (!card || card.dataset.bqDeskEnhanced === "1") return;
 
-    const inner = wrapInnerContentSafely(card) || card;
-    findAndGridFeatureCards(inner);
-    findAndGridActionButtons(inner);
+    const h1 = card.querySelector("h1");
+
+    // 1. Find the EXACT 3 feature cards strictly AFTER <h1> (NEVER touch header/brand/pill above h1!)
+    if (!card.querySelector(".bq-desk-feature-grid")) {
+      // Case A: A dedicated wrapper container after <h1> holding 2-4 feature cards
+      const allContainers = Array.from(card.querySelectorAll("div, ul, section")).filter(
+        (el) => el.id !== "bqLegalFooterBar" && (!h1 || isAfterElement(h1, el)) && !el.contains(h1)
+      );
+
+      let matched = false;
+      for (const box of allContainers) {
+        const directKids = Array.from(box.children).filter((c) => !["SCRIPT", "STYLE"].includes(c.tagName));
+        if (directKids.length >= 2 && directKids.length <= 4 && directKids.every(isFeatureCardCandidate)) {
+          box.classList.add("bq-desk-feature-grid");
+          matched = true;
+          break;
+        }
+      }
+
+      // Case B: Feature cards are direct children of .welcome-card after <h1>
+      if (!matched) {
+        const directFeatureKids = Array.from(card.children).filter(
+          (c) => (!h1 || isAfterElement(h1, c)) && isFeatureCardCandidate(c)
+        );
+        if (directFeatureKids.length >= 2 && directFeatureKids.length <= 4) {
+          const fGrid = document.createElement("div");
+          fGrid.className = "bq-desk-feature-grid";
+          directFeatureKids[0].parentNode.insertBefore(fGrid, directFeatureKids[0]);
+          directFeatureKids.forEach((item) => fGrid.appendChild(item));
+        }
+      }
+    }
+
+    // 2. Find the 3 primary CTA buttons strictly AFTER <h1> (excluding footer/Admin Panel links!)
+    if (!card.querySelector(".bq-desk-action-grid")) {
+      const isMainActionBtn = (el) => {
+        if (!el || (el.tagName !== "A" && el.tagName !== "BUTTON")) return false;
+        if (el.closest("footer, .welcome-footer, .card-footer, #bqLegalFooterBar")) return false;
+        const txt = (el.textContent || "").trim().toLowerCase();
+        if (!txt || txt.includes("admin panel") || txt.includes("privacy") || txt.includes("terms") || txt.includes("disclaimer")) {
+          return false;
+        }
+        return true;
+      };
+
+      const searchParents = [
+        card,
+        ...Array.from(card.querySelectorAll("div, section")).filter(
+          (el) => el.id !== "bqLegalFooterBar" && (!h1 || isAfterElement(h1, el)) && !el.contains(h1)
+        )
+      ];
+
+      for (const parent of searchParents) {
+        if (parent.classList.contains("bq-desk-feature-grid")) continue;
+        const cls = (typeof parent.className === "string" ? parent.className : "").toLowerCase();
+        if (/footer|legal/.test(cls)) continue;
+        const btns = Array.from(parent.children).filter((c) => (!h1 || isAfterElement(h1, c)) && isMainActionBtn(c));
+        if (btns.length >= 2 && btns.length <= 4) {
+          if (parent !== card && btns.length === parent.children.length) {
+            parent.classList.add("bq-desk-action-grid");
+          } else {
+            const aGrid = document.createElement("div");
+            aGrid.className = "bq-desk-action-grid";
+            btns[0].parentNode.insertBefore(aGrid, btns[0]);
+            btns.forEach((b) => aGrid.appendChild(b));
+          }
+          break;
+        }
+      }
+    }
+
     card.dataset.bqDeskEnhanced = "1";
   }
 
   function enhanceLoginFormForDesktop() {
     if (!isLoginPage && !isTeacherPage) return;
-    if (isLoginPage) {
-      const lCard = document.querySelector(".login-card, .auth-card, .login-box, .auth-box");
-      if (lCard) wrapInnerContentSafely(lCard);
-    }
     const forms = document.querySelectorAll(".login-card form, .auth-card form, .login-box form, main form");
     forms.forEach((form) => {
       if (form.dataset.bqDeskFormEnhanced === "1") return;
@@ -3748,11 +3889,25 @@
     });
   }
 
+  function fitDesktopNavbar() {
+    const navContainer = document.querySelector(".nav-container, .navbar .container, header .container");
+    if (!navContainer) return;
+    if (window.innerWidth < 820) {
+      navContainer.classList.remove("bq-nav-compact");
+      return;
+    }
+    navContainer.classList.remove("bq-nav-compact");
+    if (navContainer.scrollWidth > navContainer.clientWidth + 2) {
+      navContainer.classList.add("bq-nav-compact");
+    }
+  }
+
   function autoWidenNarrowPageShells() {
     if (window.innerWidth < 820) return;
-    const targetMax = isQuizPage ? "1280px" : "100%";
+    if (isWelcomePage) return; // Welcome card is explicitly handled above
+    const targetMax = isLoginPage ? "960px" : (isQuizPage ? "1180px" : "1340px");
     const candidates = document.querySelectorAll(
-      "body > main, body > section, body > div, main > section, main > div"
+      "body > main, body > section, main > section, main > div"
     );
     candidates.forEach((el) => {
       if (!el || el.dataset.bqDeskWidened === "1") return;
@@ -3760,36 +3915,38 @@
       const cls = (typeof el.className === "string" ? el.className : "").toLowerCase();
       if (
         id.startsWith("bq") ||
-        cls.includes("bq-desk-inner") ||
         el.getAttribute("role") === "dialog" ||
-        /modal|popup|toast|splash|overlay|backdrop|drawer|dropdown|tooltip|floating|fab|bubble/.test(id + " " + cls)
+        /modal|popup|toast|splash|overlay|backdrop|drawer|dropdown|tooltip|floating|fab|bubble|carousel|slider|stat|badge|pill/.test(id + " " + cls)
       ) {
         return;
       }
       const cs = window.getComputedStyle(el);
       if (cs.position === "fixed" || cs.position === "absolute" || cs.display === "none") return;
       const mw = parseFloat(cs.maxWidth);
-      if (!isNaN(mw) && mw >= 300 && mw <= 960) {
+      if (!isNaN(mw) && mw >= 360 && mw <= 860) {
         el.style.setProperty("--bq-desk-max", targetMax);
         el.dataset.bqDeskWidened = "1";
       }
     });
   }
 
-  injectTrueFullScreenCSS();
+  injectCleanDesktopCSS();
 
   document.addEventListener("DOMContentLoaded", () => {
-    injectTrueFullScreenCSS();
+    injectCleanDesktopCSS();
     enhanceWelcomeCardForDesktop();
     enhanceLoginFormForDesktop();
     autoWidenNarrowPageShells();
+    fitDesktopNavbar();
     setTimeout(() => {
       enhanceWelcomeCardForDesktop();
+      fitDesktopNavbar();
       autoWidenNarrowPageShells();
     }, 350);
   });
 
   window.addEventListener("resize", () => {
+    fitDesktopNavbar();
     autoWidenNarrowPageShells();
   });
 })();
