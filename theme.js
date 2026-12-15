@@ -953,32 +953,43 @@
       msgEl.style.color = "#64748B";
       msgEl.textContent = "Publishing...";
       try {
-        const curRes = await fetch(CONFIG_URL + "?t=" + Date.now());
-        const cur = (curRes.ok ? await curRes.json() : {}) || {};
-        if (cur.allowTeacherNotices !== true) {
-          syncTeacherNoticePermission(cur);
-          return;
-        }
-        const list = Array.isArray(cur.notices) ? [...cur.notices] : [];
-        list.unshift({ id: "t_" + Date.now(), text: txt, author: "Teacher", createdAt: Date.now() });
-        const payload = Object.assign({}, cur, {
-          bannerOn: true,
-          bannerText: txt,
-          notices: list.slice(0, 30),
-          updatedAt: Date.now()
-        });
-        const putRes = await fetch(CONFIG_URL, {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
+        let tToken = "";
+        try {
+          tToken = sessionStorage.getItem("bq_teacher_token_v1") || "";
+          if (!tToken) {
+            for (const store of [sessionStorage, localStorage]) {
+              for (let i = 0; i < store.length; i++) {
+                const k = store.key(i) || "";
+                if (/teacher/i.test(k) && /token|session|auth/i.test(k)) {
+                  const v = store.getItem(k) || "";
+                  if (v && v.includes(".") && v.length > 30 && v.charCodeAt(0) !== 123) { tToken = v; break; }
+                  try {
+                    const obj = JSON.parse(v);
+                    if (obj && typeof obj.token === "string" && obj.token.includes(".")) { tToken = obj.token; break; }
+                  } catch (e) {}
+                }
+              }
+              if (tToken) break;
+            }
+          }
+        } catch (e) {}
+
+        const putRes = await fetch("/api/admin-config", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + tToken
+          },
+          body: JSON.stringify({ action: "teacher_notice", text: txt, token: tToken })
         });
         if (putRes.ok) {
           input.value = "";
           msgEl.style.color = "#10B981";
           msgEl.textContent = "Notice published to students!";
         } else {
+          const errData = await putRes.json().catch(() => ({}));
           msgEl.style.color = "#EF4444";
-          msgEl.textContent = "Failed to publish notice.";
+          msgEl.textContent = errData.error || "Please log out and sign in again to publish notices.";
         }
       } catch (e) {
         msgEl.style.color = "#EF4444";
@@ -3384,11 +3395,11 @@
   function isAiRequestUrl(url) {
     const u = String(url || "").toLowerCase();
     if (!u) return false;
-    if (u.includes("/api/admin-auth") || u.includes("/api/translate") || u.includes("firebase") || u.includes("clarity.ms")) {
+    if (u.includes("/api/admin-auth") || u.includes("/api/teacher-auth") || u.includes("/api/admin-config") || u.includes("/api/translate") || u.includes("firebase") || u.includes("clarity.ms")) {
       return false;
     }
     return (
-      u.includes("/api/") ||
+      u.includes("/api/ask") ||
       u.includes("generativelanguage.googleapis.com") ||
       u.includes("api.groq.com") ||
       u.includes("openrouter.ai") ||
@@ -3646,4 +3657,366 @@
     injectV97Styles();
     setupDesktopHamburgerOutsideClose();
   });
+})();
+
+
+/* ==================== V99: SECURITY SHIELD (BRUTE-FORCE LOCKOUT, API RATE LIMIT, XSS SANITIZER & TABNABBING GUARD) ==================== */
+(function () {
+  const path = (window.location.pathname || "").toLowerCase();
+  if (path.includes("admin.html")) return;
+
+  const isTeacherPage = path.includes("teacher.html");
+  const LOCK_KEY = "bq_teacher_lock_v1";
+  const MAX_TEACHER_FAILS = 5;
+  const LOCK_DURATION_MS = 10 * 60 * 1000; // 10 minutes
+  const LOGS_ALERT_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs/security_alerts.json";
+
+  // 1. Safe Input Sanitizer (Preserves Bengali/English text; strips HTML tags, <script>, javascript: URIs & event handlers)
+  function sanitizeUserText(val, maxLen) {
+    if (typeof val !== "string") return val;
+    let s = val
+      .replace(/<\s*script[^>]*>[\s\S]*?<\s*\/\s*script\s*>/gi, "")
+      .replace(/<\/?[a-z][^>]*>/gi, "")
+      .replace(/javascript\s*:/gi, "")
+      .replace(/data\s*:\s*text\/html/gi, "")
+      .replace(/\bon[a-z]+\s*=/gi, "")
+      .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
+      .trim();
+    const lim = maxLen || 600;
+    if (s.length > lim) s = s.slice(0, lim);
+    return s;
+  }
+
+  function deepSanitizePayload(obj, depth) {
+    const d = depth || 0;
+    if (d > 5 || obj === null || obj === undefined) return obj;
+    if (typeof obj === "string") return sanitizeUserText(obj, 600);
+    if (Array.isArray(obj)) return obj.slice(0, 50).map((item) => deepSanitizePayload(item, d + 1));
+    if (typeof obj === "object") {
+      const out = {};
+      for (const [k, v] of Object.entries(obj)) {
+        if (k === "__proto__" || k === "constructor" || k === "prototype") continue;
+        const maxFieldLen = (k === "text" || k === "bannerText" || k === "maintenanceMsg" || k === "reason") ? 500 : 200;
+        out[k] = typeof v === "string" ? sanitizeUserText(v, maxFieldLen) : deepSanitizePayload(v, d + 1);
+      }
+      return out;
+    }
+    return obj;
+  }
+
+  // Expose helper globally without overriding anything
+  window.bqSanitizeText = sanitizeUserText;
+
+  // 2. Non-intrusive Rate-Limit Toast
+  function showSecurityToast(msg) {
+    try {
+      let t = document.getElementById("bqSecRateToast");
+      if (!t) {
+        t = document.createElement("div");
+        t.id = "bqSecRateToast";
+        t.style.cssText = [
+          "position:fixed", "bottom:20px", "left:50%", "transform:translateX(-50%)",
+          "z-index:999998", "max-width:92vw", "padding:10px 16px", "border-radius:12px",
+          "background:#18181B", "color:#FEF08A", "border:1px solid #F59E0B",
+          "font-size:0.82rem", "font-weight:600", "text-align:center",
+          "box-shadow:0 12px 30px rgba(0,0,0,0.45)",
+          "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif"
+        ].join(";");
+        document.body.appendChild(t);
+      }
+      t.textContent = msg;
+      t.style.display = "block";
+      clearTimeout(t.__hideTimer);
+      t.__hideTimer = setTimeout(() => { t.style.display = "none"; }, 3600);
+    } catch (e) {}
+  }
+
+  // 3. Teacher Portal Brute-Force Lockout (Persistent across tab reloads via localStorage)
+  function getTeacherLockState() {
+    try {
+      const raw = localStorage.getItem(LOCK_KEY);
+      if (!raw) return { fails: 0, lockedUntil: 0 };
+      const parsed = JSON.parse(raw);
+      return {
+        fails: Number(parsed.fails) || 0,
+        lockedUntil: Number(parsed.lockedUntil) || 0
+      };
+    } catch (e) {
+      return { fails: 0, lockedUntil: 0 };
+    }
+  }
+
+  function saveTeacherLockState(st) {
+    try { localStorage.setItem(LOCK_KEY, JSON.stringify(st)); } catch (e) {}
+  }
+
+  function isVisibleEl(el) {
+    if (!el || el.offsetParent === null) return false;
+    try {
+      const cs = window.getComputedStyle(el);
+      return cs.display !== "none" && cs.visibility !== "hidden" && parseFloat(cs.opacity || "1") > 0;
+    } catch (e) { return true; }
+  }
+
+  function findTeacherLoginFormAndPass() {
+    if (!isTeacherPage) return null;
+    const forms = document.querySelectorAll("form");
+    for (const form of forms) {
+      const inputs = form.querySelectorAll("input");
+      for (const inp of inputs) {
+        const t = (inp.type || "").toLowerCase();
+        const meta = ((inp.id || "") + " " + (inp.name || "") + " " + (inp.placeholder || "")).toLowerCase();
+        if (t === "password" || /passcode|password/.test(meta)) {
+          return { form, passInput: inp };
+        }
+      }
+    }
+    return null;
+  }
+
+  function setupTeacherBruteForceLockout() {
+    if (!isTeacherPage) return;
+    let lockTick = null;
+
+    function renderLockUI() {
+      const found = findTeacherLoginFormAndPass();
+      if (!found) return;
+      const { form, passInput } = found;
+      const submitBtn = form.querySelector("button[type='submit'], button");
+      let banner = document.getElementById("bqTeacherLockBanner");
+      const st = getTeacherLockState();
+      const rem = st.lockedUntil - Date.now();
+
+      if (rem > 0) {
+        if (!banner) {
+          banner = document.createElement("p");
+          banner.id = "bqTeacherLockBanner";
+          banner.style.cssText = "margin:10px 0 0;padding:8px 12px;border-radius:10px;background:rgba(239,68,68,0.12);border:1px solid #EF4444;color:#EF4444;font-size:0.8rem;font-weight:600;text-align:center;";
+          form.appendChild(banner);
+        }
+        const mins = Math.floor(rem / 60000);
+        const secs = Math.floor((rem % 60000) / 1000);
+        banner.textContent = `Too many failed attempts. Locked for ${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}.`;
+        banner.style.display = "block";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.style.opacity = "0.55";
+        }
+        if (!lockTick) {
+          lockTick = setInterval(renderLockUI, 1000);
+        }
+      } else {
+        if (st.lockedUntil > 0) {
+          saveTeacherLockState({ fails: 0, lockedUntil: 0 });
+        }
+        if (banner) banner.style.display = "none";
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = "";
+        }
+        if (lockTick) {
+          clearInterval(lockTick);
+          lockTick = null;
+        }
+      }
+    }
+
+    document.addEventListener("submit", (e) => {
+      const found = findTeacherLoginFormAndPass();
+      if (!found || e.target !== found.form) return;
+
+      const st = getTeacherLockState();
+      if (st.lockedUntil > Date.now()) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        renderLockUI();
+        return;
+      }
+
+      const passInput = found.passInput;
+      const textInput = found.form.querySelector("input[type='text']");
+      const triedName = sanitizeUserText(textInput && textInput !== passInput ? textInput.value : "Unnamed", 80) || "Unnamed";
+
+      setTimeout(() => {
+        if (isVisibleEl(passInput)) {
+          const cur = getTeacherLockState();
+          const nextFails = cur.fails + 1;
+          if (nextFails >= MAX_TEACHER_FAILS) {
+            const until = Date.now() + LOCK_DURATION_MS;
+            saveTeacherLockState({ fails: nextFails, lockedUntil: until });
+            renderLockUI();
+            if (navigator.onLine) {
+              fetch(LOGS_ALERT_URL, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  portal: "Teacher Portal",
+                  triedName,
+                  attemptCount: nextFails,
+                  status: "Locked for 10 min (5+ Failed Attempts)",
+                  time: Date.now()
+                })
+              }).catch(() => {});
+            }
+          } else {
+            saveTeacherLockState({ fails: nextFails, lockedUntil: 0 });
+          }
+        } else {
+          // Login succeeded -> reset lockout counter
+          saveTeacherLockState({ fails: 0, lockedUntil: 0 });
+          renderLockUI();
+        }
+      }, 1250);
+    }, true);
+
+    renderLockUI();
+  }
+
+  // 4. API Rate Limiting & Outgoing Payload Sanitization (Zero interference with V92 AI Knowledge Injection!)
+  const rateBuckets = {
+    ai: { stamps: [], limit: 12, windowMs: 60000, minGapMs: 1400, lastTs: 0 },
+    translate: { stamps: [], limit: 25, windowMs: 60000, minGapMs: 300, lastTs: 0 },
+    log: { stamps: [], limit: 30, windowMs: 60000, minGapMs: 150, lastTs: 0 }
+  };
+
+  function checkRateBucket(name) {
+    const b = rateBuckets[name];
+    if (!b) return { ok: true };
+    const now = Date.now();
+    b.stamps = b.stamps.filter((t) => now - t < b.windowMs);
+    if (b.lastTs && now - b.lastTs < b.minGapMs) {
+      return { ok: false, reason: "Please wait a second before trying again." };
+    }
+    if (b.stamps.length >= b.limit) {
+      return { ok: false, reason: "Rate limit reached. Please wait a minute and try again." };
+    }
+    b.stamps.push(now);
+    b.lastTs = now;
+    return { ok: true };
+  }
+
+  const prevFetch = window.fetch;
+  if (typeof prevFetch === "function" && !window.__bqV99SecFetchWrapped) {
+    window.__bqV99SecFetchWrapped = true;
+    window.fetch = async function (input, init) {
+      try {
+        const url = typeof input === "string" ? input : (input && input.url ? input.url : "");
+        const u = String(url || "").toLowerCase();
+        const method = ((init && init.method) || (input && input.method) || "GET").toUpperCase();
+
+        // A. Rate-limit Translate API
+        if (method === "POST" && u.includes("/api/translate")) {
+          const chk = checkRateBucket("translate");
+          if (!chk.ok) {
+            showSecurityToast(chk.reason);
+            return new Response(JSON.stringify({ error: chk.reason }), {
+              status: 429,
+              headers: { "Content-Type": "application/json" }
+            });
+          }
+        }
+
+        // A2. Passively capture signed Teacher session token on /api/teacher-auth login (for RBAC notice publishing)
+        if (method === "POST" && u.includes("/api/teacher-auth")) {
+          const authRes = await prevFetch.apply(this, arguments);
+          try {
+            if (authRes && authRes.ok) {
+              const cloned = authRes.clone();
+              cloned.json().then((d) => {
+                if (d && d.ok && d.token) {
+                  try { sessionStorage.setItem("bq_teacher_token_v1", d.token); } catch (e) {}
+                }
+              }).catch(() => {});
+            }
+          } catch (e) {}
+          return authRes;
+        }
+
+        // B. Rate-limit AI Assistant API calls (strictly /api/ask and external LLM endpoints)
+        const isAiCall =
+          method === "POST" &&
+          !u.includes("/api/admin-auth") &&
+          !u.includes("/api/teacher-auth") &&
+          !u.includes("/api/admin-config") &&
+          !u.includes("/api/translate") &&
+          (u.includes("/api/ask") ||
+            u.includes("generativelanguage.googleapis.com") ||
+            u.includes("api.groq.com") ||
+            u.includes("openrouter.ai") ||
+            u.includes("api.openai.com"));
+
+        if (isAiCall) {
+          const chk = checkRateBucket("ai");
+          if (!chk.ok) {
+            showSecurityToast(chk.reason);
+            return new Response(JSON.stringify({ error: chk.reason, answer: chk.reason, reply: chk.reason }), {
+              status: 429,
+              headers: { "Content-Type": "application/json" }
+            });
+          }
+        }
+
+        // C. Sanitize outgoing Firebase activity_logs & Teacher notice writes against XSS/bloated payloads
+        if ((method === "POST" || method === "PUT") && u.includes("firebasedatabase.app") && init && typeof init.body === "string") {
+          if (u.includes("/activity_logs/")) {
+            const chk = checkRateBucket("log");
+            if (!chk.ok) {
+              return new Response(JSON.stringify({ ok: false, rateLimited: true }), {
+                status: 429,
+                headers: { "Content-Type": "application/json" }
+              });
+            }
+            const cleaned = deepSanitizePayload(JSON.parse(init.body));
+            const nextInit = Object.assign({}, init, { body: JSON.stringify(cleaned) });
+            return prevFetch.call(this, input, nextInit);
+          }
+        }
+      } catch (e) {}
+      return prevFetch.apply(this, arguments);
+    };
+  }
+
+  // 5. Security Hygiene: Referrer Policy, External Link Tabnabbing Guard & Unauthorized Iframe Guard
+  function applyBrowserSecurityHygiene() {
+    try {
+      if (document.head && !document.querySelector('meta[name="referrer"]')) {
+        const m = document.createElement("meta");
+        m.name = "referrer";
+        m.content = "strict-origin-when-cross-origin";
+        document.head.appendChild(m);
+      }
+
+      // Protect all external target="_blank" links from reverse tabnabbing
+      document.querySelectorAll('a[target="_blank"]').forEach((a) => {
+        const rel = (a.getAttribute("rel") || "").toLowerCase();
+        const parts = new Set(rel.split(/\s+/).filter(Boolean));
+        parts.add("noopener");
+        parts.add("noreferrer");
+        a.setAttribute("rel", Array.from(parts).join(" "));
+      });
+
+      // Prevent unauthorized third-party clickjacking iframes (never affects normal browser or Android WebView/APK)
+      if (window.top && window.top !== window.self) {
+        let sameOriginFrame = false;
+        try {
+          sameOriginFrame = window.top.location.origin === window.location.origin;
+        } catch (e) {
+          sameOriginFrame = false;
+        }
+        if (!sameOriginFrame) {
+          try { window.top.location = window.self.location.href; } catch (e) {}
+        }
+      }
+    } catch (e) {}
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      applyBrowserSecurityHygiene();
+      setupTeacherBruteForceLockout();
+    });
+  } else {
+    applyBrowserSecurityHygiene();
+    setupTeacherBruteForceLockout();
+  }
 })();

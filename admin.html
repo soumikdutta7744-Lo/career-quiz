@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Admin Panel — BongoQuiz-Gk</title>
   <style>
     :root {
@@ -398,6 +399,22 @@
   <script>
     const CONFIG_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/site_config.json";
     const BYPASS_KEY = "bq_admin_bypass_v1";
+    const ADMIN_LOCK_KEY = "bq_admin_lock_v1";
+    const ADMIN_MAX_FAILS = 5;
+    const ADMIN_LOCK_MS = 10 * 60 * 1000; // 10-minute brute-force lockout
+    const ADMIN_IDLE_MS = 30 * 60 * 1000; // 30-minute inactivity auto-logout
+
+    function sanitizeAdminText(str, maxLen) {
+      let s = String(str || "")
+        .replace(/<\s*script[^>]*>[\s\S]*?<\s*\/\s*script\s*>/gi, "")
+        .replace(/<\/?[a-z][^>]*>/gi, "")
+        .replace(/javascript\s*:/gi, "")
+        .replace(/\bon[a-z]+\s*=/gi, "")
+        .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
+        .trim();
+      const lim = maxLen || 500;
+      return s.length > lim ? s.slice(0, lim) : s;
+    }
 
     const loginPanel = document.getElementById("loginPanel");
     const dashView = document.getElementById("dashView");
@@ -524,7 +541,7 @@
     async function saveLiveConfig(isAutoOff) {
       configMsg.className = "msg";
       configMsg.textContent = "Saving to server...";
-      const newText = bannerTextInput.value.trim();
+      const newText = sanitizeAdminText(bannerTextInput.value, 400);
       let noticesList = Array.isArray(existingNotices) ? [...existingNotices] : [];
       if (toggleBanner.checked && newText) {
         const alreadyTop = noticesList.length > 0 && noticesList[0].text === newText;
@@ -546,7 +563,7 @@
       const maintUntilVal = (toggleMaintenance.checked && totalMs > 0) ? (Date.now() + totalMs) : 0;
       const payload = {
         maintenance: toggleMaintenance.checked,
-        maintenanceMsg: maintMsgInput.value.trim() || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
+        maintenanceMsg: sanitizeAdminText(maintMsgInput.value, 400) || "BongoQuiz-Gk is currently under scheduled maintenance. We will be back shortly!",
         maintenanceUntil: maintUntilVal,
         disableBattle: toggleDisableBattle.checked,
         disableAI: toggleDisableAI.checked,
@@ -558,11 +575,22 @@
         updatedAt: Date.now()
       };
       try {
-        const r = await fetch(CONFIG_URL, {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
+        const token = sessionStorage.getItem("bq_admin_token") || "";
+        const r = await fetch("/api/admin-config", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token
+          },
+          body: JSON.stringify({ action: "save_config", config: payload })
         });
+        if (r.status === 401) {
+          sessionStorage.removeItem("bq_admin_token");
+          showLogin();
+          loginMsg.className = "msg err";
+          loginMsg.textContent = "Session expired. Please sign in again.";
+          return;
+        }
         if (r.ok) {
           syncSiteStatusUI(payload.maintenance);
           configMsg.className = "msg ok";
@@ -698,7 +726,7 @@
 
       const existing = findModRule(selectedModTarget.role, selectedModTarget.name, selectedModTarget.deviceId);
       const key = existing ? existing.key : modKeyFor(selectedModTarget.role, selectedModTarget.name, selectedModTarget.deviceId);
-      const reason = modReasonInput.value.trim();
+      const reason = sanitizeAdminText(modReasonInput.value, 300);
 
       if (actionType === "unblock") {
         delete existingModeration[key];
@@ -743,11 +771,23 @@
       }
 
       try {
-        const r = await fetch(CONFIG_URL.replace("site_config.json", "site_config/moderation.json"), {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(existingModeration)
+        const token = sessionStorage.getItem("bq_admin_token") || "";
+        const r = await fetch("/api/admin-config", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token
+          },
+          body: JSON.stringify({ action: "save_moderation", moderation: existingModeration })
         });
+        if (r.status === 401) {
+          sessionStorage.removeItem("bq_admin_token");
+          userModModal.classList.add("hidden");
+          showLogin();
+          loginMsg.className = "msg err";
+          loginMsg.textContent = "Session expired. Please sign in again.";
+          return;
+        }
         if (r.ok) {
           modActionMsg.className = "msg ok";
           const labels = {
@@ -875,12 +915,28 @@
       const box = document.getElementById("logsContainer");
       if (box) box.innerHTML = `<p class="sub" style="margin:8px 0;">Loading logs...</p>`;
       try {
-        const r = await fetch(LOGS_URL + "?t=" + Date.now());
-        if (!r.ok) {
-          if (box) box.innerHTML = `<p class="msg err">Check Firebase Rules for activity_logs.</p>`;
+        const token = sessionStorage.getItem("bq_admin_token") || "";
+        const r = await fetch("/api/admin-config", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + token
+          },
+          body: JSON.stringify({ action: "get_logs" })
+        });
+        if (r.status === 401) {
+          sessionStorage.removeItem("bq_admin_token");
+          showLogin();
+          loginMsg.className = "msg err";
+          loginMsg.textContent = "Session expired. Please sign in again.";
           return;
         }
-        cachedLogs = (await r.json()) || {};
+        if (!r.ok) {
+          if (box) box.innerHTML = `<p class="msg err">Could not load logs (check FIREBASE_DB_SECRET in Vercel).</p>`;
+          return;
+        }
+        const resData = await r.json();
+        cachedLogs = (resData && resData.logs) ? resData.logs : {};
         renderActiveLogTab();
       } catch (e) {
         if (box) box.innerHTML = `<p class="msg err">Network error loading logs.</p>`;
@@ -904,6 +960,7 @@
       logoutBtn.classList.remove("hidden");
       loadLiveConfig();
       loadActivityLogs();
+      if (typeof resetAdminIdleTimer === "function") resetAdminIdleTimer();
     }
     function showLogin() {
       dashView.classList.add("hidden");
@@ -925,8 +982,69 @@
       } catch (e) {}
     })();
 
+    const loginSubmitBtn = document.getElementById("loginSubmitBtn");
+    let adminLockTimer = null;
+    let adminIdleTimer = null;
+
+    function getAdminLock() {
+      try {
+        const raw = localStorage.getItem(ADMIN_LOCK_KEY);
+        if (!raw) return { fails: 0, lockedUntil: 0 };
+        const p = JSON.parse(raw);
+        return { fails: Number(p.fails) || 0, lockedUntil: Number(p.lockedUntil) || 0 };
+      } catch (e) { return { fails: 0, lockedUntil: 0 }; }
+    }
+
+    function setAdminLock(obj) {
+      try { localStorage.setItem(ADMIN_LOCK_KEY, JSON.stringify(obj)); } catch (e) {}
+    }
+
+    function updateAdminLockUI() {
+      const st = getAdminLock();
+      const rem = st.lockedUntil - Date.now();
+      if (rem > 0) {
+        const mm = String(Math.floor(rem / 60000)).padStart(2, "0");
+        const ss = String(Math.floor((rem % 60000) / 1000)).padStart(2, "0");
+        if (loginSubmitBtn) {
+          loginSubmitBtn.disabled = true;
+          loginSubmitBtn.textContent = `Locked (${mm}:${ss})`;
+        }
+        loginMsg.className = "msg err";
+        loginMsg.textContent = `Too many failed attempts. Try again in ${mm}:${ss}.`;
+        if (!adminLockTimer) adminLockTimer = setInterval(updateAdminLockUI, 1000);
+        return true;
+      }
+      if (st.lockedUntil > 0) setAdminLock({ fails: 0, lockedUntil: 0 });
+      if (loginSubmitBtn) {
+        loginSubmitBtn.disabled = false;
+        loginSubmitBtn.textContent = "Sign In";
+      }
+      if (adminLockTimer) { clearInterval(adminLockTimer); adminLockTimer = null; }
+      return false;
+    }
+
+    function resetAdminIdleTimer() {
+      if (adminIdleTimer) clearTimeout(adminIdleTimer);
+      if (dashView.classList.contains("hidden")) return;
+      adminIdleTimer = setTimeout(() => {
+        sessionStorage.removeItem("bq_admin_token");
+        showLogin();
+        loginMsg.className = "msg err";
+        loginMsg.textContent = "Session timed out after 30 minutes of inactivity. Please sign in again.";
+      }, ADMIN_IDLE_MS);
+    }
+
+    ["click", "keydown", "touchstart", "mousemove"].forEach((ev) => {
+      document.addEventListener(ev, () => {
+        if (!dashView.classList.contains("hidden")) resetAdminIdleTimer();
+      }, { passive: true });
+    });
+
+    updateAdminLockUI();
+
     loginForm.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (updateAdminLockUI()) return;
       loginMsg.className = "msg";
       loginMsg.textContent = "Verifying...";
       try {
@@ -937,16 +1055,27 @@
         });
         const d = await r.json();
         if (r.ok && d.token) {
+          setAdminLock({ fails: 0, lockedUntil: 0 });
+          try { sessionStorage.setItem("bq_admin_fail_count", "0"); } catch (e) {}
           sessionStorage.setItem("bq_admin_token", d.token);
           passInput.value = "";
           loginMsg.textContent = "";
           showDash();
+          resetAdminIdleTimer();
         } else {
-          loginMsg.className = "msg err";
-          loginMsg.textContent = d.error || "Authentication failed.";
+          const cur = getAdminLock();
+          const fc = cur.fails + 1;
+          const lockedNow = fc >= ADMIN_MAX_FAILS;
+          setAdminLock({ fails: fc, lockedUntil: lockedNow ? (Date.now() + ADMIN_LOCK_MS) : 0 });
+          try { sessionStorage.setItem("bq_admin_fail_count", String(fc)); } catch (e) {}
+
+          if (lockedNow) {
+            updateAdminLockUI();
+          } else {
+            loginMsg.className = "msg err";
+            loginMsg.textContent = (d.error || "Authentication failed.") + ` (${ADMIN_MAX_FAILS - fc} tries left)`;
+          }
           try {
-            const fc = (parseInt(sessionStorage.getItem("bq_admin_fail_count") || "0", 10) || 0) + 1;
-            sessionStorage.setItem("bq_admin_fail_count", String(fc));
             fetch("https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/activity_logs/security_alerts.json", {
               method: "POST",
               headers: { "Content-Type": "application/json" },
@@ -954,7 +1083,7 @@
                 portal: "Admin Panel",
                 triedName: "Admin Login",
                 attemptCount: fc,
-                status: fc >= 5 ? "5+ Failed Attempts (Rate Limited)" : "Failed Password",
+                status: lockedNow ? "Locked 10 min (5+ Failed Attempts)" : "Failed Password",
                 time: Date.now()
               })
             }).catch(() => {});
