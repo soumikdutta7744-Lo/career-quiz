@@ -4020,3 +4020,81 @@
     setupTeacherBruteForceLockout();
   }
 })();
+/* ==================== LIVE ONLINE PRESENCE ==================== */
+(function () {
+  const path = (window.location.pathname || "").toLowerCase();
+  if (path.includes("admin.html")) return;
+
+  const LIVE_URL = "https://bongoquiz-gk-default-rtdb.asia-southeast1.firebasedatabase.app/rooms/bq_live.json";
+  let hbTimer = null, lastSent = 0;
+
+  function getDevId() {
+    try {
+      let id = localStorage.getItem("bq_device_id_v1");
+      if (!id) {
+        id = "DEV-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Date.now().toString(36).slice(-4).toUpperCase();
+        localStorage.setItem("bq_device_id_v1", id);
+      }
+      return id.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 60);
+    } catch (e) {
+      return "DEV_GUEST_" + Math.random().toString(36).slice(2, 8).toUpperCase();
+    }
+  }
+
+  function getUserInfo() {
+    let tName = "";
+    try { tName = sessionStorage.getItem("bq_teacher_name") || localStorage.getItem("bq_teacher_name_v1") || ""; } catch (e) {}
+    if ((path.includes("teacher.html") || tName) && tName.trim().length >= 2) {
+      return { role: "teacher", name: tName.trim().slice(0, 45), department: "Faculty" };
+    }
+    for (const k of ["bq_student_profile", "bq_user", "bongoquiz_user", "studentProfile", "bq_profile"]) {
+      try {
+        const obj = JSON.parse(localStorage.getItem(k) || "null");
+        const nm = obj && (obj.name || obj.studentName);
+        if (nm && String(nm).trim().length >= 2) {
+          return { role: "student", name: String(nm).trim().slice(0, 45), department: String(obj.department || obj.dept || "General").trim().slice(0, 45) };
+        }
+      } catch (e) {}
+    }
+    try {
+      const last = localStorage.getItem("bq_last_student_name_v1") || "";
+      if (last.trim().length >= 2) return { role: "student", name: last.trim().slice(0, 45), department: "General" };
+    } catch (e) {}
+    return { role: "visitor", name: "Guest Visitor", department: "" };
+  }
+
+  function pingOnline(force) {
+    if (!navigator.onLine || (document.visibilityState === "hidden" && !force)) return;
+    const now = Date.now();
+    if (!force && now - lastSent < 8000) return;
+    lastSent = now;
+    const devId = getDevId(), info = getUserInfo();
+    fetch(LIVE_URL, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ [devId]: { deviceId: devId, role: info.role, name: info.name, department: info.department, online: true, lastSeen: now } })
+    }).catch(() => {});
+  }
+
+  function pingOffline() {
+    const devId = getDevId();
+    fetch(LIVE_URL, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      keepalive: true,
+      body: JSON.stringify({ [devId]: { deviceId: devId, online: false, lastSeen: 0 } })
+    }).catch(() => {});
+  }
+
+  function init() {
+    pingOnline(true);
+    if (hbTimer) clearInterval(hbTimer);
+    hbTimer = setInterval(() => pingOnline(false), 25000);
+    document.addEventListener("visibilitychange", () => (document.visibilityState === "visible" ? pingOnline(true) : pingOffline()));
+    window.addEventListener("pagehide", pingOffline);
+    window.addEventListener("beforeunload", pingOffline);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
