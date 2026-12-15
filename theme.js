@@ -4098,3 +4098,19 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
+/* ==================== ZOOM HORIZONTAL PAN FIX ==================== */
+(function () {
+  function enableZoomPanXY() {
+    if (document.getElementById("bqZoomPanXYFix")) return;
+    const st = document.createElement("style");
+    st.id = "bqZoomPanXYFix";
+    st.textContent = `
+      html body:not([style*="overflow: hidden"]) {
+        touch-action: pan-x pan-y pinch-zoom !important;
+      }
+    `;
+    (document.head || document.documentElement).appendChild(st);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", enableZoomPanXY);
+  else enableZoomPanXY();
+})();
