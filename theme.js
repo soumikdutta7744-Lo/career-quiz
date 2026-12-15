@@ -260,6 +260,58 @@
     try { return localStorage.getItem(BYPASS_KEY) === "1"; } catch (e) { return false; }
   }
 
+  let lastTeacherLoggedInState = null;
+
+  function isElementCurrentlyVisible(el) {
+    if (!el) return false;
+    if (el.offsetParent === null) return false;
+    try {
+      const cs = window.getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden" || parseFloat(cs.opacity || "1") === 0) {
+        return false;
+      }
+    } catch (e) {}
+    return true;
+  }
+
+  function isTeacherLoggedInUI() {
+    if (!isTeacherPage) return true;
+    // Check password/passcode input (even if eye-icon toggled it to type="text")
+    const inputs = document.querySelectorAll("input");
+    for (const inp of inputs) {
+      if (!isElementCurrentlyVisible(inp)) continue;
+      const t = (inp.type || "").toLowerCase();
+      const meta = ((inp.id || "") + " " + (inp.name || "") + " " + (inp.placeholder || "")).toLowerCase();
+      if (t === "password" || /passcode|password/.test(meta)) {
+        return false;
+      }
+    }
+    // Check visible Teacher Sign In submit button
+    const btns = document.querySelectorAll("button");
+    for (const btn of btns) {
+      if (!isElementCurrentlyVisible(btn)) continue;
+      const txt = (btn.textContent || "").trim().toLowerCase();
+      if (txt.includes("unlock teacher") || txt === "teacher sign in") {
+        return false;
+      }
+    }
+    // Check visible "Teacher Sign In" heading
+    const headings = document.querySelectorAll("h1, h2, h3");
+    for (const h of headings) {
+      if (!isElementCurrentlyVisible(h)) continue;
+      if ((h.textContent || "").trim().toLowerCase() === "teacher sign in") {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function isNoticeBlockedNow() {
+    if (isEntryOrLoginPage) return true;
+    if (isTeacherPage && !isTeacherLoggedInUI()) return true;
+    return false;
+  }
+
   function escHtml(s) {
     return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   }
@@ -355,7 +407,13 @@
 
   // ---------- 1. RED DOT ON THREE-BAR (☰) MENU BUTTON ----------
   function updateMenuRedDot(cfg) {
-    if (isEntryOrLoginPage) return;
+    if (isNoticeBlockedNow()) {
+      const oldDot = document.getElementById("bqMenuRedDot");
+      if (oldDot) oldDot.remove();
+      const menuItemDot = document.getElementById("bqNoticeMenuItemDot");
+      if (menuItemDot) menuItemDot.style.display = "none";
+      return;
+    }
     const latestId = getLatestNoticeId(cfg);
     let hasUnread = false;
     if (latestId && cfg && cfg.bannerOn && cfg.bannerText) {
@@ -538,7 +596,7 @@
   }
 
   function showWaterDropNotice(noticeId, autoMinimize) {
-    if (isEntryOrLoginPage) return;
+    if (isNoticeBlockedNow()) return;
     injectWaterDropStyles();
     const existing = document.getElementById("bqWaterDropNotice");
     if (existing) existing.remove();
@@ -586,7 +644,7 @@
   }
 
   function showFloatingBubble(noticeId) {
-    if (isEntryOrLoginPage) return;
+    if (isNoticeBlockedNow()) return;
     let bubble = document.getElementById("bqNoticeBubble");
     if (bubble) {
       bubble.style.display = "flex";
@@ -669,8 +727,9 @@
   }
 
   function handleNoticeDisplay(cfg) {
-    if (isEntryOrLoginPage) {
+    if (isNoticeBlockedNow()) {
       removeNoticeUI();
+      updateMenuRedDot(cfg);
       return;
     }
     updateMenuRedDot(cfg);
@@ -756,8 +815,17 @@
 
   function injectNoticeBoardIntoMenu() {
     if (isEntryOrLoginPage) return;
+    const existingLi = document.getElementById("bqMenuNoticeBoardLi");
+    if (isNoticeBlockedNow()) {
+      if (existingLi) existingLi.style.display = "none";
+      return;
+    }
+    if (existingLi) {
+      existingLi.style.display = "";
+      return;
+    }
     const navLinks = document.querySelector(".nav-links");
-    if (!navLinks || document.getElementById("bqMenuNoticeBoardLi")) return;
+    if (!navLinks) return;
     const li = document.createElement("li");
     li.id = "bqMenuNoticeBoardLi";
     li.innerHTML = `<a href="#notice-board" id="bqMenuNoticeBoardLink" style="display:inline-flex;align-items:center;gap:8px;"><svg class="ui-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notice Board</span><span id="bqNoticeMenuItemDot" style="display:none;width:8px;height:8px;border-radius:50%;background:#EF4444;"></span></a>`;
@@ -770,13 +838,38 @@
   }
 
   // ---------- 5. TEACHER NOTICE PUBLISHER (ONLY VISIBLE WHEN LOGGED IN & ENABLED BY ADMIN, THEME-AWARE) ----------
-  function isTeacherLoggedInUI() {
-    if (!isTeacherPage) return false;
-    const passInputs = document.querySelectorAll("input[type='password']");
-    for (const inp of passInputs) {
-      if (inp && inp.offsetParent !== null) return false;
+  function syncTeacherLoginNoticeGate(cfg) {
+    if (!isTeacherPage) return;
+    const loggedIn = isTeacherLoggedInUI();
+    const menuLi = document.getElementById("bqMenuNoticeBoardLi");
+
+    if (!loggedIn) {
+      if (menuLi) menuLi.style.display = "none";
+      const redDot = document.getElementById("bqMenuRedDot");
+      if (redDot) redDot.remove();
+      const itemDot = document.getElementById("bqNoticeMenuItemDot");
+      if (itemDot) itemDot.style.display = "none";
+      removeNoticeUI();
+      const nbModal = document.getElementById("bqNoticeBoardModal");
+      if (nbModal) nbModal.remove();
+      const card = document.getElementById("bqTeacherNoticeCard");
+      if (card) card.style.display = "none";
+      lastTeacherLoggedInState = false;
+      return;
     }
-    return true;
+
+    // Teacher is logged in: show Notice Board menu item & sync notices
+    injectNoticeBoardIntoMenu();
+    const activeLi = document.getElementById("bqMenuNoticeBoardLi");
+    if (activeLi) activeLi.style.display = "";
+
+    const effectiveCfg = cfg || lastConfig;
+    updateMenuRedDot(effectiveCfg);
+    if (lastTeacherLoggedInState !== true && effectiveCfg) {
+      handleNoticeDisplay(effectiveCfg);
+    }
+    syncTeacherNoticePermission(effectiveCfg);
+    lastTeacherLoggedInState = true;
   }
 
   function styleTeacherNoticeCardTheme() {
@@ -845,7 +938,7 @@
     }
 
     // Re-check visibility when teacher logs in / logs out
-    setInterval(() => syncTeacherNoticePermission(lastConfig), 1200);
+    setInterval(() => syncTeacherLoginNoticeGate(lastConfig), 700);
 
     document.getElementById("bqTeacherNoticeBtn").addEventListener("click", async () => {
       const cfg = lastConfig || {};
@@ -1352,6 +1445,7 @@
     const serialized = JSON.stringify(cfg);
     if (serialized === lastConfigStr) {
       applyDynamicFeatureStyles();
+      syncTeacherLoginNoticeGate(cfg);
       updateMenuRedDot(cfg);
       syncTeacherNoticePermission(cfg);
       if (typeof window.__bqEnforceModeration === "function") {
@@ -1374,6 +1468,7 @@
       setAdminPreviewPill(false);
     }
 
+    syncTeacherLoginNoticeGate(cfg);
     handleNoticeDisplay(cfg);
     syncTeacherNoticePermission(cfg);
     if (typeof window.__bqEnforceModeration === "function") {
@@ -1489,6 +1584,26 @@
 
     injectNoticeBoardIntoMenu();
     injectTeacherNoticeBox();
+    if (isTeacherPage) {
+      syncTeacherLoginNoticeGate(lastConfig);
+      const triggerGateCheck = () => {
+        setTimeout(() => syncTeacherLoginNoticeGate(lastConfig), 120);
+        setTimeout(() => syncTeacherLoginNoticeGate(lastConfig), 500);
+      };
+      document.addEventListener("submit", triggerGateCheck, true);
+      document.addEventListener("click", triggerGateCheck, true);
+      if (typeof MutationObserver !== "undefined" && document.body) {
+        let gateObsTimer = null;
+        const gateObs = new MutationObserver(() => {
+          if (gateObsTimer) return;
+          gateObsTimer = setTimeout(() => {
+            gateObsTimer = null;
+            syncTeacherLoginNoticeGate(lastConfig);
+          }, 150);
+        });
+        gateObs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "hidden"] });
+      }
+    }
     applyDynamicFeatureStyles();
     fetchConfigNow();
     connectSSE();
